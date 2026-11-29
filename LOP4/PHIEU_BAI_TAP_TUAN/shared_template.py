@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-Module dùng chung cho việc render LaTeX và Markdown đáp án cho Phiếu Bài Tập Tuần Toán Tiểu Học (Thầy Lĩnh).
+Module dùng chung cho việc render LaTeX và Markdown đáp án cho Phiếu Bài Tập Tuần Toán Lớp 4 (Thầy Lĩnh).
 Đảm bảo chuẩn bố cục:
-- Trang 1: Bảng thông tin + Điểm + Bảng 12 đáp án TN + 12 câu Trắc nghiệm + Bài 1 Tự luận (Đặt tính 4 ý).
-- Trang 2: Bài 2 (Tìm x 4 ý) + Bài 3 (Đổi đơn vị 4 ý) + Bài 4 (Toán giải - 11 dòng kẻ) + Bài 5 (Toán nâng cao - 8 dòng kẻ).
+- Trang 1: Bảng thông tin + Điểm + Bảng 12 đáp án TN + 12 câu Trắc nghiệm + Bài 1 Tự luận (Đặt tính 4 hoặc 8 ý).
+- Trang 2: Bài 2 (Tìm x 4 hoặc 6 ý) + Bài 3 (Đổi đơn vị 4, 8 hoặc 12 ý) + Bài 4 (Toán giải - 11 dòng kẻ) + Bài 5 (Toán nâng cao - 8 dòng kẻ).
 - Mỗi mã đề đúng 2 trang A4 in 2 mặt (7 mã đề = 14 trang).
 """
 
@@ -24,6 +24,8 @@ def fix_latex_math(text: str) -> str:
     """Sửa lỗi dấu phẩy thập phân, dấu phần trăm và format đơn vị trong LaTeX."""
     if not text:
         return ""
+    # Sửa lỗi \\% thành \%
+    text = text.replace(r"\\%", r"\%")
     # Chuyển đổi dấu phẩy trong số thập phân thành {,}
     text = re.sub(r'(\d+),(\d+)', r'\1{,}\2', text)
     # Thoát dấu % nếu chưa thoát (tránh biến thành comment trong LaTeX)
@@ -147,8 +149,7 @@ def render_tex(week_num: int, week_title: str, ma_de_list: list, grade: int = 4)
             b5_render = f"{prefix}\\par\\vspace{{0.6mm}}\\centerline{{${clean_expr}$}}"
 
         # Trang 1: Mặt trước
-        p1 = f"""
-% =============================================================================
+        p1 = f"""% =============================================================================
 % ========================= MÃ ĐỀ: {md} ========================================
 % =============================================================================
 
@@ -194,12 +195,45 @@ def render_tex(week_num: int, week_title: str, ma_de_list: list, grade: int = 4)
 """
         # 12 câu trắc nghiệm
         for i, (q, a, b, c, d, ans) in enumerate(tn, 1):
+            q_fix = fix_latex_math(q)
+            a_fix = fix_latex_math(a)
+            b_fix = fix_latex_math(b)
+            c_fix = fix_latex_math(c)
+            d_fix = fix_latex_math(d)
             if i in [11, 12]:
-                p1 += f"\n\\cauTNhaiDong{{{i}}}{{{q}}}{{{a}}}{{{b}}}{{{c}}}{{{d}}}"
+                p1 += f"\n\\cauTNhaiDong{{{i}}}{{{q_fix}}}{{{a_fix}}}{{{b_fix}}}{{{c_fix}}}{{{d_fix}}}"
             else:
-                p1 += f"\n\\cauTN{{{i}}}{{{q}}}{{{a}}}{{{b}}}{{{c}}}{{{d}}}"
+                p1 += f"\n\\cauTN{{{i}}}{{{q_fix}}}{{{a_fix}}}{{{b_fix}}}{{{c_fix}}}{{{d_fix}}}"
 
-        # BÀI 1: ĐẶT TÍNH RỒI TÍNH (4 Ý) - TRANG 1
+        # BÀI 1: ĐẶT TÍNH RỒI TÍNH
+        def fmt_b1(val):
+            val = val.strip()
+            return val if val.startswith("$") else f"${val}$"
+
+        if len(b1) == 8:
+            b1_table = f"""\\begin{{tabularx}}{{\\linewidth}}{{|X|X|X|X|}}
+\\hline
+\\oDatTinh[4]{{a)}}{{{fmt_b1(b1[0])}}} & 
+\\oDatTinh[4]{{b)}}{{{fmt_b1(b1[1])}}} & 
+\\oDatTinh[4]{{c)}}{{{fmt_b1(b1[2])}}} & 
+\\oDatTinh[4]{{d)}}{{{fmt_b1(b1[3])}}} \\tabularnewline
+\\hline
+\\oDatTinh[4]{{e)}}{{{fmt_b1(b1[4])}}} & 
+\\oDatTinh[4]{{f)}}{{{fmt_b1(b1[5])}}} & 
+\\oDatTinh[4]{{g)}}{{{fmt_b1(b1[6])}}} & 
+\\oDatTinh[4]{{h)}}{{{fmt_b1(b1[7])}}} \\tabularnewline
+\\hline
+\\end{{tabularx}}"""
+        else:
+            b1_table = f"""\\begin{{tabularx}}{{\\linewidth}}{{|X|X|X|X|}}
+\\hline
+\\oDatTinh[4]{{a)}}{{{fmt_b1(b1[0])}}} & 
+\\oDatTinh[4]{{b)}}{{{fmt_b1(b1[1])}}} & 
+\\oDatTinh[4]{{c)}}{{{fmt_b1(b1[2])}}} & 
+\\oDatTinh[4]{{d)}}{{{fmt_b1(b1[3])}}} \\tabularnewline
+\\hline
+\\end{{tabularx}}"""
+
         p1 += f"""
 
 \\vspace{{0.4mm}}
@@ -209,30 +243,41 @@ def render_tex(week_num: int, week_title: str, ma_de_list: list, grade: int = 4)
 \\vspace{{0.4mm}}
 
 \\noindent
-\\begin{{tabularx}}{{\\linewidth}}{{|X|X|X|X|}}
-\\hline
-\\oDatTinh[4]{{a)}}{{{b1[0]}}} & 
-\\oDatTinh[4]{{b)}}{{{b1[1]}}} & 
-\\oDatTinh[4]{{c)}}{{{b1[2]}}} & 
-\\oDatTinh[4]{{d)}}{{{b1[3]}}} \\tabularnewline
-\\hline
-\\end{{tabularx}}
+{b1_table}
 
 \\newpage
 """
 
-        # Trang 2: Tự luận (tiếp theo)
-        p2 = f"""% -------------------- TRANG 2: MẶT SAU --------------------
-\\noindent
-\\begin{{tabularx}}{{\\linewidth}}{{|X|c|}}
-\\hline
-\\textbf{{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP {week_str}}} & \\textbf{{MÃ ĐỀ: {md}}} \\\\
-\\hline
-\\end{{tabularx}}
-
-\\vspace{{0.8mm}}
-
-% BÀI 2: TÌM X (4 Ý)
+        # BÀI 2: TÌM X
+        if len(b2) == 6:
+            b2_block = f"""% BÀI 2: TÌM X (6 Ý - 3 CỘT)
+\\khungBaiTap{{%
+  \\textbf{{Bài 2 (1,5 điểm). Tìm $x$:}}\\par\\vspace{{0.6mm}}
+  \\noindent
+  \\begin{{minipage}}[t]{{0.315\\linewidth}}
+    \\textbf{{a)}} ${b2[0][0]}$\\par
+    \\dongke{{3}}
+    \\vspace{{0.4mm}}
+    \\textbf{{d)}} ${b2[3][0]}$\\par
+    \\dongke{{3}}
+  \\end{{minipage}}\\hfill
+  \\begin{{minipage}}[t]{{0.315\\linewidth}}
+    \\textbf{{b)}} ${b2[1][0]}$\\par
+    \\dongke{{3}}
+    \\vspace{{0.4mm}}
+    \\textbf{{e)}} ${b2[4][0]}$\\par
+    \\dongke{{3}}
+  \\end{{minipage}}\\hfill
+  \\begin{{minipage}}[t]{{0.315\\linewidth}}
+    \\textbf{{c)}} ${b2[2][0]}$\\par
+    \\dongke{{3}}
+    \\vspace{{0.4mm}}
+    \\textbf{{f)}} ${b2[5][0]}$\\par
+    \\dongke{{3}}
+  \\end{{minipage}}
+}}"""
+        else:
+            b2_block = f"""% BÀI 2: TÌM X (4 Ý - 2 CỘT)
 \\khungBaiTap{{%
   \\textbf{{Bài 2 (1,5 điểm). Tìm $x$:}}\\par\\vspace{{0.6mm}}
   \\noindent
@@ -250,11 +295,53 @@ def render_tex(week_num: int, week_title: str, ma_de_list: list, grade: int = 4)
     \\textbf{{d)}} ${b2[3][0]}$\\par
     \\dongke{{3}}
   \\end{{minipage}}
-}}
+}}"""
 
-\\vspace{{0.8mm}}
-
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
+        # BÀI 3: ĐỔI ĐƠN VỊ
+        if len(b3) == 12:
+            b3_block = f"""% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - 3 CỘT)
+\\khungBaiTap{{%
+  \\textbf{{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}}\\par\\vspace{{0.6mm}}
+  \\noindent
+  \\begin{{minipage}}[t]{{0.315\\linewidth}}
+    \\textbf{{a)}} ${b3[0][0]} = \\dotfill\\,{b3[0][1]}$\\par\\vspace{{1.0mm}}
+    \\textbf{{b)}} ${b3[1][0]} = \\dotfill\\,{b3[1][1]}$\\par\\vspace{{1.0mm}}
+    \\textbf{{c)}} ${b3[2][0]} = \\dotfill\\,{b3[2][1]}$\\par\\vspace{{1.0mm}}
+    \\textbf{{d)}} ${b3[3][0]} = \\dotfill\\,{b3[3][1]}$\\par
+  \\end{{minipage}}\\hfill
+  \\begin{{minipage}}[t]{{0.315\\linewidth}}
+    \\textbf{{e)}} ${b3[4][0]} = \\dotfill\\,{b3[4][1]}$\\par\\vspace{{1.0mm}}
+    \\textbf{{f)}} ${b3[5][0]} = \\dotfill\\,{b3[5][1]}$\\par\\vspace{{1.0mm}}
+    \\textbf{{g)}} ${b3[6][0]} = \\dotfill\\,{b3[6][1]}$\\par\\vspace{{1.0mm}}
+    \\textbf{{h)}} ${b3[7][0]} = \\dotfill\\,{b3[7][1]}$\\par
+  \\end{{minipage}}\\hfill
+  \\begin{{minipage}}[t]{{0.315\\linewidth}}
+    \\textbf{{i)}} ${b3[8][0]} = \\dotfill\\,{b3[8][1]}$\\par\\vspace{{1.0mm}}
+    \\textbf{{j)}} ${b3[9][0]} = \\dotfill\\,{b3[9][1]}$\\par\\vspace{{1.0mm}}
+    \\textbf{{k)}} ${b3[10][0]} = \\dotfill\\,{b3[10][1]}$\\par\\vspace{{1.0mm}}
+    \\textbf{{l)}} ${b3[11][0]} = \\dotfill\\,{b3[11][1]}$\\par
+  \\end{{minipage}}
+}}"""
+        elif len(b3) == 8:
+            b3_block = f"""% BÀI 3: ĐỔI ĐƠN VỊ (8 Ý - 2 CỘT)
+\\khungBaiTap{{%
+  \\textbf{{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}}\\par\\vspace{{0.6mm}}
+  \\noindent
+  \\begin{{minipage}}[t]{{0.485\\linewidth}}
+    \\textbf{{a)}} ${b3[0][0]} = \\dotfill\\,{b3[0][1]}$\\par\\vspace{{1.2mm}}
+    \\textbf{{b)}} ${b3[1][0]} = \\dotfill\\,{b3[1][1]}$\\par\\vspace{{1.2mm}}
+    \\textbf{{c)}} ${b3[2][0]} = \\dotfill\\,{b3[2][1]}$\\par\\vspace{{1.2mm}}
+    \\textbf{{d)}} ${b3[3][0]} = \\dotfill\\,{b3[3][1]}$\\par
+  \\end{{minipage}}\\hfill
+  \\begin{{minipage}}[t]{{0.485\\linewidth}}
+    \\textbf{{e)}} ${b3[4][0]} = \\dotfill\\,{b3[4][1]}$\\par\\vspace{{1.2mm}}
+    \\textbf{{f)}} ${b3[5][0]} = \\dotfill\\,{b3[5][1]}$\\par\\vspace{{1.2mm}}
+    \\textbf{{g)}} ${b3[6][0]} = \\dotfill\\,{b3[6][1]}$\\par\\vspace{{1.2mm}}
+    \\textbf{{h)}} ${b3[7][0]} = \\dotfill\\,{b3[7][1]}$\\par
+  \\end{{minipage}}
+}}"""
+        else:
+            b3_block = f"""% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
 \\khungBaiTap{{%
   \\textbf{{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}}\\par\\vspace{{0.8mm}}
   \\noindent
@@ -265,7 +352,24 @@ def render_tex(week_num: int, week_title: str, ma_de_list: list, grade: int = 4)
   c) ${b3[2][0]} = \\dotfill\\,{b3[2][1]}$\\par\\vspace{{1.4mm}}
   \\noindent
   d) ${b3[3][0]} = \\dotfill\\,{b3[3][1]}$\\par
-}}
+}}"""
+
+        # Trang 2: Tự luận (tiếp theo)
+        p2 = f"""% -------------------- TRANG 2: MẶT SAU --------------------
+\\noindent
+\\begin{{tabularx}}{{\\linewidth}}{{|X|c|}}
+\\hline
+\\textbf{{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP {week_str}}} & \\textbf{{MÃ ĐỀ: {md}}} \\\\
+\\hline
+\\end{{tabularx}}
+
+\\vspace{{0.8mm}}
+
+{b2_block}
+
+\\vspace{{0.8mm}}
+
+{b3_block}
 
 \\vspace{{0.8mm}}
 
@@ -298,10 +402,12 @@ def render_tex(week_num: int, week_title: str, ma_de_list: list, grade: int = 4)
 def render_markdown_answers(week_num: int, week_title: str, topics: list, ma_de_list: list, grade: int = 4) -> str:
     week_str = f"TUẦN {week_num:02d}"
     grade_str = f"TOÁN LỚP {grade}"
+
     md = "# BẢNG ĐÁP ÁN & BAREM THANG ĐIỂM CHI TIẾT\n"
     md += f"## PHIẾU BÀI TẬP CUỐI TUẦN -- {grade_str} ({week_str})\n"
     md += f"### Chủ đề: {week_title}\n"
-    md += "### Bộ 7 Mã Đề: 401 -- 402 -- 403 -- 404 -- 405 -- 406 -- 407 (Lớp Toán Thầy Lĩnh)\n\n"
+    codes_str = " -- ".join([str(item['ma_de']) for item in ma_de_list])
+    md += f"### Bộ {len(ma_de_list)} Mã Đề: {codes_str} (Lớp Toán Thầy Lĩnh)\n\n"
     md += "---\n\n"
     md += "## I. BẢNG ĐÁP ÁN TRẮC NGHIỆM (3,0 ĐIỂM -- 0,25 ĐIỂM/CÂU)\n\n"
 
@@ -326,32 +432,60 @@ def render_markdown_answers(week_num: int, week_title: str, topics: list, ma_de_
         md += f"### 📌 MÃ ĐỀ: {code}\n\n"
 
         # Bài 1
-        md += "**Bài 1 (2,0 điểm - 0,5 điểm/ý): Đặt tính rồi tính**\n"
         b1 = item["bai1"]
         ans1 = item["bai1_ans"]
-        md += f"- a) ${b1[0]} = \\mathbf{{{ans1[0]}}}$ *(0,5đ)*\n"
-        md += f"- b) ${b1[1]} = \\mathbf{{{ans1[1]}}}$ *(0,5đ)*\n"
-        md += f"- c) ${b1[2]} = \\mathbf{{{ans1[2]}}}$ *(0,5đ)*\n"
-        md += f"- d) ${b1[3]} = \\mathbf{{{ans1[3]}}}$ *(0,5đ)*\n\n"
+        if len(b1) == 8:
+            md += "**Bài 1 (2,0 điểm - 0,25 điểm/ý): Đặt tính rồi tính**\n"
+            letters_b1 = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']
+            pts_b1 = "0,25đ"
+        else:
+            md += "**Bài 1 (2,0 điểm - 0,5 điểm/ý): Đặt tính rồi tính**\n"
+            letters_b1 = ['a', 'b', 'c', 'd']
+            pts_b1 = "0,5đ"
+
+        for idx_l, letter in enumerate(letters_b1):
+            clean_b1 = b1[idx_l].replace("$", "").strip()
+            clean_ans = ans1[idx_l].replace("$", "").strip()
+            md += f"- {letter}) ${clean_b1} = \\mathbf{{{clean_ans}}}$ *({pts_b1})*\n"
+        md += "\n"
 
         # Bài 2
-        md += "**Bài 2 (1,5 điểm): Tìm $x$**\n"
         b2 = item["bai2"]
-        md += f"- a) ${b2[0][0]} \\implies {b2[0][1]} \\implies \\mathbf{{{b2[0][2]}}}$ *(0,4đ)*\n"
-        md += f"- b) ${b2[1][0]} \\implies {b2[1][1]} \\implies \\mathbf{{{b2[1][2]}}}$ *(0,4đ)*\n"
-        md += f"- c) ${b2[2][0]} \\implies {b2[2][1]} \\implies \\mathbf{{{b2[2][2]}}}$ *(0,35đ)*\n"
-        md += f"- d) ${b2[3][0]} \\implies {b2[3][1]} \\implies \\mathbf{{{b2[3][2]}}}$ *(0,35đ)*\n\n"
+        if len(b2) == 6:
+            md += "**Bài 2 (1,5 điểm - 0,25 điểm/ý): Tìm $x$**\n"
+            letters_b2 = ['a', 'b', 'c', 'd', 'e', 'f']
+            for idx_l, letter in enumerate(letters_b2):
+                md += f"- {letter}) ${b2[idx_l][0]} \\implies {b2[idx_l][1]} \\implies \\mathbf{{{b2[idx_l][2]}}}$ *(0,25đ)*\n"
+            md += "\n"
+        else:
+            md += "**Bài 2 (1,5 điểm): Tìm $x$**\n"
+            md += f"- a) ${b2[0][0]} \\implies {b2[0][1]} \\implies \\mathbf{{{b2[0][2]}}}$ *(0,4đ)*\n"
+            md += f"- b) ${b2[1][0]} \\implies {b2[1][1]} \\implies \\mathbf{{{b2[1][2]}}}$ *(0,4đ)*\n"
+            md += f"- c) ${b2[2][0]} \\implies {b2[2][1]} \\implies \\mathbf{{{b2[2][2]}}}$ *(0,35đ)*\n"
+            md += f"- d) ${b2[3][0]} \\implies {b2[3][1]} \\implies \\mathbf{{{b2[3][2]}}}$ *(0,35đ)*\n\n"
 
         # Bài 3
-        md += "**Bài 3 (1,0 điểm - 0,25 điểm/ý): Điền số thích hợp vào chỗ chấm**\n"
         b3 = item["bai3"]
-        md += f"- a) ${b3[0][0]} = \\mathbf{{{b3[0][2]}}}\\,{b3[0][1]}$ *(0,25đ)*\n"
-        md += f"- b) ${b3[1][0]} = \\mathbf{{{b3[1][2]}}}\\,{b3[1][1]}$ *(0,25đ)*\n"
-        md += f"- c) ${b3[2][0]} = \\mathbf{{{b3[2][2]}}}\\,{b3[2][1]}$ *(0,25đ)*\n"
-        md += f"- d) ${b3[3][0]} = \\mathbf{{{b3[3][2]}}}\\,{b3[3][1]}$ *(0,25đ)*\n\n"
+        if len(b3) == 12:
+            md += "**Bài 3 (1,0 điểm): Điền số thích hợp vào chỗ chấm (Đổi đơn vị đo)**\n"
+            letters_b3 = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l']
+            pts_b3 = ""
+        elif len(b3) == 8:
+            md += "**Bài 3 (1,0 điểm - 0,125 điểm/ý): Điền số thích hợp vào chỗ chấm (Đổi đơn vị đo)**\n"
+            letters_b3 = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']
+            pts_b3 = " *(0,125đ)*"
+        else:
+            md += "**Bài 3 (1,0 điểm - 0,25 điểm/ý): Điền số thích hợp vào chỗ chấm**\n"
+            letters_b3 = ['a', 'b', 'c', 'd']
+            pts_b3 = " *(0,25đ)*"
+
+        for idx_l, letter in enumerate(letters_b3):
+            pts_str = f" *({pts_b3})*" if pts_b3 else ""
+            md += f"- {letter}) ${b3[idx_l][0]} = \\mathbf{{{b3[idx_l][2]}}}\\,{b3[idx_l][1]}${pts_str}\n"
+        md += "\n"
 
         # Bài 4
-        md += "**Bài 4 (1,5 điểm): Bài toán giải có lời văn (Chương trình Lớp 5)**\n"
+        md += "**Bài 4 (1,5 điểm): Bài toán giải có lời văn**\n"
         b4 = item["bai4"]
         md += f"- *Đề bài:* {b4['de']}\n"
         md += f"- *Lời giải chi tiết:*\n"
@@ -361,7 +495,7 @@ def render_markdown_answers(week_num: int, week_title: str, topics: list, ma_de_
         md += "\n"
 
         # Bài 5
-        md += "**Bài 5 (1,0 điểm): Bài toán nâng cao (Chương trình Lớp 5)**\n"
+        md += "**Bài 5 (1,0 điểm): Tính bằng cách thuận tiện nhất**\n"
         b5 = item["bai5"]
         md += f"- *Đề bài:* {b5.get('bieuthuc', '')}\n"
         if "buoc1" in b5:

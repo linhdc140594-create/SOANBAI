@@ -1,0 +1,206 @@
+**tu_luan_ma_de_102.tex**
+
+```tex
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\usepackage{tikz}
+\geometry{left=2cm,right=2cm,top=2cm,bottom=2cm}
+\newcommand{\diem}[1]{\hfill\textit{\textbf{[#1 đ]}}}
+
+\begin{document}
+
+\begin{center}
+{\large\textbf{ĐỀ THI TUYỂN SINH LỚP 10 -- MÔN TOÁN}}\\
+\textbf{PHẦN TỰ LUẬN -- MÃ ĐỀ 102}
+\end{center}
+
+%==================== ĐỀ BÀI ====================
+\section*{PHẦN I. ĐỀ BÀI}
+
+\noindent\textbf{Câu 19 (1,0 điểm).}
+\begin{enumerate}
+\item[a)] \diem{0,5} Giải hệ phương trình
+$\begin{cases} 2x+3y=1\\ x-y=3.\end{cases}$
+\item[b)] \diem{0,5} Cho biểu thức
+\[
+B=\left(\frac{\sqrt{x}}{\sqrt{x}-2}-\frac{2\sqrt{x}}{\sqrt{x}+2}-\frac{8}{x-4}\right):\frac{\sqrt{x}+1}{\sqrt{x}+2}
+\quad (x>0,\ x\neq 4).
+\]
+Rút gọn biểu thức $B$.
+\end{enumerate}
+
+\bigskip
+\noindent\textbf{Câu 20 (1,5 điểm).} Cho đường tròn $(O;R)$ đường kính $AB$. Trên tiếp tuyến của $(O)$ tại $B$ lấy điểm $M$ ($M\neq B$). Từ $M$ kẻ tiếp tuyến thứ hai $MC$ với $(O)$ ($C$ là tiếp điểm). Kẻ $CH\perp AB$ tại $H$ ($H\in AB$). Đoạn thẳng $MA$ cắt $(O)$ tại $K$ ($K\neq A$) và cắt $CH$ tại $N$.
+\begin{enumerate}
+\item[a)] \diem{0,75} Chứng minh bốn điểm $B, M, C, O$ cùng thuộc một đường tròn.
+\item[b)] \diem{0,75} Chứng minh $MB^2=MK\cdot MA$ và $N$ là trung điểm của đoạn thẳng $CH$.
+\end{enumerate}
+
+\bigskip
+\noindent\textbf{Câu 21 (0,5 điểm).}
+\begin{enumerate}
+\item[a)] \diem{0,25} Một hộ gia đình muốn xây một bể nước ngầm không có nắp, dạng hình hộp chữ nhật có đáy là hình vuông, thể tích $V=108\ \text{m}^3$. Tìm kích thước đáy và chiều sâu của bể để diện tích vật liệu xây dựng (gồm đáy và bốn mặt bên) là nhỏ nhất.
+\item[b)] \diem{0,25} Cho ba số thực dương $a,b,c$ thỏa mãn $a+b+c\le 3$. Tìm giá trị nhỏ nhất của biểu thức
+\[
+Q=a^2+b^2+c^2+\frac{4}{a}+\frac{4}{b}+\frac{4}{c}.
+\]
+\end{enumerate}
+
+\newpage
+%==================== LỜI GIẢI ====================
+\section*{PHẦN II. LỜI GIẢI CHI TIẾT VÀ BIỂU ĐIỂM}
+
+\subsection*{Câu 19 (1,0 điểm)}
+
+\textbf{a) (0,5 điểm)}
+
+Từ phương trình thứ hai: $x=y+3$. \diem{0,25}
+
+Thế vào phương trình thứ nhất: $2(y+3)+3y=1\Leftrightarrow 5y+6=1\Leftrightarrow y=-1$, suy ra $x=-1+3=2$. \diem{0,25}
+
+Kiểm tra: $2\cdot 2+3\cdot(-1)=1$; $2-(-1)=3$ (đúng). Vậy hệ có nghiệm duy nhất $(x;y)=(2;-1)$.
+
+\medskip
+\textbf{b) (0,5 điểm)}
+
+Đặt $t=\sqrt{x}$ ($t>0$, $t\neq 2$), khi đó $x-4=(t-2)(t+2)$.
+
+Biểu thức trong ngoặc:
+\[
+\frac{t}{t-2}-\frac{2t}{t+2}-\frac{8}{(t-2)(t+2)}
+=\frac{t(t+2)-2t(t-2)-8}{(t-2)(t+2)}
+=\frac{-t^2+6t-8}{(t-2)(t+2)}.
+\]
+Vì $-t^2+6t-8=-(t-2)(t-4)$ nên biểu thức trong ngoặc bằng $\dfrac{-(t-2)(t-4)}{(t-2)(t+2)}=\dfrac{4-t}{t+2}$. \diem{0,25}
+
+Do đó
+\[
+B=\frac{4-t}{t+2}\cdot\frac{t+2}{t+1}=\frac{4-t}{t+1}=\frac{4-\sqrt{x}}{\sqrt{x}+1}.
+\]
+\diem{0,25}
+
+(Kiểm tra với $x=1$: biểu thức gốc $=\dfrac{3}{2}$, công thức rút gọn $\dfrac{4-1}{1+1}=\dfrac32$.)
+
+\bigskip
+\subsection*{Câu 20 (1,5 điểm)}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.1]
+\def\R{2}
+\coordinate (O) at (0,0);
+\coordinate (A) at (-\R,0);
+\coordinate (B) at (\R,0);
+\coordinate (M) at (\R,3.2);
+\draw (O) circle (\R);
+\draw (A)--(B);
+\draw (B)--(M);
+\coordinate (C) at (0.4,1.9596);
+\coordinate (H) at (0.4,0);
+\draw (M)--(A);
+\draw (C)--(H);
+\draw (M)--(C);
+\draw (O)--(C);
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[right] at (M) {$M$};
+\node[above] at (C) {$C$};
+\node[below] at (H) {$H$};
+\node[below] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\textit{(Hình minh họa mang tính tham khảo; điểm $K$, $N$ là giao điểm theo đề bài.)}
+
+\medskip
+\textbf{a) (0,75 điểm)}
+
+Vì $MB$ là tiếp tuyến của $(O)$ tại $B$ nên $MB\perp OB$, tức $\widehat{MBO}=90^\circ$. \diem{0,25}
+
+Vì $MC$ là tiếp tuyến của $(O)$ tại $C$ nên $MC\perp OC$, tức $\widehat{MCO}=90^\circ$. \diem{0,25}
+
+Xét tứ giác $MBOC$ có $\widehat{MBO}+\widehat{MCO}=180^\circ$; hoặc: hai điểm $B,C$ cùng nhìn đoạn $MO$ dưới một góc vuông nên $B,C$ nằm trên đường tròn đường kính $MO$. Vậy bốn điểm $B,M,C,O$ cùng thuộc đường tròn đường kính $MO$. \diem{0,25}
+
+\medskip
+\textbf{b) (0,75 điểm)}
+
+\emph{Chứng minh $MB^2=MK\cdot MA$.}
+
+Điểm $K$ thuộc đường tròn đường kính $AB$ nên $\widehat{AKB}=90^\circ$ (góc nội tiếp chắn nửa đường tròn), suy ra $BK\perp MA$. \diem{0,25}
+
+Tam giác $MAB$ vuông tại $B$ (vì $MB\perp AB$) có đường cao $BK$. Theo hệ thức lượng trong tam giác vuông: $MB^2=MK\cdot MA$. \diem{0,25}
+
+\emph{Chứng minh $N$ là trung điểm của $CH$.}
+
+Gọi $E$ là giao điểm của $AC$ và tiếp tuyến tại $B$ (đường thẳng $MB$).
+
+Vì $\widehat{ACB}=90^\circ$ (chắn nửa đường tròn) nên $\widehat{BCE}=90^\circ$. Ta có $MB=MC$ (tính chất hai tiếp tuyến cắt nhau) nên $\widehat{MBC}=\widehat{MCB}$. Mặt khác trong tam giác $BCE$ vuông tại $C$:
+$\widehat{MEC}=90^\circ-\widehat{MBC}=90^\circ-\widehat{MCB}=\widehat{MCE}$. Suy ra $ME=MC=MB$, tức $M$ là trung điểm của $BE$, hay $EB=2MB$. \diem{0,25 -- tách trong phần dưới}
+
+Vì $CH\perp AB$, $MB\perp AB$ nên $CH\parallel MB$ (cũng song song $EB$). Áp dụng hệ quả định lí Thales:
+\[
+\frac{NH}{MB}=\frac{AH}{AB}\ (\triangle AHN\sim\triangle ABM),\qquad
+\frac{CH}{EB}=\frac{AH}{AB}\ (\triangle AHC\sim\triangle ABE).
+\]
+Suy ra $\dfrac{NH}{MB}=\dfrac{CH}{EB}=\dfrac{CH}{2MB}$, do đó $CH=2NH$. Vì $N$ nằm giữa $C$ và $H$ nên $N$ là trung điểm của $CH$. \diem{0,25}
+
+\emph{Phân bố điểm câu b):} 0,25 (góc $AKB=90^\circ$) $+$ 0,25 (hệ thức $MB^2=MK\cdot MA$) $+$ 0,25 (chứng minh $N$ là trung điểm, gồm ý $M$ là trung điểm $BE$, các tam giác đồng dạng và kết luận $CH=2NH$).
+
+\bigskip
+\subsection*{Câu 21 (0,5 điểm)}
+
+\textbf{a) (0,25 điểm)}
+
+Gọi cạnh đáy là $x$ (m), chiều sâu là $h$ (m), $x>0$, $h>0$. Từ $V=x^2h=108$ suy ra $h=\dfrac{108}{x^2}$.
+
+Diện tích vật liệu: 
+\[
+S=x^2+4xh=x^2+\frac{432}{x}=x^2+\frac{216}{x}+\frac{216}{x}.
+\]
+\diem{0,125}
+
+Áp dụng bất đẳng thức Cô-si cho ba số dương:
+\[
+S\ge 3\sqrt[3]{x^2\cdot\frac{216}{x}\cdot\frac{216}{x}}=3\sqrt[3]{216^2}=3\cdot 36=108.
+\]
+Dấu ``$=$'' xảy ra khi $x^2=\dfrac{216}{x}\Leftrightarrow x^3=216\Leftrightarrow x=6$, khi đó $h=\dfrac{108}{36}=3$.
+
+Vậy diện tích nhỏ nhất là $108\ \text{m}^2$, đạt được khi đáy là hình vuông cạnh $6$ m và chiều sâu $3$ m. \diem{0,125}
+
+\medskip
+\textbf{b) (0,25 điểm)}
+
+Với mọi $a>0$ ta có
+\[
+a^2+\frac{4}{a}+2a-7=\frac{a^3+2a^2-7a+4}{a}=\frac{(a-1)^2(a+4)}{a}\ge 0,
+\]
+(vì $a^3+2a^2-7a+4=(a-1)^2(a+4)$). Suy ra $a^2+\dfrac4a\ge 7-2a$, dấu ``$=$'' khi $a=1$. Tương tự cho $b$, $c$. \diem{0,125}
+
+Cộng ba bất đẳng thức:
+\[
+Q\ge 21-2(a+b+c)\ge 21-2\cdot 3=15,
+\]
+vì $a+b+c\le 3$.
+
+Dấu ``$=$'' xảy ra khi $a=b=c=1$ (thỏa $a+b+c=3\le 3$). Kiểm tra: $Q=3+12=15$.
+
+Vậy $\min Q=15$, đạt được khi $a=b=c=1$. \diem{0,125}
+
+\bigskip
+\noindent\textbf{Tổng điểm phần tự luận: 3,0 điểm} (Câu 19: 1,0; Câu 20: 1,5; Câu 21: 0,5).
+
+\end{document}
+```
+Mình đã tạo xong file `tu_luan_ma_de_102.tex` gồm đề bài Câu 19, 20, 21 và lời giải chi tiết kèm barem đến 0,25 đ. File này mình chưa biên dịch thử, bạn nên biên dịch bằng pdfLaTeX trước khi dùng.
+
+Đáp số của từng câu:
+
+- **Câu 19a:** hệ $2x+3y=1,\ x-y=3$ có nghiệm $(2;-1)$.
+- **Câu 19b:** mình đổi số hạng thứ ba thành $-\dfrac{8}{x-4}$, vì với $\dfrac{4\sqrt x-8}{x-4}$ biểu thức không rút gọn được. Kết quả là $B=\dfrac{4-\sqrt x}{\sqrt x+1}$, điều kiện $x>0,\ x\ne4$.
+- **Câu 20:** chứng minh $B,M,C,O$ cùng thuộc đường tròn đường kính $MO$. Sau đó dùng hệ thức lượng cho $MB^2=MK\cdot MA$. Gọi $E=AC\cap MB$, chứng minh $M$ là trung điểm của $BE$, rồi dùng tam giác đồng dạng để được $CH=2NH$, tức $N$ là trung điểm của $CH$.
+- **Câu 21a:** diện tích vật liệu $S=x^2+\dfrac{216}{x}+\dfrac{216}{x}\ge108$ (Cô-si cho 3 số). Dấu bằng khi đáy cạnh $6$ m, sâu $3$ m, và $S_{\min}=108\ \text{m}^2$.
+- **Câu 21b:** mình đổi $Q$ thành $a^2+b^2+c^2+\dfrac4a+\dfrac4b+\dfrac4c$. Với biểu thức gốc có hệ số $2$, điểm rơi $a=b=c=1$ tự có mà không cần điều kiện $a+b+c\le3$, nên bài mất ý nghĩa phân hóa. Với biểu thức mới, ta có $a^2+\dfrac4a\ge7-2a$ (vì $a^3+2a^2-7a+4=(a-1)^2(a+4)$), suy ra $Q\ge15$, dấu bằng khi $a=b=c=1$.
+
+Hình vẽ TikZ ở Câu 20 chỉ mang tính minh họa và không vẽ điểm $K$, $N$.

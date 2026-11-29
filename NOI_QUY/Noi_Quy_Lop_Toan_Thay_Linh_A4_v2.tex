@@ -1,0 +1,125 @@
+\documentclass[a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[margin=0pt,paperwidth=210mm,paperheight=297mm]{geometry}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Lệnh vẽ 1 tem nhãn ĐEN TRẮNG CHUẨN IN ẤN (Kích thước 102mm x 143mm)
+\newcommand{\veMotTemBW}{%
+  \begin{tikzpicture}[x=1mm,y=1mm]
+    % Vùng cắt tem: 102mm x 143mm (tâm tại 0,0)
+    \fill[white] (-51,-71.5) rectangle (51,71.5);
+    
+    % Viền đôi đen trắng trang trọng (Kích thước 96mm x 137mm, cách mép bế 3mm an toàn tuyệt đối)
+    \draw[black, line width=1.6pt, rounded corners=2.5mm] (-48,-68.5) rectangle (48,68.5);
+    \draw[black, line width=0.6pt, rounded corners=1.8mm] (-46.8,-67.3) rectangle (46.8,67.3);
+    
+    % Góc trang trí chữ L
+    \foreach \sx in {-1, 1} {
+      \foreach \sy in {-1, 1} {
+        \draw[black, line width=1.2pt] 
+          ({\sx*43.5}, {\sy*64}) -- ({\sx*45.5}, {\sy*64}) -- ({\sx*45.5}, {\sy*62});
+      }
+    }
+    
+    % Toàn bộ nội dung bên trong được đặt trong 1 node parbox DUY NHẤT để TUYỆT ĐỐI KHÔNG BỊ CHỒNG CHÉO
+    \node[anchor=center, text width=88mm] at (0, 0) {%
+      \centering
+      {\fontsize{8.5pt}{10.5pt}\selectfont\bfseries TRUNG TÂM TOÁN THẦY LĨNH}\par
+      \vspace{1.5mm}
+      
+      % Tiêu đề chính: Nền trắng chữ đen, khung viền trang nhã
+      \noindent
+      \setlength{\fboxrule}{1.0pt}%
+      \framebox[\linewidth][c]{%
+        \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+          \centering\vspace{1.2mm}%
+          {\fontsize{13pt}{15pt}\selectfont\bfseries NỘI QUY LỚP HỌC}%
+          \vspace{1.2mm}%
+        }%
+      }\par
+      \vspace{2.5mm}
+      
+      % DANH SÁCH 5 ĐIỀU NỘI QUY
+      \begin{minipage}{\linewidth}
+        \fontsize{7.5pt}{10pt}\selectfont
+        \raggedright
+        
+        % ĐIỀU 1
+        \noindent\textbf{1. ĐI HỌC ĐÚNG GIỜ -- ĐẦY ĐỦ}\par
+        \noindent Có mặt trước giờ học 5 phút; chuẩn bị đủ sách vở, dụng cụ học tập và phiếu bài tập tuần.\par
+        \vspace{2.2mm}
+        
+        % ĐIỀU 2
+        \noindent\textbf{2. CHĂM CHỈ -- TỰ GIÁC LÀM BÀI}\par
+        \noindent Hoàn thành 100\% bài tập về nhà; chủ động hỏi thầy cô và bạn bè khi gặp bài toán khó.\par
+        \vspace{2.2mm}
+        
+        % ĐIỀU 3: CẢNH BÁO CẤM VẼ LÊN BÀN (HỘP VIỀN ĐẬM ĐẶC BIỆT)
+        \noindent
+        \setlength{\fboxrule}{1.2pt}%
+        \framebox[\linewidth][c]{%
+          \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+            \vspace{1.5mm}
+            \centering
+            {\fontsize{8.5pt}{10.5pt}\selectfont\bfseries 3. BẢO VỆ TÀI SẢN \& BÀN GHẾ HỌC}\par
+            \vspace{1.0mm}
+            {\fontsize{8.5pt}{10.5pt}\selectfont\bfseries TUYỆT ĐỐI CẤM VIẾT, VẼ LÊN BÀN GHẾ!}\par
+            \vspace{0.8mm}
+            {\fontsize{7.2pt}{9.2pt}\selectfont Giữ gìn bàn ghế sạch đẹp, không bôi bẩn lên tường lớp.}\par
+            \vspace{1.5mm}
+          }%
+        }\par
+        \vspace{2.2mm}
+        
+        % ĐIỀU 4: CHÚ Ý NGHE GIẢNG - CẤM NÓI CHUYỆN RIÊNG
+        \noindent\textbf{4. CHÚ Ý NGHE GIẢNG -- GIỮ TRẬT TỰ}\par
+        \noindent Chú ý lắng nghe bài giảng; \textbf{TUYỆT ĐỐI KHÔNG ĐƯỢC NÓI CHUYỆN RIÊNG} lúc thầy giảng bài. Hăng hái phát biểu, không làm việc riêng.\par
+        \vspace{2.2mm}
+        
+        % ĐIỀU 5
+        \noindent\textbf{5. KỶ LUẬT -- LỄ PHÉP -- TÔN TRỌNG}\par
+        \noindent Lễ phép chào hỏi thầy cô, hòa đồng giúp đỡ bạn bè; giữ trật tự và nề nếp văn hóa lớp học.\par
+        \vspace{2.5mm}
+      \end{minipage}
+      
+      % Đường kẻ ngang
+      \noindent\rule{\linewidth}{0.6pt}\par
+      \vspace{1.5mm}
+      
+      % FOOTER
+      {\fontsize{7.5pt}{9.5pt}\selectfont\bfseries\textit{Kỷ luật là sức mạnh -- Tự giác là thành công!}}\par
+      \vspace{1.0mm}
+      {\fontsize{6pt}{7pt}\selectfont Lớp Toán Thầy Lĩnh $\bullet$ Ươm mầm tư duy Toán học}\par
+    };
+    
+  \end{tikzpicture}%
+}
+
+\begin{document}
+
+\begin{tikzpicture}[remember picture, overlay]
+  % Định vị chính xác 4 tem trên tờ A4 (210mm x 297mm) cho giấy Decal Tomy 126
+  % Lề trái/phải: 3mm. Mỗi tem rộng 102mm.
+  % Lề trên/dưới: 5.5mm. Mỗi tem cao 143mm.
+  
+  % Tâm Tem 1: Top-Left (x = 3 + 51 = 54mm, y = -(5.5 + 71.5) = -77mm)
+  \node at ([xshift=54mm, yshift=-77mm]current page.north west) {\veMotTemBW};
+  
+  % Tâm Tem 2: Top-Right (x = 105 + 51 = 156mm, y = -77mm)
+  \node at ([xshift=156mm, yshift=-77mm]current page.north west) {\veMotTemBW};
+  
+  % Tâm Tem 3: Bottom-Left (x = 54mm, y = -(148.5 + 71.5) = -220mm)
+  \node at ([xshift=54mm, yshift=-220mm]current page.north west) {\veMotTemBW};
+  
+  % Tâm Tem 4: Bottom-Right (x = 156mm, y = -220mm)
+  \node at ([xshift=156mm, yshift=-220mm]current page.north west) {\veMotTemBW};
+  
+\end{tikzpicture}
+
+\end{document}

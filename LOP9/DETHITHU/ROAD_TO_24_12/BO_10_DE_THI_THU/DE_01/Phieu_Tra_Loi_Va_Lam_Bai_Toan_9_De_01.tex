@@ -1,0 +1,126 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=0.6cm, left=0.65cm, right=0.65cm]{geometry}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{3pt}
+\setlength{\fboxrule}{0.5pt}
+
+% Dòng kẻ chấm mờ chuẩn cự ly viết tay THCS (18.5pt)
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.5mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!55}\dotfill}\par%
+  }%
+  \vspace{0.2mm}%
+  \endgroup%
+}
+
+% 4 điểm định vị scan góc trang (Fiducial markers cho app scan)
+\newcommand{\cornerMarker}{%
+  \tikz\fill[black] (0,0) rectangle (4.5mm, 4.5mm);%
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% =============================================================================
+% TRANG 1/2 (MẶT TRƯỚC - DÙNG CHUNG CHO MỌI MÃ ĐỀ)
+% =============================================================================
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}l X r@{}}
+\cornerMarker & 
+\centering
+\textbf{\large PHIẾU TRẢ LỜI VÀ BÀI LÀM KIỂM TRA TOÁN 9 -- ĐỀ SỐ 01} \\
+\vspace{1.0mm}
+Họ và tên: \dotfill\quad Lớp: \dots\dots\dots\quad \textbf{MÃ ĐỀ:} \framebox[6.5mm]{\rule{0pt}{4.2mm}}\,\framebox[6.5mm]{\rule{0pt}{4.2mm}}\,\framebox[6.5mm]{\rule{0pt}{4.2mm}} \quad \textit{(Trang 1/2)} & 
+\cornerMarker
+\end{tabularx}
+
+\vspace{1.2mm}
+
+% Phần 1: Bảng trắc nghiệm 12 cột x 4 dòng
+\noindent
+\textbf{\large I. TRẮC NGHIỆM (7,0 điểm)} \hfill \textit{\footnotesize (C.1--12: điền A/B/C/D; C.13--14: điền Đ/S; C.15--18: ghi đáp số)}
+
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
+\hline
+\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
+\hline
+\rule[-1.5mm]{0pt}{5.8mm}\textbf{Chọn} & & & & & & & & & & & & \\
+\hline\hline
+\textbf{Câu} & \textbf{13a} & \textbf{13b} & \textbf{13c} & \textbf{13d} & \textbf{14a} & \textbf{14b} & \textbf{14c} & \textbf{14d} & \textbf{15} & \textbf{16} & \textbf{17} & \textbf{18} \\
+\hline
+\rule[-1.5mm]{0pt}{5.8mm}\textbf{Đ/A} & & & & & & & & & & & & \\
+\hline
+\end{tabularx}
+
+\vspace{1.8mm}
+
+% Phần 2: Khung tự luận 2 cột
+\noindent
+\textbf{\large II. TỰ LUẬN (3,0 điểm)} \hfill \textit{\footnotesize (Thí sinh tự ghi số câu và trình bày bài giải vào 2 cột dưới đây)}
+
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\dongke{33}
+&
+\dongke{33}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}l X r@{}}
+\cornerMarker & \hfill\textit{(Thí sinh lật sang mặt sau để tiếp tục làm bài)}\hfill & \cornerMarker
+\end{tabularx}
+
+\newpage
+
+% =============================================================================
+% TRANG 2/2 (MẶT SAU - DÙNG CHUNG CHO MỌI MÃ ĐỀ)
+% =============================================================================
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}l X r@{}}
+\cornerMarker & 
+\centering
+\textbf{PHIẾU BÀI LÀM TỰ LUẬN TOÁN 9} \quad|\quad Họ tên: \dotfill\quad \textbf{MÃ ĐỀ:} \framebox[6.5mm]{\rule{0pt}{4.0mm}}\,\framebox[6.5mm]{\rule{0pt}{4.0mm}}\,\framebox[6.5mm]{\rule{0pt}{4.0mm}} \quad \textit{(Trang 2/2)} & 
+\cornerMarker
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\dongke{40}
+&
+\dongke{40}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}l X r@{}}
+\cornerMarker & \hfill\textit{---------- HẾT BÀI LÀM ----------}\hfill & \cornerMarker
+\end{tabularx}
+
+\end{document}

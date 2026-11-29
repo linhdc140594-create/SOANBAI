@@ -106,5 +106,5 @@
     * $AB = AC, OB = OC = R \implies OA$ là đường trung trực của $BC \implies OA \perp BC$ tại $H$.
     * $BD$ là đường kính của $(O) \implies \widehat{BCD} = 90^\circ$ (góc nội tiếp chắn nửa đường tròn) $\implies CD \perp BC$.
     * Vì $OA \perp BC$ và $CD \perp BC \implies CD \parallel OA$ (quan hệ từ vuông góc đến song song).
-* **Quy cách khung vẽ hình:**
-  Minipage bên phải có chiều rộng $0{,}44\linewidth$ ($\approx 8\text{ cm}$), chiều cao $3{,}7\text{ cm}$, viền nét đứt mờ bo góc và dòng chữ `(Khu vực vẽ hình)` ở chính giữa, hoàn toàn để trống để học sinh tự do vẽ hình.
+* **Quy cách trình bày:**
+  Đề bài Câu 13 được dàn đều toàn chiều rộng khung box (`\linewidth`), không để khung vẽ hình riêng, tăng số dòng làm bài lên `\dongkeHaiCot{16}` (16 dòng chia 2 cột = 32 dòng làm bài) giúp học sinh có không gian làm bài và vẽ hình thoải mái.

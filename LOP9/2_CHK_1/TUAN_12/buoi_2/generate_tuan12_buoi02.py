@@ -126,7 +126,6 @@ def build_tex(data, vsa="0.8mm", ob11=19, dk12=15, dk13=14, vspace_mid="2.5mm", 
         # --- TRANG 2 ---
         c12 = cd["c12"]
         c13 = cd["c13"]
-        drawing_area_code = make_drawing_area()
 
         p2 = f'''% =============================================================================
 % ========================= TOAN 9 TUAN 12 BUOI 02 - MA DE {c} =================
@@ -157,16 +156,9 @@ def build_tex(data, vsa="0.8mm", ob11=19, dk12=15, dk13=14, vspace_mid="2.5mm", 
 \\begin{{tabularx}}{{\\linewidth}}{{|X|}}
 \\hline
 \\vspace{{0.5mm}}
-\\begin{{minipage}}[t]{{0.54\\linewidth}}
-\\vspace{{0pt}}
 \\textbf{{Câu 13 (2,5 điểm).}} {c13["gt"]}\\par\\vspace{{0.4mm}}
 {c13["a"]}\\par\\vspace{{0.4mm}}
-{c13["b"]}
-\\end{{minipage}}\\hfill
-\\begin{{minipage}}[t]{{0.44\\linewidth}}
-\\vspace{{0pt}}\\centering
-{drawing_area_code}
-\\end{{minipage}}\\par
+{c13["b"]}\\par
 \\vspace{{0.4mm}}
 \\noindent\\textit{{Bài giải:}}\\dongkeHaiCot{{{dk13}}}
 \\\\ \\hline
@@ -193,9 +185,9 @@ def check_margins(pdf_path):
     pix2.save(os.path.join(CUR_DIR, "page_2.png"))
     print("Exported page_1.png and page_2.png successfully.")
 
-    # Measure bottom margins of page 1 and page 2
+    # Measure bottom margins of all pages
     margins = []
-    for page_idx in range(min(2, len(doc))):
+    for page_idx in range(len(doc)):
         pix = doc[page_idx].get_pixmap(dpi=150)
         img = Image.frombytes("RGB", [pix.width, pix.height], pix.samples).convert("L")
         arr = np.array(img)
@@ -217,13 +209,18 @@ def main():
 
     candidates = [
         # (vsa, ob11, dk12, dk13, vspace_mid, vspace_top2)
-        ("0.8mm", 19, 15, 14, "2.5mm", "1.2mm"),
-        ("0.8mm", 19, 15, 14, "2.0mm", "1.2mm"),
-        ("0.9mm", 19, 15, 14, "2.5mm", "1.2mm"),
-        ("0.7mm", 19, 15, 14, "2.5mm", "1.2mm"),
-        ("0.8mm", 19, 15, 14, "3.0mm", "1.2mm"),
-        ("0.8mm", 19, 14, 14, "4.5mm", "1.5mm"),
-        ("0.8mm", 19, 15, 13, "4.5mm", "1.5mm"),
+        ("0.8mm", 19, 16, 16, "2.5mm", "1.2mm"),
+        ("0.8mm", 19, 16, 17, "2.5mm", "1.2mm"),
+        ("0.8mm", 19, 17, 16, "2.5mm", "1.2mm"),
+        ("0.8mm", 19, 17, 17, "2.0mm", "1.2mm"),
+        ("0.8mm", 19, 16, 16, "3.5mm", "1.5mm"),
+        ("0.8mm", 19, 17, 16, "3.0mm", "1.5mm"),
+        ("0.8mm", 19, 16, 17, "3.0mm", "1.5mm"),
+        ("0.8mm", 19, 15, 17, "3.5mm", "1.5mm"),
+        ("0.8mm", 19, 17, 15, "3.5mm", "1.5mm"),
+        ("0.8mm", 19, 15, 16, "4.0mm", "1.5mm"),
+        ("0.8mm", 19, 16, 15, "4.0mm", "1.5mm"),
+        ("0.8mm", 19, 15, 15, "4.5mm", "1.5mm"),
     ]
 
     best_match = None
@@ -243,12 +240,13 @@ def main():
             if num_pages == 8:
                 print(">>> SUCCESS! Exactly 8 pages! Checking margins...")
                 margins = check_margins(pdf_path)
-                if all(10.0 <= m <= 14.5 for m in margins):
-                    print(">>> PERFECT! Margins are within the ideal gold standard (10-14.5 mm)!")
+                # Check even pages (Trang 2 of each code) and odd pages (Trang 1)
+                if all(10.0 <= m <= 15.0 for m in margins):
+                    print(">>> PERFECT! All 8 pages are within the ideal gold standard (10-15 mm)!")
                     best_match = (vsa, ob11, dk12, dk13, vspace_mid, vspace_top2)
                     break
                 else:
-                    print("Page margins tested:", margins)
+                    print("Page margins tested:", [f"{m:.2f}mm" for m in margins])
 
     if best_match:
         print(f"\nOptimal configuration found: {best_match}")
