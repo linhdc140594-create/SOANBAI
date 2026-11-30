@@ -66,3 +66,86 @@ $$\implies \text{TỔNG ĐIỂM: } 2{,}5 + 3{,}0 + 2{,}0 + 2{,}0 + 0{,}5 = 10{,}
 | **8** | Căn bậc hai số học | Tính: $\sqrt{0{,}64}$<br>$\to$ **$0{,}8$** | Tính: $\sqrt{0{,}36}$<br>$\to$ **$0{,}6$** | Tính: $\sqrt{0{,}49}$<br>$\to$ **$0{,}7$** | Tính: $\sqrt{0{,}81}$<br>$\to$ **$0{,}9$** |
 | **9** | Rút gọn lũy thừa | Rút gọn: $3^7 : 3^4$<br>$\to$ **$27$** (hoặc $3^3$) | Rút gọn: $2^8 : 2^5$<br>$\to$ **$8$** (hoặc $2^3$) | Rút gọn: $5^6 : 5^4$<br>$\to$ **$25$** (hoặc $5^2$) | Rút gọn: $10^5 : 10^3$<br>$\to$ **$100$** (hoặc $10^2$) |
 | **10** | Dãy tỉ số bằng nhau | Cho $\dfrac{x}{2} = \dfrac{y}{3}$ và $x + y = 20$. Tìm $x$:<br>$\to$ **$8$** | Cho $\dfrac{x}{3} = \dfrac{y}{4}$ và $x + y = 21$. Tìm $x$:<br>$\to$ **$9$** | Cho $\dfrac{x}{2} = \dfrac{y}{5}$ và $x + y = 28$. Tìm $x$:<br>$\to$ **$8$** | Cho $\dfrac{x}{4} = \dfrac{y}{5}$ và $x + y = 27$. Tìm $x$:<br>$\to$ **$12$** |
+
+
+### 2. PHẦN TỰ LUẬN (CÂU 11 ĐẾN CÂU 14 - 7,5 ĐIỂM)
+
+#### CÂU 11 (3,0 ĐIỂM): THỰC HIỆN PHÉP TÍNH (HỢP LÝ NẾU CÓ THỂ) - MỖI Ý 0,5 ĐIỂM
+
+* **Mã đề 101:**
+  - $a) \dfrac{3}{7} + \left(-\dfrac{5}{2}\right) + \left(-\dfrac{3}{5}\right) + \dfrac{4}{7} - \dfrac{2}{5} = -2{,}5$
+  - $b) \dfrac{7}{15} \cdot \left(-\dfrac{3}{8}\right) - \dfrac{7}{15} \cdot \dfrac{5}{8} = -\dfrac{7}{15}$
+  - $c) \sqrt{0{,}36} \cdot \sqrt{\dfrac{25}{9}} + \sqrt{0{,}81} : \dfrac{3}{5} = 2{,}5$
+  - $d) \left(-\dfrac{1}{2}\right)^3 : \dfrac{1}{4} + \left(-\dfrac{3}{4}\right)^0 - 1{,}5 = -1$
+  - $e) \dfrac{7}{12} - \left[\dfrac{3}{4} - \left(0{,}25 + \dfrac{1}{3}\right)\right] = \dfrac{5}{12}$
+  - $f) \dfrac{9^3 \cdot 2^{10}}{16^2 \cdot 27^2} = 4$
+
+* **Mã đề 102:**
+  - $a) \dfrac{5}{8} + \left(-\dfrac{7}{2}\right) + \left(-\dfrac{4}{9}\right) + \dfrac{3}{8} - \dfrac{5}{9} = -3{,}5$
+  - $b) \dfrac{8}{17} \cdot \left(-\dfrac{5}{9}\right) - \dfrac{8}{17} \cdot \dfrac{4}{9} = -\dfrac{8}{17}$
+  - $c) \sqrt{0{,}49} \cdot \sqrt{\dfrac{16}{49}} + \sqrt{0{,}64} : 2 = 0{,}8$
+  - $d) \left(-\dfrac{1}{3}\right)^2 : \dfrac{1}{9} + \left(-\dfrac{5}{7}\right)^0 - 2{,}5 = -0{,}5$
+  - $e) \dfrac{5}{8} - \left[\dfrac{1}{2} - \left(0{,}5 - \dfrac{3}{8}\right)\right] = \dfrac{1}{4}$
+  - $f) \dfrac{4^3 \cdot 27^3}{8^2 \cdot 9^4} = 3$
+
+* **Mã đề 103:**
+  - $a) \dfrac{2}{9} + \left(-\dfrac{9}{2}\right) + \left(-\dfrac{5}{7}\right) + \dfrac{7}{9} - \dfrac{2}{7} = -4{,}5$
+  - $b) \dfrac{5}{13} \cdot \left(-\dfrac{7}{11}\right) - \dfrac{5}{13} \cdot \dfrac{4}{11} = -\dfrac{5}{13}$
+  - $c) \sqrt{0{,}25} \cdot \sqrt{\dfrac{36}{25}} + \sqrt{0{,}09} : \dfrac{3}{10} = 1{,}6$
+  - $d) \left(-\dfrac{1}{2}\right)^4 : \dfrac{1}{8} + \left(-\dfrac{2}{3}\right)^0 - 1{,}75 = -0{,}25$
+  - $e) \dfrac{8}{15} - \left[\dfrac{2}{3} - \left(0{,}4 + \dfrac{2}{15}\right)\right] = \dfrac{2}{5}$
+  - $f) \dfrac{25^2 \cdot 8^3}{4^4 \cdot 125} = 10$
+
+* **Mã đề 104:**
+  - $a) \dfrac{4}{11} + \left(-\dfrac{3}{2}\right) + \left(-\dfrac{5}{8}\right) + \dfrac{7}{11} - \dfrac{3}{8} = -1{,}5$
+  - $b) \dfrac{9}{19} \cdot \left(-\dfrac{8}{13}\right) - \dfrac{9}{19} \cdot \dfrac{5}{13} = -\dfrac{9}{19}$
+  - $c) \sqrt{0{,}16} \cdot \sqrt{\dfrac{49}{16}} + \sqrt{0{,}04} : \dfrac{2}{5} = 1{,}2$
+  - $d) \left(-\dfrac{2}{3}\right)^3 : \dfrac{4}{9} + \left(-\dfrac{7}{9}\right)^0 - 1{,}5 = -\dfrac{7}{6}$
+  - $e) \dfrac{9}{14} - \left[\dfrac{5}{7} - \left(0{,}5 + \dfrac{1}{14}\right)\right] = \dfrac{1}{2}$
+  - $f) \dfrac{49^2 \cdot 27^2}{9^3 \cdot 7^3} = 7$
+
+---
+
+#### CÂU 12 (2,0 ĐIỂM): TÌM SỐ HỮU TỈ $x$, BIẾT - MỖI Ý 0,5 ĐIỂM
+
+* **Mã đề 101:**
+  - $a) \dfrac{x}{12} = \dfrac{-5}{4} \implies x = -15$
+  - $b) \dfrac{3}{5}x - \dfrac{1}{2} = -\dfrac{7}{10} \implies x = -\dfrac{1}{3}$
+  - $c) \left|x + \dfrac{2}{3}\right| = \dfrac{5}{6} \implies x \in \{\dfrac{1}{6}; -\dfrac{3}{2}\}$
+  - $d) \left(x - \dfrac{1}{2}\right)^3 = -\dfrac{1}{8} \implies x = 0$
+
+* **Mã đề 102:**
+  - $a) \dfrac{x}{15} = \dfrac{-4}{5} \implies x = -12$
+  - $b) \dfrac{2}{3}x - \dfrac{3}{4} = -\dfrac{1}{12} \implies x = 1$
+  - $c) \left|x + \dfrac{1}{2}\right| = \dfrac{3}{4} \implies x \in \{\dfrac{1}{4}; -\dfrac{5}{4}\}$
+  - $d) \left(x - \dfrac{2}{3}\right)^3 = -\dfrac{8}{27} \implies x = 0$
+
+* **Mã đề 103:**
+  - $a) \dfrac{x}{18} = \dfrac{-2}{3} \implies x = -12$
+  - $b) \dfrac{4}{7}x - \dfrac{1}{2} = -\dfrac{3}{14} \implies x = \dfrac{1}{2}$
+  - $c) \left|x + \dfrac{3}{4}\right| = \dfrac{7}{8} \implies x \in \{\dfrac{1}{8}; -\dfrac{13}{8}\}$
+  - $d) \left(x - \dfrac{3}{4}\right)^3 = -\dfrac{27}{64} \implies x = 0$
+
+* **Mã đề 104:**
+  - $a) \dfrac{x}{20} = \dfrac{-3}{4} \implies x = -15$
+  - $b) \dfrac{5}{8}x - \dfrac{1}{4} = -\dfrac{7}{8} \implies x = -1$
+  - $c) \left|x + \dfrac{1}{3}\right| = \dfrac{5}{6} \implies x \in \{\dfrac{1}{2}; -\dfrac{7}{6}\}$
+  - $d) \left(x - \dfrac{1}{3}\right)^3 = -\dfrac{1}{27} \implies x = 0$
+
+---
+
+#### CÂU 13 (2,0 ĐIỂM): BÀI TOÁN THỐNG KÊ THỰC TẾ & TÍNH ĐẠI DIỆN
+
+* **Mã đề 101:** Khảo sát môn học yêu thích của 40 học sinh lớp 7A: Toán (14), Văn (8), Anh (12), KHTN (6). a) Bảng thống kê: Toán $35\%$, Văn $20\%$, Anh $30\%$, KHTN $15\%$. b) Kết luận của Nam chưa hợp lí do mẫu nhỏ và chỉ lấy ở một lớp.
+* **Mã đề 102:** Khảo sát phương tiện đi học của 50 học sinh: Xe đạp (20), Đi bộ (10), Xe buýt (15), Bố mẹ chở (5). a) Tỉ lệ: Xe đạp $40\%$, Đi bộ $20\%$, Xe buýt $30\%$, Bố mẹ chở $10\%$. b) Phỏng vấn ở bến xe buýt không mang tính đại diện.
+* **Mã đề 103:** Khảo sát thời gian tự học của 40 học sinh: Dưới 1h (6), 1-2h (18), 2-3h (12), Trên 3h (4). a) Tỉ lệ: Dưới 1h $15\%$, 1-2h $45\%$, 2-3h $30\%$, Trên 3h $10\%$. b) Chỉ khảo sát đội tuyển HSG không mang tính đại diện.
+* **Mã đề 104:** Khảo sát tập thể thao của 50 học sinh: Thường xuyên (15), Thỉnh thoảng (25), Hiếm khi (8), Không bao giờ (2). a) Tỉ lệ: $30\%$, $50\%$, $16\%$, $4\%$. b) Chỉ khảo sát CLB bóng đá không mang tính đại diện.
+
+---
+
+#### CÂU 14 (0,5 ĐIỂM): BÀI TOÁN CỰC TRỊ PHÂN HÓA ĐIỂM 10
+
+* **Mã đề 101:** Tìm GTNN của $P = |x - 2| + |x - 7|$. Đáp án: $\min P = 5$ khi $2 \le x \le 7$.
+* **Mã đề 102:** Tìm GTNN của $P = |x - 3| + |x - 8|$. Đáp án: $\min P = 5$ khi $3 \le x \le 8$.
+* **Mã đề 103:** Tìm GTNN của $P = |x - 1| + |x - 6|$. Đáp án: $\min P = 5$ khi $1 \le x \le 6$.
+* **Mã đề 104:** Tìm GTNN của $P = |x - 4| + |x - 9|$. Đáp án: $\min P = 5$ khi $4 \le x \le 9$.
