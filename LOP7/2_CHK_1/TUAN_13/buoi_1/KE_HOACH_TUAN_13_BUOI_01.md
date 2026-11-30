@@ -65,3 +65,116 @@ $$\implies \text{TỔNG ĐIỂM: } 2{,}5 + 3{,}0 + 2{,}0 + 2{,}0 + 0{,}5 = 10{,}
 | **8** | Giá trị tuyệt đối | Tính: $|-3{,}5| + |1{,}5|$<br>$\to$ **$5$** | Tính: $|-4{,}2| - |1{,}2|$<br>$\to$ **$3$** | Tính: $|-2{,}8| + |3{,}2|$<br>$\to$ **$6$** | Tính: $|-5{,}6| - |2{,}6|$<br>$\to$ **$3$** |
 | **9** | Lũy thừa số hữu tỉ | Tính: $\left(-\dfrac{2}{3}\right)^3$<br>$\to$ **$-\dfrac{8}{27}$** | Tính: $\left(-\dfrac{1}{2}\right)^4$<br>$\to$ **$\dfrac{1}{16}$** | Tính: $\left(-\dfrac{3}{2}\right)^3$<br>$\to$ **$-\dfrac{27}{8}$** | Tính: $\left(-\dfrac{1}{3}\right)^4$<br>$\to$ **$\dfrac{1}{81}$** |
 | **10** | Tỉ lệ thức tìm $x$ | Tìm $x$ từ $\dfrac{x}{6} = \dfrac{5}{3}$:<br>$\to$ **$10$** | Tìm $x$ từ $\dfrac{x}{8} = \dfrac{3}{4}$:<br>$\to$ **$6$** | Tìm $x$ từ $\dfrac{x}{9} = \dfrac{2}{3}$:<br>$\to$ **$6$** | Tìm $x$ từ $\dfrac{x}{12} = \dfrac{5}{4}$:<br>$\to$ **$15$** |
+
+---
+
+### 2. PHẦN TỰ LUẬN ĐẠI SỐ (CÂU 11 & CÂU 12)
+
+#### CÂU 11 (3,0 ĐIỂM): THỰC HIỆN PHÉP TÍNH (HỢP LÝ NẾU CÓ THỂ) - 6 Ý (0,5 ĐIỂM/Ý)
+
+* **Mã đề 101:**
+  - $a) \dfrac{4}{9} - \left(-\dfrac{5}{7}\right) - \dfrac{13}{9} + \dfrac{2}{7} = \left(\dfrac{4}{9} - \dfrac{13}{9}\right) + \left(\dfrac{5}{7} + \dfrac{2}{7}\right) = -1 + 1 = 0$
+  - $b) \dfrac{8}{15} \cdot \left(-\dfrac{7}{12}\right) + \dfrac{8}{15} \cdot \left(-\dfrac{5}{12}\right) = \dfrac{8}{15} \cdot \left(-\dfrac{7}{12} - \dfrac{5}{12}\right) = \dfrac{8}{15} \cdot (-1) = -\dfrac{8}{15}$
+  - $c) \sqrt{\dfrac{121}{16}} - \left(-\dfrac{1}{2}\right)^2 : \dfrac{1}{8} = \dfrac{11}{4} - \dfrac{1}{4} \cdot 8 = \dfrac{11}{4} - 2 = \dfrac{3}{4}$
+  - $d) \dfrac{5}{6} - \left[\dfrac{1}{4} - \left(\dfrac{2}{3} - \dfrac{5}{12}\right)\right] = \dfrac{5}{6} - \left[\dfrac{1}{4} - \dfrac{1}{4}\right] = \dfrac{5}{6}$
+  - $e) |-2{,}5| \cdot \dfrac{2}{5} - \sqrt{0{,}36} + 1{,}2 = 2{,}5 \cdot 0{,}4 - 0{,}6 + 1{,}2 = 1 - 0{,}6 + 1{,}2 = 1{,}6$
+  - $f) \dfrac{4^3 \cdot 9^2}{2^5 \cdot 3^3} = \dfrac{2^6 \cdot 3^4}{2^5 \cdot 3^3} = 2 \cdot 3 = 6$
+
+* **Mã đề 102:**
+  - $a) \dfrac{5}{8} - \left(-\dfrac{3}{5}\right) - \dfrac{13}{8} + \dfrac{2}{5} = \left(\dfrac{5}{8} - \dfrac{13}{8}\right) + \left(\dfrac{3}{5} + \dfrac{2}{5}\right) = -1 + 1 = 0$
+  - $b) \dfrac{9}{17} \cdot \left(-\dfrac{11}{14}\right) + \dfrac{9}{17} \cdot \left(-\dfrac{3}{14}\right) = \dfrac{9}{17} \cdot (-1) = -\dfrac{9}{17}$
+  - $c) \sqrt{\dfrac{169}{25}} - \left(-\dfrac{1}{3}\right)^2 : \dfrac{1}{18} = \dfrac{13}{5} - \dfrac{1}{9} \cdot 18 = \dfrac{13}{5} - 2 = \dfrac{3}{5}$
+  - $d) \dfrac{7}{8} - \left[\dfrac{1}{3} - \left(\dfrac{3}{4} - \dfrac{5}{12}\right)\right] = \dfrac{7}{8} - \left[\dfrac{1}{3} - \dfrac{1}{3}\right] = \dfrac{7}{8}$
+  - $e) |-1{,}5| \cdot \dfrac{4}{3} - \sqrt{0{,}49} + 1{,}5 = 2 - 0{,}7 + 1{,}5 = 2{,}8$
+  - $f) \dfrac{8^2 \cdot 27^2}{2^5 \cdot 3^5} = \dfrac{2^6 \cdot 3^6}{2^5 \cdot 3^5} = 2 \cdot 3 = 6$
+
+* **Mã đề 103:**
+  - $a) \dfrac{7}{11} - \left(-\dfrac{4}{9}\right) - \dfrac{18}{11} + \dfrac{5}{9} = \left(\dfrac{7}{11} - \dfrac{18}{11}\right) + \left(\dfrac{4}{9} + \dfrac{5}{9}\right) = -1 + 1 = 0$
+  - $b) \dfrac{6}{13} \cdot \left(-\dfrac{9}{16}\right) + \dfrac{6}{13} \cdot \left(-\dfrac{7}{16}\right) = \dfrac{6}{13} \cdot (-1) = -\dfrac{6}{13}$
+  - $c) \sqrt{\dfrac{81}{4}} - \left(-\dfrac{1}{2}\right)^3 : \left(-\dfrac{1}{16}\right) = \dfrac{9}{2} - \left(-\dfrac{1}{8}\right) \cdot (-16) = \dfrac{9}{2} - 2 = \dfrac{5}{2}$
+  - $d) \dfrac{4}{5} - \left[\dfrac{1}{2} - \left(\dfrac{5}{6} - \dfrac{1}{3}\right)\right] = \dfrac{4}{5} - \left[\dfrac{1}{2} - \dfrac{1}{2}\right] = \dfrac{4}{5}$
+  - $e) |-3{,}5| \cdot \dfrac{2}{7} - \sqrt{0{,}64} + 1{,}4 = 1 - 0{,}8 + 1{,}4 = 1{,}6$
+  - $f) \dfrac{16^2 \cdot 3^5}{2^7 \cdot 9^2} = \dfrac{2^8 \cdot 3^5}{2^7 \cdot 3^4} = 2 \cdot 3 = 6$
+
+* **Mã đề 104:**
+  - $a) \dfrac{3}{7} - \left(-\dfrac{5}{8}\right) - \dfrac{10}{7} + \dfrac{3}{8} = \left(\dfrac{3}{7} - \dfrac{10}{7}\right) + \left(\dfrac{5}{8} + \dfrac{3}{8}\right) = -1 + 1 = 0$
+  - $b) \dfrac{7}{19} \cdot \left(-\dfrac{13}{18}\right) + \dfrac{7}{19} \cdot \left(-\dfrac{5}{18}\right) = \dfrac{7}{19} \cdot (-1) = -\dfrac{7}{19}$
+  - $c) \sqrt{\dfrac{144}{49}} - \left(-\dfrac{1}{4}\right)^2 : \dfrac{1}{32} = \dfrac{12}{7} - \dfrac{1}{16} \cdot 32 = \dfrac{12}{7} - 2 = -\dfrac{2}{7}$
+  - $d) \dfrac{5}{9} - \left[\dfrac{1}{6} - \left(\dfrac{2}{3} - \dfrac{1}{2}\right)\right] = \dfrac{5}{9} - \left[\dfrac{1}{6} - \dfrac{1}{6}\right] = \dfrac{5}{9}$
+  - $e) |-2{,}4| \cdot \dfrac{5}{6} - \sqrt{0{,}81} + 1{,}1 = 2 - 0{,}9 + 1{,}1 = 2{,}2$
+  - $f) \dfrac{6^3 \cdot 2^2}{3^2 \cdot 4^2} = \dfrac{2^3 \cdot 3^3 \cdot 2^2}{3^2 \cdot 2^4} = 2 \cdot 3 = 6$
+
+---
+
+#### CÂU 12 (2,0 ĐIỂM): TÌM SỐ HỮU TỈ $x$ (4 Ý - MỖI Ý 0,5 ĐIỂM)
+
+* **Mã đề 101:**
+  - $a) x - \dfrac{3}{4} = -\dfrac{1}{6} \iff x = -\dfrac{1}{6} + \dfrac{3}{4} = \dfrac{7}{12}$
+  - $b) \dfrac{2}{3}x + \dfrac{1}{2} = -\dfrac{5}{6} \iff \dfrac{2}{3}x = -\dfrac{4}{3} \iff x = -2$
+  - $c) \left|x - \dfrac{1}{3}\right| = \dfrac{2}{3} \iff x - \dfrac{1}{3} = \dfrac{2}{3}$ hoặc $x - \dfrac{1}{3} = -\dfrac{2}{3} \iff x = 1$ hoặc $x = -\dfrac{1}{3}$
+  - $d) \left(x + \dfrac{1}{2}\right)^2 = \dfrac{9}{16} \iff x + \dfrac{1}{2} = \dfrac{3}{4}$ hoặc $x + \dfrac{1}{2} = -\dfrac{3}{4} \iff x = \dfrac{1}{4}$ hoặc $x = -\dfrac{5}{4}$
+
+* **Mã đề 102:**
+  - $a) x - \dfrac{2}{3} = -\dfrac{1}{4} \iff x = -\dfrac{1}{4} + \dfrac{2}{3} = \dfrac{5}{12}$
+  - $b) \dfrac{3}{4}x + \dfrac{1}{3} = -\dfrac{5}{12} \iff \dfrac{3}{4}x = -\dfrac{3}{4} \iff x = -1$
+  - $c) \left|x - \dfrac{1}{2}\right| = \dfrac{3}{4} \iff x - \dfrac{1}{2} = \dfrac{3}{4}$ hoặc $x - \dfrac{1}{2} = -\dfrac{3}{4} \iff x = \dfrac{5}{4}$ hoặc $x = -\dfrac{1}{4}$
+  - $d) \left(x + \dfrac{1}{3}\right)^2 = \dfrac{4}{9} \iff x + \dfrac{1}{3} = \dfrac{2}{3}$ hoặc $x + \dfrac{1}{3} = -\dfrac{2}{3} \iff x = \dfrac{1}{3}$ hoặc $x = -1$
+
+* **Mã đề 103:**
+  - $a) x - \dfrac{5}{6} = -\dfrac{1}{4} \iff x = -\dfrac{1}{4} + \dfrac{5}{6} = \dfrac{7}{12}$
+  - $b) \dfrac{3}{5}x + \dfrac{1}{4} = -\dfrac{7}{20} \iff \dfrac{3}{5}x = -\dfrac{3}{5} \iff x = -1$
+  - $c) \left|x - \dfrac{2}{5}\right| = \dfrac{3}{5} \iff x - \dfrac{2}{5} = \dfrac{3}{5}$ hoặc $x - \dfrac{2}{5} = -\dfrac{3}{5} \iff x = 1$ hoặc $x = -\dfrac{1}{5}$
+  - $d) \left(x + \dfrac{1}{4}\right)^2 = \dfrac{25}{16} \iff x + \dfrac{1}{4} = \dfrac{5}{4}$ hoặc $x + \dfrac{1}{4} = -\dfrac{5}{4} \iff x = 1$ hoặc $x = -\dfrac{3}{2}$
+
+* **Mã đề 104:**
+  - $a) x - \dfrac{3}{5} = -\dfrac{1}{2} \iff x = -\dfrac{1}{2} + \dfrac{3}{5} = \dfrac{1}{10}$
+  - $b) \dfrac{4}{5}x + \dfrac{1}{2} = -\dfrac{3}{10} \iff \dfrac{4}{5}x = -\dfrac{4}{5} \iff x = -1$
+  - $c) \left|x - \dfrac{1}{4}\right| = \dfrac{3}{4} \iff x - \dfrac{1}{4} = \dfrac{3}{4}$ hoặc $x - \dfrac{1}{4} = -\dfrac{3}{4} \iff x = 1$ hoặc $x = -\dfrac{1}{2}$
+  - $d) \left(x + \dfrac{1}{2}\right)^2 = \dfrac{1}{4} \iff x + \dfrac{1}{2} = \dfrac{1}{2}$ hoặc $x + \dfrac{1}{2} = -\dfrac{1}{2} \iff x = 0$ hoặc $x = -1$
+
+---
+
+### 3. PHẦN TỰ LUẬN HÌNH HỌC (CÂU 13 - 2,0 ĐIỂM)
+
+* **Mã đề 101:** Cho tam giác $ABC$ cân tại $A$ ($\widehat{A} < 90^\circ$). Gọi $D$ là trung điểm của cạnh đáy $BC$.
+  - **a) (1,0 đ):** Chứng minh $\triangle ABD = \triangle ACD$, từ đó suy ra $AD \perp BC$.
+    + Xét $\triangle ABD$ và $\triangle ACD$ có:
+      - $AB = AC$ (do $\triangle ABC$ cân tại $A$) *($0{,}25$đ)*
+      - $BD = CD$ ($D$ là trung điểm của $BC$) *($0{,}25$đ)*
+      - $AD$ là cạnh chung. *($0{,}25$đ)*
+    + $\implies \triangle ABD = \triangle ACD$ (c-c-c).
+    + $\implies \widehat{ADB} = \widehat{ADC}$ (hai góc tương ứng). Mà $\widehat{ADB} + \widehat{ADC} = 180^\circ$ (kề bù) $\implies \widehat{ADB} = \widehat{ADC} = 90^\circ \implies AD \perp BC$. *($0{,}25$đ)*
+  - **b) (1,0 đ):** Từ $D$ kẻ $DE \perp AB$ ($E \in AB$) và $DF \perp AC$ ($F \in AC$). Chứng minh $DE = DF$ và $\triangle DEF$ cân.
+    + Vì $DE \perp AB$ tại $E$ và $DF \perp AC$ tại $F$ nên $\triangle BDE$ và $\triangle CDF$ là hai tam giác vuông tại $E$ và $F$. *($0{,}25$đ)*
+    + Xét hai tam giác vuông $\triangle BDE$ và $\triangle CDF$ có:
+      - $BD = CD$ ($D$ là trung điểm của $BC$) *($0{,}25$đ)*
+      - $\widehat{B} = \widehat{C}$ (do $\triangle ABC$ cân tại $A$) *($0{,}25$đ)*
+    + $\implies \triangle BDE = \triangle CDF$ (cạnh huyền - góc nhọn).
+    + $\implies DE = DF$ (hai cạnh tương ứng) $\implies \triangle DEF$ cân tại $D$. *($0{,}25$đ)*
+
+*(Mã đề 102 dùng $\triangle MNP$ cân tại $M$, trung điểm $I$, $IE \perp MN, IF \perp MP$; Mã đề 103 dùng $\triangle DEF$ cân tại $D$, trung điểm $K$, $KP \perp DE, KQ \perp DF$; Mã đề 104 dùng $\triangle HIK$ cân tại $H$, trung điểm $M$, $ME \perp HI, MF \perp HK$ – cấu trúc chứng minh và barem điểm tương ứng 100%)*
+
+---
+
+### 4. PHẦN VẬN DỤNG CAO ĐIỂM 10 (CÂU 14 - 0,5 ĐIỂM)
+
+* **Mã đề 101:** Tìm giá trị lớn nhất của biểu thức: $A = \dfrac{12}{|x - 3| + 4}$ với $x \in \mathbb{R}$.
+  - Ta có: Với mọi $x \in \mathbb{R}$, ta luôn có $|x - 3| \ge 0$.
+  - $\implies |x - 3| + 4 \ge 4$. *($0{,}25$đ)*
+  - Vì tử số $12 > 0$ và mẫu số $|x - 3| + 4 \ge 4 > 0$ nên:
+    $$A = \dfrac{12}{|x - 3| + 4} \le \dfrac{12}{4} = 3$$
+  - Dấu "$=$" xảy ra khi $|x - 3| = 0 \iff x = 3$.
+  - Vậy **giá trị lớn nhất của $A$ là $3$, đạt được khi $x = 3$**. *($0{,}25$đ)*
+
+* **Mã đề 102:** Tìm giá trị lớn nhất của biểu thức: $B = \dfrac{15}{|x - 2| + 5} \le \dfrac{15}{5} = 3$. GTLN là $3$ khi $x = 2$.
+* **Mã đề 103:** Tìm giá trị lớn nhất của biểu thức: $C = \dfrac{18}{|x - 5| + 6} \le \dfrac{18}{6} = 3$. GTLN là $3$ khi $x = 5$.
+* **Mã đề 104:** Tìm giá trị lớn nhất của biểu thức: $D = \dfrac{20}{|x - 4| + 5} \le \dfrac{20}{5} = 4$. GTLN là $4$ khi $x = 4$.
+
+---
+
+## 📋 IV. KẾT LUẬN & ĐỀ XUẤT TRÌNH THẦY DUYỆT
+Bản kế hoạch trên đảm bảo:
+1. Đúng chuẩn kiến thức SGK mới Toán 7 (KNTT & Cánh Diều) về Bài 17: Thu thập và phân loại dữ liệu kết hợp Đại số & Hình học.
+2. Ma trận 10 điểm khoa học, phân hóa tốt, số liệu nguyên đẹp cho cả 4 mã đề tương đương.
+3. Câu cực trị phân hóa điểm 10 phân thức mẫu mực của Đại số 7.
+4. Sẵn sàng tạo file dữ liệu và code sinh tự động xuất bản PDF 8 trang chuẩn mực.
