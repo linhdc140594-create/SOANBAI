@@ -65,3 +65,86 @@ $$\implies \text{TỔNG ĐIỂM: } 2{,}5 + 3{,}0 + 2{,}0 + 2{,}0 + 0{,}5 = 10{,}
 | **8** | Giá trị tuyệt đối | Tính: $|-3{,}5| + |1{,}5|$<br>$\to$ **$5$** | Tính: $|-4{,}2| - |1{,}2|$<br>$\to$ **$3$** | Tính: $|-2{,}8| + |3{,}2|$<br>$\to$ **$6$** | Tính: $|-5{,}6| - |2{,}6|$<br>$\to$ **$3$** |
 | **9** | Lũy thừa số hữu tỉ | Tính: $\left(-\dfrac{2}{3}\right)^3$<br>$\to$ **$-\dfrac{8}{27}$** | Tính: $\left(-\dfrac{1}{2}\right)^4$<br>$\to$ **$\dfrac{1}{16}$** | Tính: $\left(-\dfrac{3}{2}\right)^3$<br>$\to$ **$-\dfrac{27}{8}$** | Tính: $\left(-\dfrac{1}{3}\right)^4$<br>$\to$ **$\dfrac{1}{81}$** |
 | **10** | Tỉ lệ thức tìm $x$ | Tìm $x$ từ $\dfrac{x}{6} = \dfrac{5}{3}$:<br>$\to$ **$10$** | Tìm $x$ từ $\dfrac{x}{8} = \dfrac{3}{4}$:<br>$\to$ **$6$** | Tìm $x$ từ $\dfrac{x}{9} = \dfrac{2}{3}$:<br>$\to$ **$6$** | Tìm $x$ từ $\dfrac{x}{12} = \dfrac{5}{4}$:<br>$\to$ **$15$** |
+
+
+### 2. PHẦN TỰ LUẬN (CÂU 11 ĐẾN CÂU 14 - 7,5 ĐIỂM)
+
+#### CÂU 11 (3,0 ĐIỂM): THỰC HIỆN PHÉP TÍNH (HỢP LÝ NẾU CÓ THỂ) - MỖI Ý 0,5 ĐIỂM
+
+* **Mã đề 101:**
+  - $a) \dfrac{5}{9} + \left(-\dfrac{7}{11}\right) + \dfrac{4}{9} + \left(-\dfrac{4}{11}\right) = 0$
+  - $b) \dfrac{5}{7} \cdot \left(-\dfrac{8}{13}\right) + \dfrac{5}{7} \cdot \left(-\dfrac{5}{13}\right) = -\dfrac{5}{7}$
+  - $c) \sqrt{\dfrac{49}{25}} - \left(-\dfrac{1}{2}\right)^2 : \dfrac{5}{4} = \dfrac{6}{5}$
+  - $d) \dfrac{3}{4} - \left[\dfrac{1}{2} - \left(\dfrac{2}{3} - \dfrac{1}{6}\right)\right] = \dfrac{3}{4}$
+  - $e) \left|-\dfrac{3}{4}\right| : \dfrac{3}{2} + \sqrt{\dfrac{1}{16}} - 0{,}75 = 0$
+  - $f) \dfrac{4^3 \cdot 9^2}{2^5 \cdot 3^3} = 6$
+
+* **Mã đề 102:**
+  - $a) \dfrac{7}{12} + \left(-\dfrac{5}{8}\right) + \dfrac{5}{12} + \left(-\dfrac{3}{8}\right) = 0$
+  - $b) \dfrac{4}{9} \cdot \left(-\dfrac{11}{17}\right) + \dfrac{4}{9} \cdot \left(-\dfrac{6}{17}\right) = -\dfrac{4}{9}$
+  - $c) \sqrt{\dfrac{64}{25}} - \left(-\dfrac{1}{3}\right)^2 : \dfrac{5}{9} = \dfrac{7}{5}$
+  - $d) \dfrac{5}{6} - \left[\dfrac{2}{3} - \left(\dfrac{3}{4} - \dfrac{1}{12}\right)\right] = \dfrac{5}{6}$
+  - $e) \left|-\dfrac{2}{3}\right| : \dfrac{4}{3} + \sqrt{\dfrac{1}{4}} - 1{,}0 = 0$
+  - $f) \dfrac{8^2 \cdot 9^3}{2^5 \cdot 3^5} = 6$
+
+* **Mã đề 103:**
+  - $a) \dfrac{4}{13} + \left(-\dfrac{5}{9}\right) + \dfrac{9}{13} + \left(-\dfrac{4}{9}\right) = 0$
+  - $b) \dfrac{3}{8} \cdot \left(-\dfrac{12}{19}\right) + \dfrac{3}{8} \cdot \left(-\dfrac{7}{19}\right) = -\dfrac{3}{8}$
+  - $c) \sqrt{\dfrac{81}{16}} - \left(-\dfrac{1}{2}\right)^3 : \left(-\dfrac{1}{4}\right) = \dfrac{7}{4}$
+  - $d) \dfrac{7}{8} - \left[\dfrac{3}{4} - \left(\dfrac{5}{6} - \dfrac{1}{12}\right)\right] = \dfrac{7}{8}$
+  - $e) \left|-\dfrac{5}{6}\right| : \dfrac{5}{3} + \sqrt{\dfrac{9}{16}} - 1{,}25 = 0$
+  - $f) \dfrac{4^4 \cdot 27^2}{2^7 \cdot 3^5} = 6$
+
+* **Mã đề 104:**
+  - $a) \dfrac{8}{15} + \left(-\dfrac{7}{10}\right) + \dfrac{7}{15} + \left(-\dfrac{3}{10}\right) = 0$
+  - $b) \dfrac{6}{11} \cdot \left(-\dfrac{15}{23}\right) + \dfrac{6}{11} \cdot \left(-\dfrac{8}{23}\right) = -\dfrac{6}{11}$
+  - $c) \sqrt{\dfrac{100}{49}} - \left(-\dfrac{1}{2}\right)^2 : \dfrac{7}{12} = 1$
+  - $d) \dfrac{4}{5} - \left[\dfrac{1}{2} - \left(\dfrac{7}{10} - \dfrac{1}{5}\right)\right] = \dfrac{4}{5}$
+  - $e) \left|-\dfrac{4}{5}\right| : \dfrac{8}{5} + \sqrt{\dfrac{4}{25}} - 0{,}9 = 0$
+  - $f) \dfrac{16^2 \cdot 9^4}{2^7 \cdot 3^7} = 6$
+
+---
+
+#### CÂU 12 (2,0 ĐIỂM): TÌM SỐ HỮU TỈ $x$, BIẾT - MỖI Ý 0,5 ĐIỂM
+
+* **Mã đề 101:**
+  - $a) x - \dfrac{3}{5} = -\dfrac{1}{2} \implies x = \dfrac{1}{10}$
+  - $b) \dfrac{2}{3}x + \dfrac{1}{2} = -\dfrac{5}{6} \implies x = -2$
+  - $c) \left|x - \dfrac{1}{3}\right| = \dfrac{2}{3} \implies x \in \{1; -\dfrac{1}{3}\}$
+  - $d) \left(x + \dfrac{1}{2}\right)^2 = \dfrac{9}{16} \implies x \in \{\dfrac{1}{4}; -\dfrac{5}{4}\}$
+
+* **Mã đề 102:**
+  - $a) x - \dfrac{2}{3} = -\dfrac{1}{4} \implies x = \dfrac{5}{12}$
+  - $b) \dfrac{3}{4}x + \dfrac{1}{3} = -\dfrac{5}{12} \implies x = -1$
+  - $c) \left|x - \dfrac{1}{2}\right| = \dfrac{3}{4} \implies x \in \{\dfrac{5}{4}; -\dfrac{1}{4}\}$
+  - $d) \left(x + \dfrac{1}{3}\right)^2 = \dfrac{4}{9} \implies x \in \{\dfrac{1}{3}; -1\}$
+
+* **Mã đề 103:**
+  - $a) x - \dfrac{4}{5} = -\dfrac{1}{3} \implies x = \dfrac{7}{15}$
+  - $b) \dfrac{4}{5}x + \dfrac{1}{2} = -\dfrac{3}{10} \implies x = -1$
+  - $c) \left|x - \dfrac{2}{3}\right| = \dfrac{1}{2} \implies x \in \{\dfrac{7}{6}; \dfrac{1}{6}\}$
+  - $d) \left(x + \dfrac{2}{3}\right)^2 = \dfrac{25}{9} \implies x \in \{1; -\dfrac{7}{3}\}$
+
+* **Mã đề 104:**
+  - $a) x - \dfrac{3}{4} = -\dfrac{2}{5} \implies x = \dfrac{7}{20}$
+  - $b) \dfrac{5}{6}x + \dfrac{2}{3} = -\dfrac{1}{2} \implies x = -\dfrac{7}{5}$
+  - $c) \left|x - \dfrac{3}{4}\right| = \dfrac{1}{2} \implies x \in \{\dfrac{5}{4}; \dfrac{1}{4}\}$
+  - $d) \left(x + \dfrac{3}{4}\right)^2 = \dfrac{25}{16} \implies x \in \{\dfrac{1}{2}; -2\}$
+
+---
+
+#### CÂU 13 (2,0 ĐIỂM): BÀI TOÁN HÌNH HỌC PHẲNG VỀ TAM GIÁC CÂN
+
+* **Mã đề 101:** Cho $\triangle ABC$ cân tại $A$. $D$ là trung điểm $BC$. a) $\triangle ABD = \triangle ACD \implies AD \perp BC, AD$ là phân giác $\widehat{BAC}$. b) $DE \perp AB, DF \perp AC \implies DE = DF, \triangle DEF$ cân tại $D$.
+* **Mã đề 102:** Cho $\triangle MNP$ cân tại $M$. $I$ là trung điểm $NP$. a) $\triangle MNI = \triangle MPI \implies MI \perp NP, MI$ là phân giác $\widehat{NMP}$. b) $IE \perp MN, IF \perp MP \implies IE = IF, \triangle IEF$ cân tại $I$.
+* **Mã đề 103:** Cho $\triangle DEF$ cân tại $D$. $M$ là trung điểm $EF$. a) $\triangle DEM = \triangle DFM \implies DM \perp EF, DM$ là phân giác $\widehat{EDF}$. b) $MH \perp DE, MK \perp DF \implies MH = MK, \triangle MHK$ cân tại $M$.
+* **Mã đề 104:** Cho $\triangle HIK$ cân tại $H$. $O$ là trung điểm $IK$. a) $\triangle HIO = \triangle HKO \implies HO \perp IK, HO$ là phân giác $\widehat{IHK}$. b) $OP \perp HI, OQ \perp HK \implies OP = OQ, \triangle OPQ$ cân tại $O$.
+
+---
+
+#### CÂU 14 (0,5 ĐIỂM): BÀI TOÁN CỰC TRỊ PHÂN HÓA ĐIỂM 10
+
+* **Mã đề 101:** Tìm GTLN của $A = \dfrac{12}{|x - 3| + 4}$. Đáp án: $\max A = 3$ khi $x = 3$.
+* **Mã đề 102:** Tìm GTLN của $B = \dfrac{15}{|x - 2| + 5}$. Đáp án: $\max B = 3$ khi $x = 2$.
+* **Mã đề 103:** Tìm GTLN của $C = \dfrac{16}{|x + 1| + 4}$. Đáp án: $\max C = 4$ khi $x = -1$.
+* **Mã đề 104:** Tìm GTLN của $D = \dfrac{18}{|x + 3| + 6}$. Đáp án: $\max D = 3$ khi $x = -3$.
