@@ -1,0 +1,464 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=0.6cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.6,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+% Dòng kẻ chấm mờ chuẩn viết tay
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+% Khu vực bài làm chia 2 cột có vách ngăn mờ ở giữa
+\newcommand{\dongkeHaiCot}[1]{%
+  \par\vspace{0.5mm}%
+  \noindent%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+  \hfill%
+  {\color{gray!60}\vrule}%
+  \hfill%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+}
+
+% Định nghĩa ô bài tập tự luận trong bảng
+\newcommand{\oBaiTap}[3][5]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\begin{document}
+\pagestyle{empty}
+% =============================================================================
+% ========================= MA DE 101 - MAT TRUOC (TRANG 1/2) =============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 8 - TUẦN 13 - BUỔI 02} & \textbf{Mã đề: 101 - Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Tính: $\dfrac{3x}{2y} \cdot \dfrac{4y^2}{9x^2} =$ \shortans{\dfrac{2y}{3x}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Tính: $\dfrac{6x^3}{5y} : \dfrac{3x^2}{10y} =$ \shortans{4x}\par\vspace{1.1mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Phân thức nghịch đảo của $\dfrac{x - 2}{x + 3}$ là: \shortans{\dfrac{x + 3}{x - 2}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho $\triangle ABC, AM=2, MB=4, AN=3, NC=6$. Quan hệ $MN, BC$: \shortans{MN \parallel BC}\par\vspace{1.1mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$, phân giác $AD$, $AB=6, AC=8, BD=3\text{ cm}$. Khi đó $CD =$ \shortans{4\text{ cm}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Tính: $\dfrac{x + 2}{x - 3} \cdot \dfrac{x^2 - 9}{x + 2} =$ \shortans{x + 3}\par\vspace{1.1mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tính: $\dfrac{x^2 - 4}{x + 1} : (x - 2) =$ \shortans{\dfrac{x + 2}{x + 1}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Điều kiện xác định của phân thức $\dfrac{x + 2}{x^2 - 9}$ là: \shortans{x \ne \pm 3}\par\vspace{1.1mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Cọc $2\text{ m}$ bóng $1{,}5\text{ m}$. Cùng lúc tòa nhà bóng $18\text{ m}$. Chiều cao nhà: \shortans{24\text{ m}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Giá trị của $P = \dfrac{x - 1}{x + 2} \cdot \dfrac{x + 2}{x - 1}$ tại $x = 10$ là: \shortans{1}\par\vspace{1.1mm}
+\vspace{0.6mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính:}
+\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a) (0,5 điểm)}{$\dfrac{2x + 4}{x - 3} \cdot \dfrac{3x - 9}{x + 2}$} & 
+\oBaiTap[5]{b) (0,5 điểm)}{$\dfrac{x^2 - 16}{x + 3} \cdot \dfrac{2x + 6}{x + 4}$} \\
+\hline
+\oBaiTap[5]{c) (0,5 điểm)}{$\dfrac{4x - 8}{x + 5} : \dfrac{2x - 4}{3x + 15}$} & 
+\oBaiTap[5]{d) (0,5 điểm)}{$\dfrac{x^2 - 4x + 4}{x + 1} : \dfrac{x - 2}{x^2 - 1}$} \\
+\hline
+\oBaiTap[5]{e) (0,5 điểm)}{$\dfrac{x + 2}{x - 1} \cdot \dfrac{x^2 - 1}{x^2 - 4} : \dfrac{x + 1}{x - 2}$} & 
+\oBaiTap[5]{f) (0,5 điểm)}{$\left(\dfrac{1}{x - 2} - \dfrac{1}{x + 2}\right) \cdot \dfrac{x^2 - 4}{4}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 101 - MAT SAU (TRANG 2/2) ==============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\centering\textbf{TOÁN 8 - TUẦN 13 - BUỔI 02 | Mã đề: 101 - Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a) (0,5 điểm)}{$(2x - 6)(3x + 12) = 0$} & 
+\oBaiTap[5]{b) (0,5 điểm)}{$\dfrac{3x - 1}{4} = \dfrac{2x + 3}{3}$} \\
+\hline
+\oBaiTap[5]{c) (0,5 điểm)}{$\dfrac{x^2 - 16}{x - 4} = 7$} & 
+\oBaiTap[5]{d) (0,5 điểm)}{$x(x - 5) + 2(x - 5) = 0$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.5mm}
+\textbf{Câu 13 (2,0 điểm).} Cho tam giác $ABC$, $M$ là trung điểm của $AB$. Qua $M$ kẻ đường thẳng song song với $BC$ cắt cạnh $AC$ tại điểm $N$.\par\vspace{0.4mm}
+\textbf{a) (1,0 điểm)} Chứng minh $N$ là trung điểm của cạnh $AC$ và tính độ dài $MN$, biết $BC = 12\text{ cm}$.\par\vspace{0.4mm}
+\textbf{b) (1,0 điểm)} Trên tia đối của tia $NM$ lấy điểm $P$ sao cho $NP = NM$. Chứng minh tứ giác $AMCP$ là hình bình hành và $CP \parallel AB$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.5mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức: $A = \dfrac{6}{x^2 - 4x + 7}$ với $x \in \mathbb{R}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{7}
+\\ \hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 102 - MAT TRUOC (TRANG 1/2) =============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 8 - TUẦN 13 - BUỔI 02} & \textbf{Mã đề: 102 - Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Tính: $\dfrac{4x}{3y} \cdot \dfrac{9y^2}{8x^2} =$ \shortans{\dfrac{3y}{2x}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Tính: $\dfrac{8x^3}{3y} : \dfrac{4x^2}{9y} =$ \shortans{6x}\par\vspace{1.1mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Phân thức nghịch đảo của $\dfrac{x - 3}{x + 4}$ là: \shortans{\dfrac{x + 4}{x - 3}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho $\triangle ABC, AM=3, MB=6, AN=4, NC=8$. Quan hệ $MN, BC$: \shortans{MN \parallel BC}\par\vspace{1.1mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$, phân giác $AD$, $AB=5, AC=10, BD=3\text{ cm}$. Khi đó $CD =$ \shortans{6\text{ cm}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Tính: $\dfrac{x + 3}{x - 4} \cdot \dfrac{x^2 - 16}{x + 3} =$ \shortans{x + 4}\par\vspace{1.1mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tính: $\dfrac{x^2 - 9}{x + 2} : (x - 3) =$ \shortans{\dfrac{x + 3}{x + 2}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Điều kiện xác định của phân thức $\dfrac{x + 3}{x^2 - 16}$ là: \shortans{x \ne \pm 4}\par\vspace{1.1mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Cọc $2\text{ m}$ bóng $1{,}6\text{ m}$. Cùng lúc tòa nhà bóng $20\text{ m}$. Chiều cao nhà: \shortans{25\text{ m}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Giá trị của $P = \dfrac{x - 2}{x + 3} \cdot \dfrac{x + 3}{x - 2}$ tại $x = 15$ là: \shortans{1}\par\vspace{1.1mm}
+\vspace{0.6mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính:}
+\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a) (0,5 điểm)}{$\dfrac{3x + 6}{x - 4} \cdot \dfrac{2x - 8}{x + 2}$} & 
+\oBaiTap[5]{b) (0,5 điểm)}{$\dfrac{x^2 - 25}{x + 2} \cdot \dfrac{3x + 6}{x + 5}$} \\
+\hline
+\oBaiTap[5]{c) (0,5 điểm)}{$\dfrac{6x - 18}{x + 4} : \dfrac{3x - 9}{2x + 8}$} & 
+\oBaiTap[5]{d) (0,5 điểm)}{$\dfrac{x^2 - 6x + 9}{x + 2} : \dfrac{x - 3}{x^2 - 4}$} \\
+\hline
+\oBaiTap[5]{e) (0,5 điểm)}{$\dfrac{x + 3}{x - 2} \cdot \dfrac{x^2 - 4}{x^2 - 9} : \dfrac{x + 2}{x - 3}$} & 
+\oBaiTap[5]{f) (0,5 điểm)}{$\left(\dfrac{1}{x - 3} - \dfrac{1}{x + 3}\right) \cdot \dfrac{x^2 - 9}{6}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 102 - MAT SAU (TRANG 2/2) ==============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\centering\textbf{TOÁN 8 - TUẦN 13 - BUỔI 02 | Mã đề: 102 - Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a) (0,5 điểm)}{$(3x - 9)(2x + 10) = 0$} & 
+\oBaiTap[5]{b) (0,5 điểm)}{$\dfrac{2x - 1}{3} = \dfrac{3x + 2}{5}$} \\
+\hline
+\oBaiTap[5]{c) (0,5 điểm)}{$\dfrac{x^2 - 25}{x - 5} = 8$} & 
+\oBaiTap[5]{d) (0,5 điểm)}{$x(x - 4) + 3(x - 4) = 0$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.5mm}
+\textbf{Câu 13 (2,0 điểm).} Cho tam giác $ABC$, $M$ là trung điểm của $AB$. Qua $M$ kẻ đường thẳng song song với $BC$ cắt cạnh $AC$ tại điểm $N$.\par\vspace{0.4mm}
+\textbf{a) (1,0 điểm)} Chứng minh $N$ là trung điểm của cạnh $AC$ và tính độ dài $MN$, biết $BC = 16\text{ cm}$.\par\vspace{0.4mm}
+\textbf{b) (1,0 điểm)} Trên tia đối của tia $NM$ lấy điểm $P$ sao cho $NP = NM$. Chứng minh tứ giác $AMCP$ là hình bình hành và $CP \parallel AB$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.5mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức: $B = \dfrac{8}{x^2 - 6x + 13}$ với $x \in \mathbb{R}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{7}
+\\ \hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 103 - MAT TRUOC (TRANG 1/2) =============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 8 - TUẦN 13 - BUỔI 02} & \textbf{Mã đề: 103 - Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Tính: $\dfrac{5x}{2y} \cdot \dfrac{4y^2}{15x^2} =$ \shortans{\dfrac{2y}{3x}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Tính: $\dfrac{9x^3}{4y} : \dfrac{3x^2}{8y} =$ \shortans{6x}\par\vspace{1.1mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Phân thức nghịch đảo của $\dfrac{x - 4}{x + 5}$ là: \shortans{\dfrac{x + 5}{x - 4}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho $\triangle ABC, AM=2, MB=6, AN=3, NC=9$. Quan hệ $MN, BC$: \shortans{MN \parallel BC}\par\vspace{1.1mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$, phân giác $AD$, $AB=8, AC=12, BD=4\text{ cm}$. Khi đó $CD =$ \shortans{6\text{ cm}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Tính: $\dfrac{x + 4}{x - 5} \cdot \dfrac{x^2 - 25}{x + 4} =$ \shortans{x + 5}\par\vspace{1.1mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tính: $\dfrac{x^2 - 16}{x + 3} : (x - 4) =$ \shortans{\dfrac{x + 4}{x + 3}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Điều kiện xác định của phân thức $\dfrac{x + 1}{x^2 - 25}$ là: \shortans{x \ne \pm 5}\par\vspace{1.1mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Cọc $1{,}5\text{ m}$ bóng $1\text{ m}$. Cùng lúc cột điện bóng $8\text{ m}$. Chiều cao cột: \shortans{12\text{ m}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Giá trị của $P = \dfrac{x - 4}{x + 1} \cdot \dfrac{x + 1}{x - 4}$ tại $x = 20$ là: \shortans{1}\par\vspace{1.1mm}
+\vspace{0.6mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính:}
+\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a) (0,5 điểm)}{$\dfrac{4x + 8}{x - 2} \cdot \dfrac{2x - 4}{x + 2}$} & 
+\oBaiTap[5]{b) (0,5 điểm)}{$\dfrac{x^2 - 9}{x + 4} \cdot \dfrac{2x + 8}{x + 3}$} \\
+\hline
+\oBaiTap[5]{c) (0,5 điểm)}{$\dfrac{5x - 10}{x + 3} : \dfrac{x - 2}{2x + 6}$} & 
+\oBaiTap[5]{d) (0,5 điểm)}{$\dfrac{x^2 - 2x + 1}{x + 3} : \dfrac{x - 1}{x^2 - 9}$} \\
+\hline
+\oBaiTap[5]{e) (0,5 điểm)}{$\dfrac{x + 4}{x - 1} \cdot \dfrac{x^2 - 1}{x^2 - 16} : \dfrac{x + 1}{x - 4}$} & 
+\oBaiTap[5]{f) (0,5 điểm)}{$\left(\dfrac{1}{x - 1} - \dfrac{1}{x + 1}\right) \cdot \dfrac{x^2 - 1}{2}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 103 - MAT SAU (TRANG 2/2) ==============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\centering\textbf{TOÁN 8 - TUẦN 13 - BUỔI 02 | Mã đề: 103 - Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a) (0,5 điểm)}{$(2x - 8)(4x + 12) = 0$} & 
+\oBaiTap[5]{b) (0,5 điểm)}{$\dfrac{4x - 3}{5} = \dfrac{3x + 1}{4}$} \\
+\hline
+\oBaiTap[5]{c) (0,5 điểm)}{$\dfrac{x^2 - 9}{x - 3} = 8$} & 
+\oBaiTap[5]{d) (0,5 điểm)}{$x(x - 6) + 2(x - 6) = 0$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.5mm}
+\textbf{Câu 13 (2,0 điểm).} Cho tam giác $ABC$, $M$ là trung điểm của $AB$. Qua $M$ kẻ đường thẳng song song với $BC$ cắt cạnh $AC$ tại điểm $N$.\par\vspace{0.4mm}
+\textbf{a) (1,0 điểm)} Chứng minh $N$ là trung điểm của cạnh $AC$ và tính độ dài $MN$, biết $BC = 14\text{ cm}$.\par\vspace{0.4mm}
+\textbf{b) (1,0 điểm)} Trên tia đối của tia $NM$ lấy điểm $P$ sao cho $NP = NM$. Chứng minh tứ giác $AMCP$ là hình bình hành và $CP \parallel AB$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.5mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức: $C = \dfrac{10}{x^2 - 2x + 6}$ với $x \in \mathbb{R}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{7}
+\\ \hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 104 - MAT TRUOC (TRANG 1/2) =============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 8 - TUẦN 13 - BUỔI 02} & \textbf{Mã đề: 104 - Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Tính: $\dfrac{2x}{5y} \cdot \dfrac{15y^2}{4x^2} =$ \shortans{\dfrac{3y}{2x}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Tính: $\dfrac{10x^3}{3y} : \dfrac{5x^2}{6y} =$ \shortans{4x}\par\vspace{1.1mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Phân thức nghịch đảo của $\dfrac{x - 5}{x + 2}$ là: \shortans{\dfrac{x + 2}{x - 5}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho $\triangle ABC, AM=4, MB=8, AN=5, NC=10$. Quan hệ $MN, BC$: \shortans{MN \parallel BC}\par\vspace{1.1mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$, phân giác $AD$, $AB=9, AC=12, BD=6\text{ cm}$. Khi đó $CD =$ \shortans{8\text{ cm}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Tính: $\dfrac{x + 1}{x - 6} \cdot \dfrac{x^2 - 36}{x + 1} =$ \shortans{x + 6}\par\vspace{1.1mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tính: $\dfrac{x^2 - 25}{x + 1} : (x - 5) =$ \shortans{\dfrac{x + 5}{x + 1}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Điều kiện xác định của phân thức $\dfrac{x - 2}{x^2 - 36}$ là: \shortans{x \ne \pm 6}\par\vspace{1.1mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Cọc $2\text{ m}$ bóng $2{,}5\text{ m}$. Cùng lúc cây cổ thụ bóng $15\text{ m}$. Chiều cao cây: \shortans{12\text{ m}}\par\vspace{1.1mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Giá trị của $P = \dfrac{x - 5}{x + 4} \cdot \dfrac{x + 4}{x - 5}$ tại $x = 25$ là: \shortans{1}\par\vspace{1.1mm}
+\vspace{0.6mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính:}
+\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a) (0,5 điểm)}{$\dfrac{5x + 15}{x - 1} \cdot \dfrac{2x - 2}{x + 3}$} & 
+\oBaiTap[5]{b) (0,5 điểm)}{$\dfrac{x^2 - 36}{x + 1} \cdot \dfrac{3x + 3}{x + 6}$} \\
+\hline
+\oBaiTap[5]{c) (0,5 điểm)}{$\dfrac{8x - 16}{x + 2} : \dfrac{2x - 4}{3x + 6}$} & 
+\oBaiTap[5]{d) (0,5 điểm)}{$\dfrac{x^2 - 8x + 16}{x + 1} : \dfrac{x - 4}{x^2 - 1}$} \\
+\hline
+\oBaiTap[5]{e) (0,5 điểm)}{$\dfrac{x + 5}{x - 3} \cdot \dfrac{x^2 - 9}{x^2 - 25} : \dfrac{x + 3}{x - 5}$} & 
+\oBaiTap[5]{f) (0,5 điểm)}{$\left(\dfrac{1}{x - 4} - \dfrac{1}{x + 4}\right) \cdot \dfrac{x^2 - 16}{8}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 104 - MAT SAU (TRANG 2/2) ==============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\centering\textbf{TOÁN 8 - TUẦN 13 - BUỔI 02 | Mã đề: 104 - Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a) (0,5 điểm)}{$(4x - 8)(3x + 15) = 0$} & 
+\oBaiTap[5]{b) (0,5 điểm)}{$\dfrac{3x - 2}{5} = \dfrac{x + 2}{2}$} \\
+\hline
+\oBaiTap[5]{c) (0,5 điểm)}{$\dfrac{x^2 - 36}{x - 6} = 10$} & 
+\oBaiTap[5]{d) (0,5 điểm)}{$x(x - 7) + 3(x - 7) = 0$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.5mm}
+\textbf{Câu 13 (2,0 điểm).} Cho tam giác $ABC$, $M$ là trung điểm của $AB$. Qua $M$ kẻ đường thẳng song song với $BC$ cắt cạnh $AC$ tại điểm $N$.\par\vspace{0.4mm}
+\textbf{a) (1,0 điểm)} Chứng minh $N$ là trung điểm của cạnh $AC$ và tính độ dài $MN$, biết $BC = 18\text{ cm}$.\par\vspace{0.4mm}
+\textbf{b) (1,0 điểm)} Trên tia đối của tia $NM$ lấy điểm $P$ sao cho $NP = NM$. Chứng minh tứ giác $AMCP$ là hình bình hành và $CP \parallel AB$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.5mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức: $D = \dfrac{12}{x^2 - 8x + 20}$ với $x \in \mathbb{R}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{7}
+\\ \hline
+\end{tabularx}
+\end{document}

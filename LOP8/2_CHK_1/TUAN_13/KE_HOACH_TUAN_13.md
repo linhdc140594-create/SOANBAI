@@ -42,6 +42,7 @@ Tuần 13 là tuần bản lề kết hợp củng cố mạch kiến thức **C
 * **Ma trận 10 điểm:** 10 câu ngắn ($2{,}5$đ) + Câu 11 cộng trừ phân thức 6 ý ($3{,}0$đ) + Câu 12 tìm $x$ 4 ý ($2{,}0$đ) + Câu 13 hình học phân giác & Thalès ($2{,}0$đ) + Câu 14 tìm $x$ nguyên để phân thức nguyên ($0{,}5$đ).
 * **Trạng thái:** Đã lập xong bản kế hoạch chi tiết và ma trận số liệu 4 mã đề.
 
-### 2. Buổi 02: `buoi_2/`
-* **Chủ đề:** Bài toán thực tế định lí Thalès & Phép nhân, chia phân thức đại số.
-* **Trạng thái:** Sẽ triển khai tiếp sau khi hoàn thành Buổi 1.
+### 2. Buổi 02: [buoi_2/KE_HOACH_TUAN_13_BUOI_02.md](buoi_2/KE_HOACH_TUAN_13_BUOI_02.md)
+* **Chủ đề:** Tổng hợp Định lí Thalès & Phép nhân, phép chia phân thức đại số.
+* **Ma trận 10 điểm:** 10 câu ngắn ($2{,}5$đ) + Câu 11 nhân chia phân thức 6 ý ($3{,}0$đ) + Câu 12 tìm $x$ 4 ý ($2{,}0$đ) + Câu 13 hình học tổng hợp Chương IV ($2{,}0$đ) + Câu 14 cực trị phân thức điểm 10 ($0{,}5$đ).
+* **Trạng thái:** Đã lập xong bản kế hoạch chi tiết và ma trận số liệu 4 mã đề.
