@@ -21,8 +21,9 @@
 
 3. **Phân môn Hình học (Câu 13):**
    - **Hoàn toàn KHÔNG vẽ trước hình**, để nguyên không gian trống trong đề để học sinh tự đặt compa và thước kẻ vẽ hình trực tiếp trong phần bài làm của mình.
-   - **Câu 13 ý a:** Chứng minh bốn điểm $A, B, O, C$ cùng thuộc một đường tròn (đường tròn đường kính $AO$).
-   - **Câu 13 ý b:** Chứng minh $OA \perp BC$ tại $H$ và chứng minh hệ thức $OH \cdot OA = R^2$.
+   - **Đề bài:** Cho nửa đường tròn tâm $O$, bán kính $R$, đường kính $AB$. Lấy điểm $C$ trên nửa đường tròn sao cho $CA > CB$ ($C$ khác $A$ và $B$). Tiếp tuyến tại $A$ và $C$ của nửa đường tròn cắt nhau tại $D$. Gọi $H$ là giao điểm của $OD$ và $AC$.
+   - **Câu 13 ý a:** Chứng minh bốn điểm $A, D, C, O$ cùng thuộc một đường tròn (đường tròn đường kính $OD$).
+   - **Câu 13 ý b:** Chứng minh $OD \perp AC$ tại $H$ và chứng minh hệ thức $OH \cdot OD = R^2$.
 
 4. **10 câu trả lời ngắn (`\shortans`):**
    - Đổi toàn bộ các câu hỏi khái niệm/chữ dài thành **CÂU HỎI TÍNH TOÁN RA SỐ / BIỂU THỨC NGẮN GỌN**, mỗi câu 1 dòng.
@@ -131,27 +132,29 @@
 
 ---
 
-#### CÂU 13 (2,5 ĐIỂM). BÀI TOÁN HÌNH HỌC HAI TIẾP TUYẾN CẮT NHAU (HOÀN TOÀN KHÔNG VẼ TRƯỚC HÌNH)
+#### CÂU 13 (2,5 ĐIỂM). BÀI TOÁN HÌNH HỌC NỬA ĐƯỜNG TRÒN & TIẾP TUYẾN CẮT NHAU (HOÀN TOÀN KHÔNG VẼ TRƯỚC HÌNH)
 
 * **Đề bài chung:**
-  Cho đường tròn $(O; R)$ và điểm $A$ nằm bên ngoài đường tròn. Từ $A$ kẻ hai tiếp tuyến $AB, AC$ với đường tròn $(O)$ ($B, C$ là các tiếp điểm). Gọi $H$ là giao điểm của $OA$ và $BC$.
-  - **a) (1,25 điểm):** Chứng minh bốn điểm $A, B, O, C$ cùng thuộc một đường tròn.
-  - **b) (1,25 điểm):** Chứng minh $OA \perp BC$ tại $H$ và chứng minh $OH \cdot OA = R^2$.
+  Cho nửa đường tròn tâm $O$, bán kính $R$, đường kính $AB$. Lấy điểm $C$ trên nửa đường tròn sao cho $CA > CB$ ($C$ khác $A$ và $B$). Tiếp tuyến tại $A$ và $C$ của nửa đường tròn cắt nhau tại $D$. Gọi $H$ là giao điểm của $OD$ và $AC$.
+  - **a) (1,25 điểm):** Chứng minh bốn điểm $A, D, C, O$ cùng thuộc một đường tròn.
+  - **b) (1,25 điểm):** Chứng minh $OD \perp AC$ tại $H$ và chứng minh $OH \cdot OD = R^2$.
 
 * **Lời giải chi tiết & Barem điểm (Mã đề 101):**
   - **a) (1,25 điểm):**
-    * Vì $AB$ là tiếp tuyến của $(O)$ tại $B \implies AB \perp OB \implies \triangle ABO$ vuông tại $B$.
-      Do đó ba điểm $A, B, O$ cùng thuộc đường tròn đường kính $AO$. *($0{,}5$đ)*
-    * Vì $AC$ là tiếp tuyến của $(O)$ tại $C \implies AC \perp OC \implies \triangle ACO$ vuông tại $C$.
-      Do đó ba điểm $A, C, O$ cùng thuộc đường tròn đường kính $AO$. *($0{,}5$đ)*
-    * Suy ra bốn điểm $A, B, O, C$ cùng thuộc đường tròn đường kính $AO$. *($0{,}25$đ)*
+    * Vì $DA$ là tiếp tuyến của $(O)$ tại $A \implies DA \perp OA \implies \widehat{DAO} = 90^\circ$.
+      Suy ra tam giác $DAO$ vuông tại $A$, do đó ba điểm $D, A, O$ cùng thuộc đường tròn đường kính $OD$. *($0{,}5$đ)*
+    * Vì $DC$ là tiếp tuyến của $(O)$ tại $C \implies DC \perp OC \implies \widehat{DCO} = 90^\circ$.
+      Suy ra tam giác $DCO$ vuông tại $C$, do đó ba điểm $D, C, O$ cùng thuộc đường tròn đường kính $OD$. *($0{,}5$đ)*
+    * Từ đó suy ra bốn điểm $A, D, C, O$ cùng thuộc đường tròn đường kính $OD$. *($0{,}25$đ)*
   - **b) (1,25 điểm):**
-    * Ta có $AB = AC$ (tính chất hai tiếp tuyến cắt nhau) và $OB = OC = R$.
-      $\implies OA$ là đường trung trực của đoạn thẳng $BC$.
-      $\implies OA \perp BC$ tại $H$ (và $H$ là trung điểm của $BC$). *($0{,}5$đ)*
-    * Xét tam giác $\triangle ABO$ vuông tại $B$, đường cao $BH$ ($BH \perp OA$ tại $H$).
-      Áp dụng hệ thức lượng trong tam giác vuông:
-      $$OH \cdot OA = OB^2 \quad (0{,}5đ)$$
-    * Mà $OB = R$, suy ra: $OH \cdot OA = R^2$ (đpcm). *($0{,}25$đ)*
+    * Ta có $DA = DC$ (tính chất hai tiếp tuyến cắt nhau) và $OA = OC = R$.
+      $\implies OD$ là đường trung trực của đoạn thẳng $AC$.
+      $\implies OD \perp AC$ tại $H$ (và $H$ là trung điểm của $AC$). *($0{,}5$đ)*
+    * Xét $\triangle OHA$ và $\triangle OAD$ có:
+      - $\widehat{AOD}$ là góc chung;
+      - $\widehat{OHA} = \widehat{OAD} = 90^\circ$ ($OD \perp AC$ và $DA \perp OA$).
+      $\implies \triangle OHA \backsim \triangle OAD$ (g-g). *($0{,}5$đ)*
+    * Suy ra tỉ số đồng dạng: $\dfrac{OH}{OA} = \dfrac{OA}{OD} \implies OH \cdot OD = OA^2$.
+      Mà $OA = R$, do đó: $OH \cdot OD = R^2$ (đpcm). *($0{,}25$đ)*
 
 *(Mã đề 102, 103, 104 giữ nguyên cấu trúc bài toán hình học kinh điển này với các bước lập luận chuẩn xác tương đương)*.

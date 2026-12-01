@@ -1,0 +1,376 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=0.6cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.6,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+% Dòng kẻ chấm mờ chuẩn viết tay
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+% Khu vực bài làm chia 2 cột có vách ngăn mờ ở giữa
+\newcommand{\dongkeHaiCot}[1]{%
+  \par\vspace{0.5mm}%
+  \noindent%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+  \hfill%
+  {\color{gray!60}\vrule}%
+  \hfill%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+}
+
+% Định nghĩa ô bài tập tự luận trong bảng
+\newcommand{\oBaiTap}[3][5]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\begin{document}
+\pagestyle{empty}
+% =============================================================================
+% ========================= MA DE 101 - MAT TRUOC (TRANG 1/2) =============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 9 - TUẦN 13 - BUỔI 01} & \textbf{Mã đề: 101 - Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Cho điểm $A$ nằm ngoài $(O; 6\text{ cm})$ sao cho $OA = 10\text{ cm}$. Độ dài tiếp tuyến $AB$ là: \shortans{8\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kẻ hai tiếp tuyến $AB, AC$ với $(O)$ ($B, C$ là tiếp điểm). Biết $\widehat{BOC} = 130^\circ$. Số đo $\widehat{BAC}$ là: \shortans{50^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Tam giác $ABC$ vuông tại $A$ có $AB = 6\text{ cm}, AC = 8\text{ cm}$. Bán kính đường tròn ngoại tiếp tam giác là: \shortans{5\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho đường tròn $(O; 10\text{ cm})$ và dây $AB = 16\text{ cm}$. Khoảng cách từ tâm $O$ đến dây $AB$ là: \shortans{6\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho đường tròn $(O; 6\text{ cm})$. Độ dài cung tròn có số đo $60^\circ$ là: \shortans{2\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Cho đường tròn $(O; 6\text{ cm})$. Diện tích hình quạt tròn ứng với cung có số đo $60^\circ$ là: \shortans{6\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Điều kiện xác định của biểu thức $\dfrac{1}{\sqrt{x - 3}}$ là: \shortans{x > 3}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(3 - \sqrt{11})^2}$ bằng: \shortans{\sqrt{11} - 3}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Rút gọn biểu thức số học $\sqrt{48} - \sqrt{27} + \sqrt{12}$ ta được kết quả là: \shortans{3\sqrt{3}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Nghiệm $(x; y)$ của hệ phương trình $\begin{cases} 2x + y = 7 \\ x - y = 2 \end{cases}$ là: \shortans{(3; 1)}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[15]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 2x - y = 5 \\ 3x + 2y = 4 \end{cases}$} & 
+\oBaiTap[15]{b) (1,25 điểm)}{Cho biểu thức $P = \left(\dfrac{\sqrt{x}}{\sqrt{x} + 2} + \dfrac{4\sqrt{x}}{x - 4}\right) : \dfrac{\sqrt{x} + 2}{x - 4}$ với $x \ge 0, x \ne 4$. Rút gọn biểu thức $P$.} \\
+\hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 101 - MAT SAU (TRANG 2/2) ==============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\centering\textbf{TOÁN 9 - TUẦN 13 - BUỔI 01 | Mã đề: 101 - Trang 2/2} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Theo kế hoạch, hai tổ công nhân phải may tổng cộng $800$ bộ quần áo. Thực tế, nhờ cải tiến kỹ thuật nên tổ I đã may vượt mức $15\%$, tổ II đã may vượt mức $20\%$ so với kế hoạch, do đó cả hai tổ đã may được tất cả $945$ bộ quần áo. Hỏi theo kế hoạch, mỗi tổ phải may bao nhiêu bộ quần áo?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{16}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho nửa đường tròn tâm $O$, bán kính $R$, đường kính $AB$. Lấy điểm $C$ trên nửa đường tròn sao cho $CA > CB$ ($C$ khác $A$ và $B$). Tiếp tuyến tại $A$ và $C$ của nửa đường tròn cắt nhau tại $D$. Gọi $H$ là giao điểm của $OD$ và $AC$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh bốn điểm $A, D, C, O$ cùng thuộc một đường tròn.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh $OD \perp AC$ tại $H$ và $OH \cdot OD = R^2$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{16}
+\\ \hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 102 - MAT TRUOC (TRANG 1/2) =============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 9 - TUẦN 13 - BUỔI 01} & \textbf{Mã đề: 102 - Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Cho điểm $A$ nằm ngoài $(O; 5\text{ cm})$ sao cho $OA = 13\text{ cm}$. Độ dài tiếp tuyến $AB$ là: \shortans{12\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kẻ hai tiếp tuyến $AB, AC$ với $(O)$ ($B, C$ là tiếp điểm). Biết $\widehat{BOC} = 110^\circ$. Số đo $\widehat{BAC}$ là: \shortans{70^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Tam giác $ABC$ vuông tại $A$ có $AB = 5\text{ cm}, AC = 12\text{ cm}$. Bán kính đường tròn ngoại tiếp tam giác là: \shortans{6{,}5\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho đường tròn $(O; 13\text{ cm})$ và dây $AB = 24\text{ cm}$. Khoảng cách từ tâm $O$ đến dây $AB$ là: \shortans{5\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho đường tròn $(O; 8\text{ cm})$. Độ dài cung tròn có số đo $45^\circ$ là: \shortans{2\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Cho đường tròn $(O; 4\text{ cm})$. Diện tích hình quạt tròn ứng với cung có số đo $90^\circ$ là: \shortans{4\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Điều kiện xác định của biểu thức $\dfrac{1}{\sqrt{x - 5}}$ là: \shortans{x > 5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(4 - \sqrt{17})^2}$ bằng: \shortans{\sqrt{17} - 4}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Rút gọn biểu thức số học $\sqrt{50} - \sqrt{32} + \sqrt{18}$ ta được kết quả là: \shortans{4\sqrt{2}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Nghiệm $(x; y)$ của hệ phương trình $\begin{cases} x + 2y = 8 \\ x - y = 2 \end{cases}$ là: \shortans{(4; 2)}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[15]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 3x - y = 7 \\ 2x + 3y = 1 \end{cases}$} & 
+\oBaiTap[15]{b) (1,25 điểm)}{Cho biểu thức $P = \left(\dfrac{\sqrt{x}}{\sqrt{x} + 3} + \dfrac{6\sqrt{x}}{x - 9}\right) : \dfrac{\sqrt{x} + 3}{x - 9}$ với $x \ge 0, x \ne 9$. Rút gọn biểu thức $P$.} \\
+\hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 102 - MAT SAU (TRANG 2/2) ==============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\centering\textbf{TOÁN 9 - TUẦN 13 - BUỔI 01 | Mã đề: 102 - Trang 2/2} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Theo kế hoạch, hai tổ công nhân phải may tổng cộng $700$ bộ quần áo. Thực tế, nhờ cải tiến kỹ thuật nên tổ I đã may vượt mức $10\%$, tổ II đã may vượt mức $15\%$ so với kế hoạch, do đó cả hai tổ đã may được tất cả $785$ bộ quần áo. Hỏi theo kế hoạch, mỗi tổ phải may bao nhiêu bộ quần áo?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{16}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho nửa đường tròn tâm $O$, bán kính $R$, đường kính $AB$. Lấy điểm $C$ trên nửa đường tròn sao cho $CA > CB$ ($C$ khác $A$ và $B$). Tiếp tuyến tại $A$ và $C$ của nửa đường tròn cắt nhau tại $D$. Gọi $H$ là giao điểm của $OD$ và $AC$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh bốn điểm $A, D, C, O$ cùng thuộc một đường tròn.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh $OD \perp AC$ tại $H$ và $OH \cdot OD = R^2$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{16}
+\\ \hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 103 - MAT TRUOC (TRANG 1/2) =============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 9 - TUẦN 13 - BUỔI 01} & \textbf{Mã đề: 103 - Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Cho điểm $A$ nằm ngoài $(O; 8\text{ cm})$ sao cho $OA = 17\text{ cm}$. Độ dài tiếp tuyến $AB$ là: \shortans{15\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kẻ hai tiếp tuyến $AB, AC$ với $(O)$ ($B, C$ là tiếp điểm). Biết $\widehat{BAC} = 60^\circ$. Số đo $\widehat{BOC}$ là: \shortans{120^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Tam giác $ABC$ vuông tại $A$ có $AB = 9\text{ cm}, AC = 12\text{ cm}$. Bán kính đường tròn ngoại tiếp tam giác là: \shortans{7{,}5\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho đường tròn $(O; 5\text{ cm})$ và dây $AB = 8\text{ cm}$. Khoảng cách từ tâm $O$ đến dây $AB$ là: \shortans{3\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho đường tròn $(O; 12\text{ cm})$. Độ dài cung tròn có số đo $30^\circ$ là: \shortans{2\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Cho đường tròn $(O; 6\text{ cm})$. Diện tích hình quạt tròn ứng với cung có số đo $90^\circ$ là: \shortans{9\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Điều kiện xác định của biểu thức $\dfrac{1}{\sqrt{x - 4}}$ là: \shortans{x > 4}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(5 - \sqrt{26})^2}$ bằng: \shortans{\sqrt{26} - 5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Rút gọn biểu thức số học $\sqrt{75} - \sqrt{48} + \sqrt{27}$ ta được kết quả là: \shortans{4\sqrt{3}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Nghiệm $(x; y)$ của hệ phương trình $\begin{cases} 3x + y = 10 \\ x - y = 2 \end{cases}$ là: \shortans{(3; 1)}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[15]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} x - 2y = 5 \\ 3x + y = 1 \end{cases}$} & 
+\oBaiTap[15]{b) (1,25 điểm)}{Cho biểu thức $P = \left(\dfrac{\sqrt{x}}{\sqrt{x} + 1} + \dfrac{2\sqrt{x}}{x - 1}\right) : \dfrac{\sqrt{x} + 1}{x - 1}$ với $x \ge 0, x \ne 1$. Rút gọn biểu thức $P$.} \\
+\hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 103 - MAT SAU (TRANG 2/2) ==============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\centering\textbf{TOÁN 9 - TUẦN 13 - BUỔI 01 | Mã đề: 103 - Trang 2/2} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Theo kế hoạch, hai tổ công nhân phải may tổng cộng $900$ bộ quần áo. Thực tế, nhờ cải tiến kỹ thuật nên tổ I đã may vượt mức $20\%$, tổ II đã may vượt mức $10\%$ so với kế hoạch, do đó cả hai tổ đã may được tất cả $1040$ bộ quần áo. Hỏi theo kế hoạch, mỗi tổ phải may bao nhiêu bộ quần áo?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{16}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho nửa đường tròn tâm $O$, bán kính $R$, đường kính $AB$. Lấy điểm $C$ trên nửa đường tròn sao cho $CA > CB$ ($C$ khác $A$ và $B$). Tiếp tuyến tại $A$ và $C$ của nửa đường tròn cắt nhau tại $D$. Gọi $H$ là giao điểm của $OD$ và $AC$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh bốn điểm $A, D, C, O$ cùng thuộc một đường tròn.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh $OD \perp AC$ tại $H$ và $OH \cdot OD = R^2$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{16}
+\\ \hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 104 - MAT TRUOC (TRANG 1/2) =============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 9 - TUẦN 13 - BUỔI 01} & \textbf{Mã đề: 104 - Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Cho điểm $A$ nằm ngoài $(O; 9\text{ cm})$ sao cho $OA = 15\text{ cm}$. Độ dài tiếp tuyến $AB$ là: \shortans{12\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kẻ hai tiếp tuyến $AB, AC$ với $(O)$ ($B, C$ là tiếp điểm). Biết $\widehat{BAC} = 80^\circ$. Số đo $\widehat{BOC}$ là: \shortans{100^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Tam giác $ABC$ vuông tại $A$ có $AB = 8\text{ cm}, AC = 15\text{ cm}$. Bán kính đường tròn ngoại tiếp tam giác là: \shortans{8{,}5\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho đường tròn $(O; 15\text{ cm})$ và dây $AB = 24\text{ cm}$. Khoảng cách từ tâm $O$ đến dây $AB$ là: \shortans{9\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho đường tròn $(O; 9\text{ cm})$. Độ dài cung tròn có số đo $40^\circ$ là: \shortans{2\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Cho đường tròn $(O; 8\text{ cm})$. Diện tích hình quạt tròn ứng với cung có số đo $45^\circ$ là: \shortans{8\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Điều kiện xác định của biểu thức $\dfrac{1}{\sqrt{x - 6}}$ là: \shortans{x > 6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(2 - \sqrt{7})^2}$ bằng: \shortans{\sqrt{7} - 2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Rút gọn biểu thức số học $\sqrt{32} - \sqrt{18} + \sqrt{8}$ ta được kết quả là: \shortans{3\sqrt{2}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Nghiệm $(x; y)$ của hệ phương trình $\begin{cases} 2x + 3y = 12 \\ x - y = 1 \end{cases}$ là: \shortans{(3; 2)}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[15]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 2x + y = 1 \\ x - 3y = 11 \end{cases}$} & 
+\oBaiTap[15]{b) (1,25 điểm)}{Cho biểu thức $P = \left(\dfrac{\sqrt{x}}{\sqrt{x} + 4} + \dfrac{8\sqrt{x}}{x - 16}\right) : \dfrac{\sqrt{x} + 4}{x - 16}$ với $x \ge 0, x \ne 16$. Rút gọn biểu thức $P$.} \\
+\hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 104 - MAT SAU (TRANG 2/2) ==============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\centering\textbf{TOÁN 9 - TUẦN 13 - BUỔI 01 | Mã đề: 104 - Trang 2/2} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Theo kế hoạch, hai tổ công nhân phải may tổng cộng $600$ bộ quần áo. Thực tế, nhờ cải tiến kỹ thuật nên tổ I đã may vượt mức $15\%$, tổ II đã may vượt mức $10\%$ so với kế hoạch, do đó cả hai tổ đã may được tất cả $675$ bộ quần áo. Hỏi theo kế hoạch, mỗi tổ phải may bao nhiêu bộ quần áo?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{16}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho nửa đường tròn tâm $O$, bán kính $R$, đường kính $AB$. Lấy điểm $C$ trên nửa đường tròn sao cho $CA > CB$ ($C$ khác $A$ và $B$). Tiếp tuyến tại $A$ và $C$ của nửa đường tròn cắt nhau tại $D$. Gọi $H$ là giao điểm của $OD$ và $AC$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh bốn điểm $A, D, C, O$ cùng thuộc một đường tròn.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh $OD \perp AC$ tại $H$ và $OH \cdot OD = R^2$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{16}
+\\ \hline
+\end{tabularx}
+\end{document}
