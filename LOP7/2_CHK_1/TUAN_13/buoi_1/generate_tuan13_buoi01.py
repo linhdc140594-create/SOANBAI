@@ -1,5 +1,6 @@
 import json
 import os
+import shutil
 import subprocess
 import pypdf
 import pymupdf
@@ -7,6 +8,7 @@ import numpy as np
 from PIL import Image
 
 CUR_DIR = os.path.dirname(os.path.abspath(__file__))
+BRAIN_DIR = r"C:\Users\Admin\.gemini\antigravity\brain\0c8f089e-0c5d-4300-ba60-02f73af7a436"
 
 def load_data():
     json_path = os.path.join(CUR_DIR, 'data_de.json')
@@ -110,7 +112,7 @@ def build_tex(data, vspace_short="2.0mm", ob11=5, ob12=5, dk13=11, dk14=7, vspac
         # Câu 11 (3.0 điểm)
         q11 = cd["q11"]
         p1 += f'''\\vspace{{0.6mm}}
-\\noindent\\textbf{{Câu 11 (3,0 điểm). Thực hiện phép tính (hợp lý nếu có thể):}}
+\\noindent\\textbf{{Câu 11 (3,0 điểm). Tìm số hữu tỉ $x$, biết:}}
 \\vspace{{0.6mm}}
 
 \\noindent
@@ -140,7 +142,7 @@ def build_tex(data, vspace_short="2.0mm", ob11=5, ob12=5, dk13=11, dk14=7, vspac
 \\noindent
 \\begin{{tabularx}}{{\\linewidth}}{{|X|}}
 \\hline
-\\centering\\textbf{{{t_p2} | Mã đề: {c} - Trang 2/2}} \\\\
+\\centering\\textbf{{{t_p2} | Mã đề: {c} - Trang 2/2}} \\tabularnewline
 \\hline
 \\end{{tabularx}}
 
@@ -219,11 +221,15 @@ def render_preview(pdf_path):
         p1 = os.path.join(CUR_DIR, "page_1.png")
         pix1.save(p1)
         print(f"Rendered {p1}")
+        if os.path.exists(BRAIN_DIR):
+            shutil.copy2(p1, os.path.join(BRAIN_DIR, "page_1_lop7_tuan13_buoi01_tlt.png"))
     if len(doc) >= 2:
         pix2 = doc[1].get_pixmap(dpi=150)
         p2 = os.path.join(CUR_DIR, "page_2.png")
         pix2.save(p2)
         print(f"Rendered {p2}")
+        if os.path.exists(BRAIN_DIR):
+            shutil.copy2(p2, os.path.join(BRAIN_DIR, "page_2_lop7_tuan13_buoi01_tlt.png"))
     doc.close()
 
 def main():
@@ -234,9 +240,9 @@ def main():
     
     candidates = [
         # (vspace_short, ob11, ob12, dk13, dk14, vspace_mid, vspace_top2)
-        ("2.0mm", 5, 5, 11, 7, "1.8mm", "1.5mm"),
-        ("2.0mm", 5, 5, 11, 7, "1.5mm", "1.5mm"),
-        ("2.0mm", 5, 5, 11, 7, "1.2mm", "1.2mm"),
+        ("1.4mm", 5, 5, 11, 7, "1.8mm", "1.5mm"),
+        ("1.3mm", 5, 5, 11, 7, "1.8mm", "1.5mm"),
+        ("1.2mm", 5, 5, 11, 7, "1.8mm", "1.5mm"),
     ]
     
     best_match = None

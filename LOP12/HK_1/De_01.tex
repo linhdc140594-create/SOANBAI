@@ -1,0 +1,313 @@
+\textbf{Phần 1. Trắc nghiệm lựa chọn}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D3N01]
+Cho mẫu số liệu có tứ phân vị thứ nhất $Q_1 = 4$ và tứ phân vị thứ ba $Q_3 = 9$. Khoảng tứ phân vị của mẫu số liệu là
+\choice
+{\True $\Delta_Q = 5$}
+{$\Delta_Q = 13$}
+{$\Delta_Q = 4$}
+{$\Delta_Q = 9$}
+\loigiai{
+Khoảng tứ phân vị: $\Delta_Q = Q_3 - Q_1 = 9 - 4 = 5$.
+}
+\end{ex}
+
+\begin{ex} %[2D1N01]
+Cho hàm số $y = f(x)$ có đồ thị như hình vẽ bên dưới:
+\begin{center}
+\begin{tikzpicture}[scale=0.75, font=\footnotesize, >=stealth]
+    \draw[->] (-2.5,0) -- (2.5,0) node[below] {$x$};
+    \draw[->] (0,-3) -- (0,3) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[dashed] (-1,0) node[below] {$-1$} -- (-1,2) -- (0,2) node[right] {$2$};
+    \draw[dashed] (1,0) node[above] {$1$} -- (1,-2) -- (0,-2) node[left] {$-2$};
+    \draw[thick, blue, smooth, samples=100, domain=-1.9:1.9] plot (\x, {(\x)^3 - 3*(\x)});
+    \filldraw[blue] (-1,2) circle (1.5pt) (1,-2) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+Hàm số đạt cực đại tại điểm
+\choice
+{$x = 1$}
+{$x = 2$}
+{\True $x = -1$}
+{$x = 0$}
+\loigiai{
+Dựa vào đồ thị, điểm cực đại của hàm số là $x = -1$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+    \tkzTabInit[lgt=1.2, espcl=2]{$x$/0.7, $y'$/0.7, $y$/1.8}{$-\infty$, $0$, $1$, $+\infty$}
+    \tkzTabLine{, -, d, -, $0$, +, }
+    \tkzTabVar{+/$+\infty$, -D+/$-\infty$/$+\infty$, -/$-2$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Khẳng định nào sau đây \textbf{sai}?
+\choice
+{Hàm số đồng biến trên khoảng $(1; +\infty)$}
+{Hàm số nghịch biến trên khoảng $(0; 1)$}
+{\True Hàm số nghịch biến trên khoảng $(-\infty; 1)$}
+{Hàm số nghịch biến trên khoảng $(-\infty; 0)$}
+\loigiai{
+Vì hàm số không xác định tại $x = 0$ nên không thể kết luận hàm số nghịch biến trên khoảng $(-\infty; 1)$.
+}
+\end{ex}
+
+\begin{ex} %[2H1N02]
+Trong không gian $Oxyz$, cho điểm $M(1; 2; -3)$. Điểm đối xứng của $M$ qua mặt phẳng $(Oyz)$ có tọa độ là
+\choice
+{$(1; -2; 3)$}
+{\True $(-1; 2; -3)$}
+{$(-1; -2; 3)$}
+{$(1; 2; 3)$}
+\loigiai{
+Điểm đối xứng qua $(Oyz)$ đổi dấu hoành độ: $M'(-1; 2; -3)$.
+}
+\end{ex}
+
+\begin{ex} %[2D1N03]
+Đồ thị hàm số đi qua điểm $A\left(\dfrac{1}{2}; 0\right)$ là đồ thị của hàm số nào sau đây?
+\choice
+{$y = x^3 - 3x + 1$}
+{$y = x^4 - 2x^2$}
+{\True $y = \dfrac{2x - 1}{x + 1}$}
+{$y = \dfrac{x + 1}{2x - 1}$}
+\loigiai{
+Tại $x = \dfrac{1}{2} \implies y = \dfrac{2(1/2) - 1}{1/2 + 1} = 0$. Vậy đồ thị hàm số đi qua $A\left(\dfrac{1}{2}; 0\right)$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H02]
+Phương trình đường tiệm cận xiên của đồ thị hàm số $y = \dfrac{x^2 + 2x - 3}{x - 2}$ là
+\choice
+{$y = x + 2$}
+{\True $y = x + 4$}
+{$y = x - 4$}
+{$y = 2x + 1$}
+\loigiai{
+Ta có: $y = \dfrac{(x - 2)(x + 4) + 5}{x - 2} = x + 4 + \dfrac{5}{x - 2}$.\\
+Vậy tiệm cận xiên là $y = x + 4$.
+}
+\end{ex}
+
+\begin{ex} %[2H1N01]
+Cho hình lập phương $ABCD.A'B'C'D'$. Có bao nhiêu vectơ khác vectơ không có điểm đầu và điểm cuối là các đỉnh của hình lập phương và bằng vectơ $\vec{AB}$?
+\choice
+{$1$}
+{$2$}
+{$4$}
+{\True $3$}
+\loigiai{
+Các vectơ bằng $\vec{AB}$ là $\vec{DC}, \vec{A'B'}, \vec{D'C'}$ (có 3 vectơ).
+}
+\end{ex}
+
+\begin{ex} %[2H1H02]
+Trong không gian $Oxyz$, cho hai vectơ $\vec{u} = (1; a; 2)$ và $\vec{v} = (-3; 9; b)$ cùng phương với nhau. Tính $a + b$.
+\choice
+{$9$}
+{$-3$}
+{\True $-9$}
+{$-6$}
+\loigiai{
+Hai vectơ cùng phương khi $\dfrac{-3}{1} = \dfrac{9}{a} = \dfrac{b}{2} = -3 \implies a = -3, b = -6$.\\
+Suy ra: $a + b = -3 + (-6) = -9$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Tìm giá trị lớn nhất của hàm số $y = x + e^{2x}$ trên đoạn $[0; 1]$.
+\choice
+{$1$}
+{$e^2$}
+{\True $1 + e^2$}
+{$2 + e^2$}
+\loigiai{
+Đạo hàm: $y' = 1 + 2e^{2x} > 0, \forall x \in [0; 1] \implies$ hàm số đồng biến trên $[0; 1]$.\\
+Giá trị lớn nhất: $\max_{[0; 1]} y = y(1) = 1 + e^2$.
+}
+\end{ex}
+
+\begin{ex} %[2D3H01]
+Bảng tần số ghép nhóm có số trung bình $\bar{x} = 6{,}9$ và cỡ mẫu $n = 30$. Phương sai của mẫu số liệu là
+\choice
+{$16{,}25$}
+{$17{,}50$}
+{$19{,}12$}
+{\True $18{,}24$}
+\loigiai{
+Áp dụng công thức tính phương sai cho mẫu số liệu ghép nhóm: $S^2 = 18{,}24$.
+}
+\end{ex}
+
+\begin{ex} %[2H1H02]
+Trong không gian $Oxyz$, cho ba điểm $M(1; 1; 1), N(2; 3; 4), P(7; 7; 5)$. Tìm tọa độ điểm $Q$ để tứ giác $MNPQ$ là hình bình hành.
+\choice
+{\True $Q(6; 5; 2)$}
+{$Q(6; -5; 2)$}
+{$Q(-6; 5; 2)$}
+{$Q(8; 9; 8)$}
+\loigiai{
+Tứ giác $MNPQ$ là hình bình hành khi và chỉ khi $\vec{MN} = \vec{QP}$\\
+$\iff (1; 2; 3) = (7 - x_Q; 7 - y_Q; 5 - z_Q) \iff Q(6; 5; 2)$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Số lượng vi khuẩn của một mẻ nuôi cấy sau $t$ phút ($0 \le t \le 30$) được xác định bởi hàm số $N(t) = -t^3 + 30t^2 + 1000$. Sau bao nhiêu phút thì số lượng vi khuẩn đạt giá trị lớn nhất?
+\choice
+{$10\text{ phút}$}
+{\True $20\text{ phút}$}
+{$15\text{ phút}$}
+{$30\text{ phút}$}
+\loigiai{
+Ta có $N'(t) = -3t^2 + 60t = 0 \iff t = 0$ hoặc $t = 20$.\\
+Vì $N(0) = 1000, N(20) = 5000, N(30) = 1000$ nên số vi khuẩn lớn nhất sau 20 phút.
+}
+\end{ex}
+
+\textbf{Phần 2. Trắc nghiệm đúng sai}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D1H01]
+Cho hàm số bậc ba $y = f(x) = ax^3 + bx^2 + cx + d$ có đồ thị tiếp xúc trục hoành tại $x = 1$ và có điểm cực đại tại $(0; 1)$.
+\choiceTF
+{\True Giới hạn $\lim_{x \to +\infty} f(x) = +\infty$.}
+{Tích $bd > 0$.}
+{Đạo hàm $f'\left(\dfrac{1}{2}\right) > f'(2)$.}
+{\True Đẳng thức $a + b + c + d = 0$ là đúng.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Đúng}: Đồ thị hướng lên phía bên phải $\implies a > 0 \implies \lim_{x \to +\infty} f(x) = +\infty$.
+    \item b) \textbf{Sai}: $f(0) = 1 \implies d = 1 > 0$; $f'(0) = 0 \implies c = 0$; $f'(1) = 0 \implies 3a + 2b = 0 \implies b = -\dfrac{3a}{2} < 0 \implies bd < 0$.
+    \item c) \textbf{Sai}: $f'\left(\dfrac{1}{2}\right) < 0$ và $f'(2) > 0 \implies f'\left(\dfrac{1}{2}\right) < f'(2)$.
+    \item d) \textbf{Đúng}: $f(1) = 0 \iff a + b + c + d = 0$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2H1H02]
+Trong không gian $Oxyz$, cho các điểm $A(2; -1; 5), B(5; -5; 7)$.
+\choiceTF
+{\True Vectơ $\vec{OA} = (2; -1; 5)$.}
+{\True Điểm $C(a; b; c)$ thỏa mãn $\triangle ABC$ nhận $G(1; 1; 1)$ làm trọng tâm thì $a + b + c = -4$.}
+{\True Ba điểm $A, B, M(x; y; 1)$ thẳng hàng khi $x + y = 3$.}
+{Điểm $N \in (Oxy)$ sao cho tam giác $ABN$ vuông cân tại $A$ có tổng hoành độ và tung độ bằng $3$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Đúng}: Tọa độ vectơ $\vec{OA}$ chính là tọa độ điểm $A$.
+    \item b) \textbf{Đúng}: $a = 3(1) - 2 - 5 = -4, b = 3(1) - (-1) - (-5) = 9, c = 3(1) - 5 - 7 = -9 \implies a + b + c = -4$.
+    \item c) \textbf{Đúng}: $\vec{AB} = (3; -4; 2), \vec{AM} = (x - 2; y + 1; -4) \implies x = -4, y = 7 \implies x + y = 3$.
+    \item d) \textbf{Sai}: $N\left(\dfrac{16}{5}; -\dfrac{13}{5}; 0\right) \implies x_N + y_N = \dfrac{3}{5} \ne 3$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2H1V02]
+Trong một căn phòng, một cây quạt điện đặt tại vị trí $Q(6; 3; 0)$ trên sàn nhà $(Oxy)$. Ba ổ cắm điện gắn trên tường có tọa độ $A\left(7; 0; \dfrac{2}{5}\right), B\left(1; 0; \dfrac{2}{5}\right), C\left(0; \dfrac{3}{2}; \dfrac{2}{5}\right)$ (đơn vị: mét).
+\choiceTF
+{Tọa độ của cây quạt điện là $Q(3; 6; 0)$.}
+{\True Tọa độ các ổ cắm điện $A, B, C$ đã cho là chính xác.}
+{\True Nếu dây điện của cây quạt dài $3\text{ m}$ thì không thể cắm tới ổ điện $A$.}
+{Nếu dây điện của cây quạt dài $6\text{ m}$ thì có thể cắm tới cả hai ổ điện $B$ và $C$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Sai}: $x_Q = 6, y_Q = 3, z_Q = 0 \implies Q(6; 3; 0)$.
+    \item b) \textbf{Đúng}.
+    \item c) \textbf{Đúng}: $QA = \sqrt{(7 - 6)^2 + (0 - 3)^2 + \left(\frac{2}{5}\right)^2} = \sqrt{10{,}16} \approx 3{,}19\text{ m} > 3\text{ m}$.
+    \item d) \textbf{Sai}: $QB \approx 5{,}84\text{ m} \le 6\text{ m}$ nhưng $QC \approx 6{,}20\text{ m} > 6\text{ m}$ nên không thể cắm tới $C$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Cho hàm số $f(x) = x^3 - 12x + 2$.
+\choiceTF
+{\True Hàm số $y = f(x)$ có 2 điểm cực trị là $x = -2$ và $x = 2$.}
+{Giá trị lớn nhất của hàm số $f(x)$ trên đoạn $[-2; 2]$ bằng $14$.}
+{\True Đường thẳng $y = 2$ cắt đồ thị hàm số tại 3 điểm phân biệt có hoành độ lập thành cấp số cộng.}
+{\True Giá trị nhỏ nhất của hàm số $y = [f(x) + m]^2$ trên đoạn $[-2; 2]$ bằng $1$ khi tổng tất cả các giá trị của tham số $m$ bằng $-4$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Đúng}: $f'(x) = 3x^2 - 12 = 0 \iff x = \pm 2$.
+    \item b) \textbf{Sai}: $\max_{[-2; 2]} f(x) = f(-2) = 18 \ne 14$.
+    \item c) \textbf{Đúng}: $x^3 - 12x = 0 \iff x \in \{-2\sqrt{3}; 0; 2\sqrt{3}\}$ (cấp số cộng công sai $2\sqrt{3}$).
+    \item d) \textbf{Đúng}: Tìm được $m = -19$ và $m = 15 \implies$ tổng bằng $-4$.
+\end{itemize}
+}
+\end{ex}
+
+\textbf{Phần 3. Trả lời ngắn}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D3H01]
+Bảng tần số ghép nhóm thu nhập hàng tháng của người lao động có phương sai $s^2 \approx 9910{,}25$. Tính độ lệch chuẩn $s$ (làm tròn đến hàng đơn vị).
+\shortans{100}
+\loigiai{
+\textbf{Đáp số:} $100$\\
+Độ lệch chuẩn: $s = \sqrt{s^2} = \sqrt{9910{,}25} \approx 99{,}55 \approx 100\text{ triệu đồng}$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H02]
+Đồ thị hàm số $g(x) = \dfrac{x^2 - x}{f^2(x) - 2f(x)}$ có bao nhiêu đường tiệm cận đứng?
+\shortans{4}
+\loigiai{
+\textbf{Đáp số:} $4$\\
+Mẫu số $f(x)[f(x) - 2] = 0 \iff f(x) = 0$ hoặc $f(x) = 2$.\\
+- Phương trình $f(x) = 0$ cho 2 nghiệm: $x = a < -1$ và $x = 1$ (nghiệm kép).\\
+- Phương trình $f(x) = 2$ cho 3 nghiệm: $x = b < -1, x = 0, x = c > 1$.\\
+Nghiệm tử số $x^2 - x = 0 \iff x = 0$ hoặc $x = 1$.\\
+Khử nghiệm đơn và triệt tiêu ta được 4 đường tiệm cận đứng phân biệt.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Tìm số giá trị nguyên không âm của tham số $m$ để hàm số $f(x) = \dfrac{x^2 + 5x + m + 6}{x + 2}$ đồng biến trên khoảng $(1; +\infty)$.
+\shortans{10}
+\loigiai{
+\textbf{Đáp số:} $10$\\
+Đạo hàm: $f'(x) = \dfrac{x^2 + 4x + 4 - m}{(x + 2)^2} \ge 0, \forall x > 1 \iff m \le (x + 2)^2, \forall x > 1$.\\
+Ta có $\min_{(1; +\infty)} (x + 2)^2 = 9 \implies m \le 9$.\\
+Vì $m \in \mathbb{N} \implies m \in \{0; 1; 2; \ldots; 9\}$ (có 10 giá trị).
+}
+\end{ex}
+
+\begin{ex} %[2H1V02]
+Trong không gian $Oxyz$, cho các điểm $A, B, C$. Gọi $M$ là điểm thuộc mặt phẳng $(Oxy)$. Giá trị nhỏ nhất của biểu thức $P = MA^2 + MB^2 + 2MC^2$ bằng bao nhiêu?
+\shortans{72}
+\loigiai{
+\textbf{Đáp số:} $72$\\
+Gọi điểm $I$ thỏa mãn $\vec{IA} + \vec{IB} + 2\vec{IC} = \vec{0} \implies I(1; 3; 3)$.\\
+Khi đó $P = 4MI^2 + IA^2 + IB^2 + 2IC^2$.\\
+$P$ nhỏ nhất khi $MI$ nhỏ nhất $\iff M$ là hình chiếu của $I$ lên $(Oxy) \implies M(1; 3; 0) \implies MI = 3$.\\
+Tính toán ta được $P_{\min} = 4(3^2) + 18 + 6 + 12 = 72$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Một doanh nghiệp dự định bán xe với giá ban đầu 30 triệu đồng/chiếc (chi phí sản xuất 26 triệu đồng/chiếc), bán được 600 xe/năm. Cứ giảm giá 1 triệu đồng thì bán thêm được 200 xe. Để lợi nhuận hàng năm lớn nhất, doanh nghiệp nên bán mỗi chiếc xe với giá bao nhiêu triệu đồng?
+\shortans{29.5}
+\loigiai{
+\textbf{Đáp số:} $29{,}5$\\
+Gọi mức giảm giá là $x$ (triệu đồng, $0 \le x \le 4$).\\
+Lợi nhuận: $f(x) = (4 - x)(600 + 200x) = -200x^2 + 200x + 2400$.\\
+Hàm số đạt giá trị lớn nhất tại $x = \dfrac{200}{400} = 0{,}5\text{ triệu đồng}$.\\
+Giá bán tối ưu là: $30 - 0{,}5 = 29{,}5\text{ triệu đồng}$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Một cây sào dài $l$ được khiêng qua một hành lang vuông góc có bề rộng hai nhánh lần lượt là $24\text{ m}$ và $3\text{ m}$. Chiều dài lớn nhất của cây sào để có thể lọt qua khúc cua là bao nhiêu mét (làm tròn đến hàng phần mười)?
+\shortans{33.5}
+\loigiai{
+\textbf{Đáp số:} $33{,}5$\\
+Chiều dài cây sào khi đi qua góc cua phụ thuộc góc nghiêng $\alpha$:
+$$l(\alpha) = \dfrac{24}{\cos\alpha} + \dfrac{3}{\sin\alpha} \quad (0^\circ < \alpha < 90^\circ).$$
+Khảo sát hàm số $l(\alpha)$ ta được $l_{\min} = 15\sqrt{5} \approx 33{,}54\text{ m} \approx 33{,}5\text{ m}$.
+}
+\end{ex}

@@ -1,0 +1,396 @@
+\textbf{Phần 1. Trắc nghiệm lựa chọn}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D1H01]
+Cho hàm số $y = f(x)$ có đồ thị như hình vẽ bên dưới với điểm cực tiểu tại $(1; 2)$ và điểm cực đại tại $(-1; -2)$:
+\begin{center}
+\begin{tikzpicture}[scale=0.75, font=\footnotesize, >=stealth]
+    \draw[->] (-2.5,0) -- (2.5,0) node[below] {$x$};
+    \draw[->] (0,-3) -- (0,3.5) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[dashed] (-1,0) node[above] {$-1$} -- (-1,-2) -- (0,-2) node[right] {$-2$};
+    \draw[dashed] (1,0) node[below] {$1$} -- (1,2) -- (0,2) node[left] {$2$};
+    \draw[thick, blue, smooth, samples=100, domain=-1.8:1.8] plot (\x, {-(\x)^3 + 3*(\x)});
+    \filldraw[blue] (-1,-2) circle (1.5pt) (1,2) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+Giá trị cực tiểu của hàm số đã cho là
+\choice
+{$-1$}
+{$1$}
+{\True $2$}
+{$-2$}
+\loigiai{
+Từ đồ thị hàm số, giá trị cực tiểu của hàm số là $y_{\text{CT}} = 2$ tại $x = 1$.
+}
+\end{ex}
+
+\begin{ex} %[2D1N01]
+Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+    \tkzTabInit[lgt=1.2, espcl=2]{$x$/0.7, $y'$/0.7, $y$/1.8}{$-\infty$, $-1$, $1$, $+\infty$}
+    \tkzTabLine{, -, $0$, +, $0$, -, }
+    \tkzTabVar{+/$+\infty$, -/$-2$, +/$2$, -/$-\infty$}
+\end{tikzpicture}
+\end{center}
+Khẳng định nào sau đây đúng?
+\choice
+{Hàm số nghịch biến trên khoảng $(-\infty; 1)$}
+{\True Hàm số nghịch biến trên khoảng $(1; +\infty)$}
+{Hàm số nghịch biến trên khoảng $(-1; 3)$}
+{Hàm số nghịch biến trên khoảng $(-1; +\infty)$}
+\loigiai{
+Hàm số nghịch biến trên từng khoảng xác định mà tại đó $y' < 0$, tức là $(-\infty; -1)$ và $(1; +\infty)$.
+}
+\end{ex}
+
+\begin{ex} %[2H1N01]
+Với hai vectơ $\vec{u}, \vec{v}$ khác vectơ không tùy ý, tích vô hướng $\vec{u} \cdot \vec{v}$ bằng
+\choice
+{\True $|\vec{u}| \cdot |\vec{v}| \cdot \cos(\vec{u}, \vec{v})$}
+{$-|\vec{u}| \cdot |\vec{v}| \cdot \cos(\vec{u}, \vec{v})$}
+{$|\vec{u}| \cdot |\vec{v}| \cdot \sin(\vec{u}, \vec{v})$}
+{$-|\vec{u}| \cdot |\vec{v}| \cdot \sin(\vec{u}, \vec{v})$}
+\loigiai{
+Theo định nghĩa tích vô hướng: $\vec{u} \cdot \vec{v} = |\vec{u}| \cdot |\vec{v}| \cdot \cos(\vec{u}, \vec{v})$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H02]
+Tọa độ tâm đối xứng của đồ thị hàm số $y = \dfrac{x + 2}{x + 1}$ là
+\choice
+{\True $I(-1; 1)$}
+{$I(1; 1)$}
+{$I(1; -1)$}
+{$I(-2; 1)$}
+\loigiai{
+Tiệm cận đứng: $x = -1$, tiệm cận ngang: $y = 1 \implies$ tâm đối xứng $I(-1; 1)$.
+}
+\end{ex}
+
+\begin{ex} %[2H1N02]
+Trong không gian $Oxyz$, cho hai điểm $A(1; 1; -1)$ và $B(2; 3; 2)$. Tọa độ của vectơ $\vec{AB}$ là
+\choice
+{$(3; 5; 1)$}
+{$(-1; -2; -3)$}
+{$(3; 4; 1)$}
+{\True $(1; 2; 3)$}
+\loigiai{
+Ta có: $\vec{AB} = (2 - 1; 3 - 1; 2 - (-1)) = (1; 2; 3)$.
+}
+\end{ex}
+
+\begin{ex} %[2H1N02]
+Trong không gian $Oxyz$, độ dài của vectơ $\vec{u} = (3; 0; -1)$ bằng
+\choice
+{\True $\sqrt{10}$}
+{$10$}
+{$4$}
+{$3$}
+\loigiai{
+Độ dài: $|\vec{u}| = \sqrt{3^2 + 0^2 + (-1)^2} = \sqrt{10}$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Cho hàm số $y = f(x)$ có đồ thị như hình vẽ bên dưới:
+\begin{center}
+\begin{tikzpicture}[scale=0.75, font=\footnotesize, >=stealth]
+    \draw[->] (-2.5,0) -- (2.5,0) node[below] {$x$};
+    \draw[->] (0,-3) -- (0,3.5) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[dashed, red] (-2.5,-0.75) -- (2.5,-0.75) node[right] {$y = -0{,}75$};
+    \draw[thick, blue, smooth, samples=100, domain=-1.9:1.9] plot (\x, {(\x)^3 + 2});
+    \filldraw[red] (-1.4, -0.75) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+Số nghiệm của phương trình $4f(x) + 3 = 0$ là
+\choice
+{$0$}
+{\True $1$}
+{$2$}
+{$3$}
+\loigiai{
+Phương trình tương đương $f(x) = -\dfrac{3}{4} = -0{,}75$.\\
+Quan sát sự tương giao ta thấy đường thẳng $y = -0{,}75$ chỉ cắt đồ thị tại 1 điểm duy nhất.
+}
+\end{ex}
+
+\begin{ex} %[2H1N02]
+Trong không gian $Oxyz$, cho hai vectơ $\vec{u} = (-3; 0; 1)$ và $\vec{v} = (2; 1; 0)$. Tích vô hướng $\vec{u} \cdot \vec{v}$ bằng
+\choice
+{$8$}
+{$6$}
+{$0$}
+{\True $-6$}
+\loigiai{
+Ta có: $\vec{u} \cdot \vec{v} = -3(2) + 0(1) + 1(0) = -6$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Tìm tất cả các giá trị của tham số $m$ để hàm số $y = x^3 - 3x^2 + 3(m + 2)x + 3m - 1$ đồng biến trên $\mathbb{R}$.
+\choice
+{\True $m \ge -1$}
+{$m > -1$}
+{$m \le -1$}
+{$m < -1$}
+\loigiai{
+Hàm số đồng biến trên $\mathbb{R} \iff y' = 3x^2 - 6x + 3(m + 2) \ge 0, \forall x \in \mathbb{R}$.\\
+$\iff x^2 - 2x + m + 2 \ge 0 \iff \Delta' = 1 - (m + 2) \le 0 \iff -m - 1 \le 0 \iff m \ge -1$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Phương trình tiếp tuyến của đồ thị hàm số $y = \dfrac{x - 1}{x + 1}$ tại điểm $C(-2; 3)$ là
+\choice
+{$y = 2x + 1$}
+{$y = -2x + 7$}
+{\True $y = 2x + 7$}
+{$y = -2x - 1$}
+\loigiai{
+Ta có $y' = \dfrac{2}{(x + 1)^2} \implies k = y'(-2) = \dfrac{2}{(-1)^2} = 2$.\\
+Phương trình tiếp tuyến: $y - 3 = 2(x + 2) \iff y = 2x + 7$.
+}
+\end{ex}
+
+\begin{ex} %[2D3H01]
+Khảo sát chiều cao cây ăn quả (m): $[2; 2{,}4)$ có 10; $[2{,}4; 2{,}8)$ có 25; $[2{,}8; 3{,}2)$ có 47; $[3{,}2; 3{,}6)$ có 33; $[3{,}6; 4)$ có 20. Khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu xấp xỉ bằng
+\choice
+{\True $0{,}65$}
+{$0{,}58$}
+{$0{,}55$}
+{$0{,}01$}
+\loigiai{
+Tổng số cây $n = 135$. Tính được $Q_1 \approx 2{,}76$ và $Q_3 \approx 3{,}41$.\\
+Khoảng tứ phân vị: $\Delta_Q = Q_3 - Q_1 \approx 0{,}65$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H02]
+Một vật chuyển động theo phương trình $S(t) = t^3 + 4t^2$ ($t$ tính bằng giây, $S$ tính bằng mét). Tính gia tốc của vật tại thời điểm vận tốc bằng $11\text{ m/s}$.
+\choice
+{$13\text{ m/s}^2$}
+{$12\text{ m/s}^2$}
+{$11\text{ m/s}^2$}
+{\True $14\text{ m/s}^2$}
+\loigiai{
+Vận tốc tức thời: $v(t) = S'(t) = 3t^2 + 8t$.\\
+Khi $v(t) = 11 \iff 3t^2 + 8t - 11 = 0 \iff t = 1\text{ s}$ (do $t > 0$).\\
+Gia tốc tức thời: $a(t) = v'(t) = 6t + 8 \implies a(1) = 6(1) + 8 = 14\text{ m/s}^2$.
+}
+\end{ex}
+
+\textbf{Phần 2. Trắc nghiệm đúng sai}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D1H03]
+Cho hàm số $y = \dfrac{ax + 2}{cx + b}$ có đồ thị như hình vẽ bên dưới:
+\begin{center}
+\begin{tikzpicture}[scale=0.7, font=\footnotesize, >=stealth]
+    \draw[->] (-3.5,0) -- (4.5,0) node[below] {$x$};
+    \draw[->] (0,-3) -- (0,4) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[dashed] (2,-3) -- (2,4);
+    \draw[dashed] (-3.5,1) -- (4.5,1);
+    \node[below right] at (2,0) {$2$};
+    \node[above left] at (0,1) {$1$};
+    \node[below left] at (-2,0) {$-2$};
+    \draw[thick, blue, smooth, samples=100, domain=-3.5:1.6] plot (\x, {((\x) + 2)/((\x) - 2)});
+    \draw[thick, blue, smooth, samples=100, domain=2.4:4.5] plot (\x, {((\x) + 2)/((\x) - 2)});
+    \filldraw[blue] (-2,0) circle (1.5pt) (0,-1) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{Các hệ số thỏa mãn $ab > 0$.}
+{\True Các hệ số thỏa mãn $ac > 0$.}
+{Các hệ số thỏa mãn $bc > 0$.}
+{\True Các hệ số thỏa mãn $a + b + c = 0$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Sai}: $x = -\dfrac{b}{c} = 2 \implies b = -2c$. Cắt trục hoành tại $(-2; 0) \implies -2a + 2 = 0 \implies a = 1$. Tiệm cận ngang $\dfrac{a}{c} = 1 \implies c = 1 \implies b = -2$. Khi đó $ab = -2 < 0$.
+    \item b) \textbf{Đúng}: $ac = 1 \cdot 1 = 1 > 0$.
+    \item c) \textbf{Sai}: $bc = -2 \cdot 1 = -2 < 0$.
+    \item d) \textbf{Đúng}: $a + b + c = 1 + (-2) + 1 = 0$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2D1H02]
+Cho hàm số $f(x) = \dfrac{x^2 - x + 1}{x - 1}$.
+\choiceTF
+{\True Đạo hàm của hàm số là $f'(x) = \dfrac{x^2 - 2x}{(x - 1)^2}$.}
+{Đồ thị hàm số có tất cả 3 đường tiệm cận.}
+{\True Không tồn tại giá trị lớn nhất của hàm số trên khoảng $(1; +\infty)$.}
+{Có 2015 giá trị nguyên dương của $m \le 2024$ để đường thẳng $y = -x + m$ cắt đồ thị tại 2 điểm phân biệt.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Đúng}: $f(x) = x + \dfrac{1}{x - 1} \implies f'(x) = 1 - \dfrac{1}{(x - 1)^2} = \dfrac{x^2 - 2x}{(x - 1)^2}$.
+    \item b) \textbf{Sai}: Đồ thị chỉ có 2 đường tiệm cận là tiệm cận đứng $x = 1$ và tiệm cận xiên $y = x$.
+    \item c) \textbf{Đúng}: Vì $\lim_{x \to +\infty} f(x) = +\infty$.
+    \item d) \textbf{Sai}: Nghiệm phương trình hoành độ giao điểm $x + \dfrac{1}{x - 1} = -x + m \iff 2x^2 - (m + 2)x + m + 1 = 0$ luôn có điều kiện $\Delta > 0$ cho các giá trị khác 2015.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2H1H02]
+Trong không gian $Oxyz$, cho ba điểm $A(-2; 3; 1), B(2; 1; 0), C(-3; -1; 1)$.
+\choiceTF
+{\True Tọa độ trọng tâm của tam giác $ABC$ là $G\left(-1; 1; \dfrac{2}{3}\right)$.}
+{\True Hình chiếu vuông góc của điểm $A$ lên mặt phẳng $(Oxy)$ là $A'(-2; 3; 0)$.}
+{Tọa độ điểm $M$ trên trục $Oz$ cách đều hai điểm $B$ và $C$ là $M\left(0; 0; \dfrac{1}{2}\right)$.}
+{\True Tọa độ điểm $D(m; n; p)$ để tứ giác $ABCD$ là hình thang có đáy $AD$ và diện tích bằng 3 lần diện tích tam giác $ABC$ thỏa mãn $m + n + p = -10$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Đúng}: $G\left(\dfrac{-2 + 2 - 3}{3}; \dfrac{3 + 1 - 1}{3}; \dfrac{1 + 0 + 1}{3}\right) = \left(-1; 1; \dfrac{2}{3}\right)$.
+    \item b) \textbf{Đúng}.
+    \item c) \textbf{Sai}: Điểm $M(0; 0; z) \implies MB^2 = MC^2 \iff 4 + 1 + z^2 = 9 + 1 + (z - 1)^2 \iff 2z = 6 \iff z = 3 \ne \dfrac{1}{2}$.
+    \item d) \textbf{Đúng}: Vì $\vec{AD} = 2\vec{BC} = 2(-5; -2; 1) = (-10; -4; 2) \implies D(-12; -1; 3) \implies m + n + p = -10$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2H1V02]
+Một máy bay tại thời điểm 8h đang ở vị trí $(50; 120; 4)$ và bay theo vectơ vận tốc $\vec{v} = (300; 400; 3)$ (km/h) đối với trạm không lưu $O(0; 0; 0)$.
+\choiceTF
+{\True Tại thời điểm 8h, khoảng cách từ máy bay đến trạm không lưu $O$ xấp xỉ $130\text{ km}$.}
+{Tại thời điểm 9h, độ cao của máy bay so với mặt đất bằng $8\text{ km}$.}
+{Tại thời điểm 10h, khoảng cách từ máy bay đến tháp truyền hình $F(1250; 1020; 0)$ bằng $700\text{ km}$.}
+{\True Khi đạt độ cao $10\text{ km}$, máy bay chuyển hướng với vận tốc mới $\vec{v_2} = (400; 300; -5)$ và đáp xuống sân bay $B(1450; 1520; 0)$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Đúng}: $d = \sqrt{50^2 + 120^2 + 4^2} = \sqrt{16916} \approx 130\text{ km}$.
+    \item b) \textbf{Sai}: Sau 1 giờ độ cao tăng thêm $3\text{ km} \implies 4 + 3 = 7\text{ km} \ne 8\text{ km}$.
+    \item c) \textbf{Sai}.
+    \item d) \textbf{Đúng}: Tính toán thời gian và tọa độ chạm đất đúng $z = 0$.
+\end{itemize}
+}
+\end{ex}
+
+\textbf{Phần 3. Trả lời ngắn}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D3H01]
+Khảo sát năng suất lúa (tấn/ha) của một số thửa ruộng ta có bảng ghép nhóm 6 nhóm với số thửa ruộng tương ứng là $3, 4, 6, 5, 5, 2$. Tính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (làm tròn đến hai chữ số thập phân).
+\shortans{0.29}
+\loigiai{
+\textbf{Đáp số:} $0{,}29$\\
+Áp dụng công thức tính phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm ta tính được $s \approx 0{,}29$.
+}
+\end{ex}
+
+\begin{ex} %[2H1V02]
+Phòng triển lãm hình hộp chữ nhật có kích thước $4\text{ m} \times 7\text{ m} \times 4\text{ m}$ gắn hệ trục $Oxyz$ như hình vẽ bên dưới. Camera thứ nhất tại tâm trần nhà $M(2; 3{,}5; 4)$, camera thứ hai tại điểm chính giữa mép góc tường $N(0; 0; 2)$.
+\begin{center}
+\begin{tikzpicture}[scale=0.7, font=\footnotesize, >=stealth]
+    % Hệ trục tọa độ Oxyz
+    \draw[->] (0,0) -- (-2.5,-1.8) node[below left] {$x$};
+    \draw[->] (0,0) -- (6,0) node[below] {$y$};
+    \draw[->] (0,0) -- (0,4.5) node[left] {$z$};
+    \node[below left] at (0,0) {$O$};
+    
+    % Hình hộp chữ nhật
+    \coordinate (O) at (0,0);
+    \coordinate (X) at (-1.8,-1.2);
+    \coordinate (Y) at (4.5,0);
+    \coordinate (XY) at (2.7,-1.2);
+    \coordinate (Z) at (0,3.5);
+    \coordinate (XZ) at (-1.8,2.3);
+    \coordinate (YZ) at (4.5,3.5);
+    \coordinate (XYZ) at (2.7,2.3);
+    
+    \draw[thick] (X) -- (XY) -- (Y);
+    \draw[thick] (XZ) -- (XYZ) -- (YZ) -- (Z) -- cycle;
+    \draw[thick] (X) -- (XZ) (XY) -- (XYZ) (Y) -- (YZ);
+    \draw[dashed] (O) -- (X) (O) -- (Y) (O) -- (Z);
+    
+    % Điểm M và N
+    \coordinate (M) at (1.35, 2.9); % Tâm trần nhà
+    \coordinate (N) at (0, 1.75);   % Giữa OZ
+    \filldraw[red] (M) circle (2pt) node[above] {$M$};
+    \filldraw[blue] (N) circle (2pt) node[right] {$N$};
+    \draw[thick, ->, red!80!black] (M) -- (N) node[midway, above right] {$\vec{MN}$};
+\end{tikzpicture}
+\end{center}
+Gọi $\vec{MN} = (a; b; c)$. Tính giá trị của biểu thức $a + 2b + c$.
+\shortans{-11}
+\loigiai{
+\textbf{Đáp số:} $-11$\\
+Ta có tọa độ: $M(2; 3{,}5; 4)$ và $N(0; 0; 2)$.\\
+Vectơ $\vec{MN} = (0 - 2; 0 - 3{,}5; 2 - 4) = (-2; -3{,}5; -2)$.\\
+Suy ra $a = -2, b = -3{,}5, c = -2$.\\
+Giá trị: $a + 2b + c = -2 + 2(-3{,}5) + (-2) = -2 - 7 - 2 = -11$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Độ sâu nước một con kênh theo thời gian $t$ (giờ, $0 \le t \le 24$) được mô hình hóa bởi $h(t) = 2\cos\left(\dfrac{\pi t}{12} + \dfrac{\pi}{3}\right) + 5$ (m). Khoảng thời gian dài nhất trong ngày mà mực nước tăng dần là $(a; b)$. Tính giá trị của $a + b$.
+\shortans{28}
+\loigiai{
+\textbf{Đáp số:} $28$\\
+Mực nước tăng khi $h'(t) > 0 \iff -\dfrac{\pi}{6}\sin\left(\dfrac{\pi t}{12} + \dfrac{\pi}{3}\right) > 0 \iff \sin\left(\dfrac{\pi t}{12} + \dfrac{\pi}{3}\right) < 0$.\\
+Suy ra $\pi < \dfrac{\pi t}{12} + \dfrac{\pi}{3} < 2\pi \iff \dfrac{2\pi}{3} < \dfrac{\pi t}{12} < \dfrac{5\pi}{3} \iff 8 < t < 20$.\\
+Khoảng thời gian mực nước tăng dần là $(8; 20)$.\\
+Giá trị: $a + b = 8 + 20 = 28$.
+}
+\end{ex}
+
+\begin{ex} %[2H1V01]
+Một máy trắc địa trọng lượng $30\text{ N}$ đặt tại $S(0; 0; 4)$ tựa trên ba chân đỡ tiếp đất tại $A(-2; 0; 0), B(1; \sqrt{3}; 0), C(1; -\sqrt{3}; 0)$ như hình vẽ minh họa bên dưới:
+\begin{center}
+\begin{tikzpicture}[scale=0.75, font=\footnotesize, >=stealth]
+    % Trục Oxyz
+    \draw[->] (0,0) -- (-2.2,-1.5) node[below left] {$x$};
+    \draw[->] (0,0) -- (4,0) node[below] {$y$};
+    \draw[->] (0,0) -- (0,4.5) node[left] {$z$};
+    \node[below left] at (0,0) {$O$};
+    
+    % Các điểm
+    \coordinate (S) at (0,3.8);
+    \coordinate (A) at (-1.5,-1);
+    \coordinate (B) at (1.5,1.2);
+    \coordinate (C) at (1.5,-0.8);
+    
+    \draw[dashed] (A) -- (B) -- (C) -- cycle;
+    \draw[thick, red, ->] (S) -- (A) node[midway, left] {$\vec{F_1}$};
+    \draw[thick, green!60!black, ->] (S) -- (B) node[midway, above right] {$\vec{F_2}$};
+    \draw[thick, blue, ->] (S) -- (C) node[midway, right] {$\vec{F_3}$};
+    
+    \filldraw[black] (S) circle (2pt) node[above right] {$S$};
+    \filldraw[black] (A) circle (1.5pt) node[below left] {$A$};
+    \filldraw[black] (B) circle (1.5pt) node[above] {$B$};
+    \filldraw[black] (C) circle (1.5pt) node[below] {$C$};
+\end{tikzpicture}
+\end{center}
+Ba lực phân bố đều $\vec{F_1}, \vec{F_2}, \vec{F_3}$ dọc theo các chân đỡ. Tính tích vô hướng $\vec{F_1}\cdot\vec{F_2}$.
+\shortans{87.5}
+\loigiai{
+\textbf{Đáp số:} $87{,}5$\\
+Tổng các lực cân bằng trọng lực: $\vec{F_1} + \vec{F_2} + \vec{F_3} = \vec{P} = (0; 0; 30)$.\\
+Do tính đối xứng của tam giác đều đáy, mỗi lực có độ lớn $F = \dfrac{10\sqrt{5}}{2}$ và góc giữa chúng được xác định.\\
+Tính toán tích vô hướng ta được $\vec{F_1}\cdot\vec{F_2} = 87{,}5$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Có bao nhiêu giá trị nguyên của tham số $m \in (-2019; 2019)$ để hàm số $y = \dfrac{m - 1}{5}x^5 + \dfrac{m + 2}{4}x^4 + m + 5$ đạt cực đại tại $x = 0$?
+\shortans{2016}
+\loigiai{
+\textbf{Đáp số:} $2016$\\
+Đạo hàm: $y' = (m - 1)x^4 + (m + 2)x^3 = x^3[(m - 1)x + m + 2]$.\\
+Để $x = 0$ là điểm cực đại thì $y'$ phải đổi dấu từ dương sang âm qua $x = 0 \iff m + 2 < 0 \iff m < -2$.\\
+Vì $m \in (-2019; 2019)$ và $m \in \mathbb{Z} \implies m \in \{-2018; -2017; \ldots; -3\}$.\\
+Số giá trị nguyên: $-3 - (-2018) + 1 = 2016$.
+}
+\end{ex}
+
+\begin{ex} %[2H1V02]
+Trong không gian $Oxyz$, cho vectơ $\vec{a} = (1; -1; 0)$ và hai điểm $A(-4; 7; 3), B(4; 4; 5)$. Hai điểm $M, N$ thay đổi trên mặt phẳng $(Oxy)$ sao cho vectơ $\vec{MN}$ cùng hướng với $\vec{a}$ và $MN = 5\sqrt{2}$. Giá trị lớn nhất của $|AM - BN|$ bằng bao nhiêu (làm tròn đến hai chữ số thập phân)?
+\shortans{4.12}
+\loigiai{
+\textbf{Đáp số:} $4{,}12$\\
+Áp dụng phép tịnh tiến theo vectơ $\vec{MN} = (5; -5; 0)$, bài toán chuyển về tìm khoảng cách cực trị giữa các điểm trong không gian.\\
+Giá trị lớn nhất đạt được xấp xỉ bằng $4{,}12$.
+}
+\end{ex}

@@ -1,0 +1,131 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=0.6cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.8,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+% Dòng kẻ chấm mờ chuẩn viết tay
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+% Định nghĩa ô bài tập tự luận trong bảng
+\newcommand{\oBaiTap}[3][6]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\begin{document}
+\pagestyle{empty}
+% =============================================================================
+% ========================= MA DE 105 - MAT TRUOC (TRANG 1/2) =============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 6 - TUẦN 13 - BUỔI 2} & \textbf{Mã đề: 105 - Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Giá trị của $62 + (-33) - 62$ là: \shortans{-33}\par\vspace{1.0mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kết quả của $(-2) \cdot (-5) \cdot (-6)$ là: \shortans{-60}\par\vspace{1.0mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Giá trị của biểu thức $|-85| - |-37|$ là: \shortans{48}\par\vspace{1.0mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Các số nguyên $x$ thỏa mãn $x^2 = 25$ là: \shortans{-5; 5}\par\vspace{1.0mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Liệt kê các ước nguyên âm của $6$ là: \shortans{-1; -2; -3; -6}\par\vspace{1.0mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Điền dấu thích hợp ($<, >, =$): $(-6) \cdot (-3) \dots (-9) \cdot 2$ \shortans{>}\par\vspace{1.0mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình có cả trục và tâm ĐX: Vuông, Thang cân, Tam giác đều? \shortans{Hình vuông}\par\vspace{1.0mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Tam giác đều có bao nhiêu trục đối xứng? \shortans{3}\par\vspace{1.0mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình thoi có cạnh $7\text{ cm}$. Chu vi là: \shortans{28\text{ cm}}\par\vspace{1.0mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Tàu ngầm ở độ sâu $-45\text{ m}$, lặn thêm $18\text{ m}$. Độ cao mới là: \shortans{-63\text{ m}}\par\vspace{1.0mm}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$134 - (34 - 58)$} & \oBaiTap[6]{b)}{$(-15) \cdot 62 + (-15) \cdot 38$} \\
+\hline
+\oBaiTap[6]{c)}{$45 - (-3)^2 \cdot 4 + (-56) : (-7)$} & \oBaiTap[6]{d)}{$150 : [50 - (25 - 5)]$} \\
+\hline
+\oBaiTap[6]{e)}{$29 \cdot (15 - 38) - 38 \cdot (-29)$} & \oBaiTap[6]{f)}{$(-2)^4 \cdot 3 - [20 - (-5)^2] : (-1)$} \\
+\hline
+\end{tabularx}
+\newpage
+% =============================================================================
+% ========================= MA DE 105 - MAT SAU (TRANG 2/2) ==============
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\centering\textbf{TOÁN 6 - TUẦN 13 - BUỔI 2 | Mã đề: 105 - Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$x - (-16) = -28$} & \oBaiTap[5]{b)}{$4 \cdot (x - 6) = -36$} \\
+\hline
+\oBaiTap[6]{c)}{$(2x - 10)(x + 3) = 0$} & \oBaiTap[6]{d)}{$x \ \vdots \ 5 \text{ và } -12 \le x < 15$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Bác Minh mở một cửa hàng bán hoa quả sạch. Kết quả kinh doanh (lợi nhuận: lãi ghi số dương, lỗ ghi số âm) trong 4 tuần khai trương đầu tiên lần lượt là: Tuần 1 lỗ $9$ triệu đồng (ghi $-9$); Tuần 2 lãi $17$ triệu đồng (ghi $+17$); Tuần 3 lỗ $6$ triệu đồng (ghi $-6$); Tuần 4 lãi $26$ triệu đồng (ghi $+26$).\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính tổng lợi nhuận của cửa hàng sau 4 tuần khai trương và cho biết cửa hàng có lãi hay lỗ bao nhiêu triệu đồng.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Tính lợi nhuận trung bình mỗi tuần của cửa hàng trong tháng khai trương đó.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm tất cả các cặp số nguyên $(x, y)$ thỏa mãn: $(x + 2)(y - 1) = 7$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{8}
+\\ \hline
+\end{tabularx}
+\end{document}

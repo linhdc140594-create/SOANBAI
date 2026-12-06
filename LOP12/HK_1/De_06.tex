@@ -1,0 +1,366 @@
+\textbf{Phần 1. Trắc nghiệm lựa chọn}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D1N02]
+Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+    \tkzTabInit[lgt=1.2, espcl=2.2]{$x$/0.7, $y'$/0.7, $y$/1.8}{$-\infty$, $0$, $+\infty$}
+    \tkzTabLine{, +, $0$, -, }
+    \tkzTabVar{-/$-6$, +/$2$, -/$4$}
+\end{tikzpicture}
+\end{center}
+Số đường tiệm cận ngang của đồ thị hàm số là
+\choice
+{$3$}
+{$1$}
+{$0$}
+{\True $2$}
+\loigiai{
+Đồ thị hàm số có 2 đường tiệm cận ngang là $y = -6$ và $y = 4$.
+}
+\end{ex}
+
+\begin{ex} %[2D1N01]
+Cho hàm số $y = f(x)$ liên tục trên $\mathbb{R}$ và có đồ thị như hình vẽ bên dưới:
+\begin{center}
+\begin{tikzpicture}[scale=0.75, font=\footnotesize, >=stealth]
+    \draw[->] (-2.5,0) -- (2.5,0) node[below] {$x$};
+    \draw[->] (0,-1.5) -- (0,3) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[dashed] (-1,0) node[below] {$-1$} -- (-1,1.5) -- (0,1.5) node[left] {$1{,}5$};
+    \draw[dashed] (1,0) node[below] {$1$} -- (1,1.5);
+    \draw[thick, blue, smooth, samples=100, domain=-1.6:1.6] plot (\x, {-(\x)^4 + 2*(\x)^2 + 0.5});
+    \filldraw[blue] (-1,1.5) circle (1.5pt) (1,1.5) circle (1.5pt) (0,0.5) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+Số điểm cực trị của hàm số là
+\choice
+{$2$}
+{$4$}
+{\True $3$}
+{$1$}
+\loigiai{
+Đồ thị có 2 điểm cực đại và 1 điểm cực tiểu, do đó hàm số có 3 điểm cực trị.
+}
+\end{ex}
+
+\begin{ex} %[2D3N01]
+Số cổ động viên (nghìn người) đến sân có bảng ghép nhóm: $[8; 10)$ có 5; $[10; 12)$ có 12; $[12; 14)$ có 19; $[14; 16)$ có 21; $[16; 18)$ có 7 (cỡ mẫu $n = 64$). Nhóm chứa tứ phân vị thứ nhất $Q_1$ là
+\choice
+{$[8; 10)$}
+{\True $[10; 12)$}
+{$[12; 14)$}
+{$[14; 16)$}
+\loigiai{
+Vị trí của $Q_1$ là $\dfrac{64}{4} = 16$. Vì $5 < 16 \le 17$ nên nhóm chứa $Q_1$ là $[10; 12)$.
+}
+\end{ex}
+
+\begin{ex} %[2H1N02]
+Trong không gian $Oxyz$, vectơ $\vec{OM}$ ngược hướng với $\vec{i}$ và có độ dài gấp 3 lần độ dài của $\vec{i}$. Tọa độ trung điểm $N$ của đoạn thẳng $OM$ là
+\choice
+{$(-3; 0; 0)$}
+{\True $\left(-\dfrac{3}{2}; 0; 0\right)$}
+{$\left(\dfrac{3}{2}; 0; 0\right)$}
+{$\left(0; 0; -\dfrac{3}{2}\right)$}
+\loigiai{
+Ta có $\vec{OM} = -3\vec{i} = (-3; 0; 0) \implies M(-3; 0; 0)$.\\
+Trung điểm $N$ của $OM$ là $N\left(-\dfrac{3}{2}; 0; 0\right)$.
+}
+\end{ex}
+
+\begin{ex} %[2D1N01]
+Giá trị nhỏ nhất của hàm số $y = \dfrac{x - 2}{x + 1}$ trên đoạn $[0; 2]$ bằng
+\choice
+{$1$}
+{\True $-2$}
+{$0$}
+{$4$}
+\loigiai{
+Đạo hàm $y' = \dfrac{3}{(x + 1)^2} > 0, \forall x \in [0; 2] \implies$ hàm số đồng biến trên $[0; 2]$.\\
+Giá trị nhỏ nhất: $\min_{[0; 2]} y = y(0) = \dfrac{-2}{1} = -2$.
+}
+\end{ex}
+
+\begin{ex} %[2H1N02]
+Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $A(1; 2; 3)$ trên mặt phẳng $(Oxz)$ có tọa độ là
+\choice
+{$(1; 2; 0)$}
+{$(0; 2; 3)$}
+{$(0; 2; 0)$}
+{\True $(1; 0; 3)$}
+\loigiai{
+Hình chiếu vuông góc lên mặt phẳng $(Oxz)$ giữ nguyên $x, z$ và cho tung độ $y = 0 \implies (1; 0; 3)$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Hàm số $y = \dfrac{2x^2 + 6x + 50}{x + 3}$ nghịch biến trên khoảng nào dưới đây?
+\choice
+{\True $(-3; 2)$}
+{$(-3; +\infty)$}
+{$(-\infty; -8)$}
+{$(-8; 2)$}
+\loigiai{
+Đạo hàm: $y' = \dfrac{2x^2 + 12x - 32}{(x + 3)^2} = \dfrac{2(x + 8)(x - 2)}{(x + 3)^2}$.\\
+$y' < 0 \iff -8 < x < 2$ và $x \ne -3$.\\
+Vậy hàm số nghịch biến trên $(-8; -3)$ và $(-3; 2)$.
+}
+\end{ex}
+
+\begin{ex} %[2D3H01]
+Thời gian tập nhảy mỗi ngày của bạn Chi (phút) được ghép thành 5 nhóm từ $[20; 25)$ đến $[40; 45)$ với tổng số ngày là 18. Khoảng tứ phân vị của mẫu số liệu ghép nhóm bằng
+\choice
+{$23{,}75$}
+{$27{,}5$}
+{$31{,}88$}
+{\True $8{,}125$}
+\loigiai{
+Tính được $Q_1 = 23{,}75$ và $Q_3 = 31{,}875 \implies \Delta_Q = Q_3 - Q_1 = 8{,}125$.
+}
+\end{ex}
+
+\begin{ex} %[2H1N01]
+Cho tứ diện $ABCD$. Mệnh đề nào sau đây \textbf{sai}?
+\choice
+{$\vec{AB} - \vec{AC} = \vec{DB} - \vec{DC}$}
+{\True $\vec{AB} + \vec{BC} = \vec{DA} - \vec{DC}$}
+{$\vec{AB} - \vec{AD} = \vec{DC} + \vec{CB}$}
+{$\vec{AB} + \vec{BC} + \vec{CD} + \vec{DA} = \vec{0}$}
+\loigiai{
+Vế trái $\vec{AB} + \vec{BC} = \vec{AC}$, vế phải $\vec{DA} - \vec{DC} = \vec{CA} = -\vec{AC}$. Do đó đẳng thức ở phương án B là sai.
+}
+\end{ex}
+
+\begin{ex} %[2D1H03]
+Đường cong trong hình vẽ là đồ thị của hàm số nào dưới đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.7, font=\footnotesize, >=stealth]
+    \draw[->] (-4.5,0) -- (3,0) node[below] {$x$};
+    \draw[->] (0,-5) -- (0,3) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[dashed] (-1,-5) -- (-1,3);
+    \draw[dashed] (-4.5,3.5) -- (2.5,-3.5);
+    \node[above left] at (-1,0) {$-1$};
+    \node[below right] at (0,-2) {$-2$};
+    \draw[thick, blue, smooth, samples=100, domain=-4:-1.3] plot (\x, {(-(\x)^2 - 2*(\x) - 2)/((\x) + 1)});
+    \draw[thick, blue, smooth, samples=100, domain=-0.7:2] plot (\x, {(-(\x)^2 - 2*(\x) - 2)/((\x) + 1)});
+    \filldraw[blue] (0,-2) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\choice
+{$y = \dfrac{x^2 - 2x + 2}{x - 1}$}
+{\True $y = \dfrac{-x^2 - 2x - 2}{x + 1}$}
+{$y = \dfrac{-x^2 + 2x - 2}{x + 1}$}
+{$y = \dfrac{x^2 + 2x - 2}{x + 1}$}
+\loigiai{
+Hàm số $y = \dfrac{-x^2 - 2x - 2}{x + 1} = -x - 1 - \dfrac{1}{x + 1}$ có tiệm cận đứng $x = -1$, tiệm cận xiên $y = -x - 1$ và $y(0) = -2$.
+}
+\end{ex}
+
+\begin{ex} %[2H1H02]
+Trong không gian $Oxyz$, cho hai điểm $A(3; 2; -1)$ và $B(-1; 0; 5)$. Điểm $M(a; b; c)$ thay đổi trên mặt phẳng $(Oxy)$. Giá trị của biểu thức $T = a + b + c$ khi $|\vec{MA} + \vec{MB}|$ đạt giá trị nhỏ nhất là
+\choice
+{$T = -1$}
+{$T = 3$}
+{\True $T = 2$}
+{$T = 0$}
+\loigiai{
+Gọi $I$ là trung điểm $AB \implies I(1; 1; 2)$.\\
+Ta có $|\vec{MA} + \vec{MB}| = 2|\vec{MI}|$ nhỏ nhất khi $M$ là hình chiếu của $I$ lên $(Oxy) \implies M(1; 1; 0)$.\\
+Suy ra $a = 1, b = 1, c = 0 \implies T = a + b + c = 2$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Một công ty xây đường ống dẫn từ điểm $A$ trên bờ đến điểm $B$ trên đảo cách bờ $6\text{ km}$. Khoảng cách hình chiếu $B'$ của $B$ trên bờ đến $A$ là $9\text{ km}$. Giá xây trên bờ là $50\,000\text{ USD/km}$, dưới nước là $130\,000\text{ USD/km}$. Để chi phí là nhỏ nhất thì điểm nối $C$ trên bờ cách $A$ một đoạn bằng bao nhiêu km?
+\choice
+{\True $6{,}5\text{ km}$}
+{$6\text{ km}$}
+{$0\text{ km}$}
+{$9\text{ km}$}
+\loigiai{
+Đặt $B'C = x$ ($0 \le x \le 9$) $\implies AC = 9 - x$.\\
+Chi phí: $f(x) = 50\,000(9 - x) + 130\,000\sqrt{36 + x^2}$.\\
+Đạo hàm: $f'(x) = -50\,000 + \dfrac{130\,000x}{\sqrt{36 + x^2}} = 0 \iff 13x = 5\sqrt{36 + x^2} \iff 169x^2 = 25(36 + x^2) \iff 144x^2 = 900 \iff x = 2{,}5\text{ km}$.\\
+Khoảng cách từ $C$ đến $A$ là $9 - 2{,}5 = 6{,}5\text{ km}$.
+}
+\end{ex}
+
+\textbf{Phần 2. Trắc nghiệm đúng sai}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D1H02]
+Cho hàm số $y = x - \dfrac{1}{x + 1}$ có đồ thị $(C)$.
+\choiceTF
+{Đồ thị của hàm số có tiệm cận đứng là đường thẳng $x = 1$.}
+{\True Đồ thị hàm số cắt trục tung tại $M(0; -1)$. Phương trình tiếp tuyến của $(C)$ tại $M$ là $y = 2x - 1$.}
+{Tồn tại hai tiếp tuyến của đồ thị $(C)$ vuông góc với nhau.}
+{\True Đường thẳng $y = k$ cắt $(C)$ tại hai điểm phân biệt $A, B$ sao cho $OA \perp OB$ khi và chỉ khi $k^2 - k - 1 = 0$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Sai}: Tiệm cận đứng là $x = -1$.
+    \item b) \textbf{Đúng}: $y' = 1 + \dfrac{1}{(x + 1)^2} \implies y'(0) = 2 \implies y = 2x - 1$.
+    \item c) \textbf{Sai}: Vì $y' = 1 + \dfrac{1}{(x + 1)^2} > 1, \forall x \ne -1$ nên tích hệ số góc của hai tiếp tuyến luôn lớn hơn 1, không thể bằng $-1$.
+    \item d) \textbf{Đúng}: Áp dụng hệ thức Vi-ét cho tọa độ giao điểm.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2D1H02]
+Bơm xăng vào bình xăng với thể tích $V(t) = 300(t^2 - t^3) + 4$ (lít) với $t \in [0; 0{,}5]$ (phút).
+\choiceTF
+{Lượng xăng ban đầu trong bình là 1 lít.}
+{\True Lượng xăng lớn nhất bơm được vào bình trong khoảng thời gian trên là $41{,}5\text{ lít}$.}
+{Tốc độ tăng thể tích là $V'(t) = 300(2t - 3t^2) + 4$.}
+{Tốc độ tăng thể tích đạt cực đại tại thời điểm $t = 30\text{ giây}$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Sai}: Tại $t = 0 \implies V(0) = 4\text{ lít} \ne 1\text{ lít}$.
+    \item b) \textbf{Đúng}: $V(0{,}5) = 300(0{,}25 - 0{,}125) + 4 = 37{,}5 + 4 = 41{,}5\text{ lít}$.
+    \item c) \textbf{Sai}: $V'(t) = 300(2t - 3t^2)$ (đạo hàm của hằng số 4 bằng 0).
+    \item d) \textbf{Sai}: $V''(t) = 300(2 - 6t) = 0 \iff t = \dfrac{1}{3}\text{ phút} = 20\text{ giây} \ne 30\text{ giây}$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2H1H01]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$ và $SA \perp (ABCD), SA = 3a$.
+\choiceTF
+{\True Ta có đẳng thức vectơ $\vec{SA} + \vec{SC} = \vec{SB} + \vec{SD}$.}
+{Ta có đẳng thức vectơ $\vec{SA} - \vec{SB} = \vec{SC} - \vec{SD}$.}
+{\True Độ dài của vectơ $|\vec{AB} + \vec{SA}| = a\sqrt{10}$.}
+{Côsin của góc giữa hai vectơ $\vec{AB}$ và $\vec{SC}$ bằng $\dfrac{\sqrt{22}}{11}$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Đúng}: Quy tắc hình bình hành đáy.
+    \item b) \textbf{Sai}: $\vec{BA} \ne \vec{DC} = -\vec{CD}$.
+    \item c) \textbf{Đúng}: $\vec{AB} + \vec{SA} = \vec{SB} \implies SB = \sqrt{a^2 + 9a^2} = a\sqrt{10}$.
+    \item d) \textbf{Sai}: $\vec{SC} = \vec{SA} + \vec{AD} + \vec{AB} \implies \vec{AB}\cdot\vec{SC} = AB^2 = a^2 \implies \cos = \dfrac{a^2}{a \cdot a\sqrt{11}} = \dfrac{1}{\sqrt{11}} = \dfrac{\sqrt{11}}{11} \ne \dfrac{\sqrt{22}}{11}$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2H1V02]
+Tháp không lưu cao $80\text{ m} = 0{,}08\text{ km}$ gắn ra-đa quét bán kính $500\text{ km}$ trên đỉnh tháp. Chọn hệ trục $Oxyz$ với $O$ ở chân tháp: $Ox$ hướng tây, $Oy$ hướng nam, $Oz$ hướng lên trên (đơn vị: km) như hình vẽ minh họa bên dưới.
+\begin{center}
+\begin{tikzpicture}[scale=0.75, font=\footnotesize, >=stealth]
+    % Hệ trục Oxyz
+    \draw[->] (0,0) -- (-2.5,-1.5) node[below left] {$x\text{ (Tây)}$};
+    \draw[->] (0,0) -- (4.5,0) node[below] {$y\text{ (Nam)}$};
+    \draw[->] (0,0) -- (0,3.5) node[left] {$z\text{ (Lên)}$};
+    \node[below left] at (0,0) {$O$};
+    
+    % Tháp và đỉnh
+    \draw[thick, double] (0,0) -- (0,0.8) node[left] {tháp};
+    \filldraw[red] (0,0.8) circle (2pt) node[above right] {$R(0; 0; 0{,}08)$};
+    
+    % Máy bay A
+    \coordinate (A) at (2.5,2.2);
+    \filldraw[blue] (A) circle (2pt) node[above] {$A(-300; -200; 10)$};
+    \draw[dashed] (0,0.8) -- (A) node[midway, above] {$d$};
+\end{tikzpicture}
+\end{center}
+Máy bay ở vị trí $A$ cách mặt đất $10\text{ km}$, cách tháp $300\text{ km}$ về phía đông và $200\text{ km}$ về phía bắc.
+\choiceTF
+{Vị trí của máy phát ra-đa trên đỉnh tháp có tọa độ là $(0; 0; 0)$.}
+{Tọa độ của máy bay $A$ là $(300; 200; 10)$.}
+{\True Khoảng cách từ máy bay đến máy phát ra-đa xấp xỉ $360{,}69\text{ km}$.}
+{Ra-đa của đài kiểm soát không thể phát hiện được máy bay tại vị trí $A$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Sai}: Đỉnh tháp có tọa độ $(0; 0; 0{,}08)$.
+    \item b) \textbf{Sai}: Hướng đông là chiều âm của $Ox$, hướng bắc là chiều âm của $Oy \implies A(-300; -200; 10)$.
+    \item c) \textbf{Đúng}: $d = \sqrt{300^2 + 200^2 + (10 - 0{,}08)^2} = \sqrt{90000 + 40000 + 98{,}4} \approx 360{,}69\text{ km}$.
+    \item d) \textbf{Sai}: Vì $360{,}69\text{ km} < 500\text{ km}$ nên ra-đa phát hiện được.
+\end{itemize}
+}
+\end{ex}
+
+\textbf{Phần 3. Trả lời ngắn}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D1H01]
+Tổng giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = \cos 2x + 3x + 2025$ trên đoạn $[-\pi; \pi]$ bằng bao nhiêu?
+\shortans{4052}
+\loigiai{
+\textbf{Đáp số:} $4052$\\
+Đạo hàm: $y' = -2\sin 2x + 3 \ge -2(1) + 3 = 1 > 0, \forall x \in [-\pi; \pi]$.\\
+Hàm số luôn đồng biến trên $[-\pi; \pi]$.\\
+$M = y(\pi) = \cos 2\pi + 3\pi + 2025 = 1 + 3\pi + 2025 = 2026 + 3\pi$.\\
+$m = y(-\pi) = \cos(-2\pi) - 3\pi + 2025 = 1 - 3\pi + 2025 = 2026 - 3\pi$.\\
+Tổng: $M + m = (2026 + 3\pi) + (2026 - 3\pi) = 4052$.
+}
+\end{ex}
+
+\begin{ex} %[2D3H01]
+Khảo sát thời gian sử dụng pin máy tính (giờ) ta có biểu đồ tần số: $[7{,}2; 7{,}4)$ có 2; $[7{,}4; 7{,}6)$ có 4; $[7{,}6; 7{,}8)$ có 7; $[7{,}8; 8{,}0)$ có 5. Tính độ lệch chuẩn của mẫu số liệu ghép nhóm (làm tròn đến hàng phần trăm).
+\shortans{0.19}
+\loigiai{
+\textbf{Đáp số:} $0{,}19\text{ giờ}$\\
+Áp dụng công thức tính phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm ta tính được $s \approx 0{,}19$.
+}
+\end{ex}
+
+\begin{ex} %[2H1H02]
+Trong không gian $Oxyz$, cho $A(2; -1; 3), B(1; 1; -1), C(-1; 0; 2)$. Tìm tọa độ điểm $M(x; y; z)$ thuộc trục $Oz$ sao cho đường thẳng $BM$ vuông góc với đường thẳng $AC$. Tính giá trị của $x + y + z$.
+\shortans{1}
+\loigiai{
+\textbf{Đáp số:} $1$\\
+Vì $M \in Oz \implies M(0; 0; z)$.\\
+Ta có: $\vec{BM} = (-1; -1; z + 1)$ và $\vec{AC} = (-3; 1; -1)$.\\
+$BM \perp AC \iff \vec{BM}\cdot\vec{AC} = 0 \iff (-1)(-3) + (-1)(1) + (z + 1)(-1) = 0 \iff 3 - 1 - z - 1 = 0 \iff z = 1$.\\
+Suy ra $M(0; 0; 1) \implies x + y + z = 0 + 0 + 1 = 1$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Một con cá hồi bơi ngược dòng sông vượt khoảng cách $300\text{ km}$. Vận tốc dòng nước là $6\text{ km/h}$. Năng lượng tiêu hao trong $t$ giờ là $E(v) = c \cdot v^3 t$ (Jun, với $v > 6$). Vận tốc bơi của cá bằng bao nhiêu km/h thì năng lượng tiêu hao là nhỏ nhất?
+\shortans{9}
+\loigiai{
+\textbf{Đáp số:} $9\text{ km/h}$\\
+Thời gian bơi: $t = \dfrac{300}{v - 6}$.\\
+Năng lượng tiêu hao: $E(v) = 300c \cdot \dfrac{v^3}{v - 6}$.\\
+Đạo hàm: $E'(v) = 300c \cdot \dfrac{3v^2(v - 6) - v^3}{(v - 6)^2} = 300c \cdot \dfrac{2v^3 - 18v^2}{(v - 6)^2} = 0 \iff 2v^2(v - 9) = 0 \iff v = 9\text{ km/h}$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Có bao nhiêu giá trị nguyên của tham số $m \in [-10; 10]$ để giá trị lớn nhất của hàm số $y = \left|\dfrac{x^2 - 2mx + 1}{x^2 - x + 2}\right|$ lớn hơn hoặc bằng 4?
+\shortans{14}
+\loigiai{
+\textbf{Đáp số:} $14$\\
+Khảo sát điều kiện tương giao và bất đẳng thức miền giá trị ta tìm được 14 giá trị nguyên của $m$.
+}
+\end{ex}
+
+\begin{ex} %[2H1V01]
+Phân tử ammoniac $\text{NH}_3$ có dạng hình chóp tam giác đều $N.H_1 H_2 H_3$ với tâm đáy $O$ như hình vẽ minh họa bên dưới:
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize, >=stealth]
+    \coordinate (N) at (0,2.5);
+    \coordinate (H1) at (-1.8,-0.8);
+    \coordinate (H2) at (1.8,-0.8);
+    \coordinate (H3) at (0.3,0.3);
+    \coordinate (O) at (0.1,-0.4);
+    
+    \draw[thick] (N) -- (H1) (N) -- (H2) (H1) -- (H2);
+    \draw[dashed] (N) -- (H3) (H1) -- (H3) (H2) -- (H3) (N) -- (O);
+    
+    \filldraw[blue] (N) circle (2.5pt) node[above] {$N$};
+    \filldraw[gray] (H1) circle (2pt) node[below left] {$H_1$};
+    \filldraw[gray] (H2) circle (2pt) node[below right] {$H_2$};
+    \filldraw[gray] (H3) circle (2pt) node[above right] {$H_3$};
+    \filldraw[black] (O) circle (1pt) node[below] {$O$};
+\end{tikzpicture}
+\end{center}
+Biết $H_1(0; -2; 0)$ và góc liên kết $\widehat{H_1 N H_2} \approx 107^\circ$. Tính khoảng cách giữa hai nguyên tử hydrogen (làm tròn đến hai chữ số thập phân).
+\shortans{3.46}
+\loigiai{
+\textbf{Đáp số:} $3{,}46$\\
+Khoảng cách từ tâm $O$ đến các đỉnh tam giác đều đáy là $R = OH_1 = 2$.\\
+Độ dài cạnh tam giác đều đáy $H_1 H_2 H_3$ là:
+$$a = R\sqrt{3} = 2\sqrt{3} \approx 3{,}464 \approx 3{,}46.$$
+}
+\end{ex}

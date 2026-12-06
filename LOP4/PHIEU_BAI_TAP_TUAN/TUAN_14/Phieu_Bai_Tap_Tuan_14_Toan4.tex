@@ -68,19 +68,70 @@
   \makebox[0.5\linewidth][l]{\textbf{D.} #6}\par\vspace{0.6mm}%
 }
 
+
+% Hình vẽ Bài 5 (Toán 4): Dạng 1 - Hình chữ nhật ABCD khoét hình vuông ở giữa
+\newcommand{\hinhCNKhoetHV}[3]{%
+  \begin{tikzpicture}[scale=0.92, font=\footnotesize]
+    % HCN lớn ABCD tô xám nhạt
+    \filldraw[fill=gray!26, draw=black, line width=0.75pt] (0,0) rectangle (3.6,2.4);
+    % Hình vuông khoét trắng ở giữa
+    \filldraw[fill=white, draw=black, line width=0.7pt] (1.2,0.6) rectangle (2.4,1.8);
+    % Ký hiệu góc vuông tại A và C
+    \draw[line width=0.5pt] (0,2.2) -- (0.2,2.2) -- (0.2,2.4);
+    \draw[line width=0.5pt] (3.4,0) -- (3.4,0.2) -- (3.6,0.2);
+    % Đỉnh A, B, C, D
+    \node[above left=1pt] at (0,2.4) {$A$};
+    \node[above right=1pt] at (3.6,2.4) {$B$};
+    \node[below right=1pt] at (3.6,0) {$C$};
+    \node[below left=1pt] at (0,0) {$D$};
+    % Kích thước HCN và HV
+    \node[above=1pt] at (1.8,2.4) {#1};
+    \node[right=1.5pt] at (3.6,1.2) {#2};
+    \node[font=\scriptsize] at (1.8,1.2) {#3};
+  \end{tikzpicture}%
+}
+
+% Hình vẽ Bài 5 (Toán 4): Dạng 2 - Hình chữ L ghép từ HCN ABED và HV EGFC
+\newcommand{\hinhGhepChuL}[3]{%
+  \begin{tikzpicture}[scale=0.88, font=\footnotesize]
+    % Tô xám nhạt toàn bộ hình ghép
+    \fill[gray!26] (0,0) rectangle (2.6,1.7);
+    \fill[gray!26] (2.6,0) rectangle (3.85,1.25);
+    % Viền ngoài
+    \draw[black, line width=0.75pt] (0,0) -- (3.85,0) -- (3.85,1.25) -- (2.6,1.25) -- (2.6,1.7) -- (0,1.7) -- cycle;
+    % Đường chia nét đứt giữa HCN và HV
+    \draw[dashed, black!75, line width=0.65pt] (2.6,0) -- (2.6,1.25);
+    % Ký hiệu góc vuông
+    \draw[line width=0.5pt] (0,1.5) -- (0.2,1.5) -- (0.2,1.7);
+    \draw[line width=0.5pt] (3.65,0) -- (3.65,0.2) -- (3.85,0.2);
+    % Nhãn đỉnh
+    \node[above left=0.5pt] at (0,1.7) {$A$};
+    \node[above=1pt] at (2.6,1.7) {$B$};
+    \node[below left=0.5pt] at (0,0) {$D$};
+    \node[below=1pt] at (2.6,0) {$E$};
+    \node[above right=0.5pt] at (3.85,1.25) {$F$};
+    \node[below right=0.5pt] at (3.85,0) {$C$};
+    \node[above right=0.5pt, font=\scriptsize] at (2.6,1.22) {$G$};
+    % Kích thước
+    \node[above=1pt, font=\scriptsize] at (1.3,1.7) {#1};
+    \node[left=1pt, font=\scriptsize] at (0,0.85) {#2};
+    \node[below=1pt, font=\scriptsize] at (3.22,0) {#3};
+  \end{tikzpicture}%
+}
+
 \begin{document}
 \pagestyle{empty}
 \fontsize{10.2pt}{13.2pt}\selectfont
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 401 ========================================
+% ========================= MÃ ĐỀ: 1401 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 401} \\
+\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 1401} \\
 \textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
 \hline
 \end{tabularx}
@@ -144,10 +195,15 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$354\,628 + 278\,394$} & 
-\oDatTinh[4]{b)}{$742\,530 - 368\,745$} & 
-\oDatTinh[4]{c)}{$15\,246 \times 5$} & 
-\oDatTinh[4]{d)}{$48\,736 : 8$} \tabularnewline
+\oDatTinh[5]{a)}{$354\,628 + 278\,394$} & 
+\oDatTinh[5]{b)}{$742\,530 - 368\,745$} & 
+\oDatTinh[5]{c)}{$15\,246 \times 5$} & 
+\oDatTinh[5]{d)}{$48\,736 : 8$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$428\,567 + 195\,846$} & 
+\oDatTinh[5]{f)}{$860\,425 - 274\,658$} & 
+\oDatTinh[5]{g)}{$23\,418 \times 6$} & 
+\oDatTinh[5]{h)}{$65\,394 : 7$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -156,79 +212,84 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 401} \\
+\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 1401} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.4mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 35\,480 = 82\,160$} & \oDatTinh[4]{b)}{$x - 46\,350 = 67\,890$} & \oDatTinh[4]{c)}{$93\,400 - x = 45\,720$} \tabularnewline
+\hline
+\oDatTinh[4]{d)}{$x : 7 = 13\,452$} & \oDatTinh[4]{e)}{$x \times 6 = 45\,120$} & \oDatTinh[4]{f)}{$x \times 4 + 1\,200 = 9\,600$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.7mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 35\,480 = 82\,160$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $93\,400 - x = 45\,720$\par
-    \dongke{3}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{3.5mm}}X@{\hspace{3.5mm}}X@{}}
+    \textbf{1)} $5\,\text{tấn}\,640\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $7\,\text{m}^2\,45\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $6\,\text{thế kỉ}\,30\,\text{năm} = \dotfill\,\text{năm}$ \\[1.5mm]
+    \textbf{4)} $4\,\text{phút}\,15\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $6\,\text{tạ}\,35\,\text{kg}$ $= \dotfill\,$$\text{kg}$ & \textbf{6)} $8\,\text{yến}\,5\,\text{kg}$ $= \dotfill\,$$\text{kg}$ \\[1.5mm]
+    \textbf{7)} $3\,500\,\text{kg}$ $= \dotfill\,$$\text{tạ}$ & \textbf{8)} $4\,\text{dm}^2\,25\,\text{cm}^2$ $= \dotfill\,$$\text{cm}^2$ & \textbf{9)} $9\,\text{m}^2\,6\,\text{dm}^2$ $= \dotfill\,$$\text{dm}^2$ \\[1.5mm]
+    \textbf{10)} $5\,000\,\text{cm}^2$ $= \dotfill\,$$\text{dm}^2$ & \textbf{11)} $3\,\text{giờ}\,20\,\text{phút}$ $= \dotfill\,$$\text{phút}$ & \textbf{12)} $2\,\text{ngày}\,6\,\text{giờ}$ $= \dotfill\,$$\text{giờ}$ \\
+  \end{tabularx}
+}
+
+\vspace{0.8mm}
+
+% BÀI 4: 2 BÀI TOÁN GIẢI RIÊNG BIỆT CHIA 2 CỘT (CHUẨN TOÁN LỚP 4)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 4a (0,75 điểm).} Hai kho chứa tất cả $450$ tấn thóc. Kho thứ nhất chứa nhiều hơn kho thứ hai $70$ tấn thóc. Hỏi mỗi kho chứa bao nhiêu tấn thóc?\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} &
+\vspace{0.4mm}
+\textbf{Bài 4b (0,75 điểm).} Một mảnh vườn hình chữ nhật có chu vi $120\,\text{m}$, chiều dài hơn chiều rộng $14\,\text{m}$. Tính diện tích mảnh vườn đó.\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 5: HÌNH HỌC TOÁN 4 CÓ HÌNH VẼ
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.68\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Quan sát hình chữ nhật $ABCD$ có kích thước $18\,\text{cm} \times 12\,\text{cm}$, bên trong khoét bỏ một hình vuông cạnh $6\,\text{cm}$ như hình bên. a) Kể tên $2$ cặp cạnh vuông góc của hình chữ nhật $ABCD$. b) Tính diện tích phần tô đậm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{9}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 46\,350 = 67\,890$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 7 = 13\,452$\par
-    \dongke{3}
+  \begin{minipage}[t]{0.30\linewidth}
+    \vspace{3mm}\centering
+    \hinhCNKhoetHV{18\,\text{cm}}{12\,\text{cm}}{6\,\text{cm}}
   \end{minipage}
-}
-
-\vspace{0.8mm}
-
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
-\khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $5\,\text{tấn}\,640\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $7\,\text{m}^2\,45\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $6\,\text{thế kỉ}\,30\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $4\,\text{phút}\,15\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một bánh xe đạp có đường kính 0{,}65 m. Hỏi khi bánh xe lăn trên mặt đất được 200 vòng thì xe đi được quãng đường dài bao nhiêu mét?
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài giải:}
-  \dongke{11}
-}
-
-\vspace{0.8mm}
-
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Hình vuông cạnh 10 cm, hình tròn nội tiếp có đường kính 10 cm. Diện tích phần tô đậm $S = S_{\text{vuông}} - S_{\text{tròn}}$
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 402 ========================================
+% ========================= MÃ ĐỀ: 1402 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 402} \\
+\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 1402} \\
 \textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
 \hline
 \end{tabularx}
@@ -292,10 +353,15 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$462\,735 + 289\,486$} & 
-\oDatTinh[4]{b)}{$853\,420 - 467\,855$} & 
-\oDatTinh[4]{c)}{$16\,345 \times 4$} & 
-\oDatTinh[4]{d)}{$54\,635 : 7$} \tabularnewline
+\oDatTinh[5]{a)}{$462\,735 + 289\,486$} & 
+\oDatTinh[5]{b)}{$853\,420 - 467\,855$} & 
+\oDatTinh[5]{c)}{$16\,345 \times 4$} & 
+\oDatTinh[5]{d)}{$54\,635 : 7$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$516\,784 + 284\,539$} & 
+\oDatTinh[5]{f)}{$912\,340 - 458\,675$} & 
+\oDatTinh[5]{g)}{$18\,625 \times 7$} & 
+\oDatTinh[5]{h)}{$74\,296 : 8$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -304,79 +370,84 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 402} \\
+\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 1402} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.4mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 42\,560 = 89\,340$} & \oDatTinh[4]{b)}{$x - 53\,480 = 74\,650$} & \oDatTinh[4]{c)}{$95\,600 - x = 48\,350$} \tabularnewline
+\hline
+\oDatTinh[4]{d)}{$x : 8 = 14\,235$} & \oDatTinh[4]{e)}{$x \times 7 = 58\,240$} & \oDatTinh[4]{f)}{$x \times 5 + 1\,500 = 14\,000$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.7mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 42\,560 = 89\,340$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $95\,600 - x = 48\,350$\par
-    \dongke{3}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{3.5mm}}X@{\hspace{3.5mm}}X@{}}
+    \textbf{1)} $7\,\text{tấn}\,380\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $8\,\text{m}^2\,62\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $5\,\text{thế kỉ}\,40\,\text{năm} = \dotfill\,\text{năm}$ \\[1.5mm]
+    \textbf{4)} $3\,\text{phút}\,50\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $8\,\text{tạ}\,42\,\text{kg}$ $= \dotfill\,$$\text{kg}$ & \textbf{6)} $7\,\text{yến}\,9\,\text{kg}$ $= \dotfill\,$$\text{kg}$ \\[1.5mm]
+    \textbf{7)} $4\,800\,\text{kg}$ $= \dotfill\,$$\text{tạ}$ & \textbf{8)} $6\,\text{dm}^2\,18\,\text{cm}^2$ $= \dotfill\,$$\text{cm}^2$ & \textbf{9)} $5\,\text{m}^2\,8\,\text{dm}^2$ $= \dotfill\,$$\text{dm}^2$ \\[1.5mm]
+    \textbf{10)} $7\,000\,\text{cm}^2$ $= \dotfill\,$$\text{dm}^2$ & \textbf{11)} $4\,\text{giờ}\,15\,\text{phút}$ $= \dotfill\,$$\text{phút}$ & \textbf{12)} $3\,\text{ngày}\,4\,\text{giờ}$ $= \dotfill\,$$\text{giờ}$ \\
+  \end{tabularx}
+}
+
+\vspace{0.8mm}
+
+% BÀI 4: 2 BÀI TOÁN GIẢI RIÊNG BIỆT CHIA 2 CỘT (CHUẨN TOÁN LỚP 4)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 4a (0,75 điểm).} Cả hai lớp 4A và 4B quyên góp được $380$ quyển vở. Lớp 4A góp nhiều hơn lớp 4B là $44$ quyển vở. Hỏi mỗi lớp góp bao nhiêu quyển vở?\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} &
+\vspace{0.4mm}
+\textbf{Bài 4b (0,75 điểm).} Một thửa ruộng hình chữ nhật có chu vi $140\,\text{m}$, chiều dài hơn chiều rộng $16\,\text{m}$. Tính diện tích thửa ruộng đó.\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 5: HÌNH HỌC TOÁN 4 CÓ HÌNH VẼ
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.68\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Cho hình tô đậm ghép từ hình chữ nhật $ABED$ ($16\,\text{cm} \times 8\,\text{cm}$) và hình vuông $EGFC$ (cạnh $6\,\text{cm}$) như hình bên. a) Kể tên $2$ cặp cạnh vuông góc có trong hình. b) Tính tổng diện tích hình tô đậm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{9}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 53\,480 = 74\,650$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 8 = 14\,235$\par
-    \dongke{3}
+  \begin{minipage}[t]{0.30\linewidth}
+    \vspace{3mm}\centering
+    \hinhGhepChuL{16\,\text{cm}}{8\,\text{cm}}{6\,\text{cm}}
   \end{minipage}
-}
-
-\vspace{0.8mm}
-
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
-\khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $7\,\text{tấn}\,380\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $8\,\text{m}^2\,62\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $5\,\text{thế kỉ}\,40\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $3\,\text{phút}\,50\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một bồn hoa hình tròn có bán kính 1{,}5 m. Người ta trồng hoa trên toàn bộ mặt bồn. Hỏi diện tích bồn hoa là bao nhiêu mét vuông?
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài giải:}
-  \dongke{11}
-}
-
-\vspace{0.8mm}
-
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Hình vuông cạnh 8 cm, hình tròn nội tiếp có đường kính 8 cm. Diện tích phần tô đậm $S = S_{\text{vuông}} - S_{\text{tròn}}$
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 403 ========================================
+% ========================= MÃ ĐỀ: 1403 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 403} \\
+\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 1403} \\
 \textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
 \hline
 \end{tabularx}
@@ -440,10 +511,15 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$534\,820 + 296\,475$} & 
-\oDatTinh[4]{b)}{$915\,200 - 478\,635$} & 
-\oDatTinh[4]{c)}{$17\,452 \times 5$} & 
-\oDatTinh[4]{d)}{$67\,856 : 8$} \tabularnewline
+\oDatTinh[5]{a)}{$534\,820 + 296\,475$} & 
+\oDatTinh[5]{b)}{$915\,200 - 478\,635$} & 
+\oDatTinh[5]{c)}{$17\,452 \times 5$} & 
+\oDatTinh[5]{d)}{$67\,856 : 8$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$379\,648 + 452\,785$} & 
+\oDatTinh[5]{f)}{$835\,210 - 369\,548$} & 
+\oDatTinh[5]{g)}{$26\,345 \times 4$} & 
+\oDatTinh[5]{h)}{$58\,464 : 6$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -452,79 +528,84 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 403} \\
+\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 1403} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.4mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 48\,370 = 95\,210$} & \oDatTinh[4]{b)}{$x - 57\,420 = 86\,390$} & \oDatTinh[4]{c)}{$96\,400 - x = 49\,520$} \tabularnewline
+\hline
+\oDatTinh[4]{d)}{$x : 6 = 16\,348$} & \oDatTinh[4]{e)}{$x \times 8 = 67\,360$} & \oDatTinh[4]{f)}{$x \times 6 - 1\,800 = 10\,200$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.7mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 48\,370 = 95\,210$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $96\,400 - x = 49\,520$\par
-    \dongke{3}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{3.5mm}}X@{\hspace{3.5mm}}X@{}}
+    \textbf{1)} $8\,\text{tấn}\,450\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $7\,\text{m}^2\,75\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $7\,\text{thế kỉ}\,20\,\text{năm} = \dotfill\,\text{năm}$ \\[1.5mm]
+    \textbf{4)} $4\,\text{phút}\,35\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $5\,\text{tạ}\,76\,\text{kg}$ $= \dotfill\,$$\text{kg}$ & \textbf{6)} $9\,\text{yến}\,4\,\text{kg}$ $= \dotfill\,$$\text{kg}$ \\[1.5mm]
+    \textbf{7)} $6\,200\,\text{kg}$ $= \dotfill\,$$\text{tạ}$ & \textbf{8)} $7\,\text{dm}^2\,34\,\text{cm}^2$ $= \dotfill\,$$\text{cm}^2$ & \textbf{9)} $8\,\text{m}^2\,5\,\text{dm}^2$ $= \dotfill\,$$\text{dm}^2$ \\[1.5mm]
+    \textbf{10)} $9\,000\,\text{cm}^2$ $= \dotfill\,$$\text{dm}^2$ & \textbf{11)} $2\,\text{giờ}\,45\,\text{phút}$ $= \dotfill\,$$\text{phút}$ & \textbf{12)} $2\,\text{ngày}\,12\,\text{giờ}$ $= \dotfill\,$$\text{giờ}$ \\
+  \end{tabularx}
+}
+
+\vspace{0.8mm}
+
+% BÀI 4: 2 BÀI TOÁN GIẢI RIÊNG BIỆT CHIA 2 CỘT (CHUẨN TOÁN LỚP 4)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 4a (0,75 điểm).} Hai thùng đựng tất cả $260$ lít dầu. Thùng thứ nhất đựng nhiều hơn thùng thứ hai $36$ lít dầu. Hỏi mỗi thùng đựng bao nhiêu lít dầu?\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} &
+\vspace{0.4mm}
+\textbf{Bài 4b (0,75 điểm).} Một sân chơi hình chữ nhật có chu vi $100\,\text{m}$, chiều dài hơn chiều rộng $12\,\text{m}$. Tính diện tích sân chơi đó.\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 5: HÌNH HỌC TOÁN 4 CÓ HÌNH VẼ
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.68\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Quan sát hình chữ nhật $ABCD$ có kích thước $20\,\text{cm} \times 14\,\text{cm}$, bên trong khoét bỏ một hình vuông cạnh $8\,\text{cm}$ như hình bên. a) Kể tên $2$ cặp cạnh vuông góc của hình chữ nhật $ABCD$. b) Tính diện tích phần tô đậm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{9}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 57\,420 = 86\,390$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 6 = 16\,348$\par
-    \dongke{3}
+  \begin{minipage}[t]{0.30\linewidth}
+    \vspace{3mm}\centering
+    \hinhCNKhoetHV{20\,\text{cm}}{14\,\text{cm}}{8\,\text{cm}}
   \end{minipage}
-}
-
-\vspace{0.8mm}
-
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
-\khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $8\,\text{tấn}\,450\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $7\,\text{m}^2\,75\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $7\,\text{thế kỉ}\,20\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $4\,\text{phút}\,35\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Miệng giếng nước là một hình tròn có đường kính 1{,}2 m. Người ta xây thành giếng rộng 0{,}3 m bao quanh miệng giếng. Tính diện tích của thành giếng đó.
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài giải:}
-  \dongke{11}
-}
-
-\vspace{0.8mm}
-
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Hình vành khuyên có bán kính ngoài 6 cm, bán kính trong 4 cm. Diện tích $S = S_{\text{ngoài}} - S_{\text{trong}}$
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 404 ========================================
+% ========================= MÃ ĐỀ: 1404 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 404} \\
+\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 1404} \\
 \textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
 \hline
 \end{tabularx}
@@ -588,10 +669,15 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$625\,480 + 287\,695$} & 
-\oDatTinh[4]{b)}{$834\,210 - 478\,562$} & 
-\oDatTinh[4]{c)}{$18\,342 \times 5$} & 
-\oDatTinh[4]{d)}{$59\,472 : 8$} \tabularnewline
+\oDatTinh[5]{a)}{$625\,480 + 287\,695$} & 
+\oDatTinh[5]{b)}{$834\,210 - 478\,562$} & 
+\oDatTinh[5]{c)}{$18\,342 \times 5$} & 
+\oDatTinh[5]{d)}{$59\,472 : 8$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$645\,293 + 187\,859$} & 
+\oDatTinh[5]{f)}{$904\,620 - 528\,765$} & 
+\oDatTinh[5]{g)}{$19\,472 \times 8$} & 
+\oDatTinh[5]{h)}{$82\,548 : 9$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -600,79 +686,84 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 404} \\
+\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 1404} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.4mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 54\,280 = 98\,160$} & \oDatTinh[4]{b)}{$x - 48\,650 = 76\,490$} & \oDatTinh[4]{c)}{$97\,500 - x = 51\,380$} \tabularnewline
+\hline
+\oDatTinh[4]{d)}{$x : 9 = 15\,246$} & \oDatTinh[4]{e)}{$x \times 9 = 74\,160$} & \oDatTinh[4]{f)}{$x \times 5 - 2\,400 = 12\,600$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.7mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 54\,280 = 98\,160$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $97\,500 - x = 51\,380$\par
-    \dongke{3}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{3.5mm}}X@{\hspace{3.5mm}}X@{}}
+    \textbf{1)} $9\,\text{tấn}\,260\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $6\,\text{m}^2\,84\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $8\,\text{thế kỉ}\,15\,\text{năm} = \dotfill\,\text{năm}$ \\[1.5mm]
+    \textbf{4)} $5\,\text{phút}\,25\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $9\,\text{tạ}\,28\,\text{kg}$ $= \dotfill\,$$\text{kg}$ & \textbf{6)} $6\,\text{yến}\,8\,\text{kg}$ $= \dotfill\,$$\text{kg}$ \\[1.5mm]
+    \textbf{7)} $5\,400\,\text{kg}$ $= \dotfill\,$$\text{tạ}$ & \textbf{8)} $5\,\text{dm}^2\,60\,\text{cm}^2$ $= \dotfill\,$$\text{cm}^2$ & \textbf{9)} $4\,\text{m}^2\,9\,\text{dm}^2$ $= \dotfill\,$$\text{dm}^2$ \\[1.5mm]
+    \textbf{10)} $8\,000\,\text{cm}^2$ $= \dotfill\,$$\text{dm}^2$ & \textbf{11)} $5\,\text{giờ}\,10\,\text{phút}$ $= \dotfill\,$$\text{phút}$ & \textbf{12)} $3\,\text{ngày}\,8\,\text{giờ}$ $= \dotfill\,$$\text{giờ}$ \\
+  \end{tabularx}
+}
+
+\vspace{0.8mm}
+
+% BÀI 4: 2 BÀI TOÁN GIẢI RIÊNG BIỆT CHIA 2 CỘT (CHUẨN TOÁN LỚP 4)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 4a (0,75 điểm).} Một trường tiểu học có $640$ học sinh. Số học sinh nữ ít hơn số học sinh nam là $48$ em. Hỏi trường có bao nhiêu học sinh nam, bao nhiêu học sinh nữ?\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} &
+\vspace{0.4mm}
+\textbf{Bài 4b (0,75 điểm).} Một khu đất hình chữ nhật có chu vi $160\,\text{m}$, chiều dài hơn chiều rộng $18\,\text{m}$. Tính diện tích khu đất đó.\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 5: HÌNH HỌC TOÁN 4 CÓ HÌNH VẼ
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.68\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Cho hình tô đậm ghép từ hình chữ nhật $ABED$ ($15\,\text{cm} \times 9\,\text{cm}$) và hình vuông $EGFC$ (cạnh $7\,\text{cm}$) như hình bên. a) Kể tên $2$ cặp cạnh vuông góc có trong hình. b) Tính tổng diện tích hình tô đậm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{9}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 48\,650 = 76\,490$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 9 = 15\,246$\par
-    \dongke{3}
+  \begin{minipage}[t]{0.30\linewidth}
+    \vspace{3mm}\centering
+    \hinhGhepChuL{15\,\text{cm}}{9\,\text{cm}}{7\,\text{cm}}
   \end{minipage}
-}
-
-\vspace{0.8mm}
-
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
-\khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $9\,\text{tấn}\,260\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $6\,\text{m}^2\,84\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $8\,\text{thế kỉ}\,15\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $5\,\text{phút}\,25\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một bánh xe ô tô có bán kính 0{,}4 m. Hỏi khi bánh xe lăn được 500 vòng thì ô tô đi được quãng đường dài bao nhiêu mét?
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài giải:}
-  \dongke{11}
-}
-
-\vspace{0.8mm}
-
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Hình vuông cạnh 12 cm, hình tròn nội tiếp có đường kính 12 cm. Diện tích phần tô đậm $S = S_{\text{vuông}} - S_{\text{tròn}}$
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 405 ========================================
+% ========================= MÃ ĐỀ: 1405 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 405} \\
+\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 1405} \\
 \textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
 \hline
 \end{tabularx}
@@ -736,10 +827,15 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$548\,620 + 375\,894$} & 
-\oDatTinh[4]{b)}{$852\,140 - 486\,725$} & 
-\oDatTinh[4]{c)}{$19\,246 \times 4$} & 
-\oDatTinh[4]{d)}{$64\,872 : 8$} \tabularnewline
+\oDatTinh[5]{a)}{$548\,620 + 375\,894$} & 
+\oDatTinh[5]{b)}{$852\,140 - 486\,725$} & 
+\oDatTinh[5]{c)}{$19\,246 \times 4$} & 
+\oDatTinh[5]{d)}{$64\,872 : 8$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$492\,836 + 348\,579$} & 
+\oDatTinh[5]{f)}{$781\,450 - 295\,684$} & 
+\oDatTinh[5]{g)}{$27\,164 \times 5$} & 
+\oDatTinh[5]{h)}{$45\,738 : 6$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -748,79 +844,84 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 405} \\
+\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 1405} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.4mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 52\,460 = 97\,350$} & \oDatTinh[4]{b)}{$x - 56\,380 = 84\,290$} & \oDatTinh[4]{c)}{$98\,300 - x = 52\,640$} \tabularnewline
+\hline
+\oDatTinh[4]{d)}{$x : 7 = 17\,348$} & \oDatTinh[4]{e)}{$x \times 5 = 48\,650$} & \oDatTinh[4]{f)}{$x \times 4 + 2\,600 = 11\,400$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.7mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 52\,460 = 97\,350$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $98\,300 - x = 52\,640$\par
-    \dongke{3}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{3.5mm}}X@{\hspace{3.5mm}}X@{}}
+    \textbf{1)} $7\,\text{tấn}\,540\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $8\,\text{m}^2\,65\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $6\,\text{thế kỉ}\,50\,\text{năm} = \dotfill\,\text{năm}$ \\[1.5mm]
+    \textbf{4)} $5\,\text{phút}\,40\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $4\,\text{tạ}\,85\,\text{kg}$ $= \dotfill\,$$\text{kg}$ & \textbf{6)} $5\,\text{yến}\,6\,\text{kg}$ $= \dotfill\,$$\text{kg}$ \\[1.5mm]
+    \textbf{7)} $7\,600\,\text{kg}$ $= \dotfill\,$$\text{tạ}$ & \textbf{8)} $8\,\text{dm}^2\,45\,\text{cm}^2$ $= \dotfill\,$$\text{cm}^2$ & \textbf{9)} $6\,\text{m}^2\,7\,\text{dm}^2$ $= \dotfill\,$$\text{dm}^2$ \\[1.5mm]
+    \textbf{10)} $4\,000\,\text{cm}^2$ $= \dotfill\,$$\text{dm}^2$ & \textbf{11)} $3\,\text{giờ}\,35\,\text{phút}$ $= \dotfill\,$$\text{phút}$ & \textbf{12)} $2\,\text{ngày}\,10\,\text{giờ}$ $= \dotfill\,$$\text{giờ}$ \\
+  \end{tabularx}
+}
+
+\vspace{0.8mm}
+
+% BÀI 4: 2 BÀI TOÁN GIẢI RIÊNG BIỆT CHIA 2 CỘT (CHUẨN TOÁN LỚP 4)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 4a (0,75 điểm).} Hai đội công nhân sửa được $520\,\text{m}$ đường. Đội thứ nhất sửa được nhiều hơn đội thứ hai $64\,\text{m}$. Hỏi mỗi đội sửa được bao nhiêu mét đường?\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} &
+\vspace{0.4mm}
+\textbf{Bài 4b (0,75 điểm).} Một vườn hoa hình chữ nhật có chu vi $110\,\text{m}$, chiều dài hơn chiều rộng $15\,\text{m}$. Tính diện tích vườn hoa đó.\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 5: HÌNH HỌC TOÁN 4 CÓ HÌNH VẼ
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.68\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Quan sát hình chữ nhật $ABCD$ có kích thước $22\,\text{cm} \times 15\,\text{cm}$, bên trong khoét bỏ một hình vuông cạnh $7\,\text{cm}$ như hình bên. a) Kể tên $2$ cặp cạnh vuông góc của hình chữ nhật $ABCD$. b) Tính diện tích phần tô đậm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{9}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 56\,380 = 84\,290$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 7 = 17\,348$\par
-    \dongke{3}
+  \begin{minipage}[t]{0.30\linewidth}
+    \vspace{3mm}\centering
+    \hinhCNKhoetHV{22\,\text{cm}}{15\,\text{cm}}{7\,\text{cm}}
   \end{minipage}
-}
-
-\vspace{0.8mm}
-
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
-\khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $7\,\text{tấn}\,540\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $8\,\text{m}^2\,65\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $6\,\text{thế kỉ}\,50\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $5\,\text{phút}\,40\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một bồn hoa hình tròn có chu vi 12{,}56 m. Người ta trồng hoa trên toàn bộ mặt bồn. Tính diện tích bồn hoa đó.
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài giải:}
-  \dongke{11}
-}
-
-\vspace{0.8mm}
-
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Hình vành khuyên có bán kính ngoài 5 cm, bán kính trong 3 cm. Diện tích $S = S_{\text{ngoài}} - S_{\text{trong}}$
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 406 ========================================
+% ========================= MÃ ĐỀ: 1406 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 406} \\
+\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 1406} \\
 \textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
 \hline
 \end{tabularx}
@@ -884,10 +985,15 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$635\,740 + 286\,895$} & 
-\oDatTinh[4]{b)}{$924\,300 - 548\,765$} & 
-\oDatTinh[4]{c)}{$15\,648 \times 6$} & 
-\oDatTinh[4]{d)}{$74\,652 : 9$} \tabularnewline
+\oDatTinh[5]{a)}{$635\,740 + 286\,895$} & 
+\oDatTinh[5]{b)}{$924\,300 - 548\,765$} & 
+\oDatTinh[5]{c)}{$15\,648 \times 6$} & 
+\oDatTinh[5]{d)}{$74\,652 : 9$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$568\,472 + 275\,869$} & 
+\oDatTinh[5]{f)}{$850\,315 - 384\,769$} & 
+\oDatTinh[5]{g)}{$21\,835 \times 6$} & 
+\oDatTinh[5]{h)}{$67\,431 : 7$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -896,79 +1002,84 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 406} \\
+\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 1406} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.4mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 47\,380 = 96\,240$} & \oDatTinh[4]{b)}{$x - 64\,250 = 78\,690$} & \oDatTinh[4]{c)}{$97\,400 - x = 53\,680$} \tabularnewline
+\hline
+\oDatTinh[4]{d)}{$x : 8 = 18\,246$} & \oDatTinh[4]{e)}{$x \times 6 = 56\,160$} & \oDatTinh[4]{f)}{$x \times 7 - 1\,400 = 19\,600$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.7mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 47\,380 = 96\,240$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $97\,400 - x = 53\,680$\par
-    \dongke{3}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{3.5mm}}X@{\hspace{3.5mm}}X@{}}
+    \textbf{1)} $6\,\text{tấn}\,840\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $9\,\text{m}^2\,52\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $7\,\text{thế kỉ}\,45\,\text{năm} = \dotfill\,\text{năm}$ \\[1.5mm]
+    \textbf{4)} $4\,\text{phút}\,45\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $7\,\text{tạ}\,19\,\text{kg}$ $= \dotfill\,$$\text{kg}$ & \textbf{6)} $4\,\text{yến}\,7\,\text{kg}$ $= \dotfill\,$$\text{kg}$ \\[1.5mm]
+    \textbf{7)} $8\,500\,\text{kg}$ $= \dotfill\,$$\text{tạ}$ & \textbf{8)} $9\,\text{dm}^2\,12\,\text{cm}^2$ $= \dotfill\,$$\text{cm}^2$ & \textbf{9)} $7\,\text{m}^2\,4\,\text{dm}^2$ $= \dotfill\,$$\text{dm}^2$ \\[1.5mm]
+    \textbf{10)} $6\,000\,\text{cm}^2$ $= \dotfill\,$$\text{dm}^2$ & \textbf{11)} $4\,\text{giờ}\,25\,\text{phút}$ $= \dotfill\,$$\text{phút}$ & \textbf{12)} $3\,\text{ngày}\,6\,\text{giờ}$ $= \dotfill\,$$\text{giờ}$ \\
+  \end{tabularx}
+}
+
+\vspace{0.8mm}
+
+% BÀI 4: 2 BÀI TOÁN GIẢI RIÊNG BIỆT CHIA 2 CỘT (CHUẨN TOÁN LỚP 4)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 4a (0,75 điểm).} Hai xe chở tất cả $420$ bao gạo. Xe thứ nhất chở ít hơn xe thứ hai $56$ bao gạo. Hỏi mỗi xe chở bao nhiêu bao gạo?\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} &
+\vspace{0.4mm}
+\textbf{Bài 4b (0,75 điểm).} Một bãi cỏ hình chữ nhật có chu vi $130\,\text{m}$, chiều dài hơn chiều rộng $15\,\text{m}$. Tính diện tích bãi cỏ đó.\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 5: HÌNH HỌC TOÁN 4 CÓ HÌNH VẼ
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.68\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Cho hình tô đậm ghép từ hình chữ nhật $ABED$ ($18\,\text{cm} \times 10\,\text{cm}$) và hình vuông $EGFC$ (cạnh $8\,\text{cm}$) như hình bên. a) Kể tên $2$ cặp cạnh vuông góc có trong hình. b) Tính tổng diện tích hình tô đậm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{9}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 64\,250 = 78\,690$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 8 = 18\,246$\par
-    \dongke{3}
+  \begin{minipage}[t]{0.30\linewidth}
+    \vspace{3mm}\centering
+    \hinhGhepChuL{18\,\text{cm}}{10\,\text{cm}}{8\,\text{cm}}
   \end{minipage}
-}
-
-\vspace{0.8mm}
-
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
-\khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $6\,\text{tấn}\,840\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $9\,\text{m}^2\,52\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $7\,\text{thế kỉ}\,45\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $4\,\text{phút}\,45\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một bánh xe có đường kính 0{,}5 m. Hỏi bánh xe phải lăn bao nhiêu vòng để đi được quãng đường dài 314 m?
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài giải:}
-  \dongke{11}
-}
-
-\vspace{0.8mm}
-
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Hình vuông cạnh 20 cm, hình tròn nội tiếp có đường kính 20 cm. Diện tích phần tô đậm $S = S_{\text{vuông}} - S_{\text{tròn}}$
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 407 ========================================
+% ========================= MÃ ĐỀ: 1407 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 407} \\
+\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{MÃ ĐỀ: 1407} \\
 \textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
 \hline
 \end{tabularx}
@@ -1032,10 +1143,15 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$718\,650 + 198\,745$} & 
-\oDatTinh[4]{b)}{$935\,400 - 468\,725$} & 
-\oDatTinh[4]{c)}{$16\,548 \times 5$} & 
-\oDatTinh[4]{d)}{$85\,644 : 9$} \tabularnewline
+\oDatTinh[5]{a)}{$718\,650 + 198\,745$} & 
+\oDatTinh[5]{b)}{$935\,400 - 468\,725$} & 
+\oDatTinh[5]{c)}{$16\,548 \times 5$} & 
+\oDatTinh[5]{d)}{$85\,644 : 9$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$384\,956 + 467\,388$} & 
+\oDatTinh[5]{f)}{$923\,540 - 476\,895$} & 
+\oDatTinh[5]{g)}{$17\,584 \times 9$} & 
+\oDatTinh[5]{h)}{$76\,352 : 8$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -1044,65 +1160,70 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 407} \\
+\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 14} & \textbf{MÃ ĐỀ: 1407} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.4mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 56\,390 = 98\,140$} & \oDatTinh[4]{b)}{$x - 58\,470 = 85\,690$} & \oDatTinh[4]{c)}{$98\,500 - x = 54\,720$} \tabularnewline
+\hline
+\oDatTinh[4]{d)}{$x : 9 = 16\,425$} & \oDatTinh[4]{e)}{$x \times 8 = 73\,200$} & \oDatTinh[4]{f)}{$x \times 6 + 3\,200 = 15\,800$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.7mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 56\,390 = 98\,140$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $98\,500 - x = 54\,720$\par
-    \dongke{3}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{3.5mm}}X@{\hspace{3.5mm}}X@{}}
+    \textbf{1)} $8\,\text{tấn}\,650\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $7\,\text{m}^2\,94\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $5\,\text{thế kỉ}\,75\,\text{năm} = \dotfill\,\text{năm}$ \\[1.5mm]
+    \textbf{4)} $6\,\text{phút}\,15\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $3\,\text{tạ}\,92\,\text{kg}$ $= \dotfill\,$$\text{kg}$ & \textbf{6)} $8\,\text{yến}\,3\,\text{kg}$ $= \dotfill\,$$\text{kg}$ \\[1.5mm]
+    \textbf{7)} $9\,300\,\text{kg}$ $= \dotfill\,$$\text{tạ}$ & \textbf{8)} $3\,\text{dm}^2\,75\,\text{cm}^2$ $= \dotfill\,$$\text{cm}^2$ & \textbf{9)} $5\,\text{m}^2\,3\,\text{dm}^2$ $= \dotfill\,$$\text{dm}^2$ \\[1.5mm]
+    \textbf{10)} $3\,000\,\text{cm}^2$ $= \dotfill\,$$\text{dm}^2$ & \textbf{11)} $5\,\text{giờ}\,30\,\text{phút}$ $= \dotfill\,$$\text{phút}$ & \textbf{12)} $2\,\text{ngày}\,15\,\text{giờ}$ $= \dotfill\,$$\text{giờ}$ \\
+  \end{tabularx}
+}
+
+\vspace{0.8mm}
+
+% BÀI 4: 2 BÀI TOÁN GIẢI RIÊNG BIỆT CHIA 2 CỘT (CHUẨN TOÁN LỚP 4)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 4a (0,75 điểm).} Cả hai ngày cửa hàng bán được $580\,\text{kg}$ đường. Ngày thứ nhất bán nhiều hơn ngày thứ hai $84\,\text{kg}$. Hỏi mỗi ngày bán được bao nhiêu ki-lô-gam đường?\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} &
+\vspace{0.4mm}
+\textbf{Bài 4b (0,75 điểm).} Một sân bóng mini hình chữ nhật có chu vi $150\,\text{m}$, chiều dài hơn chiều rộng $19\,\text{m}$. Tính diện tích sân bóng đó.\par\vspace{0.3mm}
+\noindent\textit{Bài giải:}
+\dongke{12} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 5: HÌNH HỌC TOÁN 4 CÓ HÌNH VẼ
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.68\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Quan sát hình chữ nhật $ABCD$ có kích thước $25\,\text{cm} \times 16\,\text{cm}$, bên trong khoét bỏ một hình vuông cạnh $9\,\text{cm}$ như hình bên. a) Kể tên $2$ cặp cạnh vuông góc của hình chữ nhật $ABCD$. b) Tính diện tích phần tô đậm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{9}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 58\,470 = 85\,690$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 9 = 16\,425$\par
-    \dongke{3}
+  \begin{minipage}[t]{0.30\linewidth}
+    \vspace{3mm}\centering
+    \hinhCNKhoetHV{25\,\text{cm}}{16\,\text{cm}}{9\,\text{cm}}
   \end{minipage}
-}
-
-\vspace{0.8mm}
-
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
-\khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $8\,\text{tấn}\,650\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $7\,\text{m}^2\,94\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $5\,\text{thế kỉ}\,75\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $6\,\text{phút}\,15\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một giếng nước hình tròn có bán kính 0{,}8 m. Người ta xây thành giếng rộng 0{,}4 m bao quanh miệng giếng. Tính diện tích của thành giếng.
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài giải:}
-  \dongke{11}
-}
-
-\vspace{0.8mm}
-
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Hình vành khuyên có bán kính ngoài 10 cm, bán kính trong 6 cm. Diện tích $S = S_{\text{ngoài}} - S_{\text{trong}}$
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
 }
 
 \newpage

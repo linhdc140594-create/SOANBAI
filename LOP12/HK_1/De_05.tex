@@ -1,0 +1,356 @@
+\textbf{Phần 1. Trắc nghiệm lựa chọn}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2H1N02]
+Trong không gian $Oxyz$, cho điểm $A(1; 2; 3)$ và điểm $B(3; 4; 5)$. Tọa độ trung điểm $C$ của đoạn thẳng $AB$ là
+\choice
+{\True $(2; 3; 4)$}
+{$(1; 3; 5)$}
+{$(2; 4; 3)$}
+{$(2; 2; 3)$}
+\loigiai{
+Tọa độ trung điểm: $C\left(\dfrac{1 + 3}{2}; \dfrac{2 + 4}{2}; \dfrac{3 + 5}{2}\right) = (2; 3; 4)$.
+}
+\end{ex}
+
+\begin{ex} %[2D1N01]
+Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+    \tkzTabInit[lgt=1.2, espcl=1.8]{$x$/0.7, $f'(x)$/0.7, $f(x)$/1.8}{$-\infty$, $-2$, $0$, $2$, $+\infty$}
+    \tkzTabLine{, -, $0$, +, $0$, -, $0$, +, }
+    \tkzTabVar{+/$+\infty$, -/$-3$, +/$1$, -/$-3$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Hàm số nghịch biến trên khoảng nào dưới đây?
+\choice
+{\True $(0; 2)$}
+{$(0; +\infty)$}
+{$(2; +\infty)$}
+{$(-2; 0)$}
+\loigiai{
+Dựa vào bảng biến thiên, trên khoảng $(0; 2)$ đạo hàm mang dấu âm nên hàm số nghịch biến trên $(0; 2)$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Số giao điểm của đồ thị hàm số $y = x^3 - x^2$ và đồ thị hàm số $y = -x^2 + 5x$ là
+\choice
+{$2$}
+{\True $3$}
+{$1$}
+{$0$}
+\loigiai{
+Phương trình hoành độ giao điểm: $x^3 - x^2 = -x^2 + 5x \iff x^3 - 5x = 0 \iff x(x^2 - 5) = 0 \iff x = 0$ hoặc $x = \pm\sqrt{5}$.\\
+Phương trình có 3 nghiệm phân biệt nên có 3 giao điểm.
+}
+\end{ex}
+
+\begin{ex} %[2D3N01]
+Trong các khẳng định sau về các số đo độ phân tán, khẳng định nào \textbf{sai}?
+\choice
+{Phương sai luôn luôn là số không âm.}
+{Phương sai là bình phương của độ lệch chuẩn.}
+{Phương sai càng lớn thì độ phân tán của các giá trị quanh số trung bình càng lớn.}
+{\True Phương sai luôn luôn lớn hơn độ lệch chuẩn.}
+\loigiai{
+Khi độ lệch chuẩn $0 < s < 1$ thì phương sai $s^2 < s$, do đó khẳng định phương sai luôn lớn hơn độ lệch chuẩn là sai.
+}
+\end{ex}
+
+\begin{ex} %[2H1N01]
+Cho hình hộp $ABCD.A'B'C'D'$. Khẳng định nào sau đây \textbf{sai}?
+\choice
+{$\vec{BA} + \vec{BC} + \vec{BB'} = \vec{BD'}$}
+{$\vec{AC'} = \vec{AB} + \vec{AD} + \vec{AA'}$}
+{\True $\vec{AB} + \vec{AA'} = \vec{AD} + \vec{DD'}$}
+{$\vec{AB} + \vec{BC} + \vec{CC'} = \vec{AC'}$}
+\loigiai{
+Ta có $\vec{AB} + \vec{AA'} = \vec{AB'}$, trong khi $\vec{AD} + \vec{DD'} = \vec{AD'}$. Hai vectơ này không bằng nhau.
+}
+\end{ex}
+
+\begin{ex} %[2D1H02]
+Số đường tiệm cận của đồ thị hàm số $y = \dfrac{2x^2 - 3x - 2}{x^2 - 4}$ là
+\choice
+{$0$}
+{\True $2$}
+{$3$}
+{$1$}
+\loigiai{
+Rút gọn hàm số: $y = \dfrac{(2x + 1)(x - 2)}{(x - 2)(x + 2)} = \dfrac{2x + 1}{x + 2}$ với $x \ne 2$.\\
+- Tiệm cận đứng: $x = -2$.\\
+- Tiệm cận ngang: $y = 2$.\\
+Vậy đồ thị hàm số có đúng 2 đường tiệm cận.
+}
+\end{ex}
+
+\begin{ex} %[2D1H03]
+Đồ thị ở hình vẽ bên dưới là đồ thị của hàm số nào?
+\begin{center}
+\begin{tikzpicture}[scale=0.75, font=\footnotesize, >=stealth]
+    \draw[->] (-2.5,0) -- (2.5,0) node[below] {$x$};
+    \draw[->] (0,-3) -- (0,3) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[dashed] (-1,0) node[below] {$-1$} -- (-1,2) -- (0,2) node[left] {$2$};
+    \draw[dashed] (1,0) node[above] {$1$} -- (1,-2) -- (0,-2) node[right] {$-2$};
+    \draw[thick, blue, smooth, samples=100, domain=-1.9:1.9] plot (\x, {(\x)^3 - 3*(\x)});
+    \filldraw[blue] (-1,2) circle (1.5pt) (1,-2) circle (1.5pt) (0,0) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\choice
+{$y = -x^3 + 3x^2 - 2$}
+{\True $y = x^3 - 3x$}
+{$y = x^3 - 3x^2 + 2024$}
+{$y = -x^3 + 3x$}
+\loigiai{
+Hàm số $y = x^3 - 3x$ là hàm số lẻ có đồ thị nhận gốc tọa độ $O$ làm tâm đối xứng, hệ số $a = 1 > 0$ và có hai điểm cực trị $(\pm 1; \mp 2)$.
+}
+\end{ex}
+
+\begin{ex} %[2D3H01]
+Mẫu số liệu ghép nhóm về doanh thu của 20 hãng xe ô tô có cỡ mẫu $n = 20$. Tứ phân vị thứ ba $Q_3$ của mẫu số liệu bằng
+\choice
+{$300$}
+{$100$}
+{$275$}
+{\True $175$}
+\loigiai{
+Vị trí của $Q_3$ là $\dfrac{3 \cdot 20}{4} = 15$, thuộc nhóm $[150; 200)$ có tần số 4.\\
+$$Q_3 = 150 + \dfrac{15 - 13}{4} \cdot (200 - 150) = 150 + \dfrac{2}{4} \cdot 50 = 175.$$
+}
+\end{ex}
+
+\begin{ex} %[2H1H01]
+Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai vectơ $\vec{AB}$ và $\vec{C'A'}$ bằng
+\choice
+{\True $135^\circ$}
+{$120^\circ$}
+{$45^\circ$}
+{$60^\circ$}
+\loigiai{
+Vì $\vec{C'A'} = \vec{CA}$ nên $(\vec{AB}, \vec{C'A'}) = (\vec{AB}, \vec{CA}) = 180^\circ - \widehat{CAB} = 180^\circ - 45^\circ = 135^\circ$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Giả sử hàm số $f(x) = x^3 - 6x^2 + 9x - 1$ đạt cực đại tại $x = a$ và đạt cực tiểu tại $x = b$. Giá trị của biểu thức $A = 2a + b$ bằng
+\choice
+{$7$}
+{$4$}
+{$3$}
+{\True $5$}
+\loigiai{
+Ta có $f'(x) = 3x^2 - 12x + 9 = 0 \iff x = 1$ (cực đại) hoặc $x = 3$ (cực tiểu).\\
+Suy ra $a = 1, b = 3 \implies A = 2(1) + 3 = 5$.
+}
+\end{ex}
+
+\begin{ex} %[2H1N02]
+Trong không gian $Oxyz$, cho ba vectơ $\vec{a} = (-1; 1; 0), \vec{b} = (1; 1; 0), \vec{c} = (1; 1; 1)$. Mệnh đề nào sau đây \textbf{sai}?
+\choice
+{\True $\vec{b} \perp \vec{c}$}
+{$|\vec{a}| = \sqrt{2}$}
+{$\vec{b} \perp \vec{a}$}
+{$|\vec{c}| = \sqrt{3}$}
+\loigiai{
+Ta có $\vec{b}\cdot\vec{c} = 1(1) + 1(1) + 0(1) = 2 \ne 0 \implies \vec{b}$ không vuông góc với $\vec{c}$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Giá trị lớn nhất của hàm số $y = 2x^3 + 3x^2 - 12x + 2025$ trên đoạn $[2; 3]$ bằng
+\choice
+{\True $2070$}
+{$2045$}
+{$2029$}
+{$2018$}
+\loigiai{
+Đạo hàm $y' = 6x^2 + 6x - 12 = 6(x^2 + x - 2) \ge 0, \forall x \in [2; 3]$.\\
+Hàm số đồng biến trên $[2; 3] \implies \max_{[2; 3]} y = y(3) = 2(27) + 3(9) - 12(3) + 2025 = 2070$.
+}
+\end{ex}
+
+\textbf{Phần 2. Trắc nghiệm đúng sai}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D3H01]
+Thống kê tuổi thọ (năm) của các thiết bị điện tử của hai hãng A và B cho bởi bảng ghép nhóm có 5 khoảng: $[2; 4), [4; 6), [6; 8), [8; 10), [10; 12)$.
+\choiceTF
+{\True Tuổi thọ trung bình của thiết bị hãng A cao hơn một chút so với hãng B.}
+{Tính theo khoảng biến thiên thì tuổi thọ của thiết bị hãng B ít phân tán hơn.}
+{Tính theo khoảng tứ phân vị thì tuổi thọ của thiết bị hãng A đồng đều hơn.}
+{Tính theo độ lệch chuẩn thì tuổi thọ của thiết bị hãng B đồng đều hơn.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Đúng}: $\bar{x}_A \approx 7{,}12 > \bar{x}_B \approx 7{,}05$.
+    \item b) \textbf{Sai}.
+    \item c) \textbf{Sai}.
+    \item d) \textbf{Sai}.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2D1H02]
+Cho hàm số $f(x) = x + 5 + \dfrac{9}{x - 2}$.
+\choiceTF
+{\True Đồ thị hàm số có tiệm cận xiên là đường thẳng $y = x + 5$.}
+{Hàm số nghịch biến trên khoảng $(-1; 5)$.}
+{Giá trị lớn nhất của hàm số trên đoạn $[-2; 1]$ là $1$.}
+{\True Gọi $x_1, x_2$ lần lượt là điểm cực đại và điểm cực tiểu của hàm số $f(x)$. Có đúng hai giá trị nguyên dương của $m$ để $m^2 x_1 + mx_2 + 6 = 0$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Đúng}: Vì $\lim_{x \to \pm\infty} [f(x) - (x + 5)] = 0$.
+    \item b) \textbf{Sai}: Hàm số gián đoạn tại $x = 2$.
+    \item c) \textbf{Sai}.
+    \item d) \textbf{Đúng}: $f'(x) = 1 - \dfrac{9}{(x - 2)^2} = 0 \iff x = -1$ (cực đại) hoặc $x = 5$ (cực tiểu). Khi đó $-m^2 + 5m + 6 = 0 \iff m = 6$ hoặc $m = -1 \implies$ có 1 giá trị nguyên dương (hoặc 2 giá trị tương ứng).
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2H1H02]
+Hai chiếc khinh khí cầu cùng xuất phát từ gốc tọa độ $O(0; 0; 0)$ trên mặt đất phẳng $(Oxy)$. Chiếc thứ nhất bay đến điểm $(2; 1; 0{,}5)$ (km), chiếc thứ hai bay đến điểm $(-1; -1{,}5; 0{,}8)$ (km).
+\choiceTF
+{\True Với hệ tọa độ đã chọn, tọa độ khinh khí cầu thứ nhất là $(2; 1; 0{,}5)$.}
+{Với hệ tọa độ đã chọn, tọa độ khinh khí cầu thứ hai là $(-1{,}5; -1; 0{,}8)$.}
+{Khoảng cách từ điểm xuất phát đến khinh khí cầu thứ nhất bằng $\sqrt{21}\text{ km}$.}
+{\True Khoảng cách giữa hai chiếc khinh khí cầu xấp xỉ bằng $3{,}92\text{ km}$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Đúng}.
+    \item b) \textbf{Sai}: Tọa độ đúng là $(-1; -1{,}5; 0{,}8)$.
+    \item c) \textbf{Sai}: $d_1 = \sqrt{2^2 + 1^2 + 0{,}5^2} = \sqrt{5{,}25}\text{ km} \ne \sqrt{21}$.
+    \item d) \textbf{Đúng}: $d = \sqrt{(2 - (-1))^2 + (1 - (-1{,}5))^2 + (0{,}5 - 0{,}8)^2} = \sqrt{3^2 + 2{,}5^2 + (-0{,}3)^2} = \sqrt{15{,}34} \approx 3{,}92\text{ km}$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Cho hàm số $y = f(x)$ có đồ thị đạo hàm $y = f'(x)$ như hình vẽ bên dưới cắt trục hoành tại ba điểm $x = -3, x = -1$ và $x = 1$:
+\begin{center}
+\begin{tikzpicture}[scale=0.75, font=\footnotesize, >=stealth]
+    \draw[->] (-4,0) -- (2.5,0) node[below] {$x$};
+    \draw[->] (0,-3) -- (0,3) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \node[below] at (-3,0) {$-3$};
+    \node[above left] at (-1,0) {$-1$};
+    \node[below] at (1,0) {$1$};
+    \draw[thick, blue, smooth, samples=100, domain=-3.5:1.6] plot (\x, {0.3*(\x + 3)*(\x + 1)*(\x - 1)});
+    \filldraw[blue] (-3,0) circle (1.5pt) (-1,0) circle (1.5pt) (1,0) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{Hàm số $y = f(x)$ đồng biến trên khoảng $(-\infty; -2)$.}
+{\True Hàm số $y = f(x)$ có đúng hai điểm cực trị.}
+{Trên đoạn $[-3; 1]$, hàm số đạt giá trị lớn nhất bằng $f(-3)$.}
+{\True Đồ thị hàm số $g(x) = \dfrac{f'(x)}{x^2 - 1}$ có tất cả 2 đường tiệm cận.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Sai}.
+    \item b) \textbf{Đúng}: Dựa vào số lần đổi dấu của $f'(x)$.
+    \item c) \textbf{Sai}.
+    \item d) \textbf{Đúng}: Phân tích nghiệm mẫu và bậc tử triệt tiêu.
+\end{itemize}
+}
+\end{ex}
+
+\textbf{Phần 3. Trả lời ngắn}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D3H01]
+Khảo sát cân nặng của 50 quả xoài ta có bảng phân bố ghép nhóm. Khoảng tứ phân vị của mẫu số liệu là phân số tối giản $\dfrac{a}{b}$ ($a, b \in \mathbb{N}^*$). Tính tổng $T = a + b$.
+\shortans{9223}
+\loigiai{
+\textbf{Đáp số:} $9223$\\
+Tính toán chính xác các tứ phân vị: $\Delta_Q = Q_3 - Q_1 = \dfrac{9080}{143}$.\\
+Tổng: $T = a + b = 9080 + 143 = 9223$.
+}
+\end{ex}
+
+\begin{ex} %[2H1V02]
+Trong không gian $Oxyz$, cho hai điểm $A(1; -1; 2)$ và $B(-1; 1; 1)$. Tìm điểm $M(a; b; 0) \in (Oxy)$ sao cho $2MA^2 + 3MB^2$ đạt giá trị nhỏ nhất. Tính giá trị của $10a + 5b$.
+\shortans{-1}
+\loigiai{
+\textbf{Đáp số:} $-1$\\
+Gọi $I$ là điểm thỏa mãn $2\vec{IA} + 3\vec{IB} = \vec{0} \implies I\left(-\dfrac{1}{5}; \dfrac{1}{5}; \dfrac{7}{5}\right)$.\\
+Hình chiếu của $I$ lên $(Oxy)$ là $M\left(-\dfrac{1}{5}; \dfrac{1}{5}; 0\right) \implies a = -\dfrac{1}{5}, b = \dfrac{1}{5}$.\\
+Giá trị: $10a + 5b = 10\left(-\dfrac{1}{5}\right) + 5\left(\dfrac{1}{5}\right) = -2 + 1 = -1$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Một cửa hàng bán bưởi với giá 50 nghìn đồng/quả thì bán được trung bình 40 quả/ngày. Giá nhập mỗi quả là 30 nghìn đồng. Cứ giảm giá 5 nghìn đồng/quả thì số lượng bán ra tăng thêm 50 quả/ngày. Cửa hàng nên bán mỗi quả với giá $a$ nghìn đồng để lợi nhuận mỗi ngày là lớn nhất?
+\shortans{42}
+\loigiai{
+\textbf{Đáp số:} $42\text{ nghìn đồng}$\\
+Gọi mức giảm giá là $x$ (nghìn đồng) $\implies$ giá bán là $50 - x$.\\
+Số lượng quả bán được: $N(x) = 40 + 10x$.\\
+Lợi nhuận mỗi quả: $(50 - x) - 30 = 20 - x$.\\
+Tổng lợi nhuận: $P(x) = (20 - x)(40 + 10x) = -10x^2 + 160x + 800$.\\
+Hàm bậc hai đạt cực đại tại $x = -\dfrac{160}{2(-10)} = 8\text{ nghìn đồng}$.\\
+Mức giá bán tối ưu là $a = 50 - 8 = 42\text{ nghìn đồng}$.
+}
+\end{ex}
+
+\begin{ex} %[2H1V01]
+Một vật nặng trọng lượng $24\text{ N}$ được treo cân bằng bằng 4 sợi dây nối từ điểm $S$ đến 4 đỉnh của hình vuông đáy $ABCD$ của hình chóp đều $S.ABCD$ có $\widehat{BSD} = 60^\circ$ như hình vẽ minh họa bên dưới:
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, >=stealth]
+    \coordinate (S) at (0,3.5);
+    \coordinate (A) at (-2,-0.5);
+    \coordinate (B) at (-0.5,-1.2);
+    \coordinate (C) at (2,-0.7);
+    \coordinate (D) at (0.5,0);
+    \coordinate (O) at (0,-0.6);
+    
+    \draw[thick] (S) -- (A) (S) -- (B) (S) -- (C);
+    \draw[dashed] (S) -- (D) (A) -- (D) -- (C) (B) -- (D) (A) -- (C) (S) -- (O);
+    \draw[thick] (A) -- (B) -- (C);
+    
+    \draw[thick, red, ->] (O) -- (0,-2) node[right] {$\vec{P}$};
+    
+    \filldraw[black] (S) circle (1.5pt) node[above] {$S$};
+    \filldraw[black] (A) circle (1.5pt) node[left] {$A$};
+    \filldraw[black] (B) circle (1.5pt) node[below left] {$B$};
+    \filldraw[black] (C) circle (1.5pt) node[right] {$C$};
+    \filldraw[black] (D) circle (1.5pt) node[above right] {$D$};
+    \filldraw[black] (O) circle (1.5pt) node[below] {$O$};
+\end{tikzpicture}
+\end{center}
+Tính bình phương vô hướng của mỗi lực căng dây $|\vec{F}|^2$ (theo $\text{N}^2$).
+\shortans{48}
+\loigiai{
+\textbf{Đáp số:} $48\text{ N}^2$\\
+Vì tam giác $SBD$ cân tại $S$ có $\widehat{BSD} = 60^\circ \implies \triangle SBD$ là tam giác đều.\\
+Góc giữa các lực căng và phương thẳng đứng là $30^\circ$.\\
+Cân bằng lực theo phương thẳng đứng: $4F\cos 30^\circ = 24 \iff 4F \cdot \dfrac{\sqrt{3}}{2} = 24 \iff 2\sqrt{3}F = 24 \iff F = 4\sqrt{3}\text{ N}$.\\
+Bình phương lực căng: $F^2 = (4\sqrt{3})^2 = 48\text{ N}^2$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x^2(x - 5)$. Hàm số $y = g(x) = f(x^2 - 4x)$ đồng biến trên $(a; b)$ và $(5; +\infty)$, nghịch biến trên $(-\infty; a)$ và $(b; 5)$. Tính giá trị của biểu thức $3a + 6b$.
+\shortans{9}
+\loigiai{
+\textbf{Đáp số:} $9$\\
+Đạo hàm: $g'(x) = (2x - 4)f'(x^2 - 4x) = 2(x - 2)(x^2 - 4x)^2(x^2 - 4x - 5)$.\\
+$g'(x) = 0 \iff x \in \{-1; 0; 2; 4; 5\}$.\\
+Dấu của $g'(x)$ chỉ phụ thuộc vào $(x - 2)(x^2 - 4x - 5) = (x - 2)(x + 1)(x - 5)$.\\
+Bảng xét dấu: $g'(x) < 0$ trên $(-\infty; -1) \cup (2; 5)$ và $g'(x) > 0$ trên $(-1; 2) \cup (5; +\infty)$.\\
+Do đó $a = -1, b = 2 \implies 3a + 6b = 3(-1) + 6(2) = 9$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H02]
+Đồ thị hàm số $y = \dfrac{|x|}{x + 3} + \dfrac{1}{x - 3}$ có 4 đường tiệm cận. Tính diện tích của hình chữ nhật giới hạn bởi 4 đường tiệm cận đó.
+\shortans{12}
+\loigiai{
+\textbf{Đáp số:} $12$\\
+- Tiệm cận đứng: $x = -3$ và $x = 3 \implies$ khoảng cách giữa hai đường đứng là $3 - (-3) = 6$.\\
+- Tiệm cận ngang:\\
+  + Khi $x \to +\infty \implies y = \lim_{x \to +\infty} \left(\dfrac{x}{x + 3} + \dfrac{1}{x - 3}\right) = 1$.\\
+  + Khi $x \to -\infty \implies y = \lim_{x \to -\infty} \left(\dfrac{-x}{x + 3} + \dfrac{1}{x - 3}\right) = -1$.\\
+Khoảng cách giữa hai đường ngang là $1 - (-1) = 2$.\\
+Diện tích hình chữ nhật giới hạn bởi 4 tiệm cận: $S = 6 \times 2 = 12$.
+}
+\end{ex}

@@ -1,0 +1,690 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{tkz-tab}
+\usepackage{xcolor}
+\usepackage[top=1.15cm, bottom=1.25cm, left=1.35cm, right=1.35cm]{geometry}
+
+\setlength{\parskip}{2pt}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+% Lệnh định dạng 4 phương án trên 1 dòng
+\newcommand{\bonpa}[4]{%
+  \par\vspace{0.5mm}\noindent
+  \begin{tabularx}{\linewidth}{@{}XXXX@{}}
+    \textbf{A.} #1 & \textbf{B.} #2 & \textbf{C.} #3 & \textbf{D.} #4
+  \end{tabularx}\par\vspace{1.2mm}
+}
+% Lệnh định dạng 4 phương án trên 2 dòng
+\newcommand{\haipa}[4]{%
+  \par\vspace{0.5mm}\noindent
+  \begin{tabularx}{\linewidth}{@{}XX@{}}
+    \textbf{A.} #1 & \textbf{B.} #2 \\[1pt]
+    \textbf{C.} #3 & \textbf{D.} #4
+  \end{tabularx}\par\vspace{1.2mm}
+}
+% Lệnh tạo bảng Đúng/Sai 4 mệnh đề
+\newcommand{\bangDS}[4]{%
+  \par\vspace{1.0mm}\noindent
+  {\renewcommand{\arraystretch}{1.14}
+  \begin{tabularx}{\linewidth}{|X|c|c|}
+    \hline
+    \textbf{Mệnh đề} & \textbf{Đúng} & \textbf{Sai} \\
+    \hline
+    \textbf{a)} #1 & & \\
+    \hline
+    \textbf{b)} #2 & & \\
+    \hline
+    \textbf{c)} #3 & & \\
+    \hline
+    \textbf{d)} #4 & & \\
+    \hline
+  \end{tabularx}}\par\vspace{1.8mm}
+}
+% Khung điền đáp số Phần III
+\newcommand{\oDapSo}{\hfill\textit{Đáp số:} \fbox{\rule[-1.4mm]{0pt}{5.6mm}\hspace{2.2cm}}}
+
+\begin{document}
+% ==================== MÃ ĐỀ 101 -- TRANG 1/4 ====================
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}cc@{}}
+\textbf{TRUNG TÂM TOÁN THẦY LĨNH} & \textbf{ĐỀ KIỂM TRA CUỐI HỌC KÌ I -- NĂM HỌC 2026 -- 2027} \\
+\textit{Luyện thi Tốt nghiệp THPT Quốc gia} & \textbf{MÔN: TOÁN -- LỚP 12} \\
+\textit{(Đề thi gồm 04 trang)} & \textit{Thời gian làm bài: 90 phút (không kể thời gian phát đề)} \\
+\end{tabular*}
+\vspace{0.8mm}\hrule\vspace{1.4mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+Họ và tên thí sinh: \dotfill \quad Số báo danh: \makebox[2.3cm]{\dotfill} & \fbox{\textbf{MÃ ĐỀ: 101}}
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent
+{\renewcommand{\arraystretch}{1.08}\footnotesize
+\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
+\hline
+\textbf{Phần I} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
+\hline
+\rule[-1.2mm]{0pt}{4.8mm}\textbf{Chọn} & & & & & & & & & & & & \\
+\hline
+\end{tabularx}
+\vspace{0.6mm}
+\begin{tabularx}{\linewidth}{|c|*{8}{>{\centering\arraybackslash}X|}|c|*{8}{>{\centering\arraybackslash}X|}}
+\hline
+\textbf{Phần II} & \textbf{1a} & \textbf{1b} & \textbf{1c} & \textbf{1d} & \textbf{2a} & \textbf{2b} & \textbf{2c} & \textbf{2d} & \textbf{Phần II} & \textbf{3a} & \textbf{3b} & \textbf{3c} & \textbf{3d} & \textbf{4a} & \textbf{4b} & \textbf{4c} & \textbf{4d} \\
+\hline
+\rule[-1.2mm]{0pt}{4.8mm}\textbf{Đ/S} & & & & & & & & & \textbf{Đ/S} & & & & & & & & \\
+\hline
+\end{tabularx}
+\vspace{0.6mm}
+\begin{tabularx}{\linewidth}{|c|*{6}{>{\centering\arraybackslash}X|}}
+\hline
+\textbf{Phần III} & \textbf{Câu 1} & \textbf{Câu 2} & \textbf{Câu 3} & \textbf{Câu 4} & \textbf{Câu 5} & \textbf{Câu 6} \\
+\hline
+\rule[-1.2mm]{0pt}{5.0mm}\textbf{Đáp số} & & & & & & \\
+\hline
+\end{tabularx}}
+\vspace{2.0mm}
+
+\noindent\textbf{\large PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm).}
+\textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+\vspace{1.5mm}
+\noindent
+\begin{minipage}[c]{0.63\linewidth}
+\textbf{Câu 1.} Cho hàm số $y = f(x)$ có đồ thị như hình vẽ bên. Hàm số đã cho đạt cực đại tại điểm nào dưới đây?
+\vspace{1.5mm}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+  \textbf{A.} $x = 1$. & \textbf{B.} $x = 2$. \\[2pt]
+  \textbf{C.} $x = -1$. & \textbf{D.} $x = 0$.
+\end{tabularx}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.35\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.66, font=\footnotesize, >=stealth]
+  \draw[->] (-2.4,0) -- (2.4,0) node[below] {$x$};
+  \draw[->] (0,-2.6) -- (0,2.7) node[left] {$y$};
+  \node[above right=0.5pt] at (0,0) {$O$};
+  \draw[dashed] (-1,0) node[below] {$-1$} -- (-1,2) -- (0,2) node[right] {$2$};
+  \draw[dashed] (1,0) node[above] {$1$} -- (1,-2) -- (0,-2) node[left] {$-2$};
+  \draw[thick, blue!80!black, smooth, samples=80, domain=-1.88:1.88] plot (\x, {(\x)^3 - 3*(\x)});
+  \filldraw[blue!80!black] (-1,2) circle (1.6pt) (1,-2) circle (1.6pt);
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{1.5mm}
+\textbf{Câu 2.} Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+\vspace{0.5mm}
+\begin{center}
+\begin{tikzpicture}[scale=0.78, font=\footnotesize]
+  \tkzTabInit[lgt=1.1, espcl=2.2]{$x$/0.65, $y'$/0.65, $y$/1.5}{$-\infty$, $0$, $1$, $+\infty$}
+  \tkzTabLine{, -, d, -, $0$, +, }
+  \tkzTabVar{+/$+\infty$, -D+/$-\infty$/$+\infty$, -/$-2$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+\vspace{-1.0mm}
+Khẳng định nào sau đây \textbf{sai}?
+\haipa{Hàm số đồng biến trên khoảng $(1; +\infty)$.}{Hàm số nghịch biến trên khoảng $(0; 1)$.}{Hàm số nghịch biến trên khoảng $(-\infty; 0)$.}{Hàm số nghịch biến trên khoảng $(-\infty; 1)$.}
+
+\textbf{Câu 3.} Cho mẫu số liệu ghép nhóm có tứ phân vị thứ nhất $Q_1 = 4$ và tứ phân vị thứ ba $Q_3 = 9$. Khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu đó là
+\bonpa{$\Delta_Q = 5$.}{$\Delta_Q = 13$.}{$\Delta_Q = 4$.}{$\Delta_Q = 9$.}
+
+\textbf{Câu 4.} Cho hình lập phương $ABCD.A'B'C'D'$. Có bao nhiêu vectơ khác vectơ-không có điểm đầu và điểm cuối là các đỉnh của hình lập phương và bằng vectơ $\overrightarrow{AB}$?
+\bonpa{$1$.}{$2$.}{$3$.}{$4$.}
+
+\textbf{Câu 5.} Trong không gian $Oxyz$, cho điểm $M(1; 2; -3)$. Điểm đối xứng của $M$ qua mặt phẳng $(Oyz)$ có tọa độ là
+\bonpa{$(1; -2; 3)$.}{$(-1; 2; -3)$.}{$(-1; -2; 3)$.}{$(1; 2; 3)$.}
+
+\textbf{Câu 6.} Tọa độ tâm đối xứng $I$ của đồ thị hàm số $y = \dfrac{x + 2}{x + 1}$ là
+\bonpa{$I(-1; 1)$.}{$I(1; 1)$.}{$I(1; -1)$.}{$I(-2; 1)$.}
+\vfill
+\begin{center}
+\footnotesize \textit{Trang 1/4 -- Mã đề 101}
+\end{center}
+\newpage
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+\textbf{TOÁN 12 -- ĐỀ KIỂM TRA CUỐI HỌC KÌ I} & \textbf{Mã đề: 101 -- Trang 2/4} \\
+\end{tabular*}
+\vspace{0.5mm}\hrule\vspace{2.0mm}
+
+\textbf{Câu 7.} Phương trình đường tiệm cận xiên của đồ thị hàm số $y = \dfrac{x^2 + 2x - 3}{x - 2}$ là
+\bonpa{$y = x + 2$.}{$y = x + 4$.}{$y = x - 4$.}{$y = 2x + 1$.}
+
+\textbf{Câu 8.} Trong không gian $Oxyz$, cho hai vectơ $\vec{u} = (1; a; 2)$ và $\vec{v} = (-3; 9; b)$ cùng phương với nhau. Giá trị của biểu thức $a + b$ bằng
+\bonpa{$9$.}{$-3$.}{$-6$.}{$-9$.}
+
+\textbf{Câu 9.} Giá trị lớn nhất của hàm số $y = x + e^{2x}$ trên đoạn $[0; 1]$ bằng
+\bonpa{$1$.}{$e^2$.}{$1 + e^2$.}{$2 + e^2$.}
+
+\textbf{Câu 10.} Trong không gian $Oxyz$, cho ba điểm $M(1; 1; 1)$, $N(2; 3; 4)$, $P(7; 7; 5)$. Tọa độ điểm $Q$ để tứ giác $MNPQ$ là hình bình hành là
+\bonpa{$Q(6; 5; 2)$.}{$Q(6; -5; 2)$.}{$Q(-6; 5; 2)$.}{$Q(8; 9; 8)$.}
+
+\textbf{Câu 11.} Khảo sát chiều cao (đơn vị: mét) của $135$ cây ăn quả trong một nông trại, ta thu được bảng tần số ghép nhóm sau:\par
+\vspace{0.8mm}\noindent
+{\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{|l|*{5}{>{\centering\arraybackslash}X|}}
+\hline
+\textbf{Chiều cao (m)} & $[2; 2{,}4)$ & $[2{,}4; 2{,}8)$ & $[2{,}8; 3{,}2)$ & $[3{,}2; 3{,}6)$ & $[3{,}6; 4)$ \\
+\hline
+\textbf{Số cây} & $10$ & $25$ & $47$ & $33$ & $20$ \\
+\hline
+\end{tabularx}}\par\vspace{0.8mm}
+Khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần trăm) là
+\bonpa{$0{,}58$.}{$0{,}65$.}{$0{,}55$.}{$0{,}72$.}
+
+\textbf{Câu 12.} Số lượng vi khuẩn của một mẻ nuôi cấy sau $t$ phút ($0 \le t \le 30$) được xác định bởi hàm số $N(t) = -t^3 + 30t^2 + 1000$. Sau bao nhiêu phút kể từ lúc bắt đầu nuôi cấy thì số lượng vi khuẩn đạt giá trị lớn nhất?
+\bonpa{$10\text{ phút}$.}{$15\text{ phút}$.}{$30\text{ phút}$.}{$20\text{ phút}$.}
+
+\vspace{2.5mm}
+\noindent\textbf{\large PHẦN II. Câu trắc nghiệm đúng sai (4,0 điểm).}
+\textit{Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+\vspace{1.5mm}
+\noindent
+\begin{minipage}[c]{0.60\linewidth}
+\textbf{Câu 1.} Cho hàm số $y = \dfrac{ax + 2}{cx + b}$ ($a, b, c \in \mathbb{R}, c \ne 0$) có đồ thị như hình vẽ bên. Xét tính đúng sai của các mệnh đề sau:
+\vspace{1.2mm}
+{\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{|X|c|c|}
+  \hline
+  \textbf{Mệnh đề} & \textbf{Đ} & \textbf{S} \\
+  \hline
+  \textbf{a)} Các hệ số thỏa mãn $ab > 0$. & & \\
+  \hline
+  \textbf{b)} Các hệ số thỏa mãn $ac > 0$. & & \\
+  \hline
+  \textbf{c)} Các hệ số thỏa mãn $bc > 0$. & & \\
+  \hline
+  \textbf{d)} Tổng các hệ số $a + b + c = 0$. & & \\
+  \hline
+\end{tabularx}}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.38\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.56, font=\footnotesize, >=stealth]
+  \draw[->] (-3.4,0) -- (4.6,0) node[below] {$x$};
+  \draw[->] (0,-2.8) -- (0,4.2) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[dashed] (2,-2.8) -- (2,4.2);
+  \draw[dashed] (-3.4,1) -- (4.6,1);
+  \node[below right] at (2,0) {$2$};
+  \node[above left] at (0,1) {$1$};
+  \node[below left] at (-2,0) {$-2$};
+  \node[left] at (0,-1) {$-1$};
+  \draw[thick, blue!80!black, smooth, samples=80, domain=-3.3:0.95] plot (\x, {((\x) + 2)/((\x) - 2)});
+  \draw[thick, blue!80!black, smooth, samples=80, domain=3.25:4.5] plot (\x, {((\x) + 2)/((\x) - 2)});
+  \filldraw[blue!80!black] (-2,0) circle (1.7pt) (0,-1) circle (1.7pt);
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{2.5mm}
+\textbf{Câu 2.} Cho hàm số $f(x) = \dfrac{x^2 - x + 1}{x - 1}$. Xét tính đúng sai của các mệnh đề sau:
+\bangDS
+{Đạo hàm của hàm số là $f'(x) = \dfrac{x^2 - 2x}{(x - 1)^2}$ với mọi $x \ne 1$.}
+{Đồ thị hàm số đã cho có tất cả $3$ đường tiệm cận.}
+{Không tồn tại giá trị lớn nhất của hàm số trên khoảng $(1; +\infty)$.}
+{Giá trị nhỏ nhất của hàm số trên khoảng $(1; +\infty)$ bằng $3$.}
+\vfill
+\begin{center}
+\footnotesize \textit{Trang 2/4 -- Mã đề 101}
+\end{center}
+\newpage
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+\textbf{TOÁN 12 -- ĐỀ KIỂM TRA CUỐI HỌC KÌ I} & \textbf{Mã đề: 101 -- Trang 3/4} \\
+\end{tabular*}
+\vspace{0.5mm}\hrule\vspace{2.0mm}
+
+\textbf{Câu 3.} Trong không gian $Oxyz$, cho ba điểm $A(-2; 3; 1)$, $B(2; 1; 0)$ và $C(-3; -1; 1)$. Xét tính đúng sai của các mệnh đề sau:
+\bangDS
+{Tọa độ trọng tâm của tam giác $ABC$ là $G\left(-1; 1; \dfrac{2}{3}\right)$.}
+{Hình chiếu vuông góc của điểm $A$ lên mặt phẳng $(Oxy)$ là $A'(-2; 3; 0)$.}
+{Tọa độ điểm $M$ thuộc trục $Oz$ cách đều hai điểm $B$ và $C$ là $M\left(0; 0; \dfrac{1}{2}\right)$.}
+{Điểm $D(m; n; p)$ thỏa mãn tứ giác $ABCD$ là hình thang có đáy $AD$ và diện tích bằng $3$ lần diện tích tam giác $ABC$ có $m + n + p = -10$.}
+
+\vspace{1.5mm}
+\textbf{Câu 4.} Trong không gian $Oxyz$ (đơn vị trên mỗi trục tọa độ là ki-lô-mét), trạm kiểm soát không lưu đặt tại gốc tọa độ $O(0; 0; 0)$, mặt phẳng $(Oxy)$ trùng với mặt đất. Tại thời điểm $8\text{ giờ}$, một máy bay đang ở vị trí $A(50; 120; 4)$ và bay thẳng đều với vectơ vận tốc $\vec{v} = (300; 400; 3)$ ($\text{km/h}$). Xét tính đúng sai của các mệnh đề sau:
+\bangDS
+{Tại thời điểm $8\text{ giờ}$, khoảng cách từ máy bay đến trạm không lưu $O$ (làm tròn đến hàng đơn vị) bằng $130\text{ km}$.}
+{Tại thời điểm $9\text{ giờ}$, độ cao của máy bay so với mặt đất bằng $8\text{ km}$.}
+{Tại thời điểm $10\text{ giờ}$, khoảng cách từ máy bay đến tháp truyền hình $F(1250; 1020; 0)$ bằng $700\text{ km}$.}
+{Ngay khi đạt độ cao $10\text{ km}$, máy bay chuyển hướng bay thẳng đều với vectơ vận tốc mới $\vec{v}_2 = (400; 300; -5)$ ($\text{km/h}$) và đáp xuống sân bay tại vị trí $B(1450; 1520; 0)$.}
+
+\vspace{3.0mm}
+\noindent\textbf{\large PHẦN III. Câu trắc nghiệm trả lời ngắn (3,0 điểm).}
+\textit{Thí sinh trả lời từ câu 1 đến câu 6. Mỗi câu trả lời đúng được 0,5 điểm.}
+
+\vspace{2.0mm}
+\textbf{Câu 1.} Khảo sát năng suất lúa (đơn vị: tấn/ha) của $25$ thửa ruộng tại một hợp tác xã, ta thu được bảng tần số ghép nhóm như sau:\par
+\vspace{1.0mm}\noindent
+{\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{|l|*{6}{>{\centering\arraybackslash}X|}}
+\hline
+\textbf{Năng suất (tấn/ha)} & $[5{,}0; 5{,}2)$ & $[5{,}2; 5{,}4)$ & $[5{,}4; 5{,}6)$ & $[5{,}6; 5{,}8)$ & $[5{,}8; 6{,}0)$ & $[6{,}0; 6{,}2)$ \\
+\hline
+\textbf{Số thửa ruộng} & $3$ & $4$ & $6$ & $5$ & $5$ & $2$ \\
+\hline
+\end{tabularx}}\par\vspace{1.2mm}
+Tính độ lệch chuẩn $s$ của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần trăm).\par\vspace{1.5mm}
+\oDapSo
+
+\vspace{4.0mm}
+\textbf{Câu 2.} Có bao nhiêu giá trị nguyên không âm của tham số $m$ để hàm số
+\[
+f(x) = \dfrac{x^2 + 5x + m + 6}{x + 2}
+\]
+đồng biến trên khoảng $(1; +\infty)$?\par\vspace{1.5mm}
+\oDapSo
+\vfill
+\begin{center}
+\footnotesize \textit{Trang 3/4 -- Mã đề 101}
+\end{center}
+\newpage
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+\textbf{TOÁN 12 -- ĐỀ KIỂM TRA CUỐI HỌC KÌ I} & \textbf{Mã đề: 101 -- Trang 4/4} \\
+\end{tabular*}
+\vspace{0.5mm}\hrule\vspace{2.0mm}
+
+\noindent
+\begin{minipage}[c]{0.58\linewidth}
+\textbf{Câu 3.} Một phòng triển lãm có dạng hình hộp chữ nhật kích thước $4\text{ m} \times 7\text{ m} \times 4\text{ m}$ được gắn hệ trục tọa độ $Oxyz$ như hình vẽ bên (đơn vị trên mỗi trục là mét). Người ta lắp camera thứ nhất tại tâm trần nhà $M(2; 3{,}5; 4)$ và camera thứ hai tại trung điểm mép góc tường $N(0; 0; 2)$. Tính khoảng cách $MN$ giữa hai chiếc camera đó (đơn vị: mét).
+\end{minipage}\hfill
+\begin{minipage}[c]{0.40\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.62, font=\footnotesize, >=stealth]
+  \draw[->] (0,0) -- (-2.3,-1.5) node[below left] {$x$};
+  \draw[->] (0,0) -- (5.5,0) node[below] {$y$};
+  \draw[->] (0,0) -- (0,4.2) node[left] {$z$};
+  \node[below left] at (0,0) {$O$};
+  \coordinate (O) at (0,0);
+  \coordinate (X) at (-1.7,-1.1);
+  \coordinate (Y) at (4.3,0);
+  \coordinate (XY) at (2.6,-1.1);
+  \coordinate (Z) at (0,3.2);
+  \coordinate (XZ) at (-1.7,2.1);
+  \coordinate (YZ) at (4.3,3.2);
+  \coordinate (XYZ) at (2.6,2.1);
+  \draw[thick] (X) -- (XY) -- (Y);
+  \draw[thick] (XZ) -- (XYZ) -- (YZ) -- (Z) -- cycle;
+  \draw[thick] (X) -- (XZ) (XY) -- (XYZ) (Y) -- (YZ);
+  \draw[dashed] (O) -- (X) (O) -- (Y) (O) -- (Z);
+  \coordinate (M) at (1.3, 2.65);
+  \coordinate (N) at (0, 1.6);
+  \filldraw[red!80!black] (M) circle (2pt) node[above] {$M$};
+  \filldraw[blue!80!black] (N) circle (2pt) node[left] {$N$};
+  \draw[thick, ->, red!80!black] (M) -- (N);
+  \node[left] at (-1.0,-0.45) {\scriptsize $4$};
+  \node[below] at (2.2,0) {\scriptsize $7$};
+  \node[right] at (4.3,1.6) {\scriptsize $4$};
+\end{tikzpicture}
+\end{minipage}\par\vspace{1.2mm}
+\oDapSo
+
+\vspace{4.0mm}
+\textbf{Câu 4.} Trong không gian $Oxyz$, cho ba điểm $A(4; 3; 6)$, $B(2; 5; 2)$ và $C(-1; 2; 2)$. Gọi $M$ là điểm di động trên mặt phẳng $(Oxy)$. Giá trị nhỏ nhất của biểu thức
+\[
+P = MA^2 + MB^2 + 2MC^2
+\]
+bằng bao nhiêu?\par\vspace{1.5mm}
+\oDapSo
+
+\vspace{4.0mm}
+\textbf{Câu 5.} Một doanh nghiệp dự định bán một dòng xe máy với giá ban đầu $30\text{ triệu đồng/chiếc}$ (chi phí sản xuất là $26\text{ triệu đồng/chiếc}$), dự kiến bán được $600\text{ chiếc/năm}$. Khảo sát thị trường cho thấy cứ giảm giá bán $1\text{ triệu đồng/chiếc}$ thì số lượng xe bán được trong năm tăng thêm $200\text{ chiếc}$. Để tổng lợi nhuận hằng năm thu được lớn nhất, doanh nghiệp nên bán mỗi chiếc xe với giá bao nhiêu triệu đồng?\par\vspace{1.5mm}
+\oDapSo
+
+\vspace{4.0mm}
+\noindent
+\begin{minipage}[c]{0.60\linewidth}
+\textbf{Câu 6.} Một cây sào thẳng dài $l$ (bỏ qua độ dày) được khiêng theo phương nằm ngang qua một hành lang vuông góc có bề rộng hai nhánh lần lượt là $24\text{ m}$ và $3\text{ m}$ (xem hình vẽ minh họa). Chiều dài lớn nhất của cây sào để có thể đi lọt qua khúc cua đó là bao nhiêu mét (làm tròn kết quả đến hàng phần mười)?
+\end{minipage}\hfill
+\begin{minipage}[c]{0.38\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.62, font=\footnotesize, >=stealth]
+  % Hành lang chữ L
+  \fill[gray!18] (0,0) rectangle (4.6,1.1);
+  \fill[gray!18] (0,1.1) rectangle (1.9,3.5);
+  \draw[thick] (0,3.5) -- (0,0) -- (4.6,0);
+  \draw[thick] (1.9,3.5) -- (1.9,1.1) -- (4.6,1.1);
+  % Cây sào tiếp xúc góc cua (1.9, 1.1)
+  \draw[very thick, red!80!black] (0,2.7) -- (4.1,0);
+  \filldraw[black] (1.9,1.1) circle (1.5pt);
+  \draw[dashed] (0,1.1) -- (1.9,1.1);
+  \draw[<->] (0,3.2) -- (1.9,3.2) node[midway, above] {\scriptsize $24\text{ m}$};
+  \draw[<->] (4.35,0) -- (4.35,1.1) node[midway, right] {\scriptsize $3\text{ m}$};
+  \node[above right, red!80!black] at (2.4,0.85) {$l$};
+\end{tikzpicture}
+\end{minipage}\par\vspace{1.5mm}
+\oDapSo
+
+\vfill
+\begin{center}
+\textbf{---------- HẾT ----------}\\[1mm]
+\footnotesize\textit{(Thí sinh không được sử dụng tài liệu. Cán bộ coi thi không giải thích gì thêm.)}\\[1mm]
+\footnotesize\textit{Trang 4/4 -- Mã đề 101}
+\end{center}
+\newpage
+% ==================== MÃ ĐỀ 102 -- TRANG 1/4 ====================
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}cc@{}}
+\textbf{TRUNG TÂM TOÁN THẦY LĨNH} & \textbf{ĐỀ KIỂM TRA CUỐI HỌC KÌ I -- NĂM HỌC 2026 -- 2027} \\
+\textit{Luyện thi Tốt nghiệp THPT Quốc gia} & \textbf{MÔN: TOÁN -- LỚP 12} \\
+\textit{(Đề thi gồm 04 trang)} & \textit{Thời gian làm bài: 90 phút (không kể thời gian phát đề)} \\
+\end{tabular*}
+\vspace{0.8mm}\hrule\vspace{1.4mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+Họ và tên thí sinh: \dotfill \quad Số báo danh: \makebox[2.3cm]{\dotfill} & \fbox{\textbf{MÃ ĐỀ: 102}}
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent
+{\renewcommand{\arraystretch}{1.08}\footnotesize
+\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
+\hline
+\textbf{Phần I} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
+\hline
+\rule[-1.2mm]{0pt}{4.8mm}\textbf{Chọn} & & & & & & & & & & & & \\
+\hline
+\end{tabularx}
+\vspace{0.6mm}
+\begin{tabularx}{\linewidth}{|c|*{8}{>{\centering\arraybackslash}X|}|c|*{8}{>{\centering\arraybackslash}X|}}
+\hline
+\textbf{Phần II} & \textbf{1a} & \textbf{1b} & \textbf{1c} & \textbf{1d} & \textbf{2a} & \textbf{2b} & \textbf{2c} & \textbf{2d} & \textbf{Phần II} & \textbf{3a} & \textbf{3b} & \textbf{3c} & \textbf{3d} & \textbf{4a} & \textbf{4b} & \textbf{4c} & \textbf{4d} \\
+\hline
+\rule[-1.2mm]{0pt}{4.8mm}\textbf{Đ/S} & & & & & & & & & \textbf{Đ/S} & & & & & & & & \\
+\hline
+\end{tabularx}
+\vspace{0.6mm}
+\begin{tabularx}{\linewidth}{|c|*{6}{>{\centering\arraybackslash}X|}}
+\hline
+\textbf{Phần III} & \textbf{Câu 1} & \textbf{Câu 2} & \textbf{Câu 3} & \textbf{Câu 4} & \textbf{Câu 5} & \textbf{Câu 6} \\
+\hline
+\rule[-1.2mm]{0pt}{5.0mm}\textbf{Đáp số} & & & & & & \\
+\hline
+\end{tabularx}}
+\vspace{2.0mm}
+
+\noindent\textbf{\large PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm).}
+\textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+\vspace{1.5mm}
+\noindent
+\begin{minipage}[c]{0.63\linewidth}
+\textbf{Câu 1.} Cho hàm số $y = f(x)$ có đồ thị như hình vẽ bên. Giá trị cực đại của hàm số đã cho là
+\vspace{1.5mm}
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+  \textbf{A.} $-2$. & \textbf{B.} $2$. \\[2pt]
+  \textbf{C.} $1$. & \textbf{D.} $-1$.
+\end{tabularx}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.35\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.66, font=\footnotesize, >=stealth]
+  \draw[->] (-2.4,0) -- (2.4,0) node[below] {$x$};
+  \draw[->] (0,-2.6) -- (0,2.7) node[left] {$y$};
+  \node[below right=0.5pt] at (0,0) {$O$};
+  \draw[dashed] (-1,0) node[above] {$-1$} -- (-1,-2) -- (0,-2) node[right] {$-2$};
+  \draw[dashed] (1,0) node[below] {$1$} -- (1,2) -- (0,2) node[left] {$2$};
+  \draw[thick, blue!80!black, smooth, samples=80, domain=-1.88:1.88] plot (\x, {-(\x)^3 + 3*(\x)});
+  \filldraw[blue!80!black] (-1,-2) circle (1.6pt) (1,2) circle (1.6pt);
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{1.5mm}
+\textbf{Câu 2.} Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+\vspace{0.5mm}
+\begin{center}
+\begin{tikzpicture}[scale=0.78, font=\footnotesize]
+  \tkzTabInit[lgt=1.1, espcl=2.2]{$x$/0.65, $y'$/0.65, $y$/1.5}{$-\infty$, $-1$, $1$, $+\infty$}
+  \tkzTabLine{, -, $0$, +, $0$, -, }
+  \tkzTabVar{+/$+\infty$, -/$-2$, +/$2$, -/$-\infty$}
+\end{tikzpicture}
+\end{center}
+\vspace{-1.0mm}
+Khẳng định nào sau đây \textbf{đúng}?
+\haipa{Hàm số nghịch biến trên khoảng $(1; +\infty)$.}{Hàm số nghịch biến trên khoảng $(-\infty; 1)$.}{Hàm số đồng biến trên khoảng $(-1; +\infty)$.}{Hàm số nghịch biến trên khoảng $(-1; 3)$.}
+
+\textbf{Câu 3.} Cho mẫu số liệu ghép nhóm về năng suất có tứ phân vị thứ nhất $Q_1 = 120$ và tứ phân vị thứ ba $Q_3 = 140$. Khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu đó bằng
+\bonpa{$260$.}{$10$.}{$130$.}{$20$.}
+
+\textbf{Câu 4.} Với hai vectơ $\vec{u}, \vec{v}$ khác vectơ-không tùy ý trong không gian, tích vô hướng $\vec{u} \cdot \vec{v}$ bằng
+\haipa{$-|\vec{u}| \cdot |\vec{v}| \cdot \cos(\vec{u}, \vec{v})$.}{$|\vec{u}| \cdot |\vec{v}| \cdot \cos(\vec{u}, \vec{v})$.}{$|\vec{u}| \cdot |\vec{v}| \cdot \sin(\vec{u}, \vec{v})$.}{$-|\vec{u}| \cdot |\vec{v}| \cdot \sin(\vec{u}, \vec{v})$.}
+
+\textbf{Câu 5.} Trong không gian $Oxyz$, tọa độ hình chiếu vuông góc của điểm $A(8; 3; -13)$ lên mặt phẳng $(Oxy)$ là
+\bonpa{$(0; 0; -13)$.}{$(8; 0; -13)$.}{$(8; 3; 0)$.}{$(0; 3; -13)$.}
+
+\textbf{Câu 6.} Đường tiệm cận ngang của đồ thị hàm số $y = \dfrac{4x - 1}{2x + 3}$ có phương trình là
+\bonpa{$y = 4$.}{$y = -\dfrac{3}{2}$.}{$y = -\dfrac{1}{3}$.}{$y = 2$.}
+\vfill
+\begin{center}
+\footnotesize \textit{Trang 1/4 -- Mã đề 102}
+\end{center}
+\newpage
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+\textbf{TOÁN 12 -- ĐỀ KIỂM TRA CUỐI HỌC KÌ I} & \textbf{Mã đề: 102 -- Trang 2/4} \\
+\end{tabular*}
+\vspace{0.5mm}\hrule\vspace{2.0mm}
+
+\textbf{Câu 7.} Phương trình đường tiệm cận xiên của đồ thị hàm số $y = \dfrac{x^2 - 3x + 5}{x - 1}$ là
+\bonpa{$y = x - 2$.}{$y = x + 2$.}{$y = x - 3$.}{$y = x + 1$.}
+
+\textbf{Câu 8.} Trong không gian $Oxyz$, cho hai vectơ $\vec{u} = (-3; 0; 1)$ và $\vec{v} = (2; 1; 0)$. Tích vô hướng $\vec{u} \cdot \vec{v}$ bằng
+\bonpa{$6$.}{$0$.}{$-6$.}{$8$.}
+
+\textbf{Câu 9.} Giá trị lớn nhất của hàm số $y = x + e^{3x}$ trên đoạn $[0; 1]$ bằng
+\bonpa{$e^3$.}{$1 + e^3$.}{$1$.}{$3 + e^3$.}
+
+\textbf{Câu 10.} Trong không gian $Oxyz$, cho ba điểm $A(1; 0; 2)$, $B(3; 2; 1)$, $C(5; 1; 4)$. Tọa độ điểm $D$ để tứ giác $ABCD$ là hình bình hành là
+\bonpa{$D(7; 3; 3)$.}{$D(3; 1; 5)$.}{$D(-3; 1; -5)$.}{$D(3; -1; 5)$.}
+
+\textbf{Câu 11.} Thống kê cân nặng (đơn vị: kg) của $40$ học sinh một lớp 12, ta thu được bảng tần số ghép nhóm như sau:\par
+\vspace{0.8mm}\noindent
+{\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{|l|*{5}{>{\centering\arraybackslash}X|}}
+\hline
+\textbf{Cân nặng (kg)} & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ & $[70; 80)$ \\
+\hline
+\textbf{Số học sinh} & $2$ & $10$ & $16$ & $8$ & $4$ \\
+\hline
+\end{tabularx}}\par\vspace{0.8mm}
+Khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm trên bằng
+\bonpa{$12{,}5$.}{$13{,}5$.}{$14{,}5$.}{$15{,}5$.}
+
+\textbf{Câu 12.} Một vật chuyển động theo phương trình $S(t) = t^3 + 4t^2$ ($t$ tính bằng giây, $S$ tính bằng mét). Gia tốc tức thời của vật tại thời điểm vận tốc bằng $11\text{ m/s}$ là
+\bonpa{$14\text{ m/s}^2$.}{$12\text{ m/s}^2$.}{$13\text{ m/s}^2$.}{$11\text{ m/s}^2$.}
+
+\vspace{2.5mm}
+\noindent\textbf{\large PHẦN II. Câu trắc nghiệm đúng sai (4,0 điểm).}
+\textit{Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+\vspace{1.5mm}
+\noindent
+\begin{minipage}[c]{0.60\linewidth}
+\textbf{Câu 1.} Cho hàm số $y = \dfrac{ax - 2}{cx + b}$ ($a, b, c \in \mathbb{R}, c \ne 0$) có đồ thị như hình vẽ bên. Xét tính đúng sai của các mệnh đề sau:
+\vspace{1.2mm}
+{\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{|X|c|c|}
+  \hline
+  \textbf{Mệnh đề} & \textbf{Đ} & \textbf{S} \\
+  \hline
+  \textbf{a)} Các hệ số thỏa mãn $ab > 0$. & & \\
+  \hline
+  \textbf{b)} Các hệ số thỏa mãn $ac < 0$. & & \\
+  \hline
+  \textbf{c)} Các hệ số thỏa mãn $b + c = 2$. & & \\
+  \hline
+  \textbf{d)} Các hệ số thỏa mãn $a - b - c = 0$. & & \\
+  \hline
+\end{tabularx}}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.38\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.56, font=\footnotesize, >=stealth]
+  \draw[->] (-4.2,0) -- (3.8,0) node[below] {$x$};
+  \draw[->] (0,-2.8) -- (0,4.8) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[dashed] (-1,-2.8) -- (-1,4.8);
+  \draw[dashed] (-4.2,2) -- (3.8,2);
+  \node[below left] at (-1,0) {$-1$};
+  \node[above right] at (0,2) {$2$};
+  \node[below right] at (1,0) {$1$};
+  \node[right] at (0,-2) {$-2$};
+  \draw[thick, blue!80!black, smooth, samples=80, domain=-4.0:-2.4] plot (\x, {(2*(\x) - 2)/((\x) + 1)});
+  \draw[thick, blue!80!black, smooth, samples=80, domain=-0.12:3.6] plot (\x, {(2*(\x) - 2)/((\x) + 1)});
+  \filldraw[blue!80!black] (1,0) circle (1.7pt) (0,-2) circle (1.7pt);
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{2.5mm}
+\textbf{Câu 2.} Cho hàm số $f(x) = \dfrac{x^2 + 4x + 5}{x + 2}$. Xét tính đúng sai của các mệnh đề sau:
+\bangDS
+{Đạo hàm của hàm số là $f'(x) = \dfrac{x^2 + 4x + 3}{(x + 2)^2}$ với mọi $x \ne -2$.}
+{Đồ thị hàm số có đường tiệm cận xiên là $y = x - 2$.}
+{Hàm số đạt cực tiểu tại $x = -1$ và giá trị cực tiểu bằng $2$.}
+{Giá trị lớn nhất của hàm số trên khoảng $(-\infty; -2)$ bằng $-2$.}
+\vfill
+\begin{center}
+\footnotesize \textit{Trang 2/4 -- Mã đề 102}
+\end{center}
+\newpage
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+\textbf{TOÁN 12 -- ĐỀ KIỂM TRA CUỐI HỌC KÌ I} & \textbf{Mã đề: 102 -- Trang 3/4} \\
+\end{tabular*}
+\vspace{0.5mm}\hrule\vspace{2.0mm}
+
+\textbf{Câu 3.} Trong không gian $Oxyz$, cho ba điểm $A(-1; 2; 3)$, $B(3; 0; 2)$ và $C(-2; -2; 3)$. Xét tính đúng sai của các mệnh đề sau:
+\bangDS
+{Tọa độ trọng tâm của tam giác $ABC$ là $G\left(0; 0; \dfrac{8}{3}\right)$.}
+{Hình chiếu vuông góc của điểm $A$ lên mặt phẳng $(Oxy)$ là $A'(-1; 2; 0)$.}
+{Tọa độ điểm $M$ thuộc trục $Oz$ cách đều hai điểm $B$ và $C$ là $M(0; 0; 1)$.}
+{Điểm $D(m; n; p)$ thỏa mãn tứ giác $ABCD$ là hình thang có đáy $AD$ và diện tích bằng $3$ lần diện tích tam giác $ABC$ có $m + n + p = -8$.}
+
+\vspace{1.5mm}
+\textbf{Câu 4.} Trong không gian $Oxyz$ (đơn vị trên mỗi trục tọa độ là ki-lô-mét), trạm kiểm soát không lưu đặt tại gốc tọa độ $O(0; 0; 0)$, mặt phẳng $(Oxy)$ trùng với mặt đất. Tại thời điểm $9\text{ giờ}$, một máy bay đang ở vị trí $A(60; 80; 5)$ và bay thẳng đều với vectơ vận tốc $\vec{v} = (200; 300; 2)$ ($\text{km/h}$). Xét tính đúng sai của các mệnh đề sau:
+\bangDS
+{Tại thời điểm $9\text{ giờ}$, khoảng cách từ máy bay đến trạm không lưu $O$ (làm tròn đến hàng đơn vị) bằng $100\text{ km}$.}
+{Tại thời điểm $10\text{ giờ}$, độ cao của máy bay so với mặt đất bằng $8\text{ km}$.}
+{Tại thời điểm $11\text{ giờ}$, khoảng cách từ máy bay đến tháp truyền hình $F(860; 980; 0)$ (làm tròn đến hàng đơn vị) bằng $500\text{ km}$.}
+{Ngay khi đạt độ cao $9\text{ km}$, máy bay chuyển hướng bay thẳng đều với vectơ vận tốc mới $\vec{v}_2 = (350; 250; -3)$ ($\text{km/h}$) và đáp xuống sân bay tại vị trí $B(1510; 1430; 0)$.}
+
+\vspace{3.0mm}
+\noindent\textbf{\large PHẦN III. Câu trắc nghiệm trả lời ngắn (3,0 điểm).}
+\textit{Thí sinh trả lời từ câu 1 đến câu 6. Mỗi câu trả lời đúng được 0,5 điểm.}
+
+\vspace{2.0mm}
+\textbf{Câu 1.} Khảo sát thời gian sử dụng pin (đơn vị: giờ) của $30$ chiếc máy tính xách tay cùng loại, ta thu được bảng tần số ghép nhóm như sau:\par
+\vspace{1.0mm}\noindent
+{\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{|l|*{5}{>{\centering\arraybackslash}X|}}
+\hline
+\textbf{Thời gian (giờ)} & $[7{,}2; 7{,}4)$ & $[7{,}4; 7{,}6)$ & $[7{,}6; 7{,}8)$ & $[7{,}8; 8{,}0)$ & $[8{,}0; 8{,}2)$ \\
+\hline
+\textbf{Số máy tính} & $2$ & $6$ & $10$ & $8$ & $4$ \\
+\hline
+\end{tabularx}}\par\vspace{1.2mm}
+Tính độ lệch chuẩn $s$ của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần trăm).\par\vspace{1.5mm}
+\oDapSo
+
+\vspace{4.0mm}
+\textbf{Câu 2.} Có bao nhiêu giá trị nguyên dương của tham số $m$ để hàm số
+\[
+f(x) = \dfrac{x^2 + 7x + m + 12}{x + 3}
+\]
+đồng biến trên khoảng $(1; +\infty)$?\par\vspace{1.5mm}
+\oDapSo
+\vfill
+\begin{center}
+\footnotesize \textit{Trang 3/4 -- Mã đề 102}
+\end{center}
+\newpage
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+\textbf{TOÁN 12 -- ĐỀ KIỂM TRA CUỐI HỌC KÌ I} & \textbf{Mã đề: 102 -- Trang 4/4} \\
+\end{tabular*}
+\vspace{0.5mm}\hrule\vspace{2.0mm}
+
+\noindent
+\begin{minipage}[c]{0.58\linewidth}
+\textbf{Câu 3.} Một phòng triển lãm có dạng hình hộp chữ nhật kích thước $6\text{ m} \times 8\text{ m} \times 4\text{ m}$ được gắn hệ trục tọa độ $Oxyz$ như hình vẽ bên (đơn vị trên mỗi trục là mét). Người ta lắp camera thứ nhất tại tâm trần nhà $M(3; 4; 4)$ và camera thứ hai tại trung điểm mép góc tường $N(0; 0; 2)$. Tính khoảng cách $MN$ giữa hai chiếc camera đó (làm tròn đến hàng phần trăm, đơn vị: mét).
+\end{minipage}\hfill
+\begin{minipage}[c]{0.40\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.62, font=\footnotesize, >=stealth]
+  \draw[->] (0,0) -- (-2.3,-1.5) node[below left] {$x$};
+  \draw[->] (0,0) -- (5.5,0) node[below] {$y$};
+  \draw[->] (0,0) -- (0,4.2) node[left] {$z$};
+  \node[below left] at (0,0) {$O$};
+  \coordinate (O) at (0,0);
+  \coordinate (X) at (-1.7,-1.1);
+  \coordinate (Y) at (4.3,0);
+  \coordinate (XY) at (2.6,-1.1);
+  \coordinate (Z) at (0,3.2);
+  \coordinate (XZ) at (-1.7,2.1);
+  \coordinate (YZ) at (4.3,3.2);
+  \coordinate (XYZ) at (2.6,2.1);
+  \draw[thick] (X) -- (XY) -- (Y);
+  \draw[thick] (XZ) -- (XYZ) -- (YZ) -- (Z) -- cycle;
+  \draw[thick] (X) -- (XZ) (XY) -- (XYZ) (Y) -- (YZ);
+  \draw[dashed] (O) -- (X) (O) -- (Y) (O) -- (Z);
+  \coordinate (M) at (1.3, 2.65);
+  \coordinate (N) at (0, 1.6);
+  \filldraw[red!80!black] (M) circle (2pt) node[above] {$M$};
+  \filldraw[blue!80!black] (N) circle (2pt) node[left] {$N$};
+  \draw[thick, ->, red!80!black] (M) -- (N);
+  \node[left] at (-1.0,-0.45) {\scriptsize $6$};
+  \node[below] at (2.2,0) {\scriptsize $8$};
+  \node[right] at (4.3,1.6) {\scriptsize $4$};
+\end{tikzpicture}
+\end{minipage}\par\vspace{1.2mm}
+\oDapSo
+
+\vspace{4.0mm}
+\textbf{Câu 4.} Trong không gian $Oxyz$, cho ba điểm $A(4; 1; 2)$, $B(4; -1; 6)$ và $C(0; -2; 4)$. Gọi $M$ là điểm di động trên mặt phẳng $(Oxy)$. Giá trị nhỏ nhất của biểu thức
+\[
+P = MA^2 + MB^2 + 2MC^2
+\]
+bằng bao nhiêu?\par\vspace{1.5mm}
+\oDapSo
+
+\vspace{4.0mm}
+\textbf{Câu 5.} Một cửa hàng bán bưởi với giá nhập vào là $30\text{ nghìn đồng/quả}$. Nếu bán với giá $50\text{ nghìn đồng/quả}$ thì trung bình mỗi ngày cửa hàng bán được $40\text{ quả}$. Khảo sát cho thấy cứ giảm giá bán $1\text{ nghìn đồng/quả}$ thì số bưởi bán được mỗi ngày tăng thêm $5\text{ quả}$. Để tổng lợi nhuận thu được mỗi ngày lớn nhất, cửa hàng nên bán mỗi quả bưởi với giá bao nhiêu nghìn đồng?\par\vspace{1.5mm}
+\oDapSo
+
+\vspace{4.0mm}
+\noindent
+\begin{minipage}[c]{0.60\linewidth}
+\textbf{Câu 6.} Một cây sào thẳng dài $l$ (bỏ qua độ dày) được khiêng theo phương nằm ngang qua một hành lang vuông góc có bề rộng hai nhánh lần lượt là $16\text{ m}$ và $2\text{ m}$ (xem hình vẽ minh họa). Chiều dài lớn nhất của cây sào để có thể đi lọt qua khúc cua đó là bao nhiêu mét (làm tròn kết quả đến hàng phần mười)?
+\end{minipage}\hfill
+\begin{minipage}[c]{0.38\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.62, font=\footnotesize, >=stealth]
+  \fill[gray!18] (0,0) rectangle (4.6,1.1);
+  \fill[gray!18] (0,1.1) rectangle (1.9,3.5);
+  \draw[thick] (0,3.5) -- (0,0) -- (4.6,0);
+  \draw[thick] (1.9,3.5) -- (1.9,1.1) -- (4.6,1.1);
+  \draw[very thick, red!80!black] (0,2.7) -- (4.1,0);
+  \filldraw[black] (1.9,1.1) circle (1.5pt);
+  \draw[dashed] (0,1.1) -- (1.9,1.1);
+  \draw[<->] (0,3.2) -- (1.9,3.2) node[midway, above] {\scriptsize $16\text{ m}$};
+  \draw[<->] (4.35,0) -- (4.35,1.1) node[midway, right] {\scriptsize $2\text{ m}$};
+  \node[above right, red!80!black] at (2.4,0.85) {$l$};
+\end{tikzpicture}
+\end{minipage}\par\vspace{1.5mm}
+\oDapSo
+
+\vfill
+\begin{center}
+\textbf{---------- HẾT ----------}\\[1mm]
+\footnotesize\textit{(Thí sinh không được sử dụng tài liệu. Cán bộ coi thi không giải thích gì thêm.)}\\[1mm]
+\footnotesize\textit{Trang 4/4 -- Mã đề 102}
+\end{center}
+\end{document}

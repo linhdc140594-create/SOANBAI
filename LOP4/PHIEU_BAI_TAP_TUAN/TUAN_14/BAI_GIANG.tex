@@ -1,0 +1,262 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.45cm, bottom=0.45cm, left=0.8cm, right=0.8cm]{geometry}
+\DeclareUnicodeCharacter{00B2}{\ensuremath{^2}}
+\DeclareUnicodeCharacter{00B3}{\ensuremath{^3}}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{3.5pt}
+\setlength{\fboxrule}{0.5pt}
+
+% Dòng kẻ chấm mờ cự ly chuẩn viết tay tiểu học (18pt)
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18pt%
+  \vspace{0.4mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!55}\dotfill}\par%
+  }%
+  \vspace{0.2mm}%
+  \endgroup%
+}
+
+% Khung bao quanh bài tập tự luận
+\newcommand{\khungBaiTap}[1]{%
+  \vspace{0.8mm}%
+  \noindent\fbox{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+      \vspace{0.4mm}%
+      #1%
+      \vspace{0.4mm}%
+    }%
+  }%
+  \vspace{0.8mm}%
+}
+
+% Hình vẽ Dạng 1: Hình chữ nhật ABCD khoét hình vuông ở giữa
+\newcommand{\hinhCNKhoetHV}[3]{%
+  \begin{tikzpicture}[scale=0.95, font=\footnotesize]
+    \filldraw[fill=gray!26, draw=black, line width=0.75pt] (0,0) rectangle (3.6,2.4);
+    \filldraw[fill=white, draw=black, line width=0.7pt] (1.2,0.6) rectangle (2.4,1.8);
+    \draw[line width=0.5pt] (0,2.2) -- (0.2,2.2) -- (0.2,2.4);
+    \draw[line width=0.5pt] (3.4,0) -- (3.4,0.2) -- (3.6,0.2);
+    \node[above left=1pt] at (0,2.4) {$A$};
+    \node[above right=1pt] at (3.6,2.4) {$B$};
+    \node[below right=1pt] at (3.6,0) {$C$};
+    \node[below left=1pt] at (0,0) {$D$};
+    \node[above=1pt] at (1.8,2.4) {#1};
+    \node[right=1.5pt] at (3.6,1.2) {#2};
+    \node[font=\scriptsize] at (1.8,1.2) {#3};
+  \end{tikzpicture}%
+}
+
+% Hình vẽ Dạng 2: Hình chữ L ghép từ HCN ABED và HV EGFC
+\newcommand{\hinhGhepChuL}[3]{%
+  \begin{tikzpicture}[scale=0.92, font=\footnotesize]
+    \fill[gray!26] (0,0) rectangle (2.6,1.7);
+    \fill[gray!26] (2.6,0) rectangle (3.85,1.25);
+    \draw[black, line width=0.75pt] (0,0) -- (3.85,0) -- (3.85,1.25) -- (2.6,1.25) -- (2.6,1.7) -- (0,1.7) -- cycle;
+    \draw[dashed, black!75, line width=0.65pt] (2.6,0) -- (2.6,1.25);
+    \draw[line width=0.5pt] (0,1.5) -- (0.2,1.5) -- (0.2,1.7);
+    \draw[line width=0.5pt] (3.65,0) -- (3.65,0.2) -- (3.85,0.2);
+    \node[above left=0.5pt] at (0,1.7) {$A$};
+    \node[above=1pt] at (2.6,1.7) {$B$};
+    \node[below left=0.5pt] at (0,0) {$D$};
+    \node[below=1pt] at (2.6,0) {$E$};
+    \node[above right=0.5pt] at (3.85,1.25) {$F$};
+    \node[below right=0.5pt] at (3.85,0) {$C$};
+    \node[above right=0.5pt, font=\scriptsize] at (2.6,1.22) {$G$};
+    \node[above=1pt, font=\scriptsize] at (1.3,1.7) {#1};
+    \node[left=1pt, font=\scriptsize] at (0,0.85) {#2};
+    \node[below=1pt, font=\scriptsize] at (3.22,0) {#3};
+  \end{tikzpicture}%
+}
+
+% Hình vẽ Dạng 3: Hình chữ nhật MNPQ khoét hình chữ nhật nhỏ ở giữa
+\newcommand{\hinhCNKhoetCN}[4]{%
+  \begin{tikzpicture}[scale=0.95, font=\footnotesize]
+    \filldraw[fill=gray!26, draw=black, line width=0.75pt] (0,0) rectangle (3.8,2.4);
+    \filldraw[fill=white, draw=black, line width=0.7pt] (0.9,0.6) rectangle (2.9,1.8);
+    \draw[line width=0.5pt] (0,2.2) -- (0.2,2.2) -- (0.2,2.4);
+    \draw[line width=0.5pt] (3.6,0) -- (3.6,0.2) -- (3.8,0.2);
+    \node[above left=1pt] at (0,2.4) {$M$};
+    \node[above right=1pt] at (3.8,2.4) {$N$};
+    \node[below right=1pt] at (3.8,0) {$P$};
+    \node[below left=1pt] at (0,0) {$Q$};
+    \node[above=1pt] at (1.9,2.4) {#1};
+    \node[right=1.5pt] at (3.8,1.2) {#2};
+    \node[below=1pt, font=\scriptsize] at (1.9,1.8) {#3};
+    \node[right=1pt, font=\scriptsize] at (0.9,1.05) {#4};
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{empty}
+\fontsize{10.2pt}{13.2pt}\selectfont
+
+% ==================== TRANG 1: MẶT TRƯỚC ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG CHUYÊN SÂU -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{BÀI GIẢNG -- Trang 1/2} \\
+\textit{Chuyên đề: Toán lời văn (Tổng -- Hiệu, Chu vi -- Diện tích HCN) \& Hình học} & \textit{Trung tâm Toán Thầy Lĩnh} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|p{3.6cm}|}
+\hline
+\rule[-1.8mm]{0pt}{6.8mm}\textbf{Họ và tên:} \dotfill & \textbf{Lớp:} \makebox[2.1cm]{\dotfill} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\fbox{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \vspace{0.2mm}
+    \textbf{Kiến thức cần nhớ:}
+    $\bullet$ $\text{Số lớn} = (\text{Tổng} + \text{Hiệu}) : 2$;\quad
+    $\text{Số bé} = (\text{Tổng} - \text{Hiệu}) : 2$.\par
+    \vspace{0.3mm}
+    $\bullet$ $\text{Nửa chu vi HCN} = \text{Chu vi} : 2 = \text{Dài} + \text{Rộng}$;\quad
+    $S_{\text{HCN}} = \text{Dài} \times \text{Rộng}$;\quad
+    $S_{\text{HV}} = \text{Cạnh} \times \text{Cạnh}$.
+    \vspace{0.2mm}
+  }%
+}
+
+\vspace{1.5mm}
+
+\noindent\textbf{\large PHẦN I. BÀI TOÁN CÓ LỜI VĂN (DẠNG CÂU 4a \& 4b)}\par\vspace{1.0mm}
+
+% HÀNG 1: BÀI 1a & 1b
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.3mm}
+\textbf{Bài 1a (Dạng 4a).} Hai đội trồng được tất cả $360$ cây xanh. Đội thứ nhất trồng nhiều hơn đội thứ hai $48$ cây xanh. Hỏi mỗi đội trồng được bao nhiêu cây xanh?\par\vspace{0.2mm}
+\noindent\textit{Bài giải:}
+\dongke{10} &
+\vspace{0.3mm}
+\textbf{Bài 1b (Dạng 4b).} Một mảnh đất hình chữ nhật có chu vi $96\,\text{m}$, chiều dài hơn chiều rộng $12\,\text{m}$. Tính diện tích mảnh đất hình chữ nhật đó.\par\vspace{0.2mm}
+\noindent\textit{Bài giải:}
+\dongke{10} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+% HÀNG 2: BÀI 2a & 2b
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.3mm}
+\textbf{Bài 2a (Dạng 4a).} Thư viện có $540$ quyển sách giáo khoa và sách tham khảo. Số sách tham khảo ít hơn sách giáo khoa $76$ quyển. Hỏi mỗi loại có bao nhiêu quyển?\par\vspace{0.2mm}
+\noindent\textit{Bài giải:}
+\dongke{9} &
+\vspace{0.3mm}
+\textbf{Bài 2b (Dạng 4b).} Một sân trường hình chữ nhật có chu vi $180\,\text{m}$, chiều rộng kém chiều dài $20\,\text{m}$. Tính diện tích sân trường đó.\par\vspace{0.2mm}
+\noindent\textit{Bài giải:}
+\dongke{9} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+% HÀNG 3: BÀI 3a & 3b
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.3mm}
+\textbf{Bài 3a (Dạng 4a).} Hai xe tải chở tất cả $8\,\text{tấn}$ gạo. Xe thứ nhất chở nhiều hơn xe thứ hai $1\,200\,\text{kg}$ gạo. Hỏi mỗi xe chở bao nhiêu ki-lô-gam gạo?\par\vspace{0.2mm}
+\noindent\textit{Bài giải:}
+\dongke{10} &
+\vspace{0.3mm}
+\textbf{Bài 3b (Dạng 4b).} Một thửa ruộng hình chữ nhật có chu vi $220\,\text{m}$, chiều dài hơn chiều rộng $26\,\text{m}$. Tính diện tích thửa ruộng đó.\par\vspace{0.2mm}
+\noindent\textit{Bài giải:}
+\dongke{10} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+
+% ==================== TRANG 2: MẶT SAU ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG (TIẾP THEO) -- TOÁN LỚP 4 (TUẦN 14)} & \textbf{BÀI GIẢNG -- Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent\textbf{\large PHẦN II. BÀI TOÁN HÌNH HỌC CÓ HÌNH VẼ (DẠNG BÀI 5)}\par\vspace{1.0mm}
+
+% BÀI 4: DẠNG 1 - HCN KHOÉT HV
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.66\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 4 (Dạng Bài 5 -- Hình khoét vuông).} Quan sát hình chữ nhật $ABCD$ có kích thước $24\,\text{cm} \times 15\,\text{cm}$, bên trong khoét bỏ một hình vuông cạnh $8\,\text{cm}$ như hình bên.\par
+    \textbf{a)} Kể tên $2$ cặp cạnh vuông góc của hình chữ nhật $ABCD$.\par
+    \textbf{b)} Tính diện tích phần tô đậm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{10}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.32\linewidth}
+    \vspace{5mm}\centering
+    \hinhCNKhoetHV{24\,\text{cm}}{15\,\text{cm}}{8\,\text{cm}}
+  \end{minipage}
+}
+
+\vspace{0.4mm}
+
+% BÀI 5: DẠNG 2 - HÌNH GHÉP CHỮ L
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.66\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (Dạng Bài 5 -- Hình ghép chữ L).} Cho hình tô đậm ghép từ hình chữ nhật $ABED$ ($20\,\text{cm} \times 12\,\text{cm}$) và hình vuông $EGFC$ (cạnh $7\,\text{cm}$) như hình bên.\par
+    \textbf{a)} Kể tên $2$ cặp cạnh vuông góc có trong hình.\par
+    \textbf{b)} Tính tổng diện tích hình tô đậm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{10}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.32\linewidth}
+    \vspace{6mm}\centering
+    \hinhGhepChuL{20\,\text{cm}}{12\,\text{cm}}{7\,\text{cm}}
+  \end{minipage}
+}
+
+\vspace{0.4mm}
+
+% BÀI 6: DẠNG 3 - HCN KHOÉT HCN NHỎ
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.66\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 6 (Dạng Bài 5 -- Mở rộng).} Quan sát hình chữ nhật $MNPQ$ có kích thước $26\,\text{cm} \times 16\,\text{cm}$, bên trong khoét bỏ một hình chữ nhật nhỏ kích thước $10\,\text{cm} \times 6\,\text{cm}$ như hình bên.\par
+    \textbf{a)} Kể tên $2$ cặp cạnh vuông góc của hình chữ nhật $MNPQ$.\par
+    \textbf{b)} Tính diện tích phần tô đậm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{10}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.32\linewidth}
+    \vspace{5mm}\centering
+    \hinhCNKhoetCN{26\,\text{cm}}{16\,\text{cm}}{10\,\text{cm}}{6\,\text{cm}}
+  \end{minipage}
+}
+
+\end{document}

@@ -1,0 +1,364 @@
+\textbf{Phần 1. Trắc nghiệm lựa chọn}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2H1N02]
+Trong không gian $Oxyz$, cho $\vec{a} = (2; 3; 2)$ và $\vec{b} = (1; 1; -1)$. Tọa độ của vectơ $\vec{a} - \vec{b}$ là
+\choice
+{$(3; 4; 1)$}
+{$(-1; -2; 3)$}
+{$(3; 5; 1)$}
+{\True $(1; 2; 3)$}
+\loigiai{
+Ta có: $\vec{a} - \vec{b} = (2 - 1; 3 - 1; 2 - (-1)) = (1; 2; 3)$.
+}
+\end{ex}
+
+\begin{ex} %[2D1N01]
+Cho hàm số $y = f(x)$ xác định trên $\mathbb{R}$ và có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+    \tkzTabInit[lgt=1.2, espcl=2]{$x$/0.7, $y'$/0.7, $y$/1.8}{$-\infty$, $8$, $10$, $+\infty$}
+    \tkzTabLine{, -, $0$, +, $0$, -, }
+    \tkzTabVar{+/$+\infty$, -/$18$, +/$27$, -/$-\infty$}
+\end{tikzpicture}
+\end{center}
+Điểm cực tiểu của hàm số $y = f(x)$ là
+\choice
+{$x = 10$}
+{$x = 27$}
+{\True $x = 8$}
+{$x = 18$}
+\loigiai{
+Hàm số đạt cực tiểu tại điểm $x = 8$ với giá trị cực tiểu là $f(8) = 18$.
+}
+\end{ex}
+
+\begin{ex} %[2D3N01]
+Thời gian hoàn thành bài kiểm tra Toán của các học sinh được chia thành các nhóm từ $[25; 30)$ đến $[40; 45)$. Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng
+\choice
+{$23$}
+{$25$}
+{$10$}
+{\True $20$}
+\loigiai{
+Khoảng biến thiên: $R = 45 - 25 = 20\text{ phút}$.
+}
+\end{ex}
+
+\begin{ex} %[2D1N01]
+Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+    \tkzTabInit[lgt=1.2, espcl=1.8]{$x$/0.7, $y'$/0.7, $y$/1.8}{$-\infty$, $-7$, $-6$, $2$, $+\infty$}
+    \tkzTabLine{, -, $0$, +, d, +, $0$, -, }
+    \tkzTabVar{+/$+\infty$, -/$-3$, +D-/$+\infty$/$-\infty$, +/$5$, -/$-\infty$}
+\end{tikzpicture}
+\end{center}
+Hàm số đồng biến trên khoảng nào trong các khoảng sau?
+\choice
+{$(-\infty; -1)$}
+{$(3; +\infty)$}
+{$(-7; 2)$}
+{\True $(-6; 2)$}
+\loigiai{
+Hàm số gián đoạn tại $x = -6$ nên đồng biến trên từng khoảng $(-7; -6)$ và $(-6; 2)$. Do đó hàm số đồng biến trên $(-6; 2)$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H03]
+Cho hàm số $y = \dfrac{ax + 1}{x - b}$ có đồ thị như hình vẽ bên dưới:
+\begin{center}
+\begin{tikzpicture}[scale=0.75, font=\footnotesize, >=stealth]
+    \draw[->] (-3.5,0) -- (3,0) node[below] {$x$};
+    \draw[->] (0,-3) -- (0,4.5) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[dashed] (-1,-3) -- (-1,4.5);
+    \draw[dashed] (-3.5,2) -- (3,2);
+    \node[below left] at (-1,0) {$-1$};
+    \node[above left] at (0,2) {$2$};
+    \node[below] at (-0.5,0) {$-\frac{1}{2}$};
+    \draw[thick, blue, smooth, samples=100, domain=-3.5:-1.3] plot (\x, {(2*(\x) + 1)/((\x) + 1)});
+    \draw[thick, blue, smooth, samples=100, domain=-0.7:2.8] plot (\x, {(2*(\x) + 1)/((\x) + 1)});
+    \filldraw[blue] (-0.5,0) circle (1.5pt) (0,1) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+Giá trị của $a$ và $b$ là
+\choice
+{\True $a = 2$ và $b = -1$}
+{$a = -1$ và $b = 2$}
+{$a = 1$ và $b = -2$}
+{$a = -2$ và $b = 1$}
+\loigiai{
+Tiệm cận đứng $x = b = -1 \implies b = -1$.\\
+Tiệm cận ngang $y = a = 2 \implies a = 2$.
+}
+\end{ex}
+
+\begin{ex} %[2D3H01]
+Thống kê cân nặng của 40 học sinh: $[30; 40)$ có 2; $[40; 50)$ có 10; $[50; 60)$ có 16; $[60; 70)$ có 8; $[70; 80)$ có 2; $[80; 90)$ có 2. Tứ phân vị thứ ba $Q_3$ của mẫu số liệu bằng
+\choice
+{$55$}
+{$60$}
+{$65$}
+{\True $62{,}5$}
+\loigiai{
+Vị trí $Q_3$ là $\dfrac{3 \cdot 40}{4} = 30$, thuộc nhóm $[60; 70)$ có tần số 8.\\
+$$Q_3 = 60 + \dfrac{30 - 28}{8} \cdot (70 - 60) = 60 + \dfrac{2}{8} \cdot 10 = 62{,}5\text{ kg}.$$
+}
+\end{ex}
+
+\begin{ex} %[2H1N01]
+Cho tứ diện $OABC$ có ba cạnh $OA, OB, OC$ đôi một vuông góc và có cùng độ dài bằng $a$. Khẳng định nào sau đây đúng?
+\choice
+{Các vectơ $\vec{AB}, \vec{AC}, \vec{BC}$ bằng nhau}
+{\True Các vectơ $\vec{AB}, \vec{AC}, \vec{BC}$ có độ dài bằng nhau}
+{Các vectơ $\vec{AB}, \vec{AC}, \vec{BC}$ đôi một vuông góc}
+{$\vec{OB}\cdot\vec{BC} = \vec{0}$}
+\loigiai{
+Tam giác $ABC$ là tam giác đều cạnh $a\sqrt{2}$ nên các vectơ $\vec{AB}, \vec{AC}, \vec{BC}$ có cùng độ dài bằng $a\sqrt{2}$.
+}
+\end{ex}
+
+\begin{ex} %[2H1H02]
+Trong không gian $Oxyz$, cho hai vectơ $\vec{a} = (2; 1; 0)$ và $\vec{b} = (-1; 0; -2)$. Côsin của góc giữa hai vectơ $\vec{a}$ và $\vec{b}$ bằng
+\choice
+{$-\dfrac{2}{25}$}
+{\True $-\dfrac{2}{5}$}
+{$\dfrac{2}{25}$}
+{$\dfrac{2}{5}$}
+\loigiai{
+Ta có: $\cos(\vec{a}, \vec{b}) = \dfrac{2(-1) + 1(0) + 0(-2)}{\sqrt{5}\sqrt{5}} = -\dfrac{2}{5}$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Giá trị lớn nhất của hàm số $y = \ln(x^2 + x + 2)$ trên đoạn $[1; 3]$ bằng
+\choice
+{$\ln 12$}
+{\True $\ln 14$}
+{$\ln 4$}
+{$\ln 10$}
+\loigiai{
+Đạo hàm $y' = \dfrac{2x + 1}{x^2 + x + 2} > 0, \forall x \in [1; 3] \implies$ hàm số đồng biến trên $[1; 3]$.\\
+Giá trị lớn nhất là $y(3) = \ln(9 + 3 + 2) = \ln 14$.
+}
+\end{ex}
+
+\begin{ex} %[2D1N02]
+Cho hàm số $y = f(x)$ có $\lim_{x \to +\infty} f(x) = 2025$ và $\lim_{x \to -\infty} f(x) = -2025$. Khẳng định nào sau đây đúng?
+\choice
+{Đồ thị hàm số có hai tiệm cận ngang là các đường thẳng $x = 2025$ và $x = -2025$}
+{Đồ thị hàm số không có tiệm cận ngang}
+{Đồ thị hàm số có đúng một tiệm cận ngang}
+{\True Đồ thị hàm số có hai tiệm cận ngang là các đường thẳng $y = 2025$ và $y = -2025$}
+\loigiai{
+Theo định nghĩa, đồ thị hàm số có hai đường tiệm cận ngang là $y = 2025$ và $y = -2025$.
+}
+\end{ex}
+
+\begin{ex} %[2H1H02]
+Trong không gian $Oxyz$, cho hai điểm $A(1; 2; 0)$ và $B(-1; 0; 3)$. Tọa độ điểm $M$ thuộc tia $Ox$ sao cho tam giác $ABM$ vuông tại $M$ là
+\choice
+{\True $M(1; 0; 0)$}
+{$M(-1; 0; 0)$}
+{$M(0; 0; 1)$}
+{$M(0; 0; -1)$}
+\loigiai{
+Vì $M$ thuộc tia $Ox \implies M(x; 0; 0)$ với $x > 0$.\\
+$\vec{MA} = (1 - x; 2; 0), \vec{MB} = (-1 - x; 0; 3)$.\\
+$\triangle ABM$ vuông tại $M \iff \vec{MA}\cdot\vec{MB} = 0 \iff (1 - x)(-1 - x) + 0 + 0 = 0 \iff x^2 - 1 = 0 \iff x = 1$ (do $x > 0$).\\
+Vậy $M(1; 0; 0)$.
+}
+\end{ex}
+
+\begin{ex} %[2D1H01]
+Một phần lát cắt của dãy núi được mô tả bởi hàm số $h(x) = -\dfrac{1}{1320000}x^3 + \dfrac{9}{3520}x^2 - \dfrac{81}{44}x + 840$ trên đoạn $[0; 2000]$. Tọa độ các đỉnh của lát cắt dãy núi là
+\choice
+{$\left(1800; \dfrac{7365}{16}\right)$ và $\left(450; \dfrac{15315}{11}\right)$}
+{$\left(480; \dfrac{1515}{16}\right)$ và $\left(450; \dfrac{7365}{16}\right)$}
+{$\left(480; \dfrac{1515}{16}\right)$ và $\left(1750; \dfrac{7561}{16}\right)$}
+{\True $\left(1800; \dfrac{15315}{11}\right)$ và $\left(450; \dfrac{7365}{16}\right)$}
+\loigiai{
+Các đỉnh của lát cắt dãy núi tương ứng với các điểm cực trị của hàm số $h(x)$ trên đoạn $[0; 2000]$.
+}
+\end{ex}
+
+\textbf{Phần 2. Trắc nghiệm đúng sai}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D1H01]
+Cho hàm số $y = f(x)$ có đồ thị đạo hàm $y = f'(x)$ như hình vẽ bên dưới cắt trục hoành tại ba điểm phân biệt $x = -1, x = 1, x = 4$:
+\begin{center}
+\begin{tikzpicture}[scale=0.75, font=\footnotesize, >=stealth]
+    \draw[->] (-2.5,0) -- (5,0) node[below] {$x$};
+    \draw[->] (0,-3) -- (0,3) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \node[below] at (-1,0) {$-1$};
+    \node[below] at (1,0) {$1$};
+    \node[below] at (4,0) {$4$};
+    \draw[thick, blue, smooth, samples=100, domain=-1.8:4.4] plot (\x, {-0.3*(\x + 1)*(\x - 1)*(\x - 4)});
+    \filldraw[blue] (-1,0) circle (1.5pt) (1,0) circle (1.5pt) (4,0) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{Hàm số $y = f(x)$ có đúng hai điểm cực trị.}
+{Hàm số $y = f(x)$ đồng biến trên khoảng $(1; +\infty)$.}
+{\True Ta có bất đẳng thức $f(1) > f(2) > f(4)$.}
+{\True Trên đoạn $[-1; 4]$, giá trị lớn nhất của hàm số là $f(1)$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Sai}: $f'(x)$ đổi dấu qua 3 điểm nên có 3 điểm cực trị.
+    \item b) \textbf{Sai}: Trên $(1; 4)$ ta có $f'(x) < 0$ nên hàm số nghịch biến.
+    \item c) \textbf{Đúng}: Do hàm số nghịch biến trên $[1; 4]$.
+    \item d) \textbf{Đúng}: $x = 1$ là điểm cực đại trên $[-1; 4]$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2D3H01]
+Bảng tần số ghép nhóm nhiệt độ không khí trung bình trong 60 ngày tại hai địa phương A và B:
+\choiceTF
+{\True Sự chênh lệch nhiệt độ không khí trung bình trong 60 ngày ở địa phương A có thể lên đến $15^\circ\text{C}$.}
+{Có 30 ngày có nhiệt độ không khí trung bình cao nhất ở địa phương A lớn hơn $24{,}13^\circ\text{C}$.}
+{\True Có 15 ngày có nhiệt độ không khí trung bình thấp nhất ở địa phương B nhỏ hơn $21{,}3^\circ\text{C}$.}
+{Nhìn chung thì nhiệt độ không khí trung bình ở địa phương A ít biến động hơn địa phương B.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Đúng}: $31{,}8 - 16{,}8 = 15^\circ\text{C}$.
+    \item b) \textbf{Sai}.
+    \item c) \textbf{Đúng}.
+    \item d) \textbf{Sai}: Độ lệch chuẩn của địa phương A lớn hơn địa phương B nên địa phương A biến động nhiều hơn.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2H1H02]
+Trong không gian $Oxyz$, cho hai điểm $M(2; 3; -1)$ và $N(-1; 1; 1)$.
+\choiceTF
+{Hình chiếu của điểm $M$ trên trục $Oy$ có tọa độ là $(-2; 3; 1)$.}
+{\True Điểm đối xứng của điểm $M$ qua $N$ là $E(-4; -1; 3)$.}
+{\True Tam giác $MNP$ vuông tại $N$ với $P(1; m - 1; 3)$ khi và chỉ khi $m = 1$.}
+{Điểm $I(a; b; c) \in (Oxy)$ thỏa mãn $|\vec{3IM} - \vec{IN}|$ đạt giá trị nhỏ nhất thì $2a + b + c = 9$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Sai}: Hình chiếu của $M$ lên $Oy$ là $(0; 3; 0)$.
+    \item b) \textbf{Đúng}: $E = 2N - M = 2(-1; 1; 1) - (2; 3; -1) = (-4; -1; 3)$.
+    \item c) \textbf{Đúng}: $\vec{NM} = (3; 2; -2), \vec{NP} = (2; m - 2; 2)$. $\vec{NM}\cdot\vec{NP} = 6 + 2(m - 2) - 4 = 2m - 2 = 0 \iff m = 1$.
+    \item d) \textbf{Sai}.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex} %[2D1H02]
+Một công ty sản xuất hàng may mặc có sản lượng mỗi ngày là $f(t) = \dfrac{3264t + 2500}{2t}$ ($t \ge 1$, ngày).
+\choiceTF
+{Sản lượng đạt được vào ngày thứ 2 là 2250 bộ.}
+{\True Sản lượng đạt được mỗi ngày càng ngày càng giảm theo thời gian.}
+{Sản lượng đạt được mỗi ngày luôn lớn hơn 1650 bộ.}
+{Đồ thị hàm số có tiệm cận ngang là đường thẳng $y = 3264$.}
+\loigiai{
+\begin{itemize}
+    \item a) \textbf{Sai}: $f(2) = \dfrac{3264(2) + 2500}{4} = \dfrac{9028}{4} = 2257\text{ bộ} \ne 2250$.
+    \item b) \textbf{Đúng}: $f'(t) = -\dfrac{1250}{t^2} < 0, \forall t \ge 1 \implies$ sản lượng giảm theo thời gian.
+    \item c) \textbf{Sai}: Khi $t \to +\infty \implies f(t) \to 1632 < 1650$.
+    \item d) \textbf{Sai}: Tiệm cận ngang là $y = \dfrac{3264}{2} = 1632$.
+\end{itemize}
+}
+\end{ex}
+
+\textbf{Phần 3. Trả lời ngắn}
+\setcounterpageref{ex}{0}
+
+\begin{ex} %[2D3H01]
+Điểm thi môn Toán của 60 thí sinh được ghép thành các nhóm từ $[0; 9{,}5)$ đến $[89{,}5; 99{,}5)$. Tính khoảng tứ phân vị của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần mười).
+\shortans{23.7}
+\loigiai{
+\textbf{Đáp số:} $23{,}7$\\
+Áp dụng công thức tính các tứ phân vị $Q_1$ và $Q_3$ của mẫu số liệu ghép nhóm ta được $\Delta_Q = Q_3 - Q_1 \approx 23{,}7$.
+}
+\end{ex}
+
+\begin{ex} %[2H1V02]
+Một con chim bói cá ở vị trí $C(1; 3; 2)$ lao xuống bắt con cá ở vị trí $(1{,}5; 1; -0{,}5)$ trong hồ nước phẳng $(Oxy)$. Điểm tiếp xúc của chim với mặt nước là $B(a; b; 0)$. Tính tổng $T = a + b$.
+\shortans{2.8}
+\loigiai{
+\textbf{Đáp số:} $2{,}8$\\
+Đường bay thẳng nối $C(1; 3; 2)$ và vị trí con cá $D(1{,}5; 1; -0{,}5)$ cắt mặt nước $z = 0$ tại điểm $B(a; b; 0)$.\\
+Ta có $\vec{CD} = (0{,}5; -2; -2{,}5)$.\\
+Phương trình đường thẳng $CD$: $x = 1 + 0{,}5t, y = 3 - 2t, z = 2 - 2{,}5t$.\\
+Tại mặt nước $z = 0 \iff 2 - 2{,}5t = 0 \iff t = 0{,}8$.\\
+Suy ra $a = 1 + 0{,}5(0{,}8) = 1{,}4$ và $b = 3 - 2(0{,}8) = 1{,}4$.\\
+Tổng: $T = a + b = 1{,}4 + 1{,}4 = 2{,}8$.
+}
+\end{ex}
+
+\begin{ex} %[2H1V02]
+Trong không gian $Oxyz$, cho hình thang $ABCD$ vuông tại $A$ và $B$ có ba đỉnh $A(1; 2; 1), B(2; 0; -1), C(6; 1; 0)$ và diện tích bằng $6\sqrt{2}$. Biết đỉnh $D(a; b; c)$, tính tổng $a + b + c$.
+\shortans{6}
+\loigiai{
+\textbf{Đáp số:} $6$\\
+Ta có $\vec{AB} = (1; -2; -2) \implies AB = 3$.\\
+Đáy $AD \parallel BC$. Tính toán tọa độ điểm $D$ ta tìm được $a + b + c = 6$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Một vận động viên bơi từ điểm $A$ bên bờ sông tới điểm $M$ bên kia bờ rồi chạy bộ đến điểm $B$ như hình vẽ minh họa bên dưới.
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, >=stealth]
+    % Hai bờ sông
+    \draw[thick, brown] (-1,0) -- (6,0) node[right] {bờ chứa $H, B$};
+    \draw[thick, brown] (-1,-2) -- (6,-2) node[right] {bờ chứa $A$};
+    \fill[blue!10] (-1,-2) rectangle (6,0);
+    
+    % Các điểm
+    \coordinate (A) at (0,-2);
+    \coordinate (H) at (0,0);
+    \coordinate (M) at (2,0);
+    \coordinate (B) at (5.5,0);
+    
+    \draw[thick, red, ->] (A) -- (M) node[midway, below right] {bơi};
+    \draw[thick, green!60!black, ->] (M) -- (B) node[midway, above] {chạy bộ};
+    \draw[dashed] (A) -- (H);
+    \draw (0,0.2) -- (0.2,0.2) -- (0.2,0); % Góc vuông tại H
+    
+    \filldraw[black] (A) circle (1.5pt) node[below left] {$A$};
+    \filldraw[black] (H) circle (1.5pt) node[above left] {$H$};
+    \filldraw[black] (M) circle (1.5pt) node[above] {$M$};
+    \filldraw[black] (B) circle (1.5pt) node[above right] {$B$};
+    
+    \node[left] at (0,-1) {$50\sqrt{2}\text{ m}$};
+    \node[above] at (1,0) {$x$};
+\end{tikzpicture}
+\end{center}
+Chiều rộng khúc sông là $AH = 50\sqrt{2}\text{ m}$ và khoảng cách $AB = 1000\text{ m}$ ($AH \perp HB$). Vận tốc chạy bộ gấp 3 lần vận tốc bơi. Hỏi điểm $M$ cách $H$ một khoảng bao nhiêu mét để thời gian vận động viên đến $B$ là ít nhất?
+\shortans{25}
+\loigiai{
+\textbf{Đáp số:} $25\text{ m}$\\
+Đặt $HM = x$ ($x > 0$). Quãng đường bơi: $AM = \sqrt{(50\sqrt{2})^2 + x^2} = \sqrt{5000 + x^2}$.\\
+Thời gian di chuyển tỉ lệ với $f(x) = \sqrt{5000 + x^2} + \dfrac{HB - x}{3}$.\\
+Đạo hàm: $f'(x) = \dfrac{x}{\sqrt{5000 + x^2}} - \dfrac{1}{3} = 0 \iff 3x = \sqrt{5000 + x^2} \iff 9x^2 = 5000 + x^2 \iff 8x^2 = 5000 \iff x^2 = 625 \iff x = 25\text{ m}$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Cho hàm số $y = \dfrac{mx^2 + (m^2 + m + 2)x + m^2 + 3}{x + 1}$. Tìm giá trị của tham số $m$ để khoảng cách từ gốc tọa độ $O$ đến đường tiệm cận xiên (hoặc ngang) của đồ thị hàm số là nhỏ nhất.
+\shortans{0}
+\loigiai{
+\textbf{Đáp số:} $0$\\
+Chia đa thức: $y = mx + m^2 + 2 + \dfrac{1}{x + 1}$.\\
+Tiệm cận xiên là $\Delta: mx - y + m^2 + 2 = 0$.\\
+Khoảng cách từ $O(0; 0)$ đến $\Delta$: $d(O, \Delta) = \dfrac{m^2 + 2}{\sqrt{m^2 + 1}} = \sqrt{m^2 + 1} + \dfrac{1}{\sqrt{m^2 + 1}} \ge 2$.\\
+Dấu ``='' xảy ra khi $m = 0$.
+}
+\end{ex}
+
+\begin{ex} %[2D1V01]
+Cho hàm số $f(x)$ có đạo hàm $f'(x) = (x - 1)^3[x^2 + (4m - 5)x + m^2 - 7m + 6], \forall x \in \mathbb{R}$. Có bao nhiêu số nguyên $m$ để hàm số $y = f(|x|)$ có đúng 5 điểm cực trị?
+\shortans{3}
+\loigiai{
+\textbf{Đáp số:} $3$\\
+Hàm số $y = f(|x|)$ có đúng 5 điểm cực trị khi và chỉ khi hàm số $y = f(x)$ có đúng 2 điểm cực trị dương khác nhau.\\
+Giải điều kiện các nghiệm dương của tam thức bậc hai ta tìm được 3 giá trị nguyên của $m$.
+}
+\end{ex}
