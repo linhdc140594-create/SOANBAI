@@ -1,0 +1,158 @@
+{
+  "d1_a": [
+    {
+      "cond": "x \\ge 0, x \\ne 4",
+      "expr": "A = \\left(3 + \\dfrac{x + 2\\sqrt{x}}{\\sqrt{x} + 2}\\right)\\left(3 + \\dfrac{x - 2\\sqrt{x}}{2 - \\sqrt{x}}\\right)",
+      "sym": "(3 + (t**2 + 2*t)/(t + 2))*(3 + (t**2 - 2*t)/(2 - t))",
+      "ans_sym": "9 - t**2",
+      "ans": "9 - x",
+      "step": "\\frac{x+2\\sqrt{x}}{\\sqrt{x}+2}=\\sqrt{x},\\ \\frac{x-2\\sqrt{x}}{2-\\sqrt{x}}=-\\sqrt{x} \\Rightarrow A=(3+\\sqrt{x})(3-\\sqrt{x})=9-x"
+    },
+    {
+      "cond": "x \\ge 0, x \\ne 1",
+      "expr": "B = \\left(4 + \\dfrac{x + \\sqrt{x}}{\\sqrt{x} + 1}\\right)\\left(4 + \\dfrac{x - \\sqrt{x}}{1 - \\sqrt{x}}\\right)",
+      "sym": "(4 + (t**2 + t)/(t + 1))*(4 + (t**2 - t)/(1 - t))",
+      "ans_sym": "16 - t**2",
+      "ans": "16 - x",
+      "step": "\\frac{x+\\sqrt{x}}{\\sqrt{x}+1}=\\sqrt{x},\\ \\frac{x-\\sqrt{x}}{1-\\sqrt{x}}=-\\sqrt{x} \\Rightarrow B=(4+\\sqrt{x})(4-\\sqrt{x})=16-x"
+    },
+    {
+      "cond": "a \\ge 0, a \\ne 1",
+      "expr": "C = \\left(2 + \\dfrac{a + \\sqrt{a}}{\\sqrt{a} + 1}\\right)\\left(2 + \\dfrac{a - \\sqrt{a}}{1 - \\sqrt{a}}\\right)",
+      "sym": "(2 + (t**2 + t)/(t + 1))*(2 + (t**2 - t)/(1 - t))",
+      "ans_sym": "4 - t**2",
+      "ans": "4 - a",
+      "step": "\\frac{a+\\sqrt{a}}{\\sqrt{a}+1}=\\sqrt{a},\\ \\frac{a-\\sqrt{a}}{1-\\sqrt{a}}=-\\sqrt{a} \\Rightarrow C=(2+\\sqrt{a})(2-\\sqrt{a})=4-a"
+    },
+    {
+      "cond": "x \\ge 0, x \\ne 9",
+      "expr": "D = \\left(1 + \\dfrac{x + 3\\sqrt{x}}{\\sqrt{x} + 3}\\right)\\left(\\dfrac{x - 3\\sqrt{x}}{\\sqrt{x} - 3} - 1\\right)",
+      "sym": "(1 + (t**2 + 3*t)/(t + 3))*((t**2 - 3*t)/(t - 3) - 1)",
+      "ans_sym": "t**2 - 1",
+      "ans": "x - 1",
+      "step": "\\frac{x+3\\sqrt{x}}{\\sqrt{x}+3}=\\sqrt{x},\\ \\frac{x-3\\sqrt{x}}{\\sqrt{x}-3}=\\sqrt{x} \\Rightarrow D=(1+\\sqrt{x})(\\sqrt{x}-1)=x-1"
+    }
+  ],
+  "d1_b": [
+    {
+      "cond": "x \\ge 0, x \\ne 4",
+      "expr": "A = \\dfrac{x-4}{\\sqrt{x}-2}",
+      "sym": "(t**2-4)/(t-2)",
+      "ans_sym": "t+2",
+      "ans": "\\sqrt{x}+2",
+      "step": "x-4=(\\sqrt{x}-2)(\\sqrt{x}+2), rút gọn \\sqrt{x}-2."
+    },
+    {
+      "cond": "a \\ge 0, a \\ne 9",
+      "expr": "A = \\dfrac{a-6\\sqrt{a}+9}{\\sqrt{a}-3}",
+      "sym": "(t**2-6*t+9)/(t-3)",
+      "ans_sym": "t-3",
+      "ans": "\\sqrt{a}-3",
+      "step": "a-6\\sqrt{a}+9=(\\sqrt{a}-3)^2, rút gọn \\sqrt{a}-3."
+    },
+    {
+      "cond": "x \\ge 0",
+      "expr": "A = \\dfrac{x-16}{\\sqrt{x}+4}-\\sqrt{x}",
+      "sym": "(t**2-16)/(t+4)-t",
+      "ans_sym": "-4",
+      "ans": "-4",
+      "step": "x-16=(\\sqrt{x}-4)(\\sqrt{x}+4) nên A=\\sqrt{x}-4-\\sqrt{x}=-4."
+    },
+    {
+      "cond": "x > 0, x \\ne 25",
+      "expr": "A = \\dfrac{2(\\sqrt{x}-5)}{x-5\\sqrt{x}}",
+      "sym": "2*(t-5)/(t**2-5*t)",
+      "ans_sym": "2/t",
+      "ans": "\\dfrac{2}{\\sqrt{x}}",
+      "step": "x-5\\sqrt{x}=\\sqrt{x}(\\sqrt{x}-5), rút gọn \\sqrt{x}-5."
+    }
+  ],
+  "d5_lp_b": [
+    {
+      "cond": "x \\ge 0,\\ x \\ne 4",
+      "expr": "A = \\dfrac{1}{\\sqrt{x}-2}-\\dfrac{\\sqrt{x}-2}{x+2\\sqrt{x}+4}-\\dfrac{12}{x\\sqrt{x}-8}",
+      "sym": "1/(t-2) - (t-2)/(t**2+2*t+4) - 12/(t**3-8)",
+      "ans_sym": "6/(t**2+2*t+4)",
+      "ans": "A = \\dfrac{6}{x+2\\sqrt{x}+4}",
+      "step": "x\\sqrt{x}-8=(\\sqrt{x}-2)(x+2\\sqrt{x}+4). MTC = x\\sqrt{x}-8. Tử = (x+2\\sqrt{x}+4)-(\\sqrt{x}-2)^2-12 = 6\\sqrt{x}-12 = 6(\\sqrt{x}-2). Rút gọn (\\sqrt{x}-2) được A = \\dfrac{6}{x+2\\sqrt{x}+4}."
+    },
+    {
+      "cond": "x \\ge 0",
+      "expr": "A = \\dfrac{1}{\\sqrt{x}+2}+\\dfrac{\\sqrt{x}+4}{x-2\\sqrt{x}+4}-\\dfrac{12}{x\\sqrt{x}+8}",
+      "sym": "1/(t+2) + (t+4)/(t**2-2*t+4) - 12/(t**3+8)",
+      "ans_sym": "2*t/(t**2-2*t+4)",
+      "ans": "A = \\dfrac{2\\sqrt{x}}{x-2\\sqrt{x}+4}",
+      "step": "x\\sqrt{x}+8=(\\sqrt{x}+2)(x-2\\sqrt{x}+4). MTC = x\\sqrt{x}+8. Tử = (x-2\\sqrt{x}+4)+(\\sqrt{x}+4)(\\sqrt{x}+2)-12 = 2x+4\\sqrt{x} = 2\\sqrt{x}(\\sqrt{x}+2). Rút gọn (\\sqrt{x}+2) được A = \\dfrac{2\\sqrt{x}}{x-2\\sqrt{x}+4}."
+    },
+    {
+      "cond": "x \\ge 0,\\ x \\ne 9",
+      "expr": "A = \\dfrac{1}{\\sqrt{x}-3}-\\dfrac{\\sqrt{x}+3}{x+3\\sqrt{x}+9}-\\dfrac{27}{x\\sqrt{x}-27}",
+      "sym": "1/(t-3) - (t+3)/(t**2+3*t+9) - 27/(t**3-27)",
+      "ans_sym": "3/(t**2+3*t+9)",
+      "ans": "A = \\dfrac{3}{x+3\\sqrt{x}+9}",
+      "step": "x\\sqrt{x}-27=(\\sqrt{x}-3)(x+3\\sqrt{x}+9). MTC = x\\sqrt{x}-27. Tử = (x+3\\sqrt{x}+9)-(\\sqrt{x}+3)(\\sqrt{x}-3)-27 = 3\\sqrt{x}-9 = 3(\\sqrt{x}-3). Rút gọn (\\sqrt{x}-3) được A = \\dfrac{3}{x+3\\sqrt{x}+9}."
+    }
+  ],
+  "d5_tt_1": [
+    {
+      "cond": "x \\ge 0,\\; x \\ne 1,\\; x \\ne 4",
+      "expr": "P = \\dfrac{\\sqrt{x}}{\\sqrt{x}-1}+\\dfrac{2}{\\sqrt{x}-2}-\\dfrac{2\\sqrt{x}-3}{x-3\\sqrt{x}+2}",
+      "sym": "t/(t-1)+2/(t-2)-(2*t-3)/(t**2-3*t+2)",
+      "ans_sym": "(t-1)/(t-2)",
+      "ans": "P = \\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}",
+      "step": "Có $x-3\\sqrt{x}+2=(\\sqrt{x}-1)(\\sqrt{x}-2)$, MTC là mẫu này. Tử $=\\sqrt{x}(\\sqrt{x}-2)+2(\\sqrt{x}-1)-(2\\sqrt{x}-3)=x-2\\sqrt{x}+1=(\\sqrt{x}-1)^2$. Rút gọn $(\\sqrt{x}-1)$ được $P=\\dfrac{\\sqrt{x}-1}{\\sqrt{x}-2}$."
+    },
+    {
+      "cond": "x \\ge 0,\\; x \\ne 4,\\; x \\ne 9",
+      "expr": "P = \\left(\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-3}-\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}+\\dfrac{\\sqrt{x}-4}{x-5\\sqrt{x}+6}\\right):\\dfrac{3}{\\sqrt{x}+2}",
+      "sym": "((t+1)/(t-3)-t/(t-2)+(t-4)/(t**2-5*t+6))/(3/(t+2))",
+      "ans_sym": "(t+2)/(t-3)",
+      "ans": "P = \\dfrac{\\sqrt{x}+2}{\\sqrt{x}-3}",
+      "step": "Có $x-5\\sqrt{x}+6=(\\sqrt{x}-2)(\\sqrt{x}-3)$. Tử ngoặc $=(\\sqrt{x}+1)(\\sqrt{x}-2)-\\sqrt{x}(\\sqrt{x}-3)+\\sqrt{x}-4=3\\sqrt{x}-6=3(\\sqrt{x}-2)$. Ngoặc $=\\dfrac{3}{\\sqrt{x}-3}$. Khi đó $P=\\dfrac{3}{\\sqrt{x}-3}\\cdot\\dfrac{\\sqrt{x}+2}{3}=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-3}$."
+    },
+    {
+      "cond": "x \\ge 0,\\; x \\ne 4",
+      "expr": "P = \\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}+\\dfrac{3}{\\sqrt{x}+1}-\\dfrac{\\sqrt{x}-8}{x-\\sqrt{x}-2}\\right):\\dfrac{\\sqrt{x}+2}{\\sqrt{x}+1}",
+      "sym": "(t/(t-2)+3/(t+1)-(t-8)/(t**2-t-2))/((t+2)/(t+1))",
+      "ans_sym": "(t+1)/(t-2)",
+      "ans": "P = \\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2}",
+      "step": "Có $x-\\sqrt{x}-2=(\\sqrt{x}-2)(\\sqrt{x}+1)$. Tử ngoặc $=\\sqrt{x}(\\sqrt{x}+1)+3(\\sqrt{x}-2)-(\\sqrt{x}-8)=x+3\\sqrt{x}+2=(\\sqrt{x}+1)(\\sqrt{x}+2)$. Ngoặc $=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}$. Khi đó $P=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}-2}\\cdot\\dfrac{\\sqrt{x}+1}{\\sqrt{x}+2}=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2}$."
+    }
+  ],
+  "d5_tt_2": [
+    {
+      "cond": "x \\ge 0,\\; x \\ne 4",
+      "expr": "P = \\dfrac{2\\sqrt{x}}{\\sqrt{x}+3} + \\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2} - \\dfrac{6\\sqrt{x}+3}{x+\\sqrt{x}-6}",
+      "sym": "2*t/(t+3)+(t+1)/(t-2)-(6*t+3)/(t**2+t-6)",
+      "ans_sym": "3*t/(t+3)",
+      "ans": "P = \\dfrac{3\\sqrt{x}}{\\sqrt{x}+3}",
+      "step": "Mẫu: $x+\\sqrt{x}-6=(\\sqrt{x}-2)(\\sqrt{x}+3)$, nên MTC là $(\\sqrt{x}-2)(\\sqrt{x}+3)$. Tử: $2\\sqrt{x}(\\sqrt{x}-2)+(\\sqrt{x}+1)(\\sqrt{x}+3)-(6\\sqrt{x}+3)=3x-6\\sqrt{x}=3\\sqrt{x}(\\sqrt{x}-2)$. Triệt tiêu $(\\sqrt{x}-2)$ ta được $P=\\dfrac{3\\sqrt{x}}{\\sqrt{x}+3}$."
+    },
+    {
+      "cond": "x \\ge 0,\\; x \\ne 1,\\; x \\ne 9",
+      "expr": "P = \\dfrac{\\sqrt{x}+2}{\\sqrt{x}-3} + \\dfrac{\\sqrt{x}-2}{\\sqrt{x}-1} - \\dfrac{\\sqrt{x}+7}{x-4\\sqrt{x}+3}",
+      "sym": "(t+2)/(t-3)+(t-2)/(t-1)-(t+7)/(t**2-4*t+3)",
+      "ans_sym": "(2*t+1)/(t-1)",
+      "ans": "P = \\dfrac{2\\sqrt{x}+1}{\\sqrt{x}-1}",
+      "step": "Mẫu: $x-4\\sqrt{x}+3=(\\sqrt{x}-1)(\\sqrt{x}-3)$, nên MTC là $(\\sqrt{x}-1)(\\sqrt{x}-3)$. Tử: $(\\sqrt{x}+2)(\\sqrt{x}-1)+(\\sqrt{x}-2)(\\sqrt{x}-3)-(\\sqrt{x}+7)=2x-5\\sqrt{x}-3=(\\sqrt{x}-3)(2\\sqrt{x}+1)$. Triệt tiêu $(\\sqrt{x}-3)$ ta được $P=\\dfrac{2\\sqrt{x}+1}{\\sqrt{x}-1}$."
+    }
+  ],
+  "d5_lp_a2": [
+    {
+      "cond": "x \\ge 0,\\ x \\ne 1",
+      "expr": "P=\\left(\\dfrac{2}{\\sqrt{x}-1}-\\dfrac{\\sqrt{x}+4}{x+\\sqrt{x}+1}-\\dfrac{6}{x\\sqrt{x}-1}\\right)\\cdot\\dfrac{x+\\sqrt{x}+1}{\\sqrt{x}+1}",
+      "sym": "(2/(t-1) - (t+4)/(t**2+t+1) - 6/(t**3-1))*(t**2+t+1)/(t+1)",
+      "ans_sym": "t/(t+1)",
+      "ans": "P=\\dfrac{\\sqrt{x}}{\\sqrt{x}+1}",
+      "step": "Mẫu chung x√x−1=(√x−1)(x+√x+1). Tử của ngoặc: 2(x+√x+1)−(√x+4)(√x−1)−6 = x−√x = √x(√x−1). Ngoặc = √x/(x+√x+1). Nhân với (x+√x+1)/(√x+1) được P = √x/(√x+1)."
+    },
+    {
+      "cond": "x \\ge 0",
+      "expr": "P=\\left(\\dfrac{2}{\\sqrt{x}+1}-\\dfrac{\\sqrt{x}-4}{x-\\sqrt{x}+1}-\\dfrac{6}{x\\sqrt{x}+1}\\right):\\dfrac{\\sqrt{x}+2}{x-\\sqrt{x}+1}",
+      "sym": "(2/(t+1) - (t-4)/(t**2-t+1) - 6/(t**3+1))/((t+2)/(t**2-t+1))",
+      "ans_sym": "t/(t+2)",
+      "ans": "P=\\dfrac{\\sqrt{x}}{\\sqrt{x}+2}",
+      "step": "Mẫu chung x√x+1=(√x+1)(x−√x+1). Tử của ngoặc: 2(x−√x+1)−(√x−4)(√x+1)−6 = x+√x = √x(√x+1). Ngoặc = √x/(x−√x+1). Chia cho (√x+2)/(x−√x+1) được P = √x/(√x+2)."
+    }
+  ]
+}

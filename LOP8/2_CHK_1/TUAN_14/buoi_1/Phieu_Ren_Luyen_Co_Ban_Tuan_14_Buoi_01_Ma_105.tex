@@ -1,0 +1,118 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=0.6cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage[dethi]{ex_test}
+
+\setlength{\parskip}{0pt}
+
+% Dong ke cham mo chuan viet tay
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+% Dinh nghia o bai tap tu luan trong bang cho Trang 1 va Trang 2
+\newcommand{\oBaiTapMot}[3][5]{%
+  \vspace{1.8mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+\newcommand{\oBaiTapHai}[3][6]{%
+  \vspace{1.1mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\begin{document}
+\pagestyle{empty}
+% =============================================================================
+% ========================= MA DE 105 - TRANG 1/2 =============================
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU RÈN LUYỆN CƠ BẢN TOÁN 8 - TUẦN 14 - BUỔI 1} & \textbf{Mã đề: 105 - Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{2.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{2.8mm}
+\noindent\textbf{Bài 1 (5,0 điểm). Rút gọn các biểu thức sau (với điều kiện các phân thức có nghĩa):}
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTapMot[5]{a) (0,5 điểm)}{$\dfrac{7x + 6}{x + 5} - \dfrac{6x + 1}{x + 5}$} & 
+\oBaiTapMot[5]{b) (0,5 điểm)}{$\dfrac{x + 5}{x + 6} + \dfrac{x + 7}{x + 6}$} \\
+\hline
+\oBaiTapMot[5]{c) (0,5 điểm)}{$\dfrac{1}{x - 6} - \dfrac{12}{x^2 - 36}$} & 
+\oBaiTapMot[5]{d) (0,5 điểm)}{$\dfrac{1}{x + 6} + \dfrac{12}{x^2 - 36}$} \\
+\hline
+\oBaiTapMot[5]{e) (0,5 điểm)}{$\dfrac{1}{x} + \dfrac{6}{x^2 - 6x}$} & 
+\oBaiTapMot[5]{f) (0,5 điểm)}{$\dfrac{x^2 - 49}{6x + 36} \cdot \dfrac{x + 6}{x - 7}$} \\
+\hline
+\oBaiTapMot[5]{g) (0,5 điểm)}{$\dfrac{x^2 + 10x + 25}{x - 6} \cdot \dfrac{x^2 - 36}{x + 5}$} & 
+\oBaiTapMot[5]{h) (0,5 điểm)}{$\dfrac{7x - 42}{x^2 - 25} : \dfrac{x - 6}{x + 5}$} \\
+\hline
+\oBaiTapMot[5]{i) (0,5 điểm)}{$\dfrac{x^2 - 36}{6x} : \dfrac{6 - x}{6}$} & 
+\oBaiTapMot[5]{j) (0,5 điểm)}{$\dfrac{x^2 - 7x}{x + 5} : \dfrac{x - 7}{x^2 - 25}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% =============================================================================
+% ========================= MA DE 105 - TRANG 2/2 =============================
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{RÈN LUYỆN RÚT GỌN PHÂN THỨC - TUẦN 14 - BUỔI 1} & \textbf{Mã đề: 105 - Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{2.2mm}
+\noindent\textbf{Bài 2 (5,0 điểm). Thực hiện các phép tính và rút gọn biểu thức sau (giả sử có nghĩa):}
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTapHai[6]{a) (0,5 điểm)}{$\left(\dfrac{1}{x - 5} + \dfrac{1}{x + 5}\right) \cdot \dfrac{x^2 - 25}{x}$} & 
+\oBaiTapHai[6]{b) (0,5 điểm)}{$\left(\dfrac{1}{x - 6} - \dfrac{1}{x + 6}\right) \cdot \dfrac{x^2 - 36}{2}$} \\
+\hline
+\oBaiTapHai[6]{c) (0,5 điểm)}{$\left(\dfrac{x}{x - 6} - \dfrac{36}{x^2 - 6x}\right) : \dfrac{x + 6}{x}$} & 
+\oBaiTapHai[6]{d) (0,5 điểm)}{$\left(\dfrac{x}{x + 5} + \dfrac{5}{x - 5}\right) \cdot \dfrac{x^2 - 25}{x^2 + 25}$} \\
+\hline
+\oBaiTapHai[6]{e) (0,5 điểm)}{$\left(1 + \dfrac{6}{x - 6}\right) \cdot \dfrac{x^2 - 36}{x}$} & 
+\oBaiTapHai[6]{f) (0,5 điểm)}{$\left(1 - \dfrac{7}{x + 7}\right) : \dfrac{x}{x^2 - 49}$} \\
+\hline
+\oBaiTapHai[6]{g) (0,5 điểm)}{$\left(\dfrac{1}{x - 7} + \dfrac{7}{x^2 - 7x}\right) : \dfrac{x + 7}{x^2}$} & 
+\oBaiTapHai[6]{h) (0,5 điểm)}{$\left(\dfrac{6}{x - 5} - \dfrac{6}{x + 5}\right) : \dfrac{10}{x^2 - 25}$} \\
+\hline
+\oBaiTapHai[6]{i) (0,5 điểm)}{$\left(\dfrac{x + 6}{x - 6} - \dfrac{x - 6}{x + 6}\right) : \dfrac{4x}{x^2 - 36}$} & 
+\oBaiTapHai[6]{j) (0,5 điểm)}{$\left(\dfrac{x^2}{x - 6} - x\right) : \dfrac{6x}{x^2 - 36}$} \\
+\hline
+\end{tabularx}
+\end{document}

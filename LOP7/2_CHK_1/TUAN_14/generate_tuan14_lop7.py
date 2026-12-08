@@ -181,10 +181,10 @@ B1_DATA = [
             (r"Tìm $x$ biết $\dfrac{x - 1}{4} = \dfrac{3}{2}$:", "7"),
             (r"Cho $\dfrac{x}{2} = \dfrac{y}{3}$ và $x + y = 25$. Giá trị của $x$ là:", "10"),
             (r"Từ đẳng thức $2 \cdot 9 = 3 \cdot 6$, giá trị của tỉ số $\dfrac{2}{3}$ bằng:", r"\dfrac{6}{9}"),
-            (r"Tổng các tỉ lệ phần trăm trên biểu đồ hình quạt tròn luôn bằng:", r"100\%"),
-            (r"Biểu đồ quạt tròn có 3 phần: $45\%, 30\%$ và $x\%$. Giá trị $x$ là:", "25"),
-            (r"Lớp có $40$ HS, môn Toán chiếm $35\%$. Số HS thích Toán là:", "14"),
-            (r"Hình quạt biểu diễn $25\%$ có số đo góc ở tâm là:", r"90^\circ"),
+            (r"Tìm $x$ biết $\dfrac{15}{x} = \dfrac{3}{4}$:", "20"),
+            (r"Tìm số dương $x$ biết $\dfrac{x}{4} = \dfrac{9}{x}$:", "6"),
+            (r"Cho $\dfrac{x}{3} = \dfrac{y}{5}$ và $y - x = 8$. Giá trị của $y$ là:", "20"),
+            (r"Cho $\dfrac{x}{2} = \dfrac{y}{3} = \dfrac{z}{4}$ và $x + y + z = 27$. Giá trị của $z$ là:", "12"),
             (r"$\triangle ABC$ cân tại $A$ có $\widehat{A} = 40^\circ$. Số đo $\widehat{B}$ là:", r"70^\circ"),
         ],
         "c11": [
@@ -216,10 +216,10 @@ B1_DATA = [
             (r"Tìm $x$ biết $\dfrac{x - 2}{6} = \dfrac{2}{3}$:", "6"),
             (r"Cho $\dfrac{x}{3} = \dfrac{y}{4}$ và $x + y = 28$. Giá trị của $x$ là:", "12"),
             (r"Từ đẳng thức $4 \cdot 6 = 3 \cdot 8$, giá trị của tỉ số $\dfrac{4}{3}$ bằng:", r"\dfrac{8}{6}"),
-            (r"Tổng các tỉ lệ phần trăm trên biểu đồ hình quạt tròn luôn bằng:", r"100\%"),
-            (r"Biểu đồ quạt tròn có 3 phần: $50\%, 20\%$ và $x\%$. Giá trị $x$ là:", "30"),
-            (r"Lớp có $40$ HS, môn Văn chiếm $40\%$. Số HS thích Văn là:", "16"),
-            (r"Hình quạt biểu diễn $50\%$ có số đo góc ở tâm là:", r"180^\circ"),
+            (r"Tìm $x$ biết $\dfrac{12}{x} = \dfrac{4}{5}$:", "15"),
+            (r"Tìm số dương $x$ biết $\dfrac{x}{4} = \dfrac{16}{x}$:", "8"),
+            (r"Cho $\dfrac{x}{2} = \dfrac{y}{5}$ và $y - x = 9$. Giá trị của $y$ là:", "15"),
+            (r"Cho $\dfrac{x}{2} = \dfrac{y}{3} = \dfrac{z}{5}$ và $x + y + z = 30$. Giá trị của $z$ là:", "15"),
             (r"$\triangle ABC$ cân tại $A$ có $\widehat{A} = 50^\circ$. Số đo $\widehat{B}$ là:", r"65^\circ"),
         ],
         "c11": [
@@ -251,10 +251,10 @@ B1_DATA = [
             (r"Tìm $x$ biết $\dfrac{x - 3}{8} = \dfrac{3}{4}$:", "9"),
             (r"Cho $\dfrac{x}{4} = \dfrac{y}{5}$ và $x + y = 36$. Giá trị của $x$ là:", "16"),
             (r"Từ đẳng thức $5 \cdot 8 = 4 \cdot 10$, giá trị của tỉ số $\dfrac{5}{4}$ bằng:", r"\dfrac{10}{8}"),
-            (r"Tổng các tỉ lệ phần trăm trên biểu đồ hình quạt tròn luôn bằng:", r"100\%"),
-            (r"Biểu đồ quạt tròn có 3 phần: $40\%, 35\%$ và $x\%$. Giá trị $x$ là:", "25"),
-            (r"Lớp có $40$ HS, môn Anh chiếm $45\%$. Số HS thích Anh là:", "18"),
-            (r"Hình quạt biểu diễn $10\%$ có số đo góc ở tâm là:", r"36^\circ"),
+            (r"Tìm $x$ biết $\dfrac{18}{x} = \dfrac{6}{7}$:", "21"),
+            (r"Tìm số dương $x$ biết $\dfrac{x}{3} = \dfrac{27}{x}$:", "9"),
+            (r"Cho $\dfrac{x}{3} = \dfrac{y}{7}$ và $y - x = 12$. Giá trị của $y$ là:", "21"),
+            (r"Cho $\dfrac{x}{3} = \dfrac{y}{4} = \dfrac{z}{5}$ và $x + y + z = 24$. Giá trị của $z$ là:", "10"),
             (r"$\triangle ABC$ cân tại $A$ có $\widehat{A} = 60^\circ$. Số đo $\widehat{B}$ là:", r"60^\circ"),
         ],
         "c11": [
@@ -286,10 +286,10 @@ B1_DATA = [
             (r"Tìm $x$ biết $\dfrac{x - 4}{6} = \dfrac{5}{3}$:", "14"),
             (r"Cho $\dfrac{x}{5} = \dfrac{y}{6}$ và $x + y = 44$. Giá trị của $x$ là:", "20"),
             (r"Từ đẳng thức $3 \cdot 10 = 5 \cdot 6$, giá trị của tỉ số $\dfrac{3}{5}$ bằng:", r"\dfrac{6}{10}"),
-            (r"Tổng các tỉ lệ phần trăm trên biểu đồ hình quạt tròn luôn bằng:", r"100\%"),
-            (r"Biểu đồ quạt tròn có 3 phần: $55\%, 15\%$ và $x\%$. Giá trị $x$ là:", "30"),
-            (r"Lớp có $50$ HS, môn Tin chiếm $30\%$. Số HS thích Tin là:", "15"),
-            (r"Hình quạt biểu diễn $20\%$ có số đo góc ở tâm là:", r"72^\circ"),
+            (r"Tìm $x$ biết $\dfrac{20}{x} = \dfrac{5}{6}$:", "24"),
+            (r"Tìm số dương $x$ biết $\dfrac{x}{5} = \dfrac{20}{x}$:", "10"),
+            (r"Cho $\dfrac{x}{4} = \dfrac{y}{7}$ và $y - x = 15$. Giá trị của $y$ là:", "35"),
+            (r"Cho $\dfrac{x}{2} = \dfrac{y}{4} = \dfrac{z}{5}$ và $x + y + z = 33$. Giá trị của $z$ là:", "15"),
             (r"$\triangle ABC$ cân tại $A$ có $\widehat{A} = 80^\circ$. Số đo $\widehat{B}$ là:", r"50^\circ"),
         ],
         "c11": [
@@ -461,12 +461,12 @@ B2_DATA = [
     },
 ]
 
-def run_session(buoi_num, c11_title, c12_title, topic, data):
+def run_session(buoi_num, c11_title, c12_title, topic, data, dk11=6):
     bdir = os.path.join(BASE_DIR, f"buoi_{buoi_num}")
     tex_name = f"Phieu_Kiem_Tra_Tuan_14_Buoi_0{buoi_num}.tex"
     pdf_name = f"Phieu_Kiem_Tra_Tuan_14_Buoi_0{buoi_num}.pdf"
     with open(os.path.join(bdir, tex_name), "w", encoding="utf-8") as f:
-        f.write(build_session_tex(buoi_num, c11_title, c12_title, data))
+        f.write(build_session_tex(buoi_num, c11_title, c12_title, data, dk11=dk11))
     with open(os.path.join(bdir, "DAP_AN_VA_THANG_DIEM.md"), "w", encoding="utf-8") as f:
         f.write(build_dap_an_md(buoi_num, topic, data))
     for _ in (1, 2):
@@ -489,5 +489,5 @@ def run_session(buoi_num, c11_title, c12_title, topic, data):
         if os.path.exists(p): os.remove(p)
 
 if __name__ == "__main__":
-    run_session(1, r"Tìm $x$ (dạng tỉ lệ thức):", r"Tìm $x$ (và $y$), biết:", "Biểu đồ hình quạt tròn & Chuyên sâu Tỉ lệ thức", B1_DATA)
+    run_session(1, r"Tìm $x$ (dạng tỉ lệ thức):", r"Tìm $x$ (và $y$), biết:", "Chuyên sâu Tỉ lệ thức, Dãy tỉ số bằng nhau & Tam giác cân", B1_DATA, dk11=5)
     run_session(2, r"Thực hiện phép tính (hợp lý nếu có thể):", r"Tìm $x$, biết:", "Biểu đồ đoạn thẳng & Tổng ôn Cuối Học Kỳ I", B2_DATA)

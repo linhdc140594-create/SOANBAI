@@ -1,0 +1,466 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage[top=0.6cm, bottom=0.6cm, left=0.8cm, right=0.8cm]{geometry}
+
+\definecolor{mainblue}{RGB}{16, 68, 120}
+\definecolor{subblue}{RGB}{242, 247, 254}
+\definecolor{darkred}{RGB}{168, 32, 28}
+\definecolor{softred}{RGB}{254, 244, 244}
+\definecolor{deepgreen}{RGB}{22, 102, 62}
+\definecolor{softgreen}{RGB}{242, 250, 245}
+
+\newtcolorbox{khungpp}[1][]{
+  colback=subblue, colframe=mainblue, coltitle=white,
+  fonttitle=\bfseries\small\sffamily, title={#1},
+  arc=1.2mm, boxrule=0.65pt,
+  left=2.2mm, right=2.2mm, top=1.0mm, bottom=1.0mm
+}
+
+\newtcolorbox{vidubox}[1][]{
+  colback=white, colframe=mainblue!80, coltitle=white,
+  fonttitle=\bfseries\small\sffamily, title={#1},
+  arc=1.2mm, boxrule=0.55pt,
+  left=2.2mm, right=2.2mm, top=0.9mm, bottom=0.9mm
+}
+
+\newtcolorbox{khungluuy}[1][]{
+  colback=softred, colframe=darkred, coltitle=white,
+  fonttitle=\bfseries\small\sffamily, title={#1},
+  arc=1.2mm, boxrule=0.65pt,
+  left=2.2mm, right=2.2mm, top=0.9mm, bottom=0.9mm
+}
+
+\newtcolorbox{khungmeo}[1][]{
+  colback=softgreen, colframe=deepgreen, coltitle=white,
+  fonttitle=\bfseries\small\sffamily, title={#1},
+  arc=1.2mm, boxrule=0.65pt,
+  left=2.2mm, right=2.2mm, top=0.9mm, bottom=0.9mm
+}
+
+% Dòng kẻ chấm mờ chuẩn viết tay học sinh
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=16.8pt%
+  \vspace{0.5mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!55}\dotfill}\par%
+  }%
+  \vspace{0.4mm}%
+  \endgroup%
+}
+
+% Ô bài tập chuẩn
+\newcommand{\oBaiCan}[5][7]{%
+  \vspace{0.8mm}%
+  \noindent\textbf{\color{mainblue}#2} {\scriptsize\color{gray}(#3)} \textit{\small Với #4, rút gọn:}\par%
+  \vspace{0.5mm}%
+  {\centering\small$\displaystyle #5$\par}%
+  \vspace{0.25mm}%
+  \dongke{#1}%
+}
+
+% Ô bài tập có biểu thức dài (dùng \footnotesize để luôn gọn 1 dòng)
+\newcommand{\oBaiCanNho}[5][7]{%
+  \vspace{0.8mm}%
+  \noindent\textbf{\color{mainblue}#2} {\scriptsize\color{gray}(#3)} \textit{\small Với #4, rút gọn:}\par%
+  \vspace{0.5mm}%
+  {\centering\footnotesize$\displaystyle #5$\par}%
+  \vspace{0.25mm}%
+  \dongke{#1}%
+}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\pagestyle{empty}
+\noindent
+\begin{tabularx}{\linewidth}{|X|r|}
+\hline
+\textbf{\color{mainblue}CHUYÊN ĐỀ TOÁN 9: RÚT GỌN BIỂU THỨC CHỨA CĂN} & \textbf{\color{darkred}LỚP TOÁN THẦY LĨNH} \\
+\textit{Trọn bộ 5 Dạng (mỗi dạng 2 trang A4) --- 49 bài từ 55 Đề thi vào 10 \& 20 bài mở rộng} & \textbf{Trang 1/10} \\
+\hline
+\end{tabularx}
+
+\vspace{1.1mm}
+\begin{khungpp}[I. HỆ THỐNG HẰNG ĐẲNG THỨC CĂN THỨC \& QUY TRÌNH 4 BƯỚC VÀNG]
+\begin{itemize}[leftmargin=*, itemsep=0.3pt, topsep=0.2pt]
+  \item \textbf{Phân tích mẫu chứa căn} ($x \ge 0,\; k > 0$): $x - k^2 = (\sqrt{x} - k)(\sqrt{x} + k)$;\quad $x \pm k\sqrt{x} = \sqrt{x}(\sqrt{x} \pm k)$;\quad $x \pm 2k\sqrt{x} + k^2 = (\sqrt{x} \pm k)^2$.
+  \item \textbf{Quy tắc đổi dấu mẫu:} $k - \sqrt{x} = -(\sqrt{x} - k)$;\quad $k^2 - x = -(x - k^2)$;\quad $\dfrac{A}{k - \sqrt{x}} = -\dfrac{A}{\sqrt{x} - k}$.
+  \item \textbf{Quy trình 4 bước vàng:} \textbf{B1.} Kiểm tra ĐKXĐ $\to$ \textbf{B2.} Rút gọn từng phân thức riêng lẻ (nếu có) và phân tích mẫu thành nhân tử $\to$ \textbf{B3.} Đổi dấu (nếu cần), chọn MTC và quy đồng $\to$ \textbf{B4.} Thu gọn tử, phân tích nhân tử ở tử để triệt tiêu tối đa với mẫu.
+\end{itemize}
+\end{khungpp}
+
+\vspace{1.1mm}
+\noindent\textbf{\color{mainblue}II. DẠNG 1: PHÂN TÍCH TỬ -- MẪU THÀNH NHÂN TỬ \& KHỬ TRỰC TIẾP (2 TRANG)}\par
+\vspace{0.7mm}
+
+\begin{vidubox}[Ví dụ 1 (Đề 03, 28): Với $x \ge 0,\; x \ne 9$, rút gọn $B = \left(2 + \dfrac{x + 3\sqrt{x}}{\sqrt{x} + 3}\right)\left(2 + \dfrac{x - 3\sqrt{x}}{3 - \sqrt{x}}\right)$]
+\textbf{Lời giải:} Với $x \ge 0,\; x \ne 9$, đặt $\sqrt{x}$ làm nhân tử chung ở tử và đổi dấu $3 - \sqrt{x} = -(\sqrt{x} - 3)$ để khử trực tiếp:
+\[
+B = \left(2 + \dfrac{\sqrt{x}(\sqrt{x} + 3)}{\sqrt{x} + 3}\right)\left(2 - \dfrac{\sqrt{x}(\sqrt{x} - 3)}{\sqrt{x} - 3}\right) = (2 + \sqrt{x})(2 - \sqrt{x}) = 4 - x.
+\]
+\end{vidubox}
+
+\vspace{0.9mm}
+\noindent\textbf{Luyện tập Dạng 1 (Phần 1) — Rút gọn các biểu thức sau:}\par
+\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiCan[7]{Bài 1.}{Đề 25}{$x \ge 0,\; x \ne 1$}{B = \left(1 + \dfrac{x + \sqrt{x}}{1 + \sqrt{x}}\right)\left(1 + \dfrac{x - \sqrt{x}}{1 - \sqrt{x}}\right)} &
+\oBaiCan[7]{Bài 2.}{Đề 06, 12}{$x > 0,\; x \ne 9$}{B = \left(\dfrac{1}{\sqrt{x}} + \dfrac{1}{3 - \sqrt{x}}\right) : \dfrac{1}{3 - \sqrt{x}}} \tabularnewline
+\hline
+\oBaiCan[7]{Bài 3.}{Đề 17}{$x > 0$}{P = \left(\dfrac{1}{\sqrt{x} + 2} - \dfrac{1}{\sqrt{x}}\right) : \dfrac{2}{\sqrt{x} + 2}} &
+\oBaiCan[7]{Bài 4.}{Đề 18}{$x > 0,\; x \ne 1$}{P = \left(\dfrac{1}{\sqrt{x} - 1} - \dfrac{1}{\sqrt{x}}\right)\left(1 - \dfrac{1}{\sqrt{x}}\right)} \tabularnewline
+\hline
+\oBaiCan[8]{Bài 5.}{Đề 27}{$a > 0,\; a \ne 1$}{P = \left(\dfrac{1}{\sqrt{a} + 1} - \dfrac{a}{a + \sqrt{a}}\right) : \dfrac{\sqrt{a} - 1}{2\sqrt{a} + 2}} &
+\oBaiCan[8]{Bài 6.}{Đề 45}{$x > 0,\; x \ne 4$}{P = \dfrac{x - 4}{\sqrt{x} + 2} \cdot \left(\dfrac{1}{x - 2\sqrt{x}} - \dfrac{1}{\sqrt{x}}\right)} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|r|}
+\hline
+\textbf{\color{mainblue}RÚT GỌN BIỂU THỨC CHỨA CĂN \;|\; DẠNG 1 (TIẾP): PHÂN TÍCH NHÂN TỬ \& TÍCH HAI NGOẶC} & \textbf{Trang 2/10} \\
+\hline
+\end{tabularx}
+
+\vspace{1.1mm}
+\noindent\textbf{Luyện tập Dạng 1 (Phần 2) — Rèn luyện phân tích hằng đẳng thức và khử trực tiếp:}\par
+\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiCan[8]{Bài 7.}{Mở rộng}{$x \ge 0,\; x \ne 4$}{A = \dfrac{x - 4}{\sqrt{x} - 2}} &
+\oBaiCan[8]{Bài 8.}{Mở rộng}{$a \ge 0,\; a \ne 9$}{A = \dfrac{a - 6\sqrt{a} + 9}{\sqrt{a} - 3}} \tabularnewline
+\hline
+\oBaiCan[8]{Bài 9.}{Mở rộng}{$x \ge 0$}{A = \dfrac{x - 16}{\sqrt{x} + 4} - \sqrt{x}} &
+\oBaiCan[8]{Bài 10.}{Mở rộng}{$x > 0,\; x \ne 25$}{A = \dfrac{2(\sqrt{x} - 5)}{x - 5\sqrt{x}}} \tabularnewline
+\hline
+\oBaiCan[9]{Bài 11.}{Mở rộng}{$x \ge 0,\; x \ne 4$}{A = \left(3 + \dfrac{x + 2\sqrt{x}}{\sqrt{x} + 2}\right)\left(3 + \dfrac{x - 2\sqrt{x}}{2 - \sqrt{x}}\right)} &
+\oBaiCan[9]{Bài 12.}{Mở rộng}{$x \ge 0,\; x \ne 1$}{B = \left(4 + \dfrac{x + \sqrt{x}}{\sqrt{x} + 1}\right)\left(4 + \dfrac{x - \sqrt{x}}{1 - \sqrt{x}}\right)} \tabularnewline
+\hline
+\oBaiCan[9]{Bài 13.}{Mở rộng}{$a \ge 0,\; a \ne 1$}{C = \left(2 + \dfrac{a + \sqrt{a}}{\sqrt{a} + 1}\right)\left(2 + \dfrac{a - \sqrt{a}}{1 - \sqrt{a}}\right)} &
+\oBaiCan[9]{Bài 14.}{Mở rộng}{$x \ge 0,\; x \ne 9$}{D = \left(1 + \dfrac{x + 3\sqrt{x}}{\sqrt{x} + 3}\right)\left(\dfrac{x - 3\sqrt{x}}{\sqrt{x} - 3} - 1\right)} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|r|}
+\hline
+\textbf{\color{mainblue}RÚT GỌN BIỂU THỨC CHỨA CĂN \;|\; DẠNG 2: MẪU ĐẶT NHÂN TỬ CHUNG $\sqrt{x}(\sqrt{x} \pm k)$} & \textbf{Trang 3/10} \\
+\hline
+\end{tabularx}
+
+\vspace{1.1mm}
+\begin{khungpp}[PHƯƠNG PHÁP GIẢI DẠNG 2: QUY ĐỒNG MẪU CHUNG DẠNG $\sqrt{x}(\sqrt{x} \pm k)$]
+\begin{itemize}[leftmargin=*, itemsep=0.3pt, topsep=0pt]
+  \item \textbf{Dấu hiệu:} Trong ngoặc có hai mẫu dạng $\sqrt{x} \pm k$ và $x \pm k\sqrt{x}$. Phân tích $x \pm k\sqrt{x} = \sqrt{x}(\sqrt{x} \pm k)$, khi đó \textbf{MTC chính là $\sqrt{x}(\sqrt{x} \pm k)$} (nhân tử phụ của phân thức còn lại chỉ là $\sqrt{x}$).
+  \item \textbf{Phép chia phân thức:} Đổi phép chia ``$:$'' thành phép nhân nghịch đảo, đồng thời phân tích tử/mẫu của phân thức ngoài ngoặc (như $2\sqrt{x} + 4 = 2(\sqrt{x} + 2)$) để triệt tiêu gọn gàng.
+\end{itemize}
+\end{khungpp}
+
+\vspace{1.1mm}
+\begin{vidubox}[Ví dụ 2 (Đề 04): Với $a > 0,\; a \ne 1$, rút gọn $P = \left(\dfrac{1}{\sqrt{a} + 2} - \dfrac{1}{a + 2\sqrt{a}}\right) : \dfrac{\sqrt{a} - 1}{2\sqrt{a} + 4}$]
+\textbf{Lời giải:} Với $a > 0,\; a \ne 1$, ta có $a + 2\sqrt{a} = \sqrt{a}(\sqrt{a} + 2)$ và $2\sqrt{a} + 4 = 2(\sqrt{a} + 2)$, nên:
+\[
+P = \left(\dfrac{1}{\sqrt{a} + 2} - \dfrac{1}{\sqrt{a}(\sqrt{a} + 2)}\right) \cdot \dfrac{2(\sqrt{a} + 2)}{\sqrt{a} - 1} = \dfrac{\sqrt{a} - 1}{\sqrt{a}(\sqrt{a} + 2)} \cdot \dfrac{2(\sqrt{a} + 2)}{\sqrt{a} - 1} = \dfrac{2}{\sqrt{a}}.
+\]
+\end{vidubox}
+
+\vspace{0.9mm}
+\noindent\textbf{Luyện tập Dạng 2 (Phần 1) — Rút gọn các biểu thức sau:}\par
+\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiCan[8]{Bài 15.}{Đề 23, 43}{$x > 0$}{P = \left(\dfrac{1}{\sqrt{x} + 2} + \dfrac{1}{x + 2\sqrt{x}}\right) : \dfrac{\sqrt{x} + 1}{2\sqrt{x} + 4}} &
+\oBaiCan[8]{Bài 16.}{Đề 29, 35}{$a > 0,\; a \ne 1$}{P = \left(\dfrac{1}{\sqrt{a} + 1} - \dfrac{1}{a + \sqrt{a}}\right) : \dfrac{\sqrt{a} - 1}{2\sqrt{a} + 2}} \tabularnewline
+\hline
+\oBaiCan[8]{Bài 17.}{Đề 52}{$a > 0,\; a \ne 1$}{P = \left(\dfrac{1}{\sqrt{a} + 1} - \dfrac{1}{a + \sqrt{a}}\right) : \dfrac{\sqrt{a} - 1}{\sqrt{a} + 1}} &
+\oBaiCan[8]{Bài 18.}{Đề 09, 54}{$x > 0$}{P = \left(\dfrac{2}{\sqrt{x} + 1} - \dfrac{\sqrt{x} - 2}{x + \sqrt{x}}\right) : \dfrac{2}{\sqrt{x} + 1}} \tabularnewline
+\hline
+\oBaiCan[9]{Bài 19.}{Đề 38}{$a > 0,\; a \ne 4$}{P = \left(\dfrac{1}{2 - \sqrt{a}} + \dfrac{1}{2\sqrt{a} - a}\right) : \dfrac{\sqrt{a} + 1}{2 - \sqrt{a}}} &
+\oBaiCan[9]{Bài 20.}{Đề 47}{$x > 0,\; x \ne 1$}{A = \left(\dfrac{1}{\sqrt{x} - 1} - \dfrac{1}{x - \sqrt{x}}\right) : \dfrac{\sqrt{x} + 1}{3\sqrt{x}}} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|r|}
+\hline
+\textbf{\color{mainblue}RÚT GỌN BIỂU THỨC CHỨA CĂN \;|\; DẠNG 2 (TIẾP): KẾT HỢP HẰNG ĐẲNG THỨC $(\sqrt{x} \pm k)^2$} & \textbf{Trang 4/10} \\
+\hline
+\end{tabularx}
+
+\vspace{1.1mm}
+\begin{khungluuy}[CẢNH BÁO TRÁNH BẪY THƯỜNG GẶP Ở DẠNG 2]
+\begin{itemize}[leftmargin=*, itemsep=0.3pt, topsep=0pt]
+  \item \textbf{Nhận diện bình phương đầy đủ:} $x - 2\sqrt{x} + 1 = (\sqrt{x} - 1)^2$;\quad $x - 4\sqrt{x} + 4 = (\sqrt{x} - 2)^2$;\quad $x + 4\sqrt{x} + 4 = (\sqrt{x} + 2)^2$;\quad $x - 10\sqrt{x} + 25 = (\sqrt{x} - 5)^2$.
+  \item \textbf{Bẫy dấu trừ trước phân thức:} Khi trừ hai phân thức cùng mẫu, \textbf{bắt buộc đóng ngoặc tử thức thứ hai} rồi mới phá ngoặc đổi dấu.
+\end{itemize}
+\end{khungluuy}
+
+\vspace{1.1mm}
+\noindent\textbf{Luyện tập Dạng 2 (Phần 2) — Rút gọn các biểu thức sau:}\par
+\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiCan[10]{Bài 21.}{Đề 07}{$x > 0,\; x \ne 9,\; x \ne 25$}{B = \left(\dfrac{x + 25}{x - 3\sqrt{x}} - \dfrac{10}{\sqrt{x} - 3}\right) : \dfrac{\sqrt{x} - 5}{\sqrt{x}}} &
+\oBaiCan[10]{Bài 22.}{Đề 15}{$x > 0,\; x \ne 4$}{A = \left(\dfrac{1}{x - 2\sqrt{x}} + \dfrac{1}{\sqrt{x} - 2}\right) : \dfrac{\sqrt{x} + 1}{x - 4\sqrt{x} + 4}} \tabularnewline
+\hline
+\oBaiCan[10]{Bài 23.}{Đề 19, 40}{$x > 0,\; x \ne 1$}{P = \left(\dfrac{1}{x - \sqrt{x}} + \dfrac{1}{\sqrt{x} - 1}\right) : \dfrac{\sqrt{x}}{x - 2\sqrt{x} + 1}} &
+\oBaiCan[10]{Bài 24.}{Đề 26}{$x > 0,\; x \ne 1$}{A = \left(\dfrac{1}{x + 2\sqrt{x}} - \dfrac{1}{\sqrt{x} + 2}\right) : \dfrac{1 - \sqrt{x}}{x + 4\sqrt{x} + 4}} \tabularnewline
+\hline
+\oBaiCan[11]{Bài 25.}{Đề 34}{$x > 0$}{A = \dfrac{\sqrt{x} + 1}{x + 4\sqrt{x} + 4} : \left(\dfrac{x}{x + 2\sqrt{x}} + \dfrac{x}{\sqrt{x} + 2}\right)} &
+\oBaiCan[11]{Bài 26.}{Đề 41}{$x > 0,\; x \ne 4$}{A = \left(\dfrac{1}{x - 2\sqrt{x}} + \dfrac{\sqrt{x}}{\sqrt{x} - 2}\right) : \dfrac{1 + x}{x - 4\sqrt{x} + 4}} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|r|}
+\hline
+\textbf{\color{mainblue}RÚT GỌN BIỂU THỨC CHỨA CĂN \;|\; DẠNG 3: MẪU $x - k^2$ \& BẪY ĐỔI DẤU} & \textbf{Trang 5/10} \\
+\hline
+\end{tabularx}
+
+\vspace{1.1mm}
+\begin{khungpp}[PHƯƠNG PHÁP GIẢI DẠNG 3: MẪU $x - k^2 = (\sqrt{x} - k)(\sqrt{x} + k)$ VÀ KỸ THUẬT ĐỔI DẤU]
+\begin{itemize}[leftmargin=*, itemsep=0.3pt, topsep=0pt]
+  \item \textbf{Nhận diện MTC:} Khi xuất hiện các mẫu $\sqrt{x} - k$, $\sqrt{x} + k$ và $x - k^2$ (như $x - 1,\; x - 4,\; x - 9,\; x - 16,\; x - 25,\; 4x - 1$), chọn $\text{MTC} = (\sqrt{x} - k)(\sqrt{x} + k)$.
+  \item \textbf{Xử lý bẫy đổi dấu trước khi quy đồng:} Nếu gặp mẫu $k - \sqrt{x}$ hoặc $k^2 - x$, lập tức đổi dấu cả dấu phân thức và mẫu: $\dfrac{A}{k - \sqrt{x}} = -\dfrac{A}{\sqrt{x} - k}$ và $\dfrac{B}{k^2 - x} = -\dfrac{B}{x - k^2}$.
+\end{itemize}
+\end{khungpp}
+
+\vspace{1.1mm}
+\begin{vidubox}[Ví dụ 3 (Đề 16): Với $x \ge 0,\; x \ne 9$, rút gọn $A = \dfrac{1}{3 - \sqrt{x}} + \dfrac{1}{\sqrt{x} + 3} + \dfrac{2\sqrt{x}}{x - 9}$]
+\textbf{Lời giải:} Với $x \ge 0,\; x \ne 9$, đổi dấu $\dfrac{1}{3 - \sqrt{x}} = -\dfrac{1}{\sqrt{x} - 3}$ và chọn $\text{MTC} = (\sqrt{x} - 3)(\sqrt{x} + 3)$:
+\[
+A = \dfrac{-(\sqrt{x} + 3) + (\sqrt{x} - 3) + 2\sqrt{x}}{(\sqrt{x} - 3)(\sqrt{x} + 3)} = \dfrac{2\sqrt{x} - 6}{(\sqrt{x} - 3)(\sqrt{x} + 3)} = \dfrac{2(\sqrt{x} - 3)}{(\sqrt{x} - 3)(\sqrt{x} + 3)} = \dfrac{2}{\sqrt{x} + 3}.
+\]
+\end{vidubox}
+
+\vspace{0.9mm}
+\noindent\textbf{Luyện tập Dạng 3 (Phần 1) — Rút gọn biểu thức có mẫu $x - k^2$ và đổi dấu:}\par
+\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiCan[8]{Bài 27.}{Đề 13}{$x \ge 0,\; x \ne 4$}{C = \dfrac{2\sqrt{x} + 4}{x - 4} - \dfrac{3}{2 - \sqrt{x}}} &
+\oBaiCan[8]{Bài 28.}{Đề 14}{$x \ge 0,\; x \ne 1$}{P = \dfrac{2}{\sqrt{x} + 1} + \dfrac{2}{\sqrt{x} - 1} + \dfrac{\sqrt{x} - 5}{x - 1}} \tabularnewline
+\hline
+\oBaiCan[8]{Bài 29.}{Đề 36}{$x \ge 0,\; x \ne 1$}{P = \dfrac{\sqrt{x}}{\sqrt{x} + 1} + \dfrac{1}{\sqrt{x} - 1} + \dfrac{2\sqrt{x}}{1 - x}} &
+\oBaiCan[8]{Bài 30.}{Đề 53}{$x \ge 0,\; x \ne 4$}{B = \dfrac{1}{\sqrt{x} + 2} + \dfrac{\sqrt{x}}{2 - \sqrt{x}} + \dfrac{2x - \sqrt{x} + 2}{x - 4}} \tabularnewline
+\hline
+\oBaiCan[8]{Bài 31.}{Đề 08}{$x > 0,\; x \ne 4$}{A = \left(\dfrac{2}{\sqrt{x} - 2} - \dfrac{\sqrt{x} + 4}{x - 4}\right) : \dfrac{\sqrt{x}}{\sqrt{x} + 2}} &
+\oBaiCan[8]{Bài 32.}{Đề 11}{$x \ge 0,\; x \ne 4$}{A = \dfrac{2}{\sqrt{x} - 2} : \left(\dfrac{\sqrt{x}}{x - 4} + \dfrac{1}{\sqrt{x} - 2}\right)} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|r|}
+\hline
+\textbf{\color{mainblue}RÚT GỌN BIỂU THỨC CHỨA CĂN \;|\; DẠNG 3 (TIẾP): QUY ĐỒNG $x - k^2$ \& NHÂN CHIA PHÂN THỨC} & \textbf{Trang 6/10} \\
+\hline
+\end{tabularx}
+
+\vspace{1.1mm}
+\noindent\textbf{Luyện tập Dạng 3 (Phần 2) — Rút gọn các biểu thức sau:}\par
+\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiCan[8]{Bài 33.}{Đề 20}{$a \ge 0,\; a \ne 1$}{P = \left(\dfrac{\sqrt{a} + 2}{\sqrt{a} + 1} - \dfrac{\sqrt{a} - 2}{\sqrt{a} - 1}\right) : \dfrac{1}{\sqrt{a} + 1}} &
+\oBaiCan[8]{Bài 34.}{Đề 30}{$a > 0,\; a \ne 25$}{Q = \left(\dfrac{1}{\sqrt{a} + 5} + \dfrac{1}{\sqrt{a} - 5}\right) : \left(1 + \dfrac{5}{\sqrt{a} - 5}\right)} \tabularnewline
+\hline
+\oBaiCan[8]{Bài 35.}{Đề 31}{$x \ge 0,\; x \ne \dfrac{1}{4}$}{A = \left(\dfrac{1}{2\sqrt{x} + 1} + \dfrac{1}{2\sqrt{x} - 1}\right) : \dfrac{1}{1 - 4x}} &
+\oBaiCan[8]{Bài 36.}{Đề 32}{$x \ge 0,\; x \ne 4$}{A = \dfrac{\sqrt{x} + 2}{\sqrt{x} - 2} \cdot \left(\dfrac{x + 4}{x - 4} - \dfrac{2}{\sqrt{x} - 2}\right)} \tabularnewline
+\hline
+\oBaiCan[9]{Bài 37.}{Đề 33}{$x \ge 0,\; x \ne 1,\; x \ne 4$}{Q = \left(\dfrac{1}{\sqrt{x} + 2} + \dfrac{\sqrt{x}}{x - 4}\right) \cdot \dfrac{2\sqrt{x} + 4}{\sqrt{x} - 1}} &
+\oBaiCan[9]{Bài 38.}{Đề 37}{$a \ge 0,\; a \ne 16$}{P = \left(\dfrac{\sqrt{a}}{\sqrt{a} + 4} + \dfrac{4}{\sqrt{a} - 4}\right) : \dfrac{a + 16}{\sqrt{a} + 4}} \tabularnewline
+\hline
+\oBaiCan[9]{Bài 39.}{Đề 39}{$x \ge 0,\; x \ne 25$}{A = \left(\dfrac{15 - \sqrt{x}}{x - 25} + \dfrac{2}{\sqrt{x} + 5}\right) : \dfrac{\sqrt{x} + 1}{\sqrt{x} - 5}} &
+\oBaiCan[9]{Bài 40.}{Đề 44}{$x \ge 0,\; x \ne 25$}{B = \left(\dfrac{15 - \sqrt{x}}{x - 25} + \dfrac{2}{\sqrt{x} + 5}\right) : \dfrac{\sqrt{x} + 3}{\sqrt{x} - 5}} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|r|}
+\hline
+\textbf{\color{mainblue}RÚT GỌN BIỂU THỨC CHỨA CĂN \;|\; DẠNG 4: TỔNG HỢP CHUẨN ĐỀ THI VÀO LỚP 10} & \textbf{Trang 7/10} \\
+\hline
+\end{tabularx}
+
+\vspace{1.1mm}
+\begin{khungpp}[PHƯƠNG PHÁP GIẢI DẠNG 4: PHỐI HỢP NHIỀU KỸ THUẬT TRONG MỘT BIỂU THỨC]
+\begin{itemize}[leftmargin=*, itemsep=0.3pt, topsep=0pt]
+  \item \textbf{Tư duy chia nhỏ:} Nếu biểu thức có \textbf{hai dấu ngoặc}, rút gọn \textbf{từng ngoặc độc lập} rồi mới nhân/chia hai kết quả.
+  \item \textbf{Quan sát rút gọn sớm:} Kiểm tra ngay xem có phân thức nào rút gọn được trước không (ví dụ $\dfrac{\sqrt{x}}{x - 3\sqrt{x}} = \dfrac{1}{\sqrt{x} - 3}$, $\dfrac{3\sqrt{x}+6}{x-4} = \dfrac{3}{\sqrt{x}-2}$, $\dfrac{x + 2\sqrt{x}}{x - 4} = \dfrac{\sqrt{x}}{\sqrt{x} - 2}$) để giảm mạnh bậc tính toán!
+\end{itemize}
+\end{khungpp}
+
+\vspace{1.1mm}
+\begin{vidubox}[Ví dụ 4 (Đề 01): Với $x > 0,\; x \ne 1$, rút gọn $B = \left(\dfrac{\sqrt{x}}{\sqrt{x} - 1} - \dfrac{1}{x - \sqrt{x}}\right) : \left(\dfrac{1}{\sqrt{x} + 1} + \dfrac{2}{x - 1}\right)$]
+\textbf{Lời giải:} Với $x > 0,\; x \ne 1$, rút gọn từng ngoặc rồi thực hiện phép chia:
+\[
+B = \dfrac{x - 1}{\sqrt{x}(\sqrt{x} - 1)} : \dfrac{(\sqrt{x} - 1) + 2}{(\sqrt{x} - 1)(\sqrt{x} + 1)} = \dfrac{\sqrt{x} + 1}{\sqrt{x}} : \dfrac{1}{\sqrt{x} - 1} = \dfrac{(\sqrt{x} + 1)(\sqrt{x} - 1)}{\sqrt{x}} = \dfrac{x - 1}{\sqrt{x}}.
+\]
+\end{vidubox}
+
+\vspace{0.9mm}
+\noindent\textbf{Luyện tập Dạng 4 (Phần 1) — Rút gọn các biểu thức tổng hợp sau:}\par
+\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiCan[8]{Bài 41.}{Đề 48}{$x \ge 0,\; x \ne 4,\; x \ne 9$}{P = \left(\dfrac{3\sqrt{x} + 6}{x - 4} + \dfrac{\sqrt{x}}{\sqrt{x} - 2}\right) \cdot \dfrac{\sqrt{x} - 3}{x - 9}} &
+\oBaiCan[8]{Bài 42.}{Đề 55}{$x \ge 0,\; x \ne 9$}{B = \left(\dfrac{2\sqrt{x} + 3}{x - 9} - \dfrac{1}{\sqrt{x} + 3}\right) : \dfrac{\sqrt{x} + 6}{\sqrt{x} + 3}} \tabularnewline
+\hline
+\oBaiCan[8]{Bài 43.}{Đề 21}{$x > 0,\; x \ne 9$}{A = \left(\dfrac{\sqrt{x}}{x - 3\sqrt{x}} - \dfrac{1}{\sqrt{x} + 3}\right) : \dfrac{3\sqrt{x}}{x - 9}} &
+\oBaiCan[8]{Bài 44.}{Đề 22}{$a > 0,\; a \ne 9$}{Q = \left(\dfrac{1}{\sqrt{a} + 3} - \dfrac{\sqrt{a}}{3\sqrt{a} - a}\right) \cdot \left(\sqrt{a} - \dfrac{9}{\sqrt{a}}\right)} \tabularnewline
+\hline
+\oBaiCan[8]{Bài 45.}{Đề 24}{$x > 0,\; x \ne 4$}{B = \left(\dfrac{\sqrt{x}}{x - 2\sqrt{x}} + \dfrac{x + 2\sqrt{x}}{x - 4}\right) : \left(1 + \dfrac{1}{\sqrt{x}}\right)} &
+\oBaiCan[8]{Bài 46.}{Đề 42}{$x > 0,\; x \ne 4$}{B = \left(\dfrac{x - 6}{x + 3\sqrt{x}} + \dfrac{1}{\sqrt{x} + 3}\right)\left(1 - \dfrac{1}{\sqrt{x} - 2}\right)} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|r|}
+\hline
+\textbf{\color{mainblue}RÚT GỌN BIỂU THỨC CHỨA CĂN \;|\; DẠNG 4 (TIẾP): NHIỀU PHÂN THỨC \& HẰNG ĐẲNG THỨC} & \textbf{Trang 8/10} \\
+\hline
+\end{tabularx}
+
+\vspace{1.1mm}
+\begin{vidubox}[Ví dụ 5 (Đề 02): Với $x \ge 0,\; x \ne 1$, rút gọn $A = \left(\dfrac{\sqrt{x} - 1}{\sqrt{x} + 1} - \dfrac{\sqrt{x} + 1}{\sqrt{x} - 1} - \dfrac{4x}{x - 1}\right) \cdot \dfrac{2(\sqrt{x} - 1)}{\sqrt{x} + 4}$]
+\textbf{Lời giải:} Với $x \ge 0,\; x \ne 1$, quy đồng trong ngoặc với $\text{MTC} = (\sqrt{x} - 1)(\sqrt{x} + 1)$:
+\begin{align*}
+A &= \dfrac{(\sqrt{x} - 1)^2 - (\sqrt{x} + 1)^2 - 4x}{(\sqrt{x} - 1)(\sqrt{x} + 1)} \cdot \dfrac{2(\sqrt{x} - 1)}{\sqrt{x} + 4} = \dfrac{-4\sqrt{x} - 4x}{(\sqrt{x} - 1)(\sqrt{x} + 1)} \cdot \dfrac{2(\sqrt{x} - 1)}{\sqrt{x} + 4} \\
+  &= \dfrac{-4\sqrt{x}(\sqrt{x} + 1)}{(\sqrt{x} - 1)(\sqrt{x} + 1)} \cdot \dfrac{2(\sqrt{x} - 1)}{\sqrt{x} + 4} = \dfrac{-8\sqrt{x}}{\sqrt{x} + 4}.
+\end{align*}
+\end{vidubox}
+
+\vspace{0.9mm}
+\noindent\textbf{Luyện tập Dạng 4 (Phần 2) — Rút gọn các biểu thức tổng hợp sau:}\par
+\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiCan[9]{Bài 47.}{Đề 46}{$x > 0,\; x \ne 1$}{P = \left(\dfrac{\sqrt{x} - 3}{x - 1} + \dfrac{1}{x - \sqrt{x}}\right) : \left(1 - \dfrac{1}{\sqrt{x}}\right)} &
+\oBaiCan[9]{Bài 48.}{Đề 51}{$x > 0,\; x \ne 4$}{P = \left(\dfrac{\sqrt{x} + 2}{x - 4} + \dfrac{2}{x - 2\sqrt{x}}\right) : \dfrac{\sqrt{x} + 2}{\sqrt{x} - 2}} \tabularnewline
+\hline
+\oBaiCan[10]{Bài 49.}{Đề 50}{$x > 0,\; x \ne 4$}{A = \left(\dfrac{1}{x - 4} + \dfrac{1}{x + 4\sqrt{x} + 4}\right) \cdot \dfrac{x + 2\sqrt{x}}{\sqrt{x}}} &
+\oBaiCan[10]{Bài 50.}{Đề 05*}{$x \ge 0,\; x \ne 1$}{P = \left(\dfrac{7 - \sqrt{x}}{x - 1} + \dfrac{3}{\sqrt{x} + 1}\right) : \dfrac{\sqrt{x} + 2}{\sqrt{x} - 1}} \tabularnewline
+\hline
+\oBaiCan[10]{Bài 51.}{Đề 10}{$x > 0,\; x \ne 1$}{Q = \left(\dfrac{\sqrt{x} + 2}{x + 2\sqrt{x} + 1} - \dfrac{\sqrt{x} - 2}{x - 1}\right) \cdot \dfrac{\sqrt{x} + 1}{\sqrt{x}}} &
+\oBaiCan[10]{Bài 52.}{Đề 49}{$a \ge 0,\; a \ne 1$}{M = \left(\dfrac{\sqrt{a}}{\sqrt{a} + 1} - \dfrac{\sqrt{a}}{\sqrt{a} - 1} + \dfrac{2\sqrt{a} - 4}{a - 1}\right) : \dfrac{1}{\sqrt{a} + 1}} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|r|}
+\hline
+\textbf{\color{mainblue}RÚT GỌN BIỂU THỨC CHỨA CĂN \;|\; DẠNG 5: MẪU LẬP PHƯƠNG $x\sqrt{x} \pm k^3$ \& TAM THỨC BẬC HAI} & \textbf{Trang 9/10} \\
+\hline
+\end{tabularx}
+
+\vspace{1.1mm}
+\begin{khungpp}[PHƯƠNG PHÁP GIẢI DẠNG 5: HẰNG ĐẲNG THỨC LẬP PHƯƠNG \& TÁCH TAM THỨC BẬC HAI]
+\begin{itemize}[leftmargin=*, itemsep=0.3pt, topsep=0pt]
+  \item \textbf{Hằng đẳng thức lập phương} ($x \ge 0,\; k > 0$):
+    $x\sqrt{x} - k^3 = (\sqrt{x} - k)(x + k\sqrt{x} + k^2)$;\qquad
+    $x\sqrt{x} + k^3 = (\sqrt{x} + k)(x - k\sqrt{x} + k^2)$.
+    \textit{(Thường gặp: $x\sqrt{x}\pm 1$,\; $x\sqrt{x}\pm 8$,\; $x\sqrt{x}\pm 27$).}
+  \item \textbf{Tách tam thức bậc hai theo $\sqrt{x}$:} Tách hạng tử giữa để phân tích $x + b\sqrt{x} + c = (\sqrt{x} - m)(\sqrt{x} - n)$ (ví dụ $x - 3\sqrt{x} + 2 = (\sqrt{x}-1)(\sqrt{x}-2)$;\; $x - 5\sqrt{x} + 6 = (\sqrt{x}-2)(\sqrt{x}-3)$;\; $x + \sqrt{x} - 6 = (\sqrt{x}-2)(\sqrt{x}+3)$).
+\end{itemize}
+\end{khungpp}
+
+\vspace{1.1mm}
+\begin{vidubox}[Ví dụ 6 (Mẫu lập phương): Với $x \ge 0,\; x \ne 1$, rút gọn $P = \dfrac{x\sqrt{x} - 1}{\sqrt{x} - 1} - \dfrac{x\sqrt{x} + 1}{\sqrt{x} + 1}$]
+\textbf{Lời giải:} Với $x \ge 0,\; x \ne 1$, áp dụng $x\sqrt{x} \mp 1 = (\sqrt{x} \mp 1)(x \pm \sqrt{x} + 1)$ để rút gọn từng phân thức:
+\[
+P = \dfrac{(\sqrt{x} - 1)(x + \sqrt{x} + 1)}{\sqrt{x} - 1} - \dfrac{(\sqrt{x} + 1)(x - \sqrt{x} + 1)}{\sqrt{x} + 1} = (x + \sqrt{x} + 1) - (x - \sqrt{x} + 1) = 2\sqrt{x}.
+\]
+\end{vidubox}
+
+\vspace{0.9mm}
+\noindent\textbf{Luyện tập Dạng 5 (Phần 1) — Rút gọn biểu thức chứa mẫu lập phương $x\sqrt{x} \pm k^3$:}\par
+\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiCan[8]{Bài 53.}{Mở rộng}{$x > 0,\; x \ne 1$}{P = \left(\dfrac{x\sqrt{x} - 1}{x - \sqrt{x}} + \dfrac{x\sqrt{x} + 1}{x + \sqrt{x}}\right) : \dfrac{x + 1}{x - 1}} &
+\oBaiCanNho[8]{Bài 54.}{Mở rộng}{$x \ge 0,\; x \ne 1$}{P = \left(\dfrac{2}{\sqrt{x} - 1} - \dfrac{\sqrt{x} + 4}{x + \sqrt{x} + 1} - \dfrac{6}{x\sqrt{x} - 1}\right) \cdot \dfrac{x + \sqrt{x} + 1}{\sqrt{x} + 1}} \tabularnewline
+\hline
+\oBaiCanNho[8]{Bài 55.}{Mở rộng}{$x \ge 0$}{P = \left(\dfrac{2}{\sqrt{x} + 1} - \dfrac{\sqrt{x} - 4}{x - \sqrt{x} + 1} - \dfrac{6}{x\sqrt{x} + 1}\right) : \dfrac{\sqrt{x} + 2}{x - \sqrt{x} + 1}} &
+\oBaiCan[8]{Bài 56.}{Mở rộng}{$x \ge 0,\; x \ne 4$}{A = \dfrac{1}{\sqrt{x} - 2} - \dfrac{\sqrt{x} - 2}{x + 2\sqrt{x} + 4} - \dfrac{12}{x\sqrt{x} - 8}} \tabularnewline
+\hline
+\oBaiCan[9]{Bài 57.}{Mở rộng}{$x \ge 0$}{A = \dfrac{1}{\sqrt{x} + 2} + \dfrac{\sqrt{x} + 4}{x - 2\sqrt{x} + 4} - \dfrac{12}{x\sqrt{x} + 8}} &
+\oBaiCan[9]{Bài 58.}{Mở rộng}{$x \ge 0,\; x \ne 9$}{A = \dfrac{1}{\sqrt{x} - 3} - \dfrac{\sqrt{x} + 3}{x + 3\sqrt{x} + 9} - \dfrac{27}{x\sqrt{x} - 27}} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|r|}
+\hline
+\textbf{\color{mainblue}RÚT GỌN BIỂU THỨC CHỨA CĂN \;|\; DẠNG 5 (TIẾP): MẪU TAM THỨC BẬC HAI \& BÍ KÍP PHÒNG THI} & \textbf{Trang 10/10} \\
+\hline
+\end{tabularx}
+
+\vspace{1.1mm}
+\begin{vidubox}[Ví dụ 7 (Mẫu tam thức bậc hai): Với $x \ge 0,\; x \ne 1,\; x \ne 4$, rút gọn $P = \dfrac{\sqrt{x}}{\sqrt{x} - 1} + \dfrac{2}{\sqrt{x} - 2} - \dfrac{2\sqrt{x} - 3}{x - 3\sqrt{x} + 2}$]
+\textbf{Lời giải:} Với $x \ge 0,\; x \ne 1,\; x \ne 4$, phân tích $x - 3\sqrt{x} + 2 = (\sqrt{x} - 1)(\sqrt{x} - 2)$ làm $\text{MTC}$:
+\[
+P = \dfrac{\sqrt{x}(\sqrt{x} - 2) + 2(\sqrt{x} - 1) - (2\sqrt{x} - 3)}{(\sqrt{x} - 1)(\sqrt{x} - 2)} = \dfrac{x - 2\sqrt{x} + 1}{(\sqrt{x} - 1)(\sqrt{x} - 2)} = \dfrac{(\sqrt{x} - 1)^2}{(\sqrt{x} - 1)(\sqrt{x} - 2)} = \dfrac{\sqrt{x} - 1}{\sqrt{x} - 2}.
+\]
+\end{vidubox}
+
+\vspace{0.9mm}
+\noindent\textbf{Luyện tập Dạng 5 (Phần 2) — Rút gọn biểu thức có mẫu tam thức bậc hai $x + b\sqrt{x} + c$:}\par
+\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiCanNho[9]{Bài 59.}{Mở rộng}{$x \ge 0,\; x \ne 4,\; x \ne 9$}{P = \left(\dfrac{\sqrt{x} + 1}{\sqrt{x} - 3} - \dfrac{\sqrt{x}}{\sqrt{x} - 2} + \dfrac{\sqrt{x} - 4}{x - 5\sqrt{x} + 6}\right) : \dfrac{3}{\sqrt{x} + 2}} &
+\oBaiCanNho[9]{Bài 60.}{Mở rộng}{$x \ge 0,\; x \ne 4$}{P = \left(\dfrac{\sqrt{x}}{\sqrt{x} - 2} + \dfrac{3}{\sqrt{x} + 1} - \dfrac{\sqrt{x} - 8}{x - \sqrt{x} - 2}\right) : \dfrac{\sqrt{x} + 2}{\sqrt{x} + 1}} \tabularnewline
+\hline
+\oBaiCan[9]{Bài 61.}{Mở rộng}{$x \ge 0,\; x \ne 4$}{P = \dfrac{2\sqrt{x}}{\sqrt{x} + 3} + \dfrac{\sqrt{x} + 1}{\sqrt{x} - 2} - \dfrac{6\sqrt{x} + 3}{x + \sqrt{x} - 6}} &
+\oBaiCan[9]{Bài 62.}{Mở rộng}{$x \ge 0,\; x \ne 1,\; x \ne 9$}{P = \dfrac{\sqrt{x} + 2}{\sqrt{x} - 3} + \dfrac{\sqrt{x} - 2}{\sqrt{x} - 1} - \dfrac{\sqrt{x} + 7}{x - 4\sqrt{x} + 3}} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.8mm}
+\begin{khungluuy}[CẨM NANG 5 LỖI SAI MẤT ĐIỂM KINH ĐIỂN TRONG PHÒNG THI VÀO LỚP 10]
+\begin{enumerate}[leftmargin=*, itemsep=0.6pt, topsep=0.2pt]
+  \item \textbf{Quên ghi lại ĐKXĐ:} Luôn mở đầu bằng \textit{``Với $x \dots$, ta có:''} để không bị trừ $0{,}25$đ trình bày.
+  \item \textbf{Sai dấu khi phá ngoặc sau dấu trừ:} Phải đóng ngoặc tử phân thức bị trừ trước khi đổi dấu từng hạng tử.
+  \item \textbf{Sai dấu khi đổi mẫu $k - \sqrt{x}$:} Đổi đồng thời dấu trước phân thức và thứ tự ở mẫu: $+\dfrac{A}{3-\sqrt{x}} = -\dfrac{A}{\sqrt{x}-3}$.
+  \item \textbf{Rút gọn ``tắt'' hạng tử trong phép cộng/trừ:} Tuyệt đối không gạch $\sqrt{x}$ ở $\dfrac{\sqrt{x}+2}{\sqrt{x}}$; chỉ triệt tiêu khi cả tử và mẫu là \textbf{tích các nhân tử}.
+  \item \textbf{Quên kiểm tra tối giản:} Luôn kiểm tra lại xem tử sau thu gọn còn phân tích nhân tử rút gọn tiếp với mẫu được nữa không.
+\end{enumerate}
+\end{khungluuy}
+
+\vspace{1.5mm}
+\begin{khungmeo}[MẸO KIỂM TRA KẾT QUẢ RÚT GỌN CHÍNH XÁC 100\% TRONG 15 GIÂY BẰNG MÁY TÍNH CASIO]
+Nhập hiệu $\big(\text{Biểu thức đề bài}\big) - \big(\text{Kết quả rút gọn}\big)$ $\to$ bấm \texttt{CALC}, gán $x = 2{,}37$ (hoặc $5{,}19$, thỏa mãn ĐKXĐ) $\to$ bấm \texttt{=}. Nếu ra \textbf{$0$} (hoặc $\sim 10^{-12}$) $\implies$ \textbf{ĐÚNG 100\%}! Nếu khác $0$, dùng \texttt{CALC} dò từng bước trung gian để tìm đúng dòng bị sai dấu!
+\end{khungmeo}
+
+\end{document}
