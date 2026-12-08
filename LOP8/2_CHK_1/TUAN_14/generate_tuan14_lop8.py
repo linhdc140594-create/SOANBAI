@@ -41,8 +41,10 @@ PREAMBLE = r'''\documentclass[12pt,a4paper]{article}
 \pagestyle{empty}
 '''
 
-def build_session_tex(buoi_num, c11_title, c12_title, codes_data, dk11=6, dk12a=5, dk12b=6, dk13=10, dk14=8):
+def build_session_tex(buoi_num, c11_title, c12_title, codes_data, dk11=6, dk12a=5, dk12b=6, dk13=10, dk14=8, include_c14=True):
     parts = [PREAMBLE]
+    c13_pts = "2,0" if include_c14 else "2,5"
+    c13_ab_pts = "1,0" if include_c14 else "1,25"
     for idx, d in enumerate(codes_data):
         code = d["code"]
         if idx > 0:
@@ -68,8 +70,9 @@ def build_session_tex(buoi_num, c11_title, c12_title, codes_data, dk11=6, dk12a=
 \vspace{{1.5mm}}
 ''')
         for qi, (qtext, qans) in enumerate(d["short"], 1):
-            parts.append(f"\\noindent\\textbf{{Câu {qi} (0,25 điểm).}} {qtext} \\shortans{{{qans}}}\\par\\vspace{{1.0mm}}\n")
+            parts.append(f"\\noindent\\textbf{{Câu {qi} (0,25 điểm).}} {qtext} \\shortans{{{qans}}}\\par\\vspace{{0.7mm}}\n")
         c11 = d["c11"]
+        d11_1, d11_2, d11_3 = dk11 if isinstance(dk11, tuple) else (dk11, dk11, dk11)
         parts.append(rf'''
 \vspace{{1.2mm}}
 \noindent\textbf{{Câu 11 (3,0 điểm). {c11_title}}}
@@ -78,11 +81,11 @@ def build_session_tex(buoi_num, c11_title, c12_title, codes_data, dk11=6, dk12a=
 \noindent
 \begin{{tabularx}}{{\linewidth}}{{|X|X|}}
 \hline
-\oBaiTap[{dk11}]{{a)}}{{{c11[0][0]}}} & \oBaiTap[{dk11}]{{b)}}{{{c11[1][0]}}} \\
+\oBaiTap[{d11_1}]{{a)}}{{{c11[0][0]}}} & \oBaiTap[{d11_1}]{{b)}}{{{c11[1][0]}}} \\
 \hline
-\oBaiTap[{dk11}]{{c)}}{{{c11[2][0]}}} & \oBaiTap[{dk11}]{{d)}}{{{c11[3][0]}}} \\
+\oBaiTap[{d11_2}]{{c)}}{{{c11[2][0]}}} & \oBaiTap[{d11_2}]{{d)}}{{{c11[3][0]}}} \\
 \hline
-\oBaiTap[{dk11}]{{e)}}{{{c11[4][0]}}} & \oBaiTap[{dk11}]{{f)}}{{{c11[5][0]}}} \\
+\oBaiTap[{d11_3}]{{e)}}{{{c11[4][0]}}} & \oBaiTap[{d11_3}]{{f)}}{{{c11[5][0]}}} \\
 \hline
 \end{{tabularx}}
 \newpage
@@ -114,14 +117,16 @@ def build_session_tex(buoi_num, c11_title, c12_title, codes_data, dk11=6, dk12a=
 \begin{{tabularx}}{{\linewidth}}{{|X|}}
 \hline
 \vspace{{0.4mm}}
-\textbf{{Câu 13 (2,0 điểm).}} {d["c13_stem"]}\par\vspace{{0.3mm}}
-\textbf{{a) (1,0 điểm)}} {d["c13_a"]}\par\vspace{{0.3mm}}
-\textbf{{b) (1,0 điểm)}} {d["c13_b"]}\par
+\textbf{{Câu 13 ({c13_pts} điểm).}} {d["c13_stem"]}\par\vspace{{0.3mm}}
+\textbf{{a) ({c13_ab_pts} điểm)}} {d["c13_a"]}\par\vspace{{0.3mm}}
+\textbf{{b) ({c13_ab_pts} điểm)}} {d["c13_b"]}\par
 \vspace{{0.4mm}}
 \noindent\textit{{Bài giải:}}\dongke{{{dk13}}}
 \\ \hline
 \end{{tabularx}}
-
+''')
+        if include_c14:
+            parts.append(rf'''
 \vspace{{1.2mm}}
 
 \noindent
@@ -137,7 +142,8 @@ def build_session_tex(buoi_num, c11_title, c12_title, codes_data, dk11=6, dk12a=
     parts.append("\\end{document}\n")
     return "".join(parts)
 
-def build_dap_an_md(buoi_num, topic, codes_data):
+def build_dap_an_md(buoi_num, topic, codes_data, include_c14=True):
+    c13_pts = "2,0" if include_c14 else "2,5"
     lines = [
         f"# ĐÁP ÁN & BAREM THANG ĐIỂM -- TOÁN 8 TUẦN 14 BUỔI {buoi_num:02d}",
         f"## Chủ đề: {topic}",
@@ -148,7 +154,7 @@ def build_dap_an_md(buoi_num, topic, codes_data):
         "| :---: | :---: | :---: | :---: | :---: |",
     ]
     for qi in range(10):
-        row = [f"**Câu {qi+1}**"] + [d['short'][qi][1] if any(w in d['short'][qi][1] for w in ['Cột','Quạt','Đoạn','Rời','Liên','Có']) else f"${d['short'][qi][1]}$" for d in codes_data]
+        row = [f"**Câu {qi+1}**"] + [d['short'][qi][1] if any(w in d['short'][qi][1] for w in ['Cột','Quạt','Đoạn','Rời','Liên','Có','Hình']) else f"${d['short'][qi][1]}$" for d in codes_data]
         lines.append("| " + " | ".join(row) + " |")
     lines.extend(["", "---", "", "## B. HƯỚNG DẪN CHẤM TỰ LUẬN (7,5 điểm)", ""])
     for d in codes_data:
@@ -161,10 +167,11 @@ def build_dap_an_md(buoi_num, topic, codes_data):
         for lbl, (_, sol) in zip(["a)", "b)", "c)", "d)"], d["c12"]):
             lines.append(f"- **{lbl}** {sol}")
         lines.append("")
-        lines.append(f"**Câu 13 (2,0 điểm):** {d['c13_sol']}")
+        lines.append(f"**Câu 13 ({c13_pts} điểm):** {d['c13_sol']}")
         lines.append("")
-        lines.append(f"**Câu 14 (0,5 điểm):** {d['c14_sol']}")
-        lines.append("")
+        if include_c14:
+            lines.append(f"**Câu 14 (0,5 điểm):** {d['c14_sol']}")
+            lines.append("")
         lines.append("---")
         lines.append("")
     return "\n".join(lines)
@@ -176,10 +183,10 @@ B1_DATA = [
     {
         "code": "101",
         "short": [
-            (r"Số lượng học sinh của các lớp là số liệu rời rạc hay liên tục?", "Rời rạc"),
-            (r"Chiều cao của học sinh (cm) là số liệu rời rạc hay liên tục?", "Liên tục"),
-            (r"Biểu diễn cơ cấu tỉ lệ $\%$ nên chọn biểu đồ: Cột hay Quạt tròn?", "Quạt tròn"),
-            (r"Biểu diễn xu thế tăng giảm theo thời gian nên chọn biểu đồ nào?", "Đoạn thẳng"),
+            (r"Tỉ số của hai đoạn thẳng $AB = 6\text{ cm}$ và $CD = 15\text{ cm}$ (tối giản) là:", r"\dfrac{2}{5}"),
+            (r"Biết $\dfrac{AB}{CD} = \dfrac{3}{5}$ và $CD = 20\text{ cm}$. Độ dài đoạn thẳng $AB$ là:", r"12\text{ cm}"),
+            (r"$\triangle ABC$ có $MN \parallel BC$, $AM = 3, AB = 9, AN = 4$. Tính $AC$:", "12"),
+            (r"$\triangle ABC$ có $DE \parallel BC$, $AD = 4, AB = 10, BC = 15$. Tính $DE$:", "6"),
             (r"Điều kiện xác định của phân thức $\dfrac{x + 1}{x - 3}$ là:", r"x \ne 3"),
             (r"Rút gọn phân thức $\dfrac{6x^2y}{9xy^2}$ ta được kết quả là:", r"\dfrac{2x}{3y}"),
             (r"Kết quả của $\dfrac{x}{x + 2} + \dfrac{2}{x + 2}$ (với $x \ne -2$) là:", "1"),
@@ -204,17 +211,17 @@ B1_DATA = [
         "c13_stem": r"Cho tam giác $ABC$ có $AB = 6\text{ cm}$, $AC = 9\text{ cm}$, $BC = 10\text{ cm}$, đường phân giác $AD$ ($D \in BC$). Qua $D$ kẻ đường thẳng song song với $AB$ cắt $AC$ tại $E$.",
         "c13_a": r"Tính độ dài các đoạn thẳng $DB$ và $DC$.",
         "c13_b": r"Tính độ dài đoạn thẳng $DE$ và chứng minh tam giác $ADE$ cân tại $E$.",
-        "c13_sol": r"a) $AD$ là phân giác $\Rightarrow \frac{DB}{AB} = \frac{DC}{AC} = \frac{BC}{AB+AC} = \frac{10}{15} = \frac{2}{3} \Rightarrow \mathbf{DB = 4\text{ cm}, DC = 6\text{ cm}}$ *(1,0đ)*. b) $DE \parallel AB \Rightarrow \frac{DE}{AB} = \frac{CD}{CB} = \frac{6}{10} \Rightarrow \mathbf{DE = 3{,}6\text{ cm}}$ *(0,5đ)*; $\widehat{EDA} = \widehat{DAB}$ (so le trong) $= \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.",
+        "c13_sol": r"a) $AD$ là phân giác $\Rightarrow \frac{DB}{AB} = \frac{DC}{AC} = \frac{BC}{AB+AC} = \frac{10}{15} = \frac{2}{3} \Rightarrow \mathbf{DB = 4\text{ cm}, DC = 6\text{ cm}}$ *(1,25đ)*. b) $DE \parallel AB \Rightarrow \frac{DE}{AB} = \frac{CD}{CB} = \frac{6}{10} \Rightarrow \mathbf{DE = 3{,}6\text{ cm}}$ *(0,75đ)*; $\widehat{EDA} = \widehat{DAB}$ (so le trong) $= \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.",
         "c14_stem": r"Cho ba số thực $a, b, c \ne 0$ thỏa mãn $a + b + c = 0$. Tính giá trị biểu thức $A = \dfrac{a^3 + b^3 + c^3}{abc} + 2026$.",
         "c14_sol": r"Từ $a + b = -c \Rightarrow a^3 + b^3 = (a+b)^3 - 3ab(a+b) = -c^3 + 3abc \Rightarrow a^3 + b^3 + c^3 = 3abc$. Vậy $A = \frac{3abc}{abc} + 2026 = 3 + 2026 = \mathbf{2029}$.",
     },
     {
         "code": "102",
         "short": [
-            (r"Số quyển sách mỗi học sinh mượn là số liệu rời rạc hay liên tục?", "Rời rạc"),
-            (r"Cân nặng của các bạn học sinh (kg) là số liệu rời rạc hay liên tục?", "Liên tục"),
-            (r"So sánh hai nhóm số liệu song song nên chọn biểu đồ: Cột kép hay Quạt?", "Cột kép"),
-            (r"Biểu diễn cơ cấu tỉ lệ $\%$ nên chọn biểu đồ: Cột hay Quạt tròn?", "Quạt tròn"),
+            (r"Tỉ số của hai đoạn thẳng $AB = 8\text{ cm}$ và $CD = 20\text{ cm}$ (tối giản) là:", r"\dfrac{2}{5}"),
+            (r"Biết $\dfrac{AB}{CD} = \dfrac{2}{7}$ và $CD = 21\text{ cm}$. Độ dài đoạn thẳng $AB$ là:", r"6\text{ cm}"),
+            (r"$\triangle ABC$ có $MN \parallel BC$, $AM = 4, AB = 12, AN = 5$. Tính $AC$:", "15"),
+            (r"$\triangle ABC$ có $DE \parallel BC$, $AD = 3, AB = 9, BC = 18$. Tính $DE$:", "6"),
             (r"Điều kiện xác định của phân thức $\dfrac{x - 2}{x + 4}$ là:", r"x \ne -4"),
             (r"Rút gọn phân thức $\dfrac{8x^2y}{12xy^2}$ ta được kết quả là:", r"\dfrac{2x}{3y}"),
             (r"Kết quả của $\dfrac{x}{x - 3} - \dfrac{3}{x - 3}$ (với $x \ne 3$) là:", "1"),
@@ -239,17 +246,17 @@ B1_DATA = [
         "c13_stem": r"Cho tam giác $ABC$ có $AB = 8\text{ cm}$, $AC = 12\text{ cm}$, $BC = 15\text{ cm}$, đường phân giác $AD$ ($D \in BC$). Qua $D$ kẻ đường thẳng song song với $AB$ cắt $AC$ tại $E$.",
         "c13_a": r"Tính độ dài các đoạn thẳng $DB$ và $DC$.",
         "c13_b": r"Tính độ dài đoạn thẳng $DE$ và chứng minh tam giác $ADE$ cân tại $E$.",
-        "c13_sol": r"a) $\frac{DB}{8} = \frac{DC}{12} = \frac{15}{20} = \frac{3}{4} \Rightarrow \mathbf{DB = 6\text{ cm}, DC = 9\text{ cm}}$ *(1,0đ)*. b) $DE \parallel AB \Rightarrow DE = 8 \cdot \frac{9}{15} = \mathbf{4{,}8\text{ cm}}$ *(0,5đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.",
+        "c13_sol": r"a) $\frac{DB}{8} = \frac{DC}{12} = \frac{15}{20} = \frac{3}{4} \Rightarrow \mathbf{DB = 6\text{ cm}, DC = 9\text{ cm}}$ *(1,25đ)*. b) $DE \parallel AB \Rightarrow DE = 8 \cdot \frac{9}{15} = \mathbf{4{,}8\text{ cm}}$ *(0,75đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.",
         "c14_stem": r"Cho ba số thực $a, b, c \ne 0$ thỏa mãn $a + b + c = 0$. Tính giá trị biểu thức $A = \dfrac{a^3 + b^3 + c^3}{abc} + 2025$.",
         "c14_sol": r"Chứng minh $a^3 + b^3 + c^3 = 3abc \Rightarrow A = 3 + 2025 = \mathbf{2028}$.",
     },
     {
         "code": "103",
         "short": [
-            (r"Số bàn thắng ghi được trong trận bóng là số liệu rời rạc hay liên tục?", "Rời rạc"),
-            (r"Thời gian chạy $100\text{ m}$ (giây) là số liệu rời rạc hay liên tục?", "Liên tục"),
-            (r"Biểu diễn nhiệt độ thay đổi trong tuần nên chọn biểu đồ nào?", "Đoạn thẳng"),
-            (r"So sánh điểm Toán và Văn của 4 lớp nên chọn biểu đồ: Cột kép hay Quạt?", "Cột kép"),
+            (r"Tỉ số của hai đoạn thẳng $AB = 9\text{ cm}$ và $CD = 12\text{ cm}$ (tối giản) là:", r"\dfrac{3}{4}"),
+            (r"Biết $\dfrac{AB}{CD} = \dfrac{4}{5}$ và $CD = 25\text{ cm}$. Độ dài đoạn thẳng $AB$ là:", r"20\text{ cm}"),
+            (r"$\triangle ABC$ có $MN \parallel BC$, $AM = 2, AB = 8, AN = 3$. Tính $AC$:", "12"),
+            (r"$\triangle ABC$ có $DE \parallel BC$, $AD = 6, AB = 15, BC = 20$. Tính $DE$:", "8"),
             (r"Điều kiện xác định của phân thức $\dfrac{x + 5}{x - 6}$ là:", r"x \ne 6"),
             (r"Rút gọn phân thức $\dfrac{10x^2y}{15xy^2}$ ta được kết quả là:", r"\dfrac{2x}{3y}"),
             (r"Kết quả của $\dfrac{x}{x + 5} + \dfrac{5}{x + 5}$ (với $x \ne -5$) là:", "1"),
@@ -274,17 +281,17 @@ B1_DATA = [
         "c13_stem": r"Cho tam giác $ABC$ có $AB = 10\text{ cm}$, $AC = 15\text{ cm}$, $BC = 20\text{ cm}$, đường phân giác $AD$ ($D \in BC$). Qua $D$ kẻ đường thẳng song song với $AB$ cắt $AC$ tại $E$.",
         "c13_a": r"Tính độ dài các đoạn thẳng $DB$ và $DC$.",
         "c13_b": r"Tính độ dài đoạn thẳng $DE$ và chứng minh tam giác $ADE$ cân tại $E$.",
-        "c13_sol": r"a) $\frac{DB}{10} = \frac{DC}{15} = \frac{20}{25} = \frac{4}{5} \Rightarrow \mathbf{DB = 8\text{ cm}, DC = 12\text{ cm}}$ *(1,0đ)*. b) $DE = 10 \cdot \frac{12}{20} = \mathbf{6\text{ cm}}$ *(0,5đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.",
+        "c13_sol": r"a) $\frac{DB}{10} = \frac{DC}{15} = \frac{20}{25} = \frac{4}{5} \Rightarrow \mathbf{DB = 8\text{ cm}, DC = 12\text{ cm}}$ *(1,25đ)*. b) $DE = 10 \cdot \frac{12}{20} = \mathbf{6\text{ cm}}$ *(0,75đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.",
         "c14_stem": r"Cho ba số thực $a, b, c \ne 0$ thỏa mãn $a + b + c = 0$. Tính giá trị biểu thức $A = \dfrac{a^3 + b^3 + c^3}{abc} + 2027$.",
         "c14_sol": r"Chứng minh $a^3 + b^3 + c^3 = 3abc \Rightarrow A = 3 + 2027 = \mathbf{2030}$.",
     },
     {
         "code": "104",
         "short": [
-            (r"Số xe ô tô đi qua trạm thu phí là số liệu rời rạc hay liên tục?", "Rời rạc"),
-            (r"Nhiệt độ không khí ngoài trời ($^\circ\text{C}$) là số liệu rời rạc hay liên tục?", "Liên tục"),
-            (r"Biểu diễn cơ cấu chi tiêu theo $\%$ nên chọn biểu đồ: Cột hay Quạt tròn?", "Quạt tròn"),
-            (r"Biểu diễn sự tăng trưởng doanh thu theo năm nên chọn biểu đồ nào?", "Đoạn thẳng"),
+            (r"Tỉ số của hai đoạn thẳng $AB = 12\text{ cm}$ và $CD = 16\text{ cm}$ (tối giản) là:", r"\dfrac{3}{4}"),
+            (r"Biết $\dfrac{AB}{CD} = \dfrac{3}{4}$ và $CD = 28\text{ cm}$. Độ dài đoạn thẳng $AB$ là:", r"21\text{ cm}"),
+            (r"$\triangle ABC$ có $MN \parallel BC$, $AM = 5, AB = 15, AN = 6$. Tính $AC$:", "18"),
+            (r"$\triangle ABC$ có $DE \parallel BC$, $AD = 5, AB = 10, BC = 14$. Tính $DE$:", "7"),
             (r"Điều kiện xác định của phân thức $\dfrac{x - 1}{x + 7}$ là:", r"x \ne -7"),
             (r"Rút gọn phân thức $\dfrac{12x^2y}{18xy^2}$ ta được kết quả là:", r"\dfrac{2x}{3y}"),
             (r"Kết quả của $\dfrac{x}{x - 4} - \dfrac{4}{x - 4}$ (với $x \ne 4$) là:", "1"),
@@ -309,7 +316,7 @@ B1_DATA = [
         "c13_stem": r"Cho tam giác $ABC$ có $AB = 9\text{ cm}$, $AC = 12\text{ cm}$, $BC = 14\text{ cm}$, đường phân giác $AD$ ($D \in BC$). Qua $D$ kẻ đường thẳng song song với $AB$ cắt $AC$ tại $E$.",
         "c13_a": r"Tính độ dài các đoạn thẳng $DB$ và $DC$.",
         "c13_b": r"Tính độ dài đoạn thẳng $DE$ và chứng minh tam giác $ADE$ cân tại $E$.",
-        "c13_sol": r"a) $\frac{DB}{9} = \frac{DC}{12} = \frac{14}{21} = \frac{2}{3} \Rightarrow \mathbf{DB = 6\text{ cm}, DC = 8\text{ cm}}$ *(1,0đ)*. b) $DE = 9 \cdot \frac{8}{14} = \mathbf{\frac{36}{7}\text{ cm}}$ *(0,5đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.",
+        "c13_sol": r"a) $\frac{DB}{9} = \frac{DC}{12} = \frac{14}{21} = \frac{2}{3} \Rightarrow \mathbf{DB = 6\text{ cm}, DC = 8\text{ cm}}$ *(1,25đ)*. b) $DE = 9 \cdot \frac{8}{14} = \mathbf{\frac{36}{7}\text{ cm}}$ *(0,75đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.",
         "c14_stem": r"Cho ba số thực $a, b, c \ne 0$ thỏa mãn $a + b + c = 0$. Tính giá trị biểu thức $A = \dfrac{a^3 + b^3 + c^3}{abc} + 2024$.",
         "c14_sol": r"Chứng minh $a^3 + b^3 + c^3 = 3abc \Rightarrow A = 3 + 2024 = \mathbf{2027}$.",
     },
@@ -461,33 +468,39 @@ B2_DATA = [
     },
 ]
 
-def run_session(buoi_num, c11_title, c12_title, topic, data, dk11=6):
+def run_session(buoi_num, c11_title, c12_title, topic, data, dk11=6, dk12a=5, dk12b=6, dk13=10, dk14=8, include_c14=True):
     bdir = os.path.join(BASE_DIR, f"buoi_{buoi_num}")
     tex_name = f"Phieu_Kiem_Tra_Tuan_14_Buoi_0{buoi_num}.tex"
     pdf_name = f"Phieu_Kiem_Tra_Tuan_14_Buoi_0{buoi_num}.pdf"
     with open(os.path.join(bdir, tex_name), "w", encoding="utf-8") as f:
-        f.write(build_session_tex(buoi_num, c11_title, c12_title, data, dk11=dk11))
+        f.write(build_session_tex(buoi_num, c11_title, c12_title, data, dk11=dk11, dk12a=dk12a, dk12b=dk12b, dk13=dk13, dk14=dk14, include_c14=include_c14))
     with open(os.path.join(bdir, "DAP_AN_VA_THANG_DIEM.md"), "w", encoding="utf-8") as f:
-        f.write(build_dap_an_md(buoi_num, topic, data))
+        f.write(build_dap_an_md(buoi_num, topic, data, include_c14=include_c14))
     for _ in (1, 2):
         res = subprocess.run(["pdflatex", "-interaction=nonstopmode", tex_name], cwd=bdir, capture_output=True, text=True, errors="replace")
     if res.returncode != 0:
         print(f"ERROR LOP8 B{buoi_num}:", res.stdout[-1000:])
     doc = pymupdf.open(os.path.join(bdir, pdf_name))
     print(f"LOP8 Buoi {buoi_num}: {len(doc)} pages (Target: 8)")
-    for i in range(min(2, len(doc))):
-        pix = doc[i].get_pixmap(dpi=140)
+    for i in range(len(doc)):
+        pix = doc[i].get_pixmap(dpi=150)
         arr = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.h, pix.w, pix.n)
         ys = np.where(np.mean(arr, axis=2) < 250)[0]
-        m = ((pix.h - ys[-1]) / 140.0) * 25.4 if len(ys) else 0
+        m = ((pix.h - ys[-1]) / 150.0) * 25.4 if len(ys) else 0
         print(f"  Page {i+1}: bottom = {m:.2f} mm")
-    doc[0].get_pixmap(dpi=140).save(os.path.join(BRAIN_DIR, f"t14_lop8_b{buoi_num}_p1.png"))
-    doc[1].get_pixmap(dpi=140).save(os.path.join(BRAIN_DIR, f"t14_lop8_b{buoi_num}_p2.png"))
+    doc[0].get_pixmap(dpi=150).save(os.path.join(bdir, "page_1.png"))
+    doc[1].get_pixmap(dpi=150).save(os.path.join(bdir, "page_2.png"))
     doc.close()
     for ext in (".aux", ".log", ".thm"):
         p = os.path.join(bdir, tex_name.replace(".tex", ext))
         if os.path.exists(p): os.remove(p)
 
 if __name__ == "__main__":
-    run_session(1, r"Rút gọn các biểu thức sau (với điều kiện các phân thức có nghĩa):", r"Tìm $x$, biết:", "Dữ liệu, Chọn biểu đồ & Rút gọn phân thức + Phân giác Thalès", B1_DATA, dk11=5)
-    run_session(2, r"Phân tích đa thức thành nhân tử và rút gọn biểu thức:", r"Tìm $x$, biết:", "Phân tích biểu đồ & Tổng ôn Cuối Học Kỳ I", B2_DATA, dk11=6)
+    run_session(
+        1,
+        r"Rút gọn các biểu thức sau (với điều kiện các phân thức có nghĩa):",
+        r"Tìm $x$, biết:",
+        "Định lí Thalès & Rút gọn phân thức + Phân giác Thalès",
+        B1_DATA,
+        dk11=(5, 6, 6), dk12a=6, dk12b=7, dk13=20, include_c14=False
+    )

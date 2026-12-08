@@ -1,14 +1,14 @@
 # ĐÁP ÁN & BAREM THANG ĐIỂM -- TOÁN 8 TUẦN 14 BUỔI 01
-## Chủ đề: Dữ liệu, Chọn biểu đồ & Rút gọn phân thức + Phân giác Thalès
+## Chủ đề: Định lí Thalès & Rút gọn phân thức + Phân giác Thalès
 
 ## A. BẢNG ĐÁP ÁN TRẢ LỜI NGẮN (2,5 điểm -- 0,25đ/câu)
 
 | Câu | Mã đề 101 | Mã đề 102 | Mã đề 103 | Mã đề 104 |
 | :---: | :---: | :---: | :---: | :---: |
-| **Câu 1** | Rời rạc | Rời rạc | Rời rạc | Rời rạc |
-| **Câu 2** | Liên tục | Liên tục | Liên tục | Liên tục |
-| **Câu 3** | Quạt tròn | Cột kép | Đoạn thẳng | Quạt tròn |
-| **Câu 4** | Đoạn thẳng | Quạt tròn | Cột kép | Đoạn thẳng |
+| **Câu 1** | $\dfrac{2}{5}$ | $\dfrac{2}{5}$ | $\dfrac{3}{4}$ | $\dfrac{3}{4}$ |
+| **Câu 2** | $12\text{ cm}$ | $6\text{ cm}$ | $20\text{ cm}$ | $21\text{ cm}$ |
+| **Câu 3** | $12$ | $15$ | $12$ | $18$ |
+| **Câu 4** | $6$ | $6$ | $8$ | $7$ |
 | **Câu 5** | $x \ne 3$ | $x \ne -4$ | $x \ne 6$ | $x \ne -7$ |
 | **Câu 6** | $\dfrac{2x}{3y}$ | $\dfrac{2x}{3y}$ | $\dfrac{2x}{3y}$ | $\dfrac{2x}{3y}$ |
 | **Câu 7** | $1$ | $1$ | $1$ | $1$ |
@@ -35,9 +35,7 @@
 - **c)** $(x - 2)(x + 4) = 0 \Rightarrow \mathbf{x \in \{2; -4\}}$
 - **d)** $(x - 2)(x - 3) = 0 \Rightarrow \mathbf{x \in \{2; 3\}}$
 
-**Câu 13 (2,0 điểm):** a) $AD$ là phân giác $\Rightarrow \frac{DB}{AB} = \frac{DC}{AC} = \frac{BC}{AB+AC} = \frac{10}{15} = \frac{2}{3} \Rightarrow \mathbf{DB = 4\text{ cm}, DC = 6\text{ cm}}$ *(1,0đ)*. b) $DE \parallel AB \Rightarrow \frac{DE}{AB} = \frac{CD}{CB} = \frac{6}{10} \Rightarrow \mathbf{DE = 3{,}6\text{ cm}}$ *(0,5đ)*; $\widehat{EDA} = \widehat{DAB}$ (so le trong) $= \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.
-
-**Câu 14 (0,5 điểm):** Từ $a + b = -c \Rightarrow a^3 + b^3 = (a+b)^3 - 3ab(a+b) = -c^3 + 3abc \Rightarrow a^3 + b^3 + c^3 = 3abc$. Vậy $A = \frac{3abc}{abc} + 2026 = 3 + 2026 = \mathbf{2029}$.
+**Câu 13 (2,5 điểm):** a) $AD$ là phân giác $\Rightarrow \frac{DB}{AB} = \frac{DC}{AC} = \frac{BC}{AB+AC} = \frac{10}{15} = \frac{2}{3} \Rightarrow \mathbf{DB = 4\text{ cm}, DC = 6\text{ cm}}$ *(1,25đ)*. b) $DE \parallel AB \Rightarrow \frac{DE}{AB} = \frac{CD}{CB} = \frac{6}{10} \Rightarrow \mathbf{DE = 3{,}6\text{ cm}}$ *(0,75đ)*; $\widehat{EDA} = \widehat{DAB}$ (so le trong) $= \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.
 
 ---
 
@@ -56,9 +54,7 @@
 - **c)** $(x - 2)(x + 6) = 0 \Rightarrow \mathbf{x \in \{2; -6\}}$
 - **d)** $(x - 3)(x - 4) = 0 \Rightarrow \mathbf{x \in \{3; 4\}}$
 
-**Câu 13 (2,0 điểm):** a) $\frac{DB}{8} = \frac{DC}{12} = \frac{15}{20} = \frac{3}{4} \Rightarrow \mathbf{DB = 6\text{ cm}, DC = 9\text{ cm}}$ *(1,0đ)*. b) $DE \parallel AB \Rightarrow DE = 8 \cdot \frac{9}{15} = \mathbf{4{,}8\text{ cm}}$ *(0,5đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.
-
-**Câu 14 (0,5 điểm):** Chứng minh $a^3 + b^3 + c^3 = 3abc \Rightarrow A = 3 + 2025 = \mathbf{2028}$.
+**Câu 13 (2,5 điểm):** a) $\frac{DB}{8} = \frac{DC}{12} = \frac{15}{20} = \frac{3}{4} \Rightarrow \mathbf{DB = 6\text{ cm}, DC = 9\text{ cm}}$ *(1,25đ)*. b) $DE \parallel AB \Rightarrow DE = 8 \cdot \frac{9}{15} = \mathbf{4{,}8\text{ cm}}$ *(0,75đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.
 
 ---
 
@@ -77,9 +73,7 @@
 - **c)** $(x - 2)(x + 8) = 0 \Rightarrow \mathbf{x \in \{2; -8\}}$
 - **d)** $(x - 2)(x - 4) = 0 \Rightarrow \mathbf{x \in \{2; 4\}}$
 
-**Câu 13 (2,0 điểm):** a) $\frac{DB}{10} = \frac{DC}{15} = \frac{20}{25} = \frac{4}{5} \Rightarrow \mathbf{DB = 8\text{ cm}, DC = 12\text{ cm}}$ *(1,0đ)*. b) $DE = 10 \cdot \frac{12}{20} = \mathbf{6\text{ cm}}$ *(0,5đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.
-
-**Câu 14 (0,5 điểm):** Chứng minh $a^3 + b^3 + c^3 = 3abc \Rightarrow A = 3 + 2027 = \mathbf{2030}$.
+**Câu 13 (2,5 điểm):** a) $\frac{DB}{10} = \frac{DC}{15} = \frac{20}{25} = \frac{4}{5} \Rightarrow \mathbf{DB = 8\text{ cm}, DC = 12\text{ cm}}$ *(1,25đ)*. b) $DE = 10 \cdot \frac{12}{20} = \mathbf{6\text{ cm}}$ *(0,75đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.
 
 ---
 
@@ -98,8 +92,6 @@
 - **c)** $(x - 2)(x + 10) = 0 \Rightarrow \mathbf{x \in \{2; -10\}}$
 - **d)** $(x - 3)(x - 5) = 0 \Rightarrow \mathbf{x \in \{3; 5\}}$
 
-**Câu 13 (2,0 điểm):** a) $\frac{DB}{9} = \frac{DC}{12} = \frac{14}{21} = \frac{2}{3} \Rightarrow \mathbf{DB = 6\text{ cm}, DC = 8\text{ cm}}$ *(1,0đ)*. b) $DE = 9 \cdot \frac{8}{14} = \mathbf{\frac{36}{7}\text{ cm}}$ *(0,5đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.
-
-**Câu 14 (0,5 điểm):** Chứng minh $a^3 + b^3 + c^3 = 3abc \Rightarrow A = 3 + 2024 = \mathbf{2027}$.
+**Câu 13 (2,5 điểm):** a) $\frac{DB}{9} = \frac{DC}{12} = \frac{14}{21} = \frac{2}{3} \Rightarrow \mathbf{DB = 6\text{ cm}, DC = 8\text{ cm}}$ *(1,25đ)*. b) $DE = 9 \cdot \frac{8}{14} = \mathbf{\frac{36}{7}\text{ cm}}$ *(0,75đ)*; $\widehat{EDA} = \widehat{DAB} = \widehat{DAE} \Rightarrow \triangle ADE$ cân tại $E$ *(0,5đ)*.
 
 ---
