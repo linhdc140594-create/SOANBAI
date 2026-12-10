@@ -1,0 +1,379 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usetikzlibrary{calc,angles,quotes,arrows.meta}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[top=1.45cm, bottom=1.15cm, left=1.3cm, right=1.3cm, headheight=15pt, headsep=7pt]{geometry}
+\usepackage[dethi]{ex_test}
+\SAOPTN{widthSA=3.2,heightSA=0.62}
+
+\setlength{\parskip}{1.2pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\footnotesize\textit{Trường THCS Sơn Kim -- Đáp án Đề thi KSCL Lớp 9}}
+\rhead{\footnotesize\textit{Năm học 2026 -- 2027 | Môn Toán (Đề 02)}}
+\cfoot{\thepage/4}
+
+\begin{document}
+
+% =============================================================================
+% TRANG 1: TIÊU ĐỀ & PHẦN I TRẮC NGHIỆM
+% =============================================================================
+\begin{center}
+  {\bfseries\large TRƯỜNG THCS SƠN KIM \hfill ĐỀ THI KHẢO SÁT CHẤT LƯỢNG LỚP 9}\\
+  \vspace{1mm}
+  {\bfseries\Large ĐÁP ÁN, HƯỚNG DẪN CHẤM VÀ BAREM THANG ĐIỂM}\\
+  \vspace{1mm}
+  \textit{Năm học: 2026 -- 2027 | Môn thi: TOÁN (ĐỀ 02) | Thời gian làm bài: 90 phút}
+\end{center}
+\vspace{-1.5mm}
+\hrule
+\vspace{2.5mm}
+
+\noindent\textbf{\large I. PHẦN TRẮC NGHIỆM (2,0 điểm)}
+
+\textit{Mỗi câu trả lời đúng được 0,25 điểm.}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+\hline
+\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} \\
+\hline
+\textbf{Đáp án} & \textbf{A} & \textbf{C} & \textbf{C} & \textbf{A} & \textbf{B} & \textbf{D} & \textbf{A} & \textbf{B} \\
+\hline
+\end{tabular}
+\end{center}
+\vspace{1.5mm}
+
+\noindent\textbf{Giải thích chi tiết phương án chọn:}
+\begin{itemize}[leftmargin=18pt, itemsep=3.5pt, parsep=0pt]
+  \item \textbf{Câu 1 (Chọn A):} Phương trình bậc nhất hai ẩn có dạng $ax + by = c$ với $a, b$ không đồng thời bằng $0$. Do đó $2x - 3y = 0$ là phương trình bậc nhất hai ẩn (B có $a=b=0$; C có 3 ẩn; D có bậc 2).
+  \item \textbf{Câu 2 (Chọn C):} Thay $(x; y) = (2; -1)$ vào vế trái phương trình $3x - 4y = 12$, ta được $3(2) - 4(-1) = 6 + 4 = 10 \neq 12$. Vậy $(2; -1)$ không phải là nghiệm của phương trình.
+  \item \textbf{Câu 3 (Chọn C):} Thay $(x; y) = (2; -1)$ vào hệ phương trình:
+  \[
+    \begin{cases}
+      2(2) + 3(-1) = 4 - 3 = 1 \text{ (đúng)} \\
+      3(2) - 2(-1) = 6 + 2 = 8 \text{ (đúng)}
+    \end{cases}
+  \]
+  Vậy nghiệm của hệ phương trình là $(2; -1)$.
+  \item \textbf{Câu 4 (Chọn A):} $2x + 6 = 0 \iff 2x = -6 \iff x = -3$.
+  \item \textbf{Câu 5 (Chọn B):} Trong $\Delta ABC$ vuông tại $A$, ta có $\tan B = \dfrac{AC}{AB} = \dfrac{4}{3}$.
+  \item \textbf{Câu 6 (Chọn D):} Ta có $\sqrt{(-2)^2} = |-2| = 2 \neq -2$. Vậy phương án D sai.
+  \item \textbf{Câu 7 (Chọn A):} Trong $\Delta ABC$ vuông tại $A$, ta có $\cos B = \dfrac{AB}{BC} \implies BC = \dfrac{AB}{\cos B} = \dfrac{6}{0{,}6} = 10\,\text{cm}$.
+  \item \textbf{Câu 8 (Chọn B):} Trong 4 tấm thẻ đánh số $1; 2; 3; 4$, các số lẻ là $1$ và $3$. Vậy các kết quả thuận lợi cho biến cố là thẻ ghi số 1 và thẻ ghi số 3.
+\end{itemize}
+
+\newpage
+
+% =============================================================================
+% TRANG 2: PHẦN II TỰ LUẬN (CÂU 9, CÂU 10 & CÂU 11)
+% =============================================================================
+\noindent\textbf{\large II. PHẦN TỰ LUẬN (8,0 điểm)}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 9 (2,0 điểm).} Giải phương trình và hệ phương trình sau:
+
+\begin{enumerate}[label=\alph*), leftmargin=18pt, itemsep=2.5pt, parsep=0pt]
+  \item $6(x - 5) + 10 = x$ \hfill \textbf{(0,50 điểm)}
+  \begin{itemize}[leftmargin=16pt, itemsep=1.5pt, parsep=0pt]
+    \item $6x - 30 + 10 = x \iff 6x - 20 = x \iff 5x = 20$ \dotfill \textbf{0,25 điểm}
+    \item $\iff x = 4$. Vậy phương trình có nghiệm $x = 4$. \dotfill \textbf{0,25 điểm}
+  \end{itemize}
+
+  \item $\dfrac{2x - 1}{3} - \dfrac{3x + 2}{2} = 3$ \hfill \textbf{(0,75 điểm)}
+  \begin{itemize}[leftmargin=16pt, itemsep=1.5pt, parsep=0pt]
+    \item Quy đồng mẫu số chung là $6$ và khử mẫu:
+    $2(2x - 1) - 3(3x + 2) = 18$ \dotfill \textbf{0,25 điểm}
+    \item Khai triển và thu gọn:
+    $4x - 2 - 9x - 6 = 18 \iff -5x - 8 = 18 \iff -5x = 26$ \dotfill \textbf{0,25 điểm}
+    \item $\iff x = -\dfrac{26}{5}$. Vậy phương trình có nghiệm $x = -\dfrac{26}{5}$. \dotfill \textbf{0,25 điểm}
+  \end{itemize}
+
+  \item $\begin{cases} 3x + 5y = 1 \\ 2x + y = 3 \end{cases}$ \hfill \textbf{(0,75 điểm)}
+  \begin{itemize}[leftmargin=16pt, itemsep=1.5pt, parsep=0pt]
+    \item Từ PT (2) suy ra $y = 3 - 2x$, thế vào PT (1): $3x + 5(3 - 2x) = 1$ \dotfill \mbox{\textbf{0,25 điểm}}
+    \item Giải tìm $x$: $3x + 15 - 10x = 1 \iff -7x = -14 \iff x = 2$. \dotfill \mbox{\textbf{0,25 điểm}}
+    \item Thay $x = 2$: $y = 3 - 2(2) = -1$. Vậy nghiệm của hệ là $(x; y) = (2; -1)$. \dotfill \mbox{\textbf{0,25 điểm}}
+  \end{itemize}
+\end{enumerate}
+
+\vspace{1.5mm}
+\hrule
+\vspace{2mm}
+
+\noindent\textbf{Câu 10 (2,0 điểm).}
+\begin{enumerate}[label=\alph*), leftmargin=18pt, itemsep=2.5pt, parsep=0pt]
+  \item Rút gọn biểu thức: $P = \left(\dfrac{1}{x - 1} - \dfrac{1}{x + 1}\right) : \dfrac{2}{x^2 - 2x + 1}$ với $x \neq \pm 1$ \hfill \textbf{(1,00 điểm)}
+  \begin{itemize}[leftmargin=16pt, itemsep=1.5pt, parsep=0pt]
+    \item Quy đồng trong ngoặc:
+    $\dfrac{1}{x - 1} - \dfrac{1}{x + 1} = \dfrac{(x + 1) - (x - 1)}{(x - 1)(x + 1)} = \dfrac{2}{(x - 1)(x + 1)}$. \dotfill \textbf{0,50 điểm}
+    \item Biến đổi phép chia thành phép nhân và phân tích hằng đẳng thức $x^2 - 2x + 1 = (x - 1)^2$:
+    \[
+      P = \dfrac{2}{(x - 1)(x + 1)} \cdot \dfrac{(x - 1)^2}{2} = \dfrac{x - 1}{x + 1}.
+    \] \dotfill \textbf{0,50 điểm}
+  \end{itemize}
+
+  \item Thực hiện phép tính: $\left(\sqrt{20} + \sqrt{45} - \sqrt{5}\right) \cdot \sqrt{5}$ \hfill \textbf{(1,00 điểm)}
+  \begin{itemize}[leftmargin=16pt, itemsep=1.5pt, parsep=0pt]
+    \item Đưa thừa số ra ngoài dấu căn:
+    $\left(\sqrt{20} + \sqrt{45} - \sqrt{5}\right) \cdot \sqrt{5} = \left(2\sqrt{5} + 3\sqrt{5} - \sqrt{5}\right) \cdot \sqrt{5}$ \dotfill \textbf{0,50 điểm}
+    \item Thu gọn và tính kết quả: $= 4\sqrt{5} \cdot \sqrt{5} = 4 \cdot 5 = 20$. \dotfill \textbf{0,50 điểm}
+    \item \textit{(Cách khác: nhân phân phối $\sqrt{100} + \sqrt{225} - \sqrt{25} = 10 + 15 - 5 = 20$ vẫn cho đủ điểm).}
+  \end{itemize}
+\end{enumerate}
+
+\vspace{1.5mm}
+\hrule
+\vspace{2mm}
+
+\noindent\textbf{Câu 11 (1,0 điểm).} \textit{Giải bài toán bằng cách lập hệ phương trình:}
+\begin{itemize}[leftmargin=16pt, itemsep=1.5pt, parsep=0pt]
+  \item Gọi số cuốn sách khối 8 và khối 9 dự định quyên góp theo kế hoạch lần lượt là $x$ và $y$ (cuốn; điều kiện: $x, y \in \mathbb{N}^*$, $x < 900$, $y < 900$). \dotfill \textbf{0,25 điểm}
+  \item Theo kế hoạch, tổng số sách dự định là 900 cuốn nên có PT:
+  $x + y = 900 \quad (1)$. \dotfill \mbox{\textbf{0,25 điểm}}
+  \item Thực tế, khối 8 quyên góp được $120\%x = 1{,}2x$ (cuốn), khối 9 quyên góp được $110\%y = 1{,}1y$ (cuốn). Tổng số sách thực tế là 1030 cuốn nên ta có PT:
+  $1{,}2x + 1{,}1y = 1030 \quad (2)$. \dotfill \mbox{\textbf{0,25 điểm}}
+  \item Từ $(1)$ và $(2)$ ta có hệ phương trình:
+  \[
+    \begin{cases}
+      x + y = 900 \\
+      1{,}2x + 1{,}1y = 1030
+    \end{cases}
+    \iff
+    \begin{cases}
+      1{,}1x + 1{,}1y = 990 \\
+      1{,}2x + 1{,}1y = 1030
+    \end{cases}
+    \iff
+    \begin{cases}
+      0{,}1x = 40 \\
+      y = 900 - x
+    \end{cases}
+    \iff
+    \begin{cases}
+      x = 400 \\
+      y = 500
+    \end{cases}
+    \text{(TMĐK).}
+  \]
+  Vậy theo kế hoạch ban đầu, khối 8 dự định quyên góp 400 cuốn sách và khối 9 dự định quyên góp 500 cuốn sách. \dotfill \textbf{0,25 điểm}
+\end{itemize}
+
+\newpage
+
+% =============================================================================
+% TRANG 3: CÂU 12 (HÌNH HỌC - ĐÃ KIỂM CHỨNG QUA API)
+% =============================================================================
+\noindent\textbf{Câu 12 (2,0 điểm).} Cho tam giác $DEF$ vuông tại $D$, đường cao $DH$.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.08, line cap=round, line join=round]
+  \coordinate (D) at (0,0);
+  \coordinate (E) at (0,2.4);
+  \coordinate (F) at (4.16,0);
+  \coordinate (M) at (-1.385,0);
+  \coordinate (K) at (1.385,0);
+  \coordinate (H) at ($(E)!(D)!(F)$);
+  \coordinate (N) at ($(E)!0.5!(F)$);
+  \coordinate (G) at ($(D)!(E)!(N)$);
+
+  % Các đoạn thẳng chính
+  \draw[thick] (M) -- (F) -- (E) -- cycle;
+  \draw[thick] (D) -- (E);
+  \draw[thick] (D) -- (H);
+  \draw[thick, blue!70!black] (D) -- (N);
+  \draw[thick, red!70!black] (E) -- (K);
+
+  % Ký hiệu góc vuông tại D (góc EDF)
+  \draw (0,0.22) -- (0.22,0.22) -- (0.22,0);
+
+  % Ký hiệu góc vuông tại H (DH perp EF)
+  \coordinate (h1) at ($(H)!0.20cm!(D)$);
+  \coordinate (h2) at ($(H)!0.20cm!(F)$);
+  \coordinate (h3) at ($(h1)+(h2)-(H)$);
+  \draw (h1) -- (h3) -- (h2);
+
+  % Ký hiệu góc vuông tại E (ME perp EF)
+  \coordinate (e1) at ($(E)!0.22cm!(M)$);
+  \coordinate (e2) at ($(E)!0.22cm!(F)$);
+  \coordinate (e3) at ($(e1)+(e2)-(E)$);
+  \draw (e1) -- (e3) -- (e2);
+
+  % Ký hiệu góc vuông tại G (EG perp DN)
+  \coordinate (g1) at ($(G)!0.18cm!(E)$);
+  \coordinate (g2) at ($(G)!0.18cm!(N)$);
+  \coordinate (g3) at ($(g1)+(g2)-(G)$);
+  \draw (g1) -- (g3) -- (g2);
+
+  % Chấm điểm & Nhãn đỉnh
+  \foreach \pt in {D,E,F,H,M,N,G,K} \fill (\pt) circle (1.3pt);
+  \node[below] at (D) {\footnotesize $D$};
+  \node[above] at (E) {\footnotesize $E$};
+  \node[below right] at (F) {\footnotesize $F$};
+  \node[above right=-1pt] at (H) {\footnotesize $H$};
+  \node[below left] at (M) {\footnotesize $M$};
+  \node[above right=-1pt] at (N) {\footnotesize $N$};
+  \node[below right=0.5pt, fill=white, inner sep=0.6pt] at (G) {\footnotesize $G$};
+  \node[below] at (K) {\footnotesize $K$};
+\end{tikzpicture}
+\end{center}
+\vspace{-1mm}
+\noindent\textit{\footnotesize (Lưu ý: Học sinh không vẽ hình hoặc vẽ hình sai cơ bản thì không chấm điểm phần chứng minh tương ứng.)}
+
+\begin{enumerate}[label=\alph*), leftmargin=18pt, itemsep=4pt, parsep=0pt]
+  \item \textbf{(0,75 điểm)} Giải tam giác vuông $DEF$ và tính $DH$ khi $\widehat{DEF} = 60^\circ$, $EF = 10\,\text{cm}$:
+  \begin{itemize}[leftmargin=16pt, itemsep=2pt, parsep=0pt]
+    \item Xét $\Delta DEF$ vuông tại $D$, ta có: $\widehat{DFE} = 90^\circ - \widehat{DEF} = 90^\circ - 60^\circ = 30^\circ$. \dotfill \textbf{0,25 điểm}
+    \item Áp dụng tỉ số lượng giác của góc nhọn trong $\Delta DEF$ vuông tại $D$:\\
+    $DE = EF \cdot \cos \widehat{DEF} = 10 \cdot \cos 60^\circ = 10 \cdot \dfrac{1}{2} = 5\,\text{(cm)}$;\\
+    $DF = EF \cdot \sin \widehat{DEF} = 10 \cdot \sin 60^\circ = 10 \cdot \dfrac{\sqrt{3}}{2} = 5\sqrt{3}\,\text{(cm)}$. \dotfill \mbox{\textbf{0,25 điểm}}
+    \item Xét $\Delta DEH$ vuông tại $H$, ta có:
+    $DH = DE \cdot \sin \widehat{DEF} = 5 \cdot \sin 60^\circ = \dfrac{5\sqrt{3}}{2}\,\text{(cm)}$. \dotfill \textbf{0,25 điểm}
+    \item \textit{(Cách khác: tính $DH = \dfrac{DE \cdot DF}{EF} = \dfrac{5 \cdot 5\sqrt{3}}{10} = \dfrac{5\sqrt{3}}{2}\,\text{cm}$ vẫn cho đủ điểm).}
+  \end{itemize}
+
+  \item \textbf{(0,75 điểm)} Chứng minh $DM \cdot DF = HE \cdot EF$:
+  \begin{itemize}[leftmargin=16pt, itemsep=2pt, parsep=0pt]
+    \item Vì $ME \perp EF$ tại $E$ nên $\widehat{MEF} = 90^\circ$. Suy ra $\widehat{DEM} + \widehat{DEF} = 90^\circ$.\\
+    Trong $\Delta DEF$ vuông tại $D$: $\widehat{DFE} + \widehat{DEF} = 90^\circ \implies \widehat{DEM} = \widehat{DFE}$ (cùng phụ $\widehat{DEF}$).\\
+    Xét $\Delta DEM$ và $\Delta FDE$ có $\widehat{EDM} = \widehat{EDF} = 90^\circ$ và $\widehat{DEM} = \widehat{DFE}$ nên $\Delta DEM \backsim \Delta FDE$ (g.g).\\
+    Suy ra $\dfrac{DE}{FD} = \dfrac{DM}{DE} \implies DE^2 = DM \cdot DF \quad (1)$. \dotfill \textbf{0,25 điểm}
+    \item Xét $\Delta HDE$ và $\Delta DFE$ có $\widehat{DHE} = \widehat{EDF} = 90^\circ$ và $\widehat{E}$ chung nên $\Delta HDE \backsim \Delta DFE$ (g.g).\\
+    Suy ra $\dfrac{HE}{DE} = \dfrac{DE}{EF} \implies DE^2 = HE \cdot EF \quad (2)$. \dotfill \textbf{0,25 điểm}
+    \item Từ $(1)$ và $(2)$ suy ra $DM \cdot DF = HE \cdot EF$ (vì cùng bằng $DE^2$) (đpcm). \dotfill \textbf{0,25 điểm}
+    \item \textit{(Học sinh áp dụng trực tiếp hệ thức lượng trong $\Delta MEF$ vuông tại $E$ đường cao $ED$ và $\Delta DEF$ vuông tại $D$ đường cao $DH$ đúng vẫn cho đủ điểm).}
+  \end{itemize}
+
+  \item \textbf{(0,50 điểm)} Chứng minh $\tan^2 \widehat{DEK} = \dfrac{EH}{FH}$:
+  \begin{itemize}[leftmargin=16pt, itemsep=2pt, parsep=0pt]
+    \item Trong $\Delta DEF$ vuông tại $D$, $DN$ là đường trung tuyến ứng với cạnh huyền $EF$ nên $DN = EN = \dfrac{1}{2}EF \implies \Delta DEN$ cân tại $N \implies \widehat{NDE} = \widehat{NED}$ (tức $\widehat{GDE} = \widehat{DEF}$).\\
+    Xét $\Delta EDG$ vuông tại $G$ ($EG \perp DN$): $\widehat{DEG} = 90^\circ - \widehat{GDE}$, hay $\widehat{DEK} = 90^\circ - \widehat{NDE}$.\\
+    Mặt khác, trong $\Delta DEF$ vuông tại $D$: $\widehat{DFE} = 90^\circ - \widehat{DEF}$.\\
+    Từ đó suy ra $\widehat{DEK} = \widehat{DFE}$. \dotfill \textbf{0,25 điểm}
+    \item Vì $\widehat{DEK} = \widehat{DFE}$ nên $\tan \widehat{DEK} = \tan \widehat{DFE} = \dfrac{DE}{DF} \implies \tan^2 \widehat{DEK} = \dfrac{DE^2}{DF^2}$.\\
+    Theo câu b ta có $DE^2 = EH \cdot EF$. Chứng minh tương tự $\Delta HDF \backsim \Delta EFD$ (g.g) $\implies DF^2 = FH \cdot EF$.\\
+    Do đó: $\tan^2 \widehat{DEK} = \dfrac{EH \cdot EF}{FH \cdot EF} = \dfrac{EH}{FH}$ (đpcm). \dotfill \textbf{0,25 điểm}
+  \end{itemize}
+\end{enumerate}
+
+\newpage
+
+% =============================================================================
+% TRANG 4: CÂU 13 (CỰC TRỊ THỰC TẾ & GTNN - ĐÃ KIỂM CHỨNG QUA API) & TỔNG HỢP ĐIỂM
+% =============================================================================
+\noindent\textbf{Câu 13 (1,0 điểm).}
+
+\begin{enumerate}[label=\alph*), leftmargin=18pt, itemsep=2pt, parsep=0pt]
+  \item \textbf{(0,50 điểm)} Xác định vị trí hai điểm trên cạnh $MN$ để diện tích nền nhà lớn nhất:
+  \par\noindent
+  \begin{minipage}[t]{0.66\linewidth}
+    \noindent\textit{\small Ghi chú ký hiệu:} {\small Trong đề gốc, chữ $D$ bị in trùng ở đỉnh góc vuông của $\Delta DMN$ và đỉnh hình chữ nhật trên $MN$. Ta giữ đỉnh góc vuông là $D$ và ký hiệu đỉnh thứ tư của hình chữ nhật trên $MN$ là $E$ (hình chữ nhật $ABCE$ với $A \in DN, B \in DM$, $E, C \in MN$, $AE \perp MN, BC \perp MN$).}
+    \begin{itemize}[leftmargin=14pt, itemsep=1.5pt, parsep=0pt]
+      \item Vì $\Delta DMN$ vuông cân tại $D$ nên $\widehat{N} = \widehat{M} = 45^\circ$.\\
+      Xét $\Delta AEN$ vuông tại $E$ có $\widehat{N} = 45^\circ \implies \Delta AEN$ vuông cân tại $E \implies NE = AE$. Tương tự, $\Delta BCM$ vuông cân tại $C \implies MC = BC$.\\
+      Vì $ABCE$ là hình chữ nhật nên $AE = BC$. Đặt $AE = BC = x$ (m) ($0 < x < 12$), suy ra $NE = MC = x$ và $EC = MN - NE - MC = 24 - 2x$ (m).\\
+      Diện tích nền nhà: $S_{ABCE} = x(24 - 2x)$. \dotfill \mbox{\textbf{0,25 điểm}}
+    \end{itemize}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.32\linewidth}
+    \vspace{-1mm}
+    \centering
+    \begin{tikzpicture}[scale=0.90, line cap=round, line join=round]
+      \coordinate (N) at (0,0);
+      \coordinate (M) at (4.6,0);
+      \coordinate (Dtop) at (2.3,2.3);
+      \coordinate (Ebot) at (1.0,0);
+      \coordinate (A) at (1.0,1.0);
+      \coordinate (C) at (3.6,0);
+      \coordinate (B) at (3.6,1.0);
+
+      \fill[blue!10] (A) -- (B) -- (C) -- (Ebot) -- cycle;
+      \draw[thick] (N) -- (Dtop) -- (M) -- cycle;
+      \draw[thick, blue!70!black] (A) -- (B) -- (C) -- (Ebot) -- cycle;
+
+      \coordinate (p1) at ($(Dtop)!0.22cm!(N)$);
+      \coordinate (p2) at ($(Dtop)!0.22cm!(M)$);
+      \coordinate (p3) at ($(p1)+(p2)-(Dtop)$);
+      \draw (p1) -- (p3) -- (p2);
+
+      \draw (Ebot) ++(0,0.18) -- ++(0.18,0) -- ++(0,-0.18);
+      \draw (C) ++(0,0.18) -- ++(0.18,0) -- ++(0,-0.18);
+
+      \node[above] at (Dtop) {\footnotesize $D$};
+      \node[left] at (N) {\footnotesize $N$};
+      \node[right] at (M) {\footnotesize $M$};
+      \node[above left=-1pt] at (A) {\footnotesize $A$};
+      \node[above right=-1pt] at (B) {\footnotesize $B$};
+      \node[below] at (Ebot) {\footnotesize $E$};
+      \node[below] at (C) {\footnotesize $C$};
+
+      \node[below] at (0.5,0) {\tiny $x$};
+      \node[below] at (4.1,0) {\tiny $x$};
+      \node[below] at (2.3,0) {\tiny $24-2x$};
+      \node[right] at (1.0,0.5) {\tiny $x$};
+    \end{tikzpicture}
+  \end{minipage}
+  \begin{itemize}[leftmargin=14pt, itemsep=1.5pt, parsep=0pt]
+    \item Biến đổi: $S_{ABCE} = -2x^2 + 24x = -2(x^2 - 12x + 36) + 72 = -2(x - 6)^2 + 72 \le 72$.\\
+    Dấu ``$=$'' xảy ra $\iff x - 6 = 0 \iff x = 6$ (thỏa mãn $0 < x < 12$).\\
+    \textbf{Kết luận:} Chọn điểm $E$ (điểm $D$ trên $MN$ trong đề) cách $N$ đúng $6\,\text{m}$ và điểm $C$ trên $MN$ cách $M$ đúng $6\,\text{m}$ (kích thước nền nhà $6\,\text{m} \times 12\,\text{m}$). Diện tích nền nhà lớn nhất là $72\,\text{m}^2$. \dotfill \mbox{\textbf{0,25 điểm}}
+  \end{itemize}
+
+  \vspace{1mm}
+  \item \textbf{(0,50 điểm)} Tìm giá trị nhỏ nhất của biểu thức $A = x^2 + 2y^2 - 2x + 2xy - 6y - 7$:
+  \begin{itemize}[leftmargin=16pt, itemsep=1.5pt, parsep=0pt]
+    \item Nhóm hạng tử:
+    $A = (x^2 + 2xy + y^2 - 2x - 2y + 1) + (y^2 - 4y + 4) - 12 = (x + y - 1)^2 + (y - 2)^2 - 12$. \dotfill \mbox{\textbf{0,25 điểm}}
+    \item Vì $(x + y - 1)^2 \ge 0$ và $(y - 2)^2 \ge 0$ với mọi $x, y \in \mathbb{R}$ nên $A \ge -12$.\\
+    Dấu ``$=$'' xảy ra $\iff \begin{cases} x + y - 1 = 0 \\ y - 2 = 0 \end{cases} \iff \begin{cases} x = -1 \\ y = 2 \end{cases}$.\\
+    Vậy giá trị nhỏ nhất của biểu thức $A$ là $-12$, đạt được khi $x = -1$ và $y = 2$. \dotfill \mbox{\textbf{0,25 điểm}}
+  \end{itemize}
+\end{enumerate}
+
+\vspace{1.5mm}
+\hrule
+\vspace{1.5mm}
+
+% --- BẢNG TỔNG HỢP CƠ CẤU ĐIỂM ---
+\noindent\textbf{\large BẢNG TỔNG HỢP CƠ CẤU ĐIỂM TOÀN BÀI THI:}
+\begin{center}
+\vspace{-1.5mm}
+\small
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{|l|p{12.2cm}|c|}
+\hline
+\textbf{Phần thi} & \textbf{Nội dung kiến thức đánh giá} & \textbf{Điểm} \\
+\hline
+\textbf{Phần I} & 8 câu hỏi trắc nghiệm khách quan 4 lựa chọn (0,25đ/câu) & \textbf{2,0 đ} \\
+\hline
+\textbf{Câu 9} & Giải PT bậc nhất (0,5đ), PT chứa mẫu số (0,75đ) và hệ PT bậc nhất 2 ẩn (0,75đ) & \textbf{2,0 đ} \\
+\hline
+\textbf{Câu 10} & Rút gọn biểu thức phân thức đại số (1,0đ) và tính giá trị biểu thức căn thức (1,0đ) & \textbf{2,0 đ} \\
+\hline
+\textbf{Câu 11} & Toán thực tế quyên góp sách (giải bài toán bằng cách lập hệ phương trình) & \textbf{1,0 đ} \\
+\hline
+\textbf{Câu 12} & Hình học tam giác vuông: Giải tam giác (0,75đ), chứng minh đẳng thức (0,75đ), tỉ số lượng giác nâng cao (0,5đ) & \textbf{2,0 đ} \\
+\hline
+\textbf{Câu 13} & Cực trị hình học thực tế nền nhà (0,5đ) và GTNN biểu thức đại số 2 biến (0,5đ) & \textbf{1,0 đ} \\
+\hline
+\multicolumn{2}{|r|}{\textbf{TỔNG CỘNG TOÀN BÀI THI:}} & \textbf{10,0 đ} \\
+\hline
+\end{tabular}
+\end{center}
+
+\vspace{-1mm}
+\noindent\textit{\footnotesize * Lưu ý chung khi chấm: Học sinh làm cách khác đúng bản chất toán học, lập luận chặt chẽ vẫn cho điểm tối đa tương ứng của ý đó.}
+
+\begin{center}
+  \vspace{-1mm}
+  \textbf{--- HẾT ---}
+\end{center}
+
+\end{document}
