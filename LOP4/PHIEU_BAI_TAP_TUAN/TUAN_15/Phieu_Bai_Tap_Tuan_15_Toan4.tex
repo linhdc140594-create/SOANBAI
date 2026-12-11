@@ -5,7 +5,8 @@
 \usepackage{tabularx}
 \usepackage{tikz}
 \usepackage{xcolor}
-\usepackage[top=0.45cm, bottom=0.45cm, left=0.8cm, right=0.8cm]{geometry}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
 \DeclareUnicodeCharacter{00B2}{\ensuremath{^2}}
 \DeclareUnicodeCharacter{00B3}{\ensuremath{^3}}
 
@@ -68,57 +69,48 @@
   \makebox[0.5\linewidth][l]{\textbf{D.} #6}\par\vspace{0.6mm}%
 }
 
+
+% 4 ô Mã HS chuẩn (TLTT | 14 | 05 | 2013)
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
 \begin{document}
-\pagestyle{empty}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 4 - TUẦN 15}}
 \fontsize{10.2pt}{13.2pt}\selectfont
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 401 ========================================
+% ========================= MÃ ĐỀ: 1501 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 15)} & \textbf{MÃ ĐỀ: 401} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1501 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -144,24 +136,24 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$458\,720 + 269\,548$} & 
-\oDatTinh[4]{b)}{$845\,310 - 478\,625$} & 
-\oDatTinh[4]{c)}{$16\,435 \times 5$} & 
-\oDatTinh[4]{d)}{$58\,464 : 8$} \tabularnewline
+\oDatTinh[5]{a)}{$458\,720 + 269\,548$} & 
+\oDatTinh[5]{b)}{$845\,310 - 478\,625$} & 
+\oDatTinh[5]{c)}{$16\,435 \times 5$} & 
+\oDatTinh[5]{d)}{$58\,464 : 8$} \tabularnewline
 \hline
-\oDatTinh[4]{e)}{$364\,825 + 278\,496$} & 
-\oDatTinh[4]{f)}{$915\,420 - 368\,754$} & 
-\oDatTinh[4]{g)}{$24\,615 \times 6$} & 
-\oDatTinh[4]{h)}{$59\,136 : 7$} \tabularnewline
+\oDatTinh[5]{e)}{$364\,825 + 278\,496$} & 
+\oDatTinh[5]{f)}{$915\,420 - 368\,754$} & 
+\oDatTinh[5]{g)}{$24\,615 \times 6$} & 
+\oDatTinh[5]{h)}{$59\,136 : 7$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 401} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1501 - 2} \\
 \hline
 \end{tabularx}
 
@@ -172,9 +164,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 38\,490 = 85\,210$} & \oDatTinh[3]{b)}{$x - 47\,620 = 76\,850$} & \oDatTinh[3]{c)}{$94\,300 - x = 46\,580$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 38\,490 = 85\,210$} & \oDatTinh[4]{b)}{$x - 47\,620 = 76\,850$} & \oDatTinh[4]{c)}{$94\,300 - x = 46\,580$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 7 = 15\,248$} & \oDatTinh[3]{e)}{$x \times 6 = 49\,320$} & \oDatTinh[3]{f)}{$x \times 4 + 1\,600 = 10\,800$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 7 = 15\,248$} & \oDatTinh[5]{e)}{$x \times 6 = 49\,320$} & \oDatTinh[5]{f)}{$x \times 4 + 1\,600 = 10\,800$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -199,7 +191,7 @@
   \textbf{Bài 4 (1,5 điểm).} Một mảnh vườn hình chữ nhật có chu vi $100\,\text{m}$, chiều dài hơn chiều rộng $10\,\text{m}$. Trên mảnh vườn đó người ta trồng rau, trung bình cứ $1\,\text{m}^2$ thu hoạch được $5\,\text{kg}$ rau. Hỏi cả mảnh vườn thu hoạch được bao nhiêu tạ rau?
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
@@ -209,59 +201,35 @@
   \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$A = 10 + 20 + 30 + 40 + 50 + 60 + 70 + 80 + 90$}
   \par\vspace{0.3mm}%
   \noindent\textit{Bài làm:}
-  \dongke{10}
+  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 402 ========================================
+% ========================= MÃ ĐỀ: 1502 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 15)} & \textbf{MÃ ĐỀ: 402} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1502 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -287,24 +255,24 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$534\,680 + 287\,495$} & 
-\oDatTinh[4]{b)}{$912\,400 - 456\,835$} & 
-\oDatTinh[4]{c)}{$17\,348 \times 4$} & 
-\oDatTinh[4]{d)}{$65\,430 : 6$} \tabularnewline
+\oDatTinh[5]{a)}{$534\,680 + 287\,495$} & 
+\oDatTinh[5]{b)}{$912\,400 - 456\,835$} & 
+\oDatTinh[5]{c)}{$17\,348 \times 4$} & 
+\oDatTinh[5]{d)}{$65\,430 : 6$} \tabularnewline
 \hline
-\oDatTinh[4]{e)}{$429\,568 + 385\,746$} & 
-\oDatTinh[4]{f)}{$874\,310 - 429\,685$} & 
-\oDatTinh[4]{g)}{$19\,428 \times 7$} & 
-\oDatTinh[4]{h)}{$75\,480 : 8$} \tabularnewline
+\oDatTinh[5]{e)}{$429\,568 + 385\,746$} & 
+\oDatTinh[5]{f)}{$874\,310 - 429\,685$} & 
+\oDatTinh[5]{g)}{$19\,428 \times 7$} & 
+\oDatTinh[5]{h)}{$75\,480 : 8$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 402} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1502 - 2} \\
 \hline
 \end{tabularx}
 
@@ -315,9 +283,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 46\,380 = 92\,150$} & \oDatTinh[3]{b)}{$x - 54\,370 = 82\,490$} & \oDatTinh[3]{c)}{$96\,200 - x = 48\,730$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 46\,380 = 92\,150$} & \oDatTinh[4]{b)}{$x - 54\,370 = 82\,490$} & \oDatTinh[4]{c)}{$96\,200 - x = 48\,730$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 8 = 16\,342$} & \oDatTinh[3]{e)}{$x \times 7 = 64\,120$} & \oDatTinh[3]{f)}{$x \times 5 + 2\,500 = 16\,000$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 8 = 16\,342$} & \oDatTinh[5]{e)}{$x \times 7 = 64\,120$} & \oDatTinh[5]{f)}{$x \times 5 + 2\,500 = 16\,000$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -342,7 +310,7 @@
   \textbf{Bài 4 (1,5 điểm).} Một thửa ruộng hình chữ nhật có chu vi $140\,\text{m}$, chiều dài hơn chiều rộng $10\,\text{m}$. Người ta cấy lúa trên thửa ruộng đó, biết cứ $10\,\text{m}^2$ thu hoạch được $6\,\text{kg}$ thóc. Tính số ki-lô-gam thóc thu hoạch được trên cả thửa ruộng.
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
@@ -352,59 +320,35 @@
   \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$B = 125 \times 37 + 125 \times 63$}
   \par\vspace{0.3mm}%
   \noindent\textit{Bài làm:}
-  \dongke{10}
+  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 403 ========================================
+% ========================= MÃ ĐỀ: 1503 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 15)} & \textbf{MÃ ĐỀ: 403} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1503 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -445,9 +389,9 @@
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 403} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1503 - 2} \\
 \hline
 \end{tabularx}
 
@@ -458,9 +402,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 48\,650 = 95\,340$} & \oDatTinh[3]{b)}{$x - 56\,420 = 78\,910$} & \oDatTinh[3]{c)}{$97\,400 - x = 52\,650$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 48\,650 = 95\,340$} & \oDatTinh[4]{b)}{$x - 56\,420 = 78\,910$} & \oDatTinh[4]{c)}{$97\,400 - x = 52\,650$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 9 = 14\,236$} & \oDatTinh[3]{e)}{$x \times 8 = 69\,200$} & \oDatTinh[3]{f)}{$x \times 6 - 2\,400 = 12\,000$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 9 = 14\,236$} & \oDatTinh[5]{e)}{$x \times 8 = 69\,200$} & \oDatTinh[5]{f)}{$x \times 6 - 2\,400 = 12\,000$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -485,7 +429,7 @@
   \textbf{Bài 4 (1,5 điểm).} Một khu vườn hình chữ nhật có chu vi $120\,\text{m}$, chiều dài hơn chiều rộng $20\,\text{m}$. Người ta dành $\frac{1}{4}$ diện tích khu vườn để làm lối đi, phần đất còn lại trồng hoa, mỗi mét vuông trồng $4$ cây hoa. Hỏi người ta trồng được tất cả bao nhiêu cây hoa?
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
@@ -495,59 +439,35 @@
   \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$C = 25 \times 4 \times 8 \times 125$}
   \par\vspace{0.3mm}%
   \noindent\textit{Bài làm:}
-  \dongke{10}
+  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 404 ========================================
+% ========================= MÃ ĐỀ: 1504 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 15)} & \textbf{MÃ ĐỀ: 404} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1504 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -573,24 +493,24 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$563\,820 + 278\,695$} & 
-\oDatTinh[4]{b)}{$842\,150 - 468\,735$} & 
-\oDatTinh[4]{c)}{$16\,528 \times 5$} & 
-\oDatTinh[4]{d)}{$59\,640 : 7$} \tabularnewline
+\oDatTinh[5]{a)}{$563\,820 + 278\,695$} & 
+\oDatTinh[5]{b)}{$842\,150 - 468\,735$} & 
+\oDatTinh[5]{c)}{$16\,528 \times 5$} & 
+\oDatTinh[5]{d)}{$59\,640 : 7$} \tabularnewline
 \hline
-\oDatTinh[4]{e)}{$487\,635 + 349\,876$} & 
-\oDatTinh[4]{f)}{$932\,510 - 486\,745$} & 
-\oDatTinh[4]{g)}{$21\,538 \times 8$} & 
-\oDatTinh[4]{h)}{$84\,276 : 9$} \tabularnewline
+\oDatTinh[5]{e)}{$487\,635 + 349\,876$} & 
+\oDatTinh[5]{f)}{$932\,510 - 486\,745$} & 
+\oDatTinh[5]{g)}{$21\,538 \times 8$} & 
+\oDatTinh[5]{h)}{$84\,276 : 9$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 404} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1504 - 2} \\
 \hline
 \end{tabularx}
 
@@ -601,9 +521,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 52\,470 = 98\,350$} & \oDatTinh[3]{b)}{$x - 63\,280 = 79\,450$} & \oDatTinh[3]{c)}{$98\,200 - x = 54\,630$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 52\,470 = 98\,350$} & \oDatTinh[4]{b)}{$x - 63\,280 = 79\,450$} & \oDatTinh[4]{c)}{$98\,200 - x = 54\,630$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 8 = 15\,348$} & \oDatTinh[3]{e)}{$x \times 9 = 75\,240$} & \oDatTinh[3]{f)}{$x \times 5 - 1\,800 = 14\,200$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 8 = 15\,348$} & \oDatTinh[5]{e)}{$x \times 9 = 75\,240$} & \oDatTinh[5]{f)}{$x \times 5 - 1\,800 = 14\,200$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -628,7 +548,7 @@
   \textbf{Bài 4 (1,5 điểm).} Một mảnh đất hình chữ nhật có chu vi $160\,\text{m}$, chiều dài hơn chiều rộng $20\,\text{m}$. Người ta dành $\frac{1}{5}$ diện tích mảnh đất để đào ao, phần đất còn lại trồng rau, biết mỗi mét vuông thu hoạch được $3\,\text{kg}$ rau. Hỏi mảnh đất đó thu hoạch được bao nhiêu tạ rau?
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
@@ -638,59 +558,35 @@
   \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$D = 250 \times 48 + 250 \times 52$}
   \par\vspace{0.3mm}%
   \noindent\textit{Bài làm:}
-  \dongke{10}
+  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 405 ========================================
+% ========================= MÃ ĐỀ: 1505 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 15)} & \textbf{MÃ ĐỀ: 405} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1505 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -731,9 +627,9 @@
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 405} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1505 - 2} \\
 \hline
 \end{tabularx}
 
@@ -744,9 +640,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 53\,480 = 97\,250$} & \oDatTinh[3]{b)}{$x - 48\,650 = 85\,720$} & \oDatTinh[3]{c)}{$96\,500 - x = 52\,380$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 53\,480 = 97\,250$} & \oDatTinh[4]{b)}{$x - 48\,650 = 85\,720$} & \oDatTinh[4]{c)}{$96\,500 - x = 52\,380$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 7 = 18\,345$} & \oDatTinh[3]{e)}{$x \times 5 = 47\,350$} & \oDatTinh[3]{f)}{$x \times 4 + 3\,200 = 12\,800$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 7 = 18\,345$} & \oDatTinh[5]{e)}{$x \times 5 = 47\,350$} & \oDatTinh[5]{f)}{$x \times 4 + 3\,200 = 12\,800$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -771,7 +667,7 @@
   \textbf{Bài 4 (1,5 điểm).} Một cánh đồng hình chữ nhật có chu vi $180\,\text{m}$, chiều dài hơn chiều rộng $10\,\text{m}$. Người ta trồng ngô trên cánh đồng đó, biết cứ $5\,\text{m}^2$ thu hoạch được $4\,\text{kg}$ ngô. Hỏi cả cánh đồng thu hoạch được bao nhiêu tạ ngô?
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
@@ -781,59 +677,35 @@
   \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$E = 1\,245 + 3\,680 + 755 + 1\,320$}
   \par\vspace{0.3mm}%
   \noindent\textit{Bài làm:}
-  \dongke{10}
+  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 406 ========================================
+% ========================= MÃ ĐỀ: 1506 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 15)} & \textbf{MÃ ĐỀ: 406} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1506 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -874,9 +746,9 @@
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 406} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1506 - 2} \\
 \hline
 \end{tabularx}
 
@@ -887,9 +759,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 47\,850 = 96\,320$} & \oDatTinh[3]{b)}{$x - 58\,420 = 86\,390$} & \oDatTinh[3]{c)}{$97\,500 - x = 53\,480$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 47\,850 = 96\,320$} & \oDatTinh[4]{b)}{$x - 58\,420 = 86\,390$} & \oDatTinh[4]{c)}{$97\,500 - x = 53\,480$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 8 = 19\,245$} & \oDatTinh[3]{e)}{$x \times 6 = 57\,480$} & \oDatTinh[3]{f)}{$x \times 7 - 2\,100 = 18\,900$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 8 = 19\,245$} & \oDatTinh[5]{e)}{$x \times 6 = 57\,480$} & \oDatTinh[5]{f)}{$x \times 7 - 2\,100 = 18\,900$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -914,7 +786,7 @@
   \textbf{Bài 4 (1,5 điểm).} Một khu đất hình chữ nhật có chu vi $140\,\text{m}$, chiều dài hơn chiều rộng $30\,\text{m}$. Người ta dành $\frac{1}{4}$ diện tích để xây nhà kho, phần còn lại trồng cỏ với tiền giống là $8\,000$ đồng mỗi mét vuông. Tính tổng số tiền mua cỏ giống.
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
@@ -924,59 +796,35 @@
   \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$F = 120 \times 5 + 120 \times 95$}
   \par\vspace{0.3mm}%
   \noindent\textit{Bài làm:}
-  \dongke{10}
+  \dongke{8}
 }
 
 \newpage
 
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 407 ========================================
+% ========================= MÃ ĐỀ: 1507 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 15)} & \textbf{MÃ ĐỀ: 407} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1507 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -1002,24 +850,24 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$725\,640 + 198\,785$} & 
-\oDatTinh[4]{b)}{$942\,300 - 478\,654$} & 
-\oDatTinh[4]{c)}{$18\,456 \times 5$} & 
-\oDatTinh[4]{d)}{$84\,672 : 9$} \tabularnewline
+\oDatTinh[5]{a)}{$725\,640 + 198\,785$} & 
+\oDatTinh[5]{b)}{$942\,300 - 478\,654$} & 
+\oDatTinh[5]{c)}{$18\,456 \times 5$} & 
+\oDatTinh[5]{d)}{$84\,672 : 9$} \tabularnewline
 \hline
-\oDatTinh[4]{e)}{$463\,785 + 389\,647$} & 
-\oDatTinh[4]{f)}{$953\,410 - 487\,625$} & 
-\oDatTinh[4]{g)}{$19\,846 \times 8$} & 
-\oDatTinh[4]{h)}{$76\,464 : 8$} \tabularnewline
+\oDatTinh[5]{e)}{$463\,785 + 389\,647$} & 
+\oDatTinh[5]{f)}{$953\,410 - 487\,625$} & 
+\oDatTinh[5]{g)}{$19\,846 \times 8$} & 
+\oDatTinh[5]{h)}{$76\,464 : 8$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 407} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1507 - 2} \\
 \hline
 \end{tabularx}
 
@@ -1030,9 +878,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 58\,420 = 97\,350$} & \oDatTinh[3]{b)}{$x - 64\,390 = 87\,560$} & \oDatTinh[3]{c)}{$98\,600 - x = 56\,370$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 58\,420 = 97\,350$} & \oDatTinh[4]{b)}{$x - 64\,390 = 87\,560$} & \oDatTinh[4]{c)}{$98\,600 - x = 56\,370$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 9 = 17\,348$} & \oDatTinh[3]{e)}{$x \times 8 = 74\,800$} & \oDatTinh[3]{f)}{$x \times 6 + 2\,800 = 16\,600$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 9 = 17\,348$} & \oDatTinh[5]{e)}{$x \times 8 = 74\,800$} & \oDatTinh[5]{f)}{$x \times 6 + 2\,800 = 16\,600$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -1057,7 +905,7 @@
   \textbf{Bài 4 (1,5 điểm).} Một trang trại hình chữ nhật có chu vi $200\,\text{m}$, chiều dài hơn chiều rộng $20\,\text{m}$. Người ta dành $\frac{1}{6}$ diện tích để làm sân, phần còn lại trồng cây ăn quả, biết cứ $4\,\text{m}^2$ trồng $1$ cây. Hỏi trang trại đó trồng được bao nhiêu cây ăn quả?
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
@@ -1067,7 +915,7 @@
   \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$G = 25 \times 12 + 25 \times 88$}
   \par\vspace{0.3mm}%
   \noindent\textit{Bài làm:}
-  \dongke{10}
+  \dongke{8}
 }
 
 \newpage
