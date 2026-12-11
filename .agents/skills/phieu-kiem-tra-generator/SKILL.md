@@ -17,17 +17,26 @@ Skill này chuẩn hóa toàn bộ quy trình biên soạn Phiếu Kiểm Tra Đ
 Mỗi buổi kiểm tra bao gồm **4 mã đề (101, 102, 103, 104)**, mỗi mã đề đúng **2 trang A4** (Mặt trước + Mặt sau), tổng cộng **chính xác 8 trang PDF**:
 
 ### Trang 1 (Mặt trước - Trang 1/2)
-* **Header Đỉnh Trang (1 dòng duy nhất):**
+* **Header Đỉnh Trang 3 Cột (`|X|c|c|`) & Footer Đáy Trang (`fancyhdr`):**
+  - Cột 1 (`|X|`): `Họ & Tên:` rộng rãi; Cột 2 (`|c|`): `Mã HS:` + 4 ô `\oMaHS` (`2,6 | 1,1 | 1,1 | 1,8 cm`) ép sát Cột 3; Cột 3 (`|c|`): chỉ ghi số `<MÃ> - 1` (bỏ chữ "Mã đề").
+  - Đưa dòng **`TOÁN <K> - TUẦN <X> - BUỔI <Y>`** xuống footer đáy trang (`bottom=1.05cm, footskip=0.52cm`, `\fancyfoot[C]{\small\textbf{TOÁN <K> - TUẦN <X> - BUỔI <Y>}}`).
   ```latex
+  \newcommand{\oMaHS}{%
+    \begin{tikzpicture}[baseline=-0.35em]
+      \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+      \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+      \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+      \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+    \end{tikzpicture}%
+  }
   \noindent
-  \begin{tabularx}{\linewidth}{|X|c|}
+  \begin{tabularx}{\linewidth}{|X|c|c|}
   \hline
-  \textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN <K> - TUẦN <X> - BUỔI <Y>} & \textbf{Mã đề: <MÃ> - Trang 1/2} \\
+  \rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{<MÃ> - 1} \\
   \hline
   \end{tabularx}
   ```
-  - **BỎ HOÀN TOÀN** dòng ghi "Chủ đề: ...", "Thời gian: 45 phút".
-  - **BỎ HOÀN TOÀN** khung riêng "Họ và tên", "Mã HS", "SĐT" (học sinh tự ghi tên lên lề trên cùng - top margin của tờ giấy).
+  - **BỎ HOÀN TOÀN** dòng ghi "Chủ đề: ...", "Thời gian: 45 phút", khung SĐT và chữ "Mã đề".
 * **Bảng Điểm số & Lời nhận xét:** Chiều cao cố định bắt buộc **`\rule{0pt}{1.8cm}`** (rộng rãi, trang trọng).
 * **Bỏ toàn bộ bảng đáp án trắc nghiệm & tiêu đề phân đoạn:**
   - Tuyệt đối không vẽ bảng điền đáp án A, B, C, D ở bất kỳ đâu.
@@ -44,7 +53,15 @@ Mỗi buổi kiểm tra bao gồm **4 mã đề (101, 102, 103, 104)**, mỗi m�
   - Bảng $2 \times 2$ gồm 4 ý $a, b, c, d$ với **`\oBaiTap[8]`** (8 dòng kẻ mờ/ô), vừa vặn chạm sát mép đáy Trang 1.
 
 ### Trang 2 (Mặt sau - Trang 2/2)
-* **Header rút gọn 1 dòng:** `TOÁN <K> - TUẦN <X> - BUỔI <Y> | Mã đề: <MÃ> - Trang 2/2`.
+* **Header 3 cột đồng bộ với Trang 1 (chỉ đổi hậu tố `- 2`, giữ nguyên footer đáy trang):**
+  ```latex
+  \noindent
+  \begin{tabularx}{\linewidth}{|X|c|c|}
+  \hline
+  \rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{<MÃ> - 2} \\
+  \hline
+  \end{tabularx}
+  ```
 * **Câu 12 (2,0 điểm - Tìm số tự nhiên $x$):**
   - Tiêu đề: `\noindent\textbf{Câu 12 (2,0 điểm). Tìm số tự nhiên $x$, biết:}`
   - Bảng $2 \times 2$ gồm 4 ý $a, b, c, d$ với **`\oBaiTap[5]`** (5 dòng kẻ mờ/ô).

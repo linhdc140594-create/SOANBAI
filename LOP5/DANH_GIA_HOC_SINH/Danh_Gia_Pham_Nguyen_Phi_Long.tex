@@ -1,0 +1,142 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage[table]{xcolor}
+\usepackage[top=0.75cm, bottom=0.75cm, left=0.95cm, right=0.95cm]{geometry}
+
+\definecolor{navy}{RGB}{24, 68, 107}
+\definecolor{navyLight}{RGB}{236, 243, 249}
+\definecolor{tealAccent}{RGB}{20, 110, 104}
+\definecolor{amberAccent}{RGB}{176, 98, 18}
+\definecolor{amberBg}{RGB}{254, 248, 238}
+\definecolor{borderGray}{RGB}{185, 198, 210}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{5.5pt}
+\setlength{\fboxrule}{0.6pt}
+
+\newcommand{\oTheoDoi}{%
+  \begin{tikzpicture}[baseline=-0.22em]
+    \draw[navy, line width=0.7pt, rounded corners=0.8pt] (0,-0.15) rectangle (0.31,0.16);
+  \end{tikzpicture}\;%
+}
+
+\newcommand{\tieuDeMuc}[1]{%
+  \vspace{2.2mm}%
+  \noindent\begin{tikzpicture}
+    \fill[navy] (0,0) rectangle (0.14,0.58);
+    \fill[navyLight] (0.14,0) rectangle (\linewidth,0.58);
+    \node[anchor=west, text=navy, font=\bfseries\normalsize] at (0.32,0.29) {#1};
+  \end{tikzpicture}\par\vspace{1.4mm}%
+}
+
+\newcommand{\yNho}[2]{%
+  \noindent\textcolor{#1}{$\bullet$}\;#2\par\vspace{1.1mm}%
+}
+
+\begin{document}
+\pagestyle{empty}
+\fontsize{10.0pt}{13.1pt}\selectfont
+
+% ==================== HEADER BANNER ====================
+\noindent
+\begin{tikzpicture}
+  \fill[navy] (0,0) rectangle (\linewidth, 1.55);
+  \node[anchor=west, text=white, font=\bfseries\large] at (0.35, 1.05) {TRUNG TÂM TOÁN THẦY LĨNH};
+  \node[anchor=west, text=white!85, font=\itshape\small] at (0.35, 0.45) {Hồ sơ đánh giá \& Lộ trình đồng hành -- Lớp Toán 5};
+  \node[anchor=east, text=white, font=\bfseries\large] at (\linewidth-0.35, 1.05) {ĐÁNH GIÁ HỌC SINH};
+  \node[anchor=east, text=white!85, font=\itshape\small] at (\linewidth-0.35, 0.45) {Cuối Học kì I -- Năm học 2026 - 2027};
+\end{tikzpicture}
+
+\vspace{2.4mm}
+
+% ==================== THÔNG TIN HỌC SINH ====================
+\noindent
+\arrayrulecolor{borderGray}
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\rule[-1.8mm]{0pt}{6.8mm}\textbf{\textcolor{navy}{Học sinh:}} \textbf{Phạm Nguyễn Phi Long} & \textbf{\textcolor{navy}{Khối / Lớp:}} Lớp 5A \\
+\hline
+\rule[-1.8mm]{0pt}{6.8mm}\textbf{\textcolor{navy}{Phụ huynh:}} Phạm Thái Hòa & \textbf{\textcolor{navy}{Kênh phối hợp:}} Zalo, Nhận xét phiếu \& Gọi điện \\
+\hline
+\end{tabularx}
+
+% ==================== PHẦN 1 ====================
+\tieuDeMuc{1. CHÂN DUNG NẾP HỌC \& TÂM LÝ HỌC TẬP}
+
+\noindent
+\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
+\hline
+\multicolumn{1}{|c|}{\rule[-1.6mm]{0pt}{6.2mm}\textbf{\textcolor{tealAccent}{ĐIỂM SÁNG CẦN PHÁT HUY}}} &
+\multicolumn{1}{c|}{\rule[-1.6mm]{0pt}{6.2mm}\textbf{\textcolor{amberAccent}{NÚT THẮT CẦN THÁO GỠ}}} \\
+\hline
+\vspace{1.2mm}
+\yNho{tealAccent}{\textbf{Ngoan, cầu thị và dễ tiếp thu:} Khi bị nhắc lỗi sai hay nhận kết quả chưa như ý, con bình tĩnh lắng nghe và chịu khó sửa lại bài để hiểu bản chất -- phẩm chất rất tốt để bù nền nhanh.}
+\yNho{tealAccent}{\textbf{Không bị lệ thuộc thiết bị điện tử:} Không gặp trở ngại nặng về điện thoại hay game.}
+\yNho{tealAccent}{\textbf{Gia đình đồng hành sát sao:} Bố mẹ sẵn sàng phối hợp trên cả 3 kênh (Zalo, nhận xét phiếu, gọi điện) và ủng hộ Thầy kèm sát sau giờ học.}
+\vspace{0.6mm} &
+\vspace{1.2mm}
+\yNho{amberAccent}{\textbf{Còn áp lực khi kiểm tra \& hơi đuối sức với phiếu khó:} Con hơi e ngại, lo lắng mỗi khi sắp kiểm tra; lượng bài tập hiện tại hơi nhiều/hơi khó so với nền hiện có.}
+\yNho{amberAccent}{\textbf{Hay quên lịch \& đồ dùng học tập:} Dễ quên lịch làm bài, quên mang phiếu hoặc dụng cụ; hay thương lượng trì hoãn giờ vào bàn.}
+\yNho{amberAccent}{\textbf{Trình bày cẩu thả \& nản sớm bài dài:} Làm vội, hay tẩy xóa/viết tắt; thấy bài dài hoặc lạ dễ bỏ trống.}
+\vspace{0.6mm} \tabularnewline
+\hline
+\end{tabularx}
+
+% ==================== PHẦN 2 ====================
+\tieuDeMuc{2. CHẨN ĐOÁN TRỌNG TÂM KIẾN THỨC}
+
+\noindent
+\begin{tikzpicture}
+  \node[inner sep=0pt] (box) {%
+    \colorbox{amberBg}{%
+      \parbox{\dimexpr\linewidth-2\fboxsep-0.14cm\relax}{%
+        \vspace{0.5mm}
+        \textbf{Ba mảng nền tảng con đang dễ mất điểm nhất:} (1) \textbf{Đặt tính cộng, trừ, nhân, chia số thập phân}, (2) \textbf{Đổi đơn vị đo}, và (3) \textbf{Hình học cơ bản} (tam giác, hình thang, hình tròn).\par\vspace{1.2mm}
+        \textbf{Nhận định chuyên môn:} Phi Long đang cần \textbf{``củng cố chắc nền tảng cơ bản trước khi tăng tốc''}. Vì còn hụt ở 3 mảng nền tảng và hay trình bày vội vàng, con dễ sinh tâm lý lo lắng khi kiểm tra. Tin rất vui là con có thái độ \textbf{bình tĩnh, chịu sửa bài} -- chỉ cần xây chắc gốc từng mảng nhỏ và kèm riêng sau giờ, con sẽ sớm lấy lại tự tin và bứt phá vững chắc ở Học kì II.
+        \vspace{0.5mm}
+      }%
+    }%
+  };
+  \fill[amberAccent] (box.south west) rectangle ([xshift=0.14cm]box.north west);
+\end{tikzpicture}
+
+% ==================== PHẦN 3 ====================
+\tieuDeMuc{3. LỘ TRÌNH PHỐI HỢP: CỦNG CỐ GỐC + NHẮC NHỞ RIÊNG SAU GIỜ}
+
+\noindent
+\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
+\hline
+\multicolumn{1}{|c|}{\rule[-1.6mm]{0pt}{6.2mm}\textbf{\textcolor{navy}{TẠI LỚP -- THẦY LĨNH TRỰC TIẾP RÈN}}} &
+\multicolumn{1}{c|}{\rule[-1.6mm]{0pt}{6.2mm}\textbf{\textcolor{navy}{TẠI NHÀ -- GIA ĐÌNH CÙNG PHỐI HỢP}}} \\
+\hline
+\vspace{1.2mm}
+\yNho{navy}{\textbf{1. Kèm \& nhắc riêng 3--5 phút sau giờ học:} Thực hiện đúng nguyện vọng gia đình -- gặp riêng nhẹ nhàng sau buổi để rà lại 1--2 chỗ chưa hiểu, nhắc lịch phiếu và dặn mang đủ đồ dùng.}
+\yNho{navy}{\textbf{2. Ưu tiên chắc 100\% phần cơ bản:} Giảm áp lực ở câu nâng cao trong giai đoạn đầu; tập trung cho con làm chuẩn tuyệt đối \textbf{đặt tính số thập phân}, \textbf{đổi đơn vị} và \textbf{thuộc 3 công thức hình học} để con thấy rõ chiến thắng từng tuần.}
+\yNho{navy}{\textbf{3. Rèn trình bày từng bước sạch sẽ:} Hướng dẫn viết rõ hàng cột, không viết tắt; hoàn thiện gọn gàng các ý cơ bản trước khi về.}
+\vspace{0.6mm} &
+\vspace{1.2mm}
+\yNho{navy}{\textbf{1. Tạo bảng checklist chống quên ở góc bàn:} Ghi rõ lịch học Toán, lịch làm phiếu và danh sách đồ dùng (phiếu, vở, bút, thước); tập thói quen soạn cặp từ tối hôm trước.}
+\yNho{navy}{\textbf{2. Chia nhỏ bài ôn nền 15--20 phút/ngày:} Mỗi ngày chỉ cần ôn đều 4 phép đặt tính hoặc 5 câu đổi đơn vị để con nắm chắc gốc mà không thấy quá tải hay áp lực.}
+\yNho{navy}{\textbf{3. Giảm căng thẳng trước ngày kiểm tra:} Động viên con tập trung làm chắc phần cơ bản và trình bày sạch đẹp; giữ liên lạc chặt với Thầy qua Zalo và nhận xét phiếu hàng tuần.}
+\vspace{0.6mm} \tabularnewline
+\hline
+\end{tabularx}
+
+% ==================== PHẦN 4 ====================
+\tieuDeMuc{4. MỤC TIÊU THEO DÕI TRONG 4 TUẦN TỚI}
+
+\noindent\hspace{2mm}\parbox[t]{\dimexpr\linewidth-2mm\relax}{%
+  \oTheoDoi \textbf{Về nề nếp chuẩn bị:} Mang đầy đủ phiếu bài tập, vở ghi và thước kẻ mỗi buổi học; nhớ lịch làm bài không còn quên vặt.\par\vspace{1.3mm}
+  \oTheoDoi \textbf{Về nền tảng cơ bản:} Làm vững và sạch sẽ phần \textbf{đặt tính số thập phân}, \textbf{đổi đơn vị đo} và vận dụng đúng công thức diện tích tam giác, hình thang, hình tròn.\par\vspace{1.3mm}
+  \oTheoDoi \textbf{Về tâm lý kiểm tra:} Hết cảm giác lo lắng, áp lực khi làm bài kiểm tra định kỳ nhờ nắm chắc các dạng cơ bản.%
+}
+
+\vfill
+\noindent\textcolor{borderGray}{\rule{\linewidth}{0.5pt}}\par\vspace{1.2mm}
+\noindent\small\textit{\textcolor{navy}{Trung tâm Toán Thầy Lĩnh -- Đồng hành cùng sự tiến bộ bền vững của từng học sinh}}\hfill\small\textit{Ngày lập hồ sơ: 10/12/2026}
+
+\end{document}

@@ -42,17 +42,44 @@ Mỗi khi nhận yêu cầu làm phiếu kiểm tra cho bất kỳ tuần/buổi
 
 ## 📐 BẢNG THAM CHIẾU QUY CHUẨN KỸ THUẬT LATEX
 
-### 1. Header Đỉnh Trang Siêu Tối Giản
-* **Trang 1 (Mặt trước):**
+### 1. Header 3 Cột (`Họ & Tên:` | `Mã HS:` 4 ô | `<MÃ> - 1/2`) & Footer Đỉnh/Đáy Trang (Bắt Buộc Dùng Cho Cả Trang 1 & Trang 2)
+* **Thiết lập trang & Footer (`fancyhdr`):** Dùng `\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}` và `\usepackage{fancyhdr}` để đưa dòng `TOÁN <K> - TUẦN <X> - BUỔI <Y>` vào **footer chính giữa đáy trang**:
   ```latex
+  \pagestyle{fancy}
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+  \fancyfoot[C]{\small\textbf{TOÁN <K> - TUẦN <X> - BUỔI <Y>}}
+  ```
+* **Macro 4 ô `Mã HS:`** (`2,6 cm | 1,1 cm | 1,1 cm | 1,8 cm`, cao `7,8 mm`, tương ứng `TLTT | 14 | 05 | 2013`):
+  ```latex
+  \newcommand{\oMaHS}{%
+    \begin{tikzpicture}[baseline=-0.35em]
+      \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+      \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+      \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+      \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+    \end{tikzpicture}%
+  }
+  ```
+* **Header đỉnh trang (`|X|c|c|`, cao `\rule[-4.2mm]{0pt}{11.4mm}`):** Cột 1 rộng rãi cho `Họ & Tên:`, cột 2 ép `Mã HS:` + 4 ô sát cột 3, cột 3 **bỏ chữ "Mã đề"** chỉ ghi số `<MÃ> - 1` (Trang 1) và `<MÃ> - 2` (Trang 2):
+  ```latex
+  % Trang 1:
   \noindent
-  \begin{tabularx}{\linewidth}{|X|c|}
+  \begin{tabularx}{\linewidth}{|X|c|c|}
   \hline
-  \textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN <K> - TUẦN <X> - BUỔI <Y>} & \textbf{Mã đề: <MÃ> - Trang 1/2} \\
+  \rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{<MÃ> - 1} \\
+  \hline
+  \end{tabularx}
+
+  % Trang 2:
+  \noindent
+  \begin{tabularx}{\linewidth}{|X|c|c|}
+  \hline
+  \rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{<MÃ> - 2} \\
   \hline
   \end{tabularx}
   ```
-* **Trang 2 (Mặt sau):** Khung tiêu đề 1 dòng: `TOÁN <K> - TUẦN <X> - BUỔI <Y> | Mã đề: <MÃ> - Trang 2/2`.
 
 ### 2. Kích thước Ô Điểm số & Lời nhận xét
 * Bắt buộc dùng `\rule{0pt}{1.8cm}`.
@@ -98,4 +125,16 @@ Mỗi khi nhận yêu cầu làm phiếu kiểm tra cho bất kỳ tuần/buổi
 * Khi nhận bất kỳ đề thi nào cần soạn đề và lời giải:
   - Đối với các câu **Hình học** và **Bất đẳng thức / Cực trị phân hóa (câu điểm 9+ / 10)**:
   - **Bắt buộc sử dụng API** (qua các script gọi `APIVN_BASE_URL`, `APIVN_API_KEY` từ `.env`, model `claude-sonnet-5-5`) để tham vấn, phản biện, giải chi tiết từng bước, kiểm chứng chặt chẽ các trường hợp/điều kiện dấu bằng và xây dựng barem điểm tối ưu trước khi đưa vào bản PDF Lời giải chính thức.
+
+---
+
+## 🔁 QUY TẮC BẮT BUỘC: LUÔN TỰ ĐỘNG ĐỒNG BỘ GIT (`PULL` & `PUSH`)
+Áp dụng cho **mọi tác vụ có tạo mới, chỉnh sửa hoặc biên dịch file** trong kho lưu trữ này (không cần chờ Thầy nhắc):
+1. **Trước khi bắt đầu chỉnh sửa:** Chạy `git pull --rebase` (hoặc `git stash` $\to$ `git pull --rebase` $\to$ `git stash pop` nếu đang có thay đổi chưa commit) để luôn lấy bản mới nhất từ GitHub.
+2. **Ngay sau khi hoàn thành công việc** (đã kiểm tra số trang PDF chuẩn, không lỗi biên dịch, đã dọn file tạm `.aux`/`.log`):
+   - Kiểm tra nhanh `git status` đảm bảo không có file bí mật (`.env`) hoặc file tạm rác.
+   - Tự động chạy tuần tự: `git add -A` $\to$ `git commit -m "<mô tả ngắn gọn, rõ ràng việc vừa hoàn thành>"` $\to$ `git pull --rebase` $\to$ `git push`.
+   - Báo ngắn gọn trong câu trả lời cuối cùng (kèm mã commit ngắn) là đã đồng bộ lên GitHub thành công.
+3. **Khi gặp sự cố** (xung đột merge/rebase, mất mạng hoặc file PDF bị khóa chưa ghi đè được): Dừng `push`, giữ nguyên an toàn dữ liệu và báo rõ nguyên nhân để Thầy xử lý.
+
 

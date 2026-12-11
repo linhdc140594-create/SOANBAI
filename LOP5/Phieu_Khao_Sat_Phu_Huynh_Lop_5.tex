@@ -1,0 +1,210 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.75cm, bottom=0.8cm, left=0.95cm, right=0.95cm]{geometry}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{5pt}
+\setlength{\fboxrule}{0.55pt}
+
+% Ô tích chọn sắc nét, in đen trắng rõ ràng
+\newcommand{\oChon}{%
+  \begin{tikzpicture}[baseline=-0.22em]
+    \draw[line width=0.65pt, rounded corners=0.6pt] (0,-0.15) rectangle (0.31,0.16);
+  \end{tikzpicture}\;%
+}
+
+% Tiêu đề phần có nền xám nhẹ
+\newcommand{\tieuDePhan}[1]{%
+  \vspace{2.6mm}%
+  \noindent\colorbox{gray!16}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+      \textbf{\normalsize #1}%
+    }%
+  }\par\vspace{1.6mm}%
+}
+
+% Dòng kẻ chấm mờ để phụ huynh ghi chia sẻ
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.7mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.3mm}%
+  \endgroup%
+}
+
+% Một dòng lựa chọn thụt lề gọn
+\newcommand{\mucChon}[1]{%
+  \noindent\hspace{3mm}\parbox[t]{\dimexpr\linewidth-3mm\relax}{\oChon #1}\par\vspace{1.15mm}%
+}
+
+\begin{document}
+\pagestyle{empty}
+\fontsize{10.4pt}{13.6pt}\selectfont
+
+% =============================================================================
+% ==================== TRANG 1 (MẶT TRƯỚC) ====================================
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\rule{0pt}{4.2mm}\textbf{\large TRUNG TÂM TOÁN THẦY LĨNH} & \textbf{\large PHIẾU KHẢO SÁT PHỤ HUYNH} \\
+\textit{Lớp Toán 5 -- Năm học 2026 - 2027} & \textit{Họp phụ huynh cuối Học kì I -- Trang 1/2} \\[1.2mm]
+\hline
+\end{tabularx}
+
+\vspace{2.2mm}
+
+\noindent\textit{Kính gửi Quý Phụ huynh! Lớp 5 là năm bản lề quan trọng chuẩn bị cho chặng đường cấp THCS. Để Thầy hiểu sâu hơn về thói quen học tập, kỷ luật cá nhân và tâm lý của từng con, kính mong Quý Phụ huynh dành ít phút chia sẻ thật khách quan những thông tin dưới đây:}
+
+\vspace{2.2mm}
+
+% THÔNG TIN CƠ BẢN
+\noindent
+\begin{tabularx}{\linewidth}{|X|p{7.6cm}|}
+\hline
+\rule[-2mm]{0pt}{7.4mm}\textbf{Họ và tên học sinh:} \dotfill & \textbf{Trường Tiểu học / Lớp:} \dotfill \\
+\hline
+\rule[-2mm]{0pt}{7.4mm}\textbf{Họ và tên Phụ huynh:} \dotfill & \textbf{SĐT / Zalo liên hệ:} \dotfill \\
+\hline
+\end{tabularx}
+
+% PHẦN I
+\tieuDePhan{PHẦN I. THÓI QUEN TỰ HỌC \& KỶ LUẬT Ở NHÀ CỦA CON \textnormal{\textit{\small (Đánh dấu $\checkmark$ vào ô phù hợp nhất)}}}
+
+\noindent\textbf{1. Cách con sắp xếp thời gian và làm bài tập về nhà:}\par\vspace{1.0mm}
+\mucChon{Con biết tự phân bổ thời gian, có khung giờ học cố định và tự giác hoàn thành bài.}
+\mucChon{\textbf{Thích thì làm rất nhanh, không thích là để đó} -- nhiều khi sát buổi học mới vội vàng làm cho xong.}
+\mucChon{Phải có bố mẹ nhắc nhiều lần hoặc ngồi kèm bên cạnh con mới chịu ngồi vào bàn học.}
+\mucChon{Hay quên lịch làm bài, quên mang phiếu bài tập hoặc đồ dùng học tập khi đi học.}
+
+\vspace{1.5mm}
+\noindent\textbf{2. Nề nếp ngồi vào bàn học mỗi buổi tối của con:}\par\vspace{1.0mm}
+\mucChon{Tự giác ngồi vào bàn đúng giờ, không cần bố mẹ phải giục.}
+\mucChon{Hay trì hoãn, thương lượng giờ học (\textit{``cho con chơi thêm chút nữa''}, \textit{``tý nữa con làm''}...).}
+\mucChon{Thường ngồi học muộn, dễ mệt mỏi hoặc buồn ngủ khi làm bài tập Toán.}
+
+\vspace{1.5mm}
+\noindent\textbf{3. Mức độ tập trung và kiểm soát thiết bị (điện thoại, iPad, TV) khi học ở nhà:}\par\vspace{1.0mm}
+\mucChon{Tập trung tốt, tách biệt rõ ràng giữa giờ học và giờ giải trí.}
+\mucChon{Hay ngó nghiêng, dễ bị phân tâm bởi đồ dùng, đồ chơi hoặc tiếng ồn xung quanh.}
+\mucChon{Bị ảnh hưởng nhiều bởi điện thoại / iPad / TV / trò chơi điện tử, khó dứt ra để ngồi học.}
+
+\vspace{1.5mm}
+\noindent\textbf{4. Thái độ của con khi gặp bài khó hoặc bài lạ (toán lời văn nhiều bước, câu tính mẹo):}\par\vspace{1.0mm}
+\mucChon{Kiên trì suy nghĩ, chịu khó viết nháp và thử nhiều cách trước khi hỏi.}
+\mucChon{Thấy bài hơi dài hoặc lạ là nản ngay, để trống hoặc nói \textit{``con không biết làm''}.}
+\mucChon{Hay hỏi ngay bố mẹ, muốn được chỉ từng bước hoặc xem đáp án luôn cho nhanh.}
+
+\vspace{1.5mm}
+\noindent\textbf{5. Tính cẩn thận và thói quen trình bày bài làm:}\par\vspace{1.0mm}
+\mucChon{Viết sạch sẽ, trình bày mạch lạc, làm xong có thói quen tự soát lại kết quả.}
+\mucChon{Làm vội cho nhanh xong để đi chơi nên hay sai những lỗi nhỏ (đặt tính, đổi đơn vị, quên đáp số).}
+\mucChon{Trình bày còn cẩu thả, hay tẩy xóa hoặc viết tắt làm bài bị mất điểm đáng tiếc.}
+
+\vspace{1.5mm}
+\noindent\textbf{6. Phản ứng của con khi bị nhắc lỗi sai hoặc nhận kết quả chưa như ý:}\par\vspace{1.0mm}
+\mucChon{Bình tĩnh lắng nghe, chịu khó sửa lại bài để hiểu rõ bản chất.}
+\mucChon{Dễ tự ái, buồn/giận, khóc hoặc ngại không muốn cho bố mẹ xem bài.}
+\mucChon{Tỏ ra thờ ơ, coi nhẹ lỗi sai, lần sau vẫn thường lặp lại lỗi cũ.}
+
+\vspace{1.5mm}
+\noindent\textbf{7. Thói quen ôn lại bài cũ và xem lại lỗi sai sau mỗi buổi học:}\par\vspace{1.0mm}
+\mucChon{Có thói quen xem lại công thức, đọc nhận xét và tự sửa các câu sai ở phiếu tuần trước.}
+\mucChon{Chỉ làm đúng phần bài tập được giao, ít khi chủ động mở lại vở cũ để ôn kiến thức.}
+\mucChon{Ít để ý nhận xét của Thầy, thường gấp phiếu cất đi sau khi nhận bài về.}
+
+\vspace{1.5mm}
+\noindent\textbf{8. Mức độ cởi mở chia sẻ việc học ở lớp với bố mẹ:}\par\vspace{1.0mm}
+\mucChon{Con cởi mở kể chuyện học trên lớp, chủ động đưa phiếu bài tập (kể cả khi điểm chưa cao) cho bố mẹ xem.}
+\mucChon{Con ít kể, bố mẹ phải hỏi kỹ mới biết tình hình học hoặc hạn nộp bài tập về nhà.}
+\mucChon{Con hay ngại chia sẻ khi gặp bài khó hoặc lo lắng sợ bị bố mẹ trách mắng.}
+
+\vfill
+\begin{center}
+\small\textit{(Quý Phụ huynh vui lòng lật tiếp mặt sau -- Trang 2/2)}
+\end{center}
+
+\newpage
+
+% =============================================================================
+% ==================== TRANG 2 (MẶT SAU) ======================================
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\rule[-1.5mm]{0pt}{6.2mm}\textbf{PHIẾU KHẢO SÁT PHỤ HUYNH -- LỚP TOÁN 5 (TRUNG TÂM TOÁN THẦY LĨNH)} & \textbf{Trang 2/2} \\
+\hline
+\end{tabularx}
+
+% PHẦN II
+\tieuDePhan{PHẦN II. HIỆN TRẠNG MÔN TOÁN \& CẢM XÚC HỌC TẬP CỦA CON}
+
+\noindent\textbf{1. Cảm xúc hiện tại của con với môn Toán và buổi học tại lớp của Thầy:}\par\vspace{1.0mm}
+\mucChon{Con hào hứng, thích đi học Toán và thích tự chinh phục các bài toán mới.}
+\mucChon{Con học ở mức bình thường -- đi học đều nhưng chưa thật sự chủ động, say mê.}
+\mucChon{Con còn hơi e ngại, áp lực hoặc hay lo lắng mỗi khi sắp có bài kiểm tra.}
+
+\vspace{1.4mm}
+\noindent\textbf{2. Những kỹ năng Toán lớp 5 mà gia đình thấy con đang dễ mất điểm nhất} \textit{\small (có thể chọn nhiều ý)}:\par\vspace{1.2mm}
+\noindent\hspace{3mm}%
+\begin{tabularx}{\dimexpr\linewidth-3mm\relax}{@{}X@{\hspace{4mm}}X@{}}
+  \oChon Đặt tính cộng, trừ, nhân, chia số thập phân & \oChon Dạng bài Tìm $x$ (đặc biệt tìm $x$ hai bước) \\[1.8mm]
+  \oChon Đổi đơn vị đo (độ dài, khối lượng, diện tích) & \oChon Đọc hiểu đề và trình bày bài toán có lời văn \\[1.8mm]
+  \oChon Hình học (tam giác, hình thang, hình tròn) & \oChon Câu tư duy nâng cao / tính mẹo diện tích \\
+\end{tabularx}
+
+\vspace{1.8mm}
+\noindent\textbf{3. Nhận xét của gia đình về lượng bài tập và mức độ phiếu cuối tuần hiện nay tại lớp:}\par\vspace{1.0mm}
+\mucChon{Vừa sức, phù hợp với khả năng hiện tại của con.}
+\mucChon{Hơi nhiều hoặc hơi khó so với sức của con (gia đình mong củng cố nền tảng cơ bản chắc hơn).}
+\mucChon{Còn nhẹ, gia đình mong Thầy giao thêm phiếu nâng cao hoặc chuyên đề tư duy.}
+
+% PHẦN III
+\tieuDePhan{PHẦN III. NGUYỆN VỌNG GIA ĐÌNH CHO HKII \& CHUYỂN CẤP LỚP 6 \textnormal{\textit{\small (Chọn 2--3 ưu tiên)}}}
+
+\mucChon{\textbf{Rèn nếp tự giác \& biết lập kế hoạch:} Biết chia thời gian học, làm bài đúng hạn, bỏ thói quen trì hoãn.}
+\mucChon{\textbf{Rèn tính cẩn thận \& chỉn chu:} Trình bày rõ ràng, biết tự kiểm tra lại bài, giảm tối đa sai sót đáng tiếc.}
+\mucChon{\textbf{Rèn bản lĩnh \& sự kiên trì trước bài khó:} Không bỏ cuộc sớm, dám tự suy nghĩ và mạnh dạn hỏi Thầy.}
+\mucChon{\textbf{Xây dựng sự tự tin \& yêu thích môn Toán:} Giúp con học nhẹ nhàng, tiến bộ vững vàng từng tuần.}
+\mucChon{\textbf{Định hướng nâng cao / thi trường THCS mục tiêu:} Tăng cường luyện đề và chuyên đề tư duy từ Học kì II.\par\vspace{0.8mm}\hspace{5.5mm}\textit{Trường THCS hoặc lớp mục tiêu gia đình dự kiến (nếu có):} \dotfill}
+
+% PHẦN IV
+\tieuDePhan{PHẦN IV. CÁCH PHỐI HỢP GIỮA THẦY VÀ GIA ĐÌNH}
+
+\noindent\textbf{1. Khi con chưa hoàn thành bài tập hoặc làm bài đối phó, gia đình mong Thầy hỗ trợ theo hướng nào?}\par\vspace{1.0mm}
+\mucChon{Nhắn riêng báo phụ huynh ngay trong buổi học để gia đình cùng chấn chỉnh kịp thời.}
+\mucChon{Rèn kỷ luật trực tiếp tại lớp (yêu cầu hoàn thiện bài đầy đủ trước khi về hoặc làm lại phiếu).}
+\mucChon{Nhắc nhở nhẹ nhàng, động viên con trước rồi trao đổi riêng với bố mẹ để tìm nguyên nhân.}
+
+\vspace{1.4mm}
+\noindent\textbf{2. Hình thức trao đổi giữa Thầy và Phụ huynh mà gia đình thấy thuận tiện nhất} \textit{\small (có thể chọn nhiều ý)}:\par\vspace{1.1mm}
+\noindent\hspace{3mm}%
+\makebox[0.29\linewidth][l]{\oChon Nhắn tin Zalo riêng định kỳ}%
+\makebox[0.41\linewidth][l]{\oChon Nhận xét trên phiếu bài tập hàng tuần}%
+\makebox[0.28\linewidth][l]{\oChon Gọi điện khi con chững lại}\par
+
+\vspace{1.6mm}
+\noindent\textbf{3. Điểm mạnh của con (điều con thích được khen) và điều nhạy cảm trong tính cách bố mẹ muốn Thầy lưu ý} \textit{\small (VD: con ngại bị nhắc trước lớp, con rất có động lực khi được khen tiến bộ nhỏ, con hay rụt rè...)}:
+\dongke{3}
+
+\vspace{1.0mm}
+\noindent\textbf{4. Nguyện vọng khác, góp ý hoặc câu hỏi riêng Quý Phụ huynh muốn gửi tới Thầy Lĩnh:}
+\dongke{3}
+
+\vfill
+\noindent
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+\textit{Xin chân thành cảm ơn sự tin tưởng và đồng hành của Quý Phụ huynh!} & \textit{Ngày \dots\dots\ tháng \dots\dots\ năm 2026} \\
+\textbf{Trung tâm Toán Thầy Lĩnh} & \textbf{Phụ huynh học sinh} \textit{(Ký, ghi rõ họ tên)} \\
+\end{tabularx}
+
+\end{document}

@@ -1,13 +1,13 @@
 # BẢNG ĐÁP ÁN & BAREM THANG ĐIỂM CHI TIẾT
 ## PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 5 (TUẦN 15)
 ### Chủ đề: Luyện tập chung hình phẳng -- Ôn tập số thập phân -- Đặt tính, Tìm $x$ & Đổi đơn vị đo
-### Bộ 7 Mã Đề: 501 -- 502 -- 503 -- 504 -- 505 -- 506 -- 507 (Lớp Toán Thầy Lĩnh)
+### Bộ 7 Mã Đề: 1501 -- 1502 -- 1503 -- 1504 -- 1505 -- 1506 -- 1507 (Lớp Toán Thầy Lĩnh)
 
 ---
 
 ## I. BẢNG ĐÁP ÁN TRẮC NGHIỆM (3,0 ĐIỂM -- 0,25 ĐIỂM/CÂU -- ĐÃ ĐA DẠNG HÓA 3A/3B/3C/3D)
 
-| Câu | Mã 501 | Mã 502 | Mã 503 | Mã 504 | Mã 505 | Mã 506 | Mã 507 | Nội dung kiến thức |
+| Câu | Mã 1501 | Mã 1502 | Mã 1503 | Mã 1504 | Mã 1505 | Mã 1506 | Mã 1507 | Nội dung kiến thức |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
 | **1** | **B** | **C** | **D** | **A** | **C** | **B** | **D** | Đọc, viết và xác định giá trị theo hàng của số thập phân |
 | **2** | **D** | **A** | **C** | **B** | **D** | **A** | **B** | So sánh và sắp xếp các số thập phân |
@@ -26,7 +26,7 @@
 
 ## II. BAREM ĐIỂM TỰ LUẬN (7,0 ĐIỂM)
 
-### 📌 MÃ ĐỀ: 501
+### 📌 MÃ ĐỀ: 1501
 
 **Bài 1 (2,0 điểm -- 8 ý, mỗi ý 0,25 điểm): Đặt tính rồi tính**
 - a) $56{,}38 + 27{,}85 = \mathbf{84{,}23}$ *(0,25đ)*
@@ -68,15 +68,18 @@
   - Diện tích phần đất lát gạch là: $240 - 60 = 180$ (m$^2$).
   - Số tiền lát gạch là: $180 \times 180\,000 = 32\,400\,000$ (đồng). Đáp số: $32\,400\,000$ đồng.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Chương trình Lớp 5)**
-- *Đề bài:* Tính bằng cách thuận tiện: $A = 0,1 + 0,2 + 0,3 + ... + 0,9$
-  - Bước 1: Dãy có $9$ số hạng, khoảng cách giữa hai số liền nhau là $0,1$.
-  - Bước 2: $A = (0,1 + 0,9) \times 9 : 2$
-  - Đáp số / Kết luận: $= 1 \times 9 : 2 = 4,5$. Vậy $A = 4,5$.
+**Bài 5 (1,0 điểm): Tính mẹo diện tích (Hình chữ nhật có 2 lối đi chữ thập)**
+- *Đề bài:* Mảnh đất hình chữ nhật $ABCD$ có $AB = 24\,\text{m}$, $BC = 16\,\text{m}$, hai lối đi rộng $2\,\text{m}$ cắt nhau vuông góc (song song với các cạnh). Tính diện tích phần đất trồng hoa (tô đậm).
+- *Mẹo giải (Dồn lối đi về mép):*
+  - Dồn hai lối đi sát vào hai cạnh của hình chữ nhật $ABCD$ (hai lối song song với các cạnh, phần giao nhau là hình vuông $2\,\text{m} \times 2\,\text{m}$), phần đất trồng hoa ghép lại thành một hình chữ nhật mới. *(0,25đ)*
+  - Chiều dài phần đất trồng hoa là: $24 - 2 = 22\,\text{(m)}$. *(0,25đ)*
+  - Chiều rộng phần đất trồng hoa là: $16 - 2 = 14\,\text{(m)}$. *(0,25đ)*
+  - Diện tích phần đất trồng hoa là: $22 \times 14 = \mathbf{308}\,\text{(m}^2\text{)}$. Đáp số: $\mathbf{308\,\text{m}^2}$. *(0,25đ)*
+  - *(Cách kiểm tra: $24 \times 16 - (24 \times 2 + 16 \times 2 - 2 \times 2) = 384 - 76 = 308\,\text{m}^2$.)*
 
 ---
 
-### 📌 MÃ ĐỀ: 502
+### 📌 MÃ ĐỀ: 1502
 
 **Bài 1 (2,0 điểm -- 8 ý, mỗi ý 0,25 điểm): Đặt tính rồi tính**
 - a) $64{,}45 + 32{,}68 = \mathbf{97{,}13}$ *(0,25đ)*
@@ -118,15 +121,17 @@
   - Diện tích phần đất trồng cỏ là: $600 - 20 = 580$ (m$^2$).
   - Số tiền trồng cỏ là: $580 \times 25\,000 = 14\,500\,000$ (đồng). Đáp số: $14\,500\,000$ đồng.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Chương trình Lớp 5)**
-- *Đề bài:* Tính bằng cách thuận tiện: $B = 1,25 \times 3,7 + 1,25 \times 6,3$
-  - Bước 1: $B = 1,25 \times (3,7 + 6,3)$
-  - Bước 2: $= 1,25 \times 10$
-  - Đáp số / Kết luận: $= 12,5$. Vậy $B = 12,5$.
+**Bài 5 (1,0 điểm): Tính mẹo diện tích (Tổng 3 tam giác có cùng chiều cao)**
+- *Đề bài:* Hình chữ nhật $ABCD$ có $AB = 20\,\text{cm}$, $BC = 12\,\text{cm}$; $M \in AB$; $D, P, Q, C$ theo thứ tự trên cạnh $CD$. Tính tổng diện tích ba tam giác tô đậm $ADP$, $MPQ$ và $BCQ$.
+- *Mẹo giải (Chiều cao chung và tổng các đáy):*
+  - Ba tam giác $ADP$, $MPQ$, $BCQ$ đều có đáy nằm trên cạnh $CD$ và có **cùng chiều cao** bằng chiều rộng hình chữ nhật $AD = BC = 12\,\text{cm}$. *(0,25đ)*
+  - Tổng độ dài ba đáy của ba tam giác là: $DP + PQ + QC = CD = AB = 20\,\text{cm}$. *(0,25đ)*
+  - Tổng diện tích phần tô đậm là: $(DP + PQ + QC) \times 12 : 2 = 20 \times 12 : 2 = \mathbf{120}\,\text{(cm}^2\text{)}$. *(0,25đ)*
+  - Đáp số: $\mathbf{120\,\text{cm}^2}$ *(đúng bằng $\frac{1}{2}$ diện tích hình chữ nhật $ABCD$)*. *(0,25đ)*
 
 ---
 
-### 📌 MÃ ĐỀ: 503
+### 📌 MÃ ĐỀ: 1503
 
 **Bài 1 (2,0 điểm -- 8 ý, mỗi ý 0,25 điểm): Đặt tính rồi tính**
 - a) $72{,}56 + 35{,}84 = \mathbf{108{,}4}$ *(0,25đ)*
@@ -161,22 +166,24 @@
 - **10)** $9\,\text{m}^2\ 3\,\text{dm}^2$ $= \mathbf{9{,}03}\,$$\text{m}^2$ \; | \; **11)** $540\,\text{cm}^2$ $= \mathbf{5{,}4}\,$$\text{dm}^2$ \; | \; **12)** $2{,}8\,\text{km}^2$ $= \mathbf{280}\,$$\text{ha}$
 
 **Bài 4 (1,5 điểm): Bài toán giải có lời văn (Chương trình Lớp 5)**
-- *Đề bài:* Một mảnh đất gồm hình chữ nhật có chiều dài $18$ m, chiều rộng $12$ m và một hình tam giác ghép vào có đáy bằng chiều rộng hình chữ nhật, chiều cao $6$ m. Người ta lát gạch toàn bộ mảnh đất với giá $150\,000$ đồng mỗi mét vuông. Tính số tiền lát gạch.
+- *Đề bài:* Một mảnh đất hình chữ nhật có chiều dài $18$ m, chiều rộng $12$ m. Người ta dành một phần đất hình tam giác có đáy bằng chiều rộng hình chữ nhật và chiều cao $6$ m để trồng hoa, phần đất còn lại dùng để lát gạch với giá $150\,000$ đồng mỗi mét vuông. Tính số tiền lát gạch phần đất còn lại.
 - *Lời giải chi tiết:*
-  - Diện tích hình chữ nhật là: $18 \times 12 = 216$ (m$^2$).
-  - Diện tích hình tam giác là: $12 \times 6 : 2 = 36$ (m$^2$).
-  - Diện tích mảnh đất là: $216 + 36 = 252$ (m$^2$).
-  - Số tiền lát gạch là: $252 \times 150\,000 = 37\,800\,000$ (đồng). Đáp số: $37\,800\,000$ đồng.
+  - Diện tích mảnh đất hình chữ nhật là: $18 \times 12 = 216$ (m$^2$).
+  - Diện tích phần đất hình tam giác trồng hoa là: $12 \times 6 : 2 = 36$ (m$^2$).
+  - Diện tích phần đất còn lại để lát gạch là: $216 - 36 = 180$ (m$^2$).
+  - Số tiền lát gạch phần đất còn lại là: $180 \times 150\,000 = 27\,000\,000$ (đồng). Đáp số: $27\,000\,000$ đồng.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Chương trình Lớp 5)**
-- *Đề bài:* Tính bằng cách thuận tiện: $C = 0,25 \times 0,4 \times 8 \times 12,5$
-  - Bước 1: $C = (0,25 \times 0,4) \times (8 \times 12,5)$
-  - Bước 2: $= 0,1 \times 100$
-  - Đáp số / Kết luận: $= 10$. Vậy $C = 10$.
+**Bài 5 (1,0 điểm): Tính mẹo diện tích (Ghép 4 góc phần tư hình tròn)**
+- *Đề bài:* Hình vuông $ABCD$ cạnh $10\,\text{cm}$. Tại bốn đỉnh $A, B, C, D$ vẽ $4$ phần tư hình tròn cùng bán kính $5\,\text{cm}$ nằm trong hình vuông (tiếp xúc nhau tại trung điểm các cạnh). Tính diện tích phần tô đậm ở giữa (lấy $\pi = 3{,}14$).
+- *Mẹo giải (Ghép 4 phần tư hình tròn thành 1 hình tròn nguyên):*
+  - Diện tích hình vuông $ABCD$ là: $10 \times 10 = 100\,\text{(cm}^2\text{)}$. *(0,25đ)*
+  - Vì bán kính $5\,\text{cm}$ bằng nửa cạnh hình vuông nên $4$ phần tư hình tròn tiếp xúc nhau (không chồng lấn) và ghép lại thành đúng $1$ hình tròn bán kính $5\,\text{cm}$. *(0,25đ)*
+  - Tổng diện tích $4$ phần tư hình tròn (phần trắng) là: $4 \times (5 \times 5 \times 3{,}14 : 4) = 5 \times 5 \times 3{,}14 = 78{,}5\,\text{(cm}^2\text{)}$. *(0,25đ)*
+  - Diện tích phần tô đậm là: $100 - 78{,}5 = \mathbf{21{,}5}\,\text{(cm}^2\text{)}$. Đáp số: $\mathbf{21{,}5\,\text{cm}^2}$. *(0,25đ)*
 
 ---
 
-### 📌 MÃ ĐỀ: 504
+### 📌 MÃ ĐỀ: 1504
 
 **Bài 1 (2,0 điểm -- 8 ý, mỗi ý 0,25 điểm): Đặt tính rồi tính**
 - a) $78{,}48 + 36{,}75 = \mathbf{115{,}23}$ *(0,25đ)*
@@ -218,15 +225,19 @@
   - Số tiền thu được là: $120 \times 40\,000 = 4\,800\,000$ (đồng).
   - Đáp số: $4\,800\,000$ đồng.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Chương trình Lớp 5)**
-- *Đề bài:* Tính bằng cách thuận tiện: $D = 2,5 \times 4,8 + 2,5 \times 5,2$
-  - Bước 1: $D = 2,5 \times (4,8 + 5,2)$
-  - Bước 2: $= 2,5 \times 10$
-  - Đáp số / Kết luận: $= 25$. Vậy $D = 25$.
+**Bài 5 (1,0 điểm): Tính mẹo diện tích (Tam giác đi qua hai hình vuông đặt sát nhau)**
+- *Đề bài:* Hai hình vuông $ABCD$ (cạnh $12\,\text{cm}$) và $CEFG$ (cạnh $8\,\text{cm}$) đặt sát nhau sao cho $B, C, E$ thẳng hàng. Tính diện tích tam giác $BDF$ (tô đậm).
+- *Mẹo giải (Cộng tam giác & hình thang vuông, trừ phần trắng):*
+  - Độ dài cạnh $BE$ là: $12 + 8 = 20\,\text{(cm)}$.
+  - Diện tích tam giác vuông $BDC$ là: $12 \times 12 : 2 = 72\,\text{(cm}^2\text{)}$. *(0,25đ)*
+  - Diện tích hình thang vuông $DCEF$ (đáy $DC = 12\,\text{cm}$, $FE = 8\,\text{cm}$, chiều cao $CE = 8\,\text{cm}$) là: $(12 + 8) \times 8 : 2 = 80\,\text{(cm}^2\text{)}$. *(0,25đ)*
+  - Diện tích tam giác vuông $BEF$ là: $20 \times 8 : 2 = 80\,\text{(cm}^2\text{)}$. *(0,25đ)*
+  - Vì hình $BDEF$ gồm $\triangle BDC$ ghép với hình thang $DCEF$ (chỉ chung cạnh $CD$), đồng thời gồm $\triangle BDF$ và $\triangle BEF$, nên:
+    $S_{\triangle BDF} = S_{\triangle BDC} + S_{DCEF} - S_{\triangle BEF} = 72 + 80 - 80 = \mathbf{72}\,\text{(cm}^2\text{)}$. Đáp số: $\mathbf{72\,\text{cm}^2}$. *(0,25đ)*
 
 ---
 
-### 📌 MÃ ĐỀ: 505
+### 📌 MÃ ĐỀ: 1505
 
 **Bài 1 (2,0 điểm -- 8 ý, mỗi ý 0,25 điểm): Đặt tính rồi tính**
 - a) $84{,}65 + 43{,}86 = \mathbf{128{,}51}$ *(0,25đ)*
@@ -268,15 +279,17 @@
   - Diện tích phần lát gạch là: $1000 - 78,5 = 921,5$ (m$^2$).
   - Số tiền lát gạch là: $921,5 \times 120\,000 = 110\,580\,000$ (đồng). Đáp số: $110\,580\,000$ đồng.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Chương trình Lớp 5)**
-- *Đề bài:* Tính bằng cách thuận tiện: $E = 0,5 + 0,5 + 0,5 + 0,5 + 0,5 + 0,5$
-  - Bước 1: Có $6$ số hạng, mỗi số đều bằng $0,5$.
-  - Bước 2: $E = 0,5 \times 6$
-  - Đáp số / Kết luận: $= 3$. Vậy $E = 3$.
+**Bài 5 (1,0 điểm): Tính mẹo diện tích (Cắt phần lồi bù vào phần lõm)**
+- *Đề bài:* Hình chữ nhật $ABCD$ có $AB = 16\,\text{cm}$, $BC = 10\,\text{cm}$. Khoét lõm nửa hình tròn đường kính $AD$ vào trong (trắng) và ghép lồi nửa hình tròn đường kính $BC$ ra ngoài (tô đậm cùng phần còn lại của hình chữ nhật). Tính diện tích phần tô đậm.
+- *Mẹo giải (Cắt ghép bù trừ):*
+  - Hai nửa hình tròn có cùng đường kính $AD = BC = 10\,\text{cm}$ (cùng bán kính $10 : 2 = 5\,\text{cm}$) nên chúng bằng nhau và có diện tích bằng nhau. *(0,25đ)*
+  - Cắt nửa hình tròn tô đậm ở bên phải (đường kính $BC$) ghép khít vào nửa hình tròn trắng lõm ở bên trái (đường kính $AD$). *(0,25đ)*
+  - Khi đó phần tô đậm trở thành đúng hình chữ nhật $ABCD$ có chiều dài $16\,\text{cm}$, chiều rộng $10\,\text{cm}$. *(0,25đ)*
+  - Diện tích phần tô đậm là: $16 \times 10 = \mathbf{160}\,\text{(cm}^2\text{)}$. Đáp số: $\mathbf{160\,\text{cm}^2}$. *(0,25đ)*
 
 ---
 
-### 📌 MÃ ĐỀ: 506
+### 📌 MÃ ĐỀ: 1506
 
 **Bài 1 (2,0 điểm -- 8 ý, mỗi ý 0,25 điểm): Đặt tính rồi tính**
 - a) $92{,}58 + 48{,}76 = \mathbf{141{,}34}$ *(0,25đ)*
@@ -318,15 +331,17 @@
   - Diện tích phần trồng hoa là: $300 - 90 = 210$ (m$^2$).
   - Số tiền trồng hoa là: $210 \times 30\,000 = 6\,300\,000$ (đồng). Đáp số: $6\,300\,000$ đồng.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Chương trình Lớp 5)**
-- *Đề bài:* Tính bằng cách thuận tiện: $F = 0,12 \times 5 + 0,12 \times 95$
-  - Bước 1: $F = 0,12 \times (5 + 95)$
-  - Bước 2: $= 0,12 \times 100$
-  - Đáp số / Kết luận: $= 12$. Vậy $F = 12$.
+**Bài 5 (1,0 điểm): Tính mẹo diện tích (Kẻ đường nối trung điểm chia 2 tam giác)**
+- *Đề bài:* Hình chữ nhật $ABCD$ có $AB = 24\,\text{cm}$, $BC = 16\,\text{cm}$; $Q$ là trung điểm $AD$, $N$ là trung điểm $BC$; $M \in AB$ và $P \in CD$ bất kỳ. Tính diện tích tứ giác $MNPQ$ (tô đậm).
+- *Mẹo giải (Kẻ đoạn $QN$ song song với $AB$ và $CD$):*
+  - Kẻ đoạn thẳng $QN$ chia tứ giác $MNPQ$ thành hai tam giác $\triangle MQN$ và $\triangle PQN$. Vì $Q, N$ là trung điểm của $AD, BC$ nên $QN = AB = 24\,\text{cm}$ và $AQ = QD = 16 : 2 = 8\,\text{cm}$. *(0,25đ)*
+  - Với mọi vị trí của $M$ trên $AB$, tam giác $MQN$ luôn có đáy $QN = 24\,\text{cm}$ và chiều cao bằng $AQ = 8\,\text{cm}$, nên $S_{\triangle MQN} = 24 \times 8 : 2 = 96\,\text{(cm}^2\text{)}$. *(0,25đ)*
+  - Với mọi vị trí của $P$ trên $CD$, tam giác $PQN$ luôn có đáy $QN = 24\,\text{cm}$ và chiều cao bằng $QD = 8\,\text{cm}$, nên $S_{\triangle PQN} = 24 \times 8 : 2 = 96\,\text{(cm}^2\text{)}$. *(0,25đ)*
+  - Diện tích tứ giác $MNPQ$ là: $96 + 96 = \mathbf{192}\,\text{(cm}^2\text{)}$. Đáp số: $\mathbf{192\,\text{cm}^2}$ *(đúng bằng $\frac{1}{2} S_{ABCD}$)*. *(0,25đ)*
 
 ---
 
-### 📌 MÃ ĐỀ: 507
+### 📌 MÃ ĐỀ: 1507
 
 **Bài 1 (2,0 điểm -- 8 ý, mỗi ý 0,25 điểm): Đặt tính rồi tính**
 - a) $104{,}65 + 56{,}88 = \mathbf{161{,}53}$ *(0,25đ)*
@@ -368,10 +383,22 @@
   - Diện tích mỗi ô tam giác là: $4 \times 5 : 2 = 10$ (m$^2$). Số ô đất là: $900 : 10 = 90$ (ô).
   - Tổng số tiền trồng cây là: $90 \times 200\,000 = 18\,000\,000$ (đồng). Đáp số: $18\,000\,000$ đồng.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Chương trình Lớp 5)**
-- *Đề bài:* Tính bằng cách thuận tiện: $G = 0,25 \times 1,2 + 0,25 \times 8,8$
-  - Bước 1: $G = 0,25 \times (1,2 + 8,8)$
-  - Bước 2: $= 0,25 \times 10$
-  - Đáp số / Kết luận: $= 2,5$. Vậy $G = 2,5$.
+**Bài 5 (1,0 điểm): Tính mẹo diện tích (Lối đi hình bình hành xuyên qua mảnh đất HCN)**
+- *Đề bài:* Mảnh đất hình chữ nhật $ABCD$ có $AB = 28\,\text{m}$, $BC = 15\,\text{m}$, có lối đi hình bình hành $MNPQ$ ($MN = QP = 4\,\text{m}$, $M, N \in AB$, $Q, P \in CD$). Tính diện tích phần đất trồng cỏ (tô đậm).
+- *Mẹo giải (Cách 1 -- Trừ lối đi hình bình hành / Cách 2 -- Ghép hai hình thang thành HCN):*
+  - **Cách 1:** Diện tích cả mảnh đất hình chữ nhật là: $28 \times 15 = 420\,\text{(m}^2\text{)}$. *(0,25đ)*
+  - Lối đi hình bình hành $MNPQ$ có đáy $MN = 4\,\text{m}$ và chiều cao bằng chiều rộng hình chữ nhật $BC = 15\,\text{m}$, nên diện tích lối đi là: $4 \times 15 = 60\,\text{(m}^2\text{)}$. *(0,5đ)*
+  - Diện tích phần đất trồng cỏ là: $420 - 60 = \mathbf{360}\,\text{(m}^2\text{)}$. Đáp số: $\mathbf{360\,\text{m}^2}$. *(0,25đ)*
+  - **Cách 2 (Mẹo ghép hình):** Vì $MNPQ$ là hình bình hành nên $MQ \parallel NP$ và $MQ = NP$. Tịnh tiến mảnh đất bên phải sát lại mảnh đất bên trái (bỏ đi lối đi rộng $4\,\text{m}$), hai hình thang $AMQD$ và $NBCP$ ghép khít thành một hình chữ nhật mới có chiều dài $28 - 4 = 24\,\text{m}$, chiều rộng $15\,\text{m}$ $\implies S = 24 \times 15 = \mathbf{360\,\text{m}^2}$.
+
+---
+
+## III. ĐÁP ÁN BÀI 8 (MỞ RỘNG) TRONG PHIẾU BÀI GIẢNG (`BAI_GIANG.pdf`)
+- *Đề bài:* Một sân chơi hình thang có đáy lớn $32\,\text{m}$, đáy bé $18\,\text{m}$, chiều cao $16\,\text{m}$. Ở giữa sân người ta xây một đài phun nước hình tròn bán kính $4\,\text{m}$ (lấy $\pi = 3{,}14$). Phần sân còn lại lát gạch với giá $150\,000$ đồng mỗi mét vuông. Tính số tiền lát gạch phần sân còn lại.
+- *Lời giải chi tiết:*
+  - Diện tích sân chơi hình thang là: $(32 + 18) \times 16 : 2 = 400\,\text{(m}^2\text{)}$.
+  - Diện tích đài phun nước hình tròn là: $4 \times 4 \times 3{,}14 = 50{,}24\,\text{(m}^2\text{)}$.
+  - Diện tích phần sân lát gạch là: $400 - 50{,}24 = 349{,}76\,\text{(m}^2\text{)}$.
+  - Số tiền lát gạch là: $349{,}76 \times 150\,000 = \mathbf{52\,464\,000}$ (đồng). Đáp số: $\mathbf{52\,464\,000}$ đồng.
 
 ---

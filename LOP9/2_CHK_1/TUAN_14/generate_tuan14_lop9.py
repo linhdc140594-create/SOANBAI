@@ -13,7 +13,8 @@ PREAMBLE = r'''\documentclass[12pt,a4paper]{article}
 \usepackage{tabularx}
 \usepackage{tikz}
 \usepackage{xcolor}
-\usepackage[top=0.6cm, bottom=0.6cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
 \usepackage[dethi]{ex_test}
 
 \SAOPTN{widthSA=2.6,heightSA=0.62}
@@ -51,21 +52,33 @@ PREAMBLE = r'''\documentclass[12pt,a4paper]{article}
   \dongke{#1}%
 }
 
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
 \begin{document}
-\pagestyle{empty}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
 '''
 
-def build_session_tex(buoi_num, codes_data, dk11=15, dk12=16, dk13=16):
-    parts = [PREAMBLE]
+def build_session_tex(buoi_num, codes_data, dk11=19, dk12=15, dk13=15):
+    parts = [PREAMBLE, rf"\fancyfoot[C]{{\small\textbf{{TOÁN 9 - TUẦN 14 - BUỔI {buoi_num}}}}}" + "\n"]
     for idx, d in enumerate(codes_data):
         code = d["code"]
         if idx > 0:
             parts.append("\\newpage\n")
         parts.append(rf'''% ==================== MA DE {code} - TRANG 1/2 ====================
 \noindent
-\begin{{tabularx}}{{\linewidth}}{{|X|c|}}
+\begin{{tabularx}}{{\linewidth}}{{|X|c|c|}}
 \hline
-\textbf{{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 9 - TUẦN 14 - BUỔI 0{buoi_num}}} & \textbf{{Mã đề: {code} - Trang 1/2}} \\
+\rule[-4.2mm]{{0pt}}{{11.4mm}}\textbf{{Họ \& Tên:}} & \textbf{{Mã HS:}}\;\oMaHS & \textbf{{{code} - 1}} \\
 \hline
 \end{{tabularx}}
 
@@ -99,9 +112,9 @@ def build_session_tex(buoi_num, codes_data, dk11=15, dk12=16, dk13=16):
 \newpage
 % ==================== MA DE {code} - TRANG 2/2 ====================
 \noindent
-\begin{{tabularx}}{{\linewidth}}{{|X|}}
+\begin{{tabularx}}{{\linewidth}}{{|X|c|c|}}
 \hline
-\centering\textbf{{TOÁN 9 - TUẦN 14 - BUỔI 0{buoi_num} | Mã đề: {code} - Trang 2/2}} \tabularnewline
+\rule[-4.2mm]{{0pt}}{{11.4mm}}\textbf{{Họ \& Tên:}} & \textbf{{Mã HS:}}\;\oMaHS & \textbf{{{code} - 2}} \\
 \hline
 \end{{tabularx}}
 
@@ -399,5 +412,5 @@ def run_session(buoi_num, topic, data, dk11=21, dk12=16, dk13=16):
         if os.path.exists(p): os.remove(p)
 
 if __name__ == "__main__":
-    run_session(1, "Độ dài cung tròn, Diện tích quạt tròn & Tiếp tuyến - Cát tuyến", B1_DATA, dk11=21, dk12=16, dk13=16)
+    run_session(1, "Độ dài cung tròn, Diện tích quạt tròn & Tiếp tuyến - Cát tuyến", B1_DATA, dk11=19, dk12=15, dk13=15)
     run_session(2, "Vị trí hai đường tròn, Hình vành khuyên & Tổng ôn Đường tròn HK1", B2_DATA, dk11=21, dk12=16, dk13=17)

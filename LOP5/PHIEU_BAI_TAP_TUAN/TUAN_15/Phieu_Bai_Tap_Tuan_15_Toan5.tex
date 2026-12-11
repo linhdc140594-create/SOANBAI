@@ -5,7 +5,8 @@
 \usepackage{tabularx}
 \usepackage{tikz}
 \usepackage{xcolor}
-\usepackage[top=0.45cm, bottom=0.45cm, left=0.8cm, right=0.8cm]{geometry}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
 \DeclareUnicodeCharacter{00B2}{\ensuremath{^2}}
 \DeclareUnicodeCharacter{00B3}{\ensuremath{^3}}
 
@@ -68,56 +69,246 @@
   \makebox[0.5\linewidth][l]{\textbf{D.} #6}\par\vspace{0.6mm}%
 }
 
+
+\usetikzlibrary{calc,arrows.meta}
+
+% 4 ô Mã HS chuẩn (TLTT | 14 | 05 | 2013)
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+
+% ==================== HÌNH VẼ TIKZ CHO BÀI 5 (MẸO DIỆN TÍCH) ====================
+
+% Mã 501: HCN 24m x 16m có 2 lối đi chữ thập rộng 2m
+\newcommand{\hinhMeoNamZeroMot}{%
+\begin{tikzpicture}[scale=0.88, every node/.style={font=\footnotesize}]
+  \fill[gray!28] (0,0) rectangle (4.8,3.2);
+  \fill[white] (1.85,0) rectangle (2.33,3.2);
+  \fill[white] (0,1.25) rectangle (4.8,1.73);
+  \draw[line width=0.8pt] (0,0) rectangle (4.8,3.2);
+  % Đường viền lối đi (bỏ 4 đoạn giao nhau ở giữa)
+  \draw[line width=0.55pt] (1.85,0) -- (1.85,1.25) (1.85,1.73) -- (1.85,3.2);
+  \draw[line width=0.55pt] (2.33,0) -- (2.33,1.25) (2.33,1.73) -- (2.33,3.2);
+  \draw[line width=0.55pt] (0,1.25) -- (1.85,1.25) (2.33,1.25) -- (4.8,1.25);
+  \draw[line width=0.55pt] (0,1.73) -- (1.85,1.73) (2.33,1.73) -- (4.8,1.73);
+  % Đỉnh
+  \node[above left] at (0,3.2) {$A$};
+  \node[above right] at (4.8,3.2) {$B$};
+  \node[below right] at (4.8,0) {$C$};
+  \node[below left] at (0,0) {$D$};
+  % Kích thước
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,3.55) -- (4.8,3.55) node[midway, above] {$24\,\text{m}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (5.15,0) -- (5.15,3.2) node[midway, right] {$16\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (1.85,-0.28) -- (2.33,-0.28) node[midway, below] {$2\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.28,1.25) -- (-0.28,1.73) node[midway, left] {$2\,\text{m}$};
+\end{tikzpicture}%
+}
+
+% Mã 502: HCN 20cm x 12cm với 3 tam giác tô đậm ADP, MPQ, BCQ
+\newcommand{\hinhMeoNamZeroHai}{%
+\begin{tikzpicture}[scale=0.88, every node/.style={font=\footnotesize}]
+  \coordinate (A) at (0,2.85);
+  \coordinate (B) at (4.8,2.85);
+  \coordinate (C) at (4.8,0);
+  \coordinate (D) at (0,0);
+  \coordinate (M) at (1.9,2.85);
+  \coordinate (P) at (1.45,0);
+  \coordinate (Q) at (3.35,0);
+  \fill[gray!28] (A) -- (D) -- (P) -- cycle;
+  \fill[gray!28] (M) -- (P) -- (Q) -- cycle;
+  \fill[gray!28] (B) -- (C) -- (Q) -- cycle;
+  \draw[line width=0.8pt] (A) rectangle (C);
+  \draw[line width=0.65pt] (A) -- (P) (M) -- (P) (M) -- (Q) (B) -- (Q);
+  % Ký hiệu góc vuông tại D và C
+  \draw[thin] (0,0.22) -- (0.22,0.22) -- (0.22,0);
+  \draw[thin] (4.8,0.22) -- (4.58,0.22) -- (4.58,0);
+  % Đỉnh
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+  \node[above] at (M) {$M$};
+  \node[below] at (P) {$P$};
+  \node[below] at (Q) {$Q$};
+  % Kích thước
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,3.42) -- (4.8,3.42) node[midway, above] {$20\,\text{cm}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (5.15,0) -- (5.15,2.85) node[midway, right] {$12\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% Mã 503: Hình vuông cạnh 10cm, khoét 4 phần tư hình tròn r=5cm
+\newcommand{\hinhMeoNamZeroBa}{%
+\begin{tikzpicture}[scale=0.92, every node/.style={font=\footnotesize}]
+  \fill[gray!28] (0,0) rectangle (3.4,3.4);
+  \fill[white] (0,3.4) -- (1.7,3.4) arc (0:-90:1.7) -- cycle;
+  \fill[white] (3.4,3.4) -- (3.4,1.7) arc (-90:-180:1.7) -- cycle;
+  \fill[white] (3.4,0) -- (1.7,0) arc (180:90:1.7) -- cycle;
+  \fill[white] (0,0) -- (0,1.7) arc (90:0:1.7) -- cycle;
+  \draw[line width=0.8pt] (0,0) rectangle (3.4,3.4);
+  \draw[line width=0.65pt] (1.7,3.4) arc (0:-90:1.7);
+  \draw[line width=0.65pt] (3.4,1.7) arc (-90:-180:1.7);
+  \draw[line width=0.65pt] (1.7,0) arc (180:90:1.7);
+  \draw[line width=0.65pt] (0,1.7) arc (90:0:1.7);
+  % Đỉnh
+  \node[above left] at (0,3.4) {$A$};
+  \node[above right] at (3.4,3.4) {$B$};
+  \node[below right] at (3.4,0) {$C$};
+  \node[below left] at (0,0) {$D$};
+  % Kích thước
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (0,3.72) -- (1.7,3.72) node[midway, above] {$5\,\text{cm}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (3.78,0) -- (3.78,3.4) node[midway, right] {$10\,\text{cm}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,-0.32) -- (3.4,-0.32) node[midway, below] {$10\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% Mã 504: Hai hình vuông ABCD (cạnh 12cm) và CEFG (cạnh 8cm), tô đậm tam giác BDF
+\newcommand{\hinhMeoNamZeroBon}{%
+\begin{tikzpicture}[scale=0.90, every node/.style={font=\footnotesize}]
+  \coordinate (A) at (0,2.88);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (2.88,0);
+  \coordinate (D) at (2.88,2.88);
+  \coordinate (E) at (4.80,0);
+  \coordinate (F) at (4.80,1.92);
+  \coordinate (G) at (2.88,1.92);
+  \fill[gray!28] (B) -- (D) -- (F) -- cycle;
+  \draw[line width=0.75pt] (A) rectangle (C);
+  \draw[line width=0.75pt] (C) rectangle (F);
+  \draw[line width=0.9pt] (B) -- (D) -- (F) -- cycle;
+  % Đỉnh
+  \node[above left] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[below right] at (E) {$E$};
+  \node[above right] at (F) {$F$};
+  \node[left] at (2.85,2.02) {$G$};
+  % Kích thước
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (-0.34,0) -- (-0.34,2.88) node[midway, left] {$12\,\text{cm}$};
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (0,-0.54) -- (2.88,-0.54) node[midway, below] {$12\,\text{cm}$};
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (2.88,-0.54) -- (4.80,-0.54) node[midway, below] {$8\,\text{cm}$};
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (5.14,0) -- (5.14,1.92) node[midway, right] {$8\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% Mã 505: HCN 16cm x 10cm, lõm nửa hình tròn đường kính AD, lồi nửa hình tròn đường kính BC
+\newcommand{\hinhMeoNamZeroNam}{%
+\begin{tikzpicture}[scale=0.88, every node/.style={font=\footnotesize}]
+  \fill[gray!28] (0,2.5) -- (3.8,2.5) arc (90:-90:1.25) -- (0,0) arc (-90:90:1.25) -- cycle;
+  \draw[line width=0.8pt] (0,2.5) -- (3.8,2.5) arc (90:-90:1.25) -- (0,0) arc (-90:90:1.25);
+  \draw[dashed, line width=0.6pt] (0,0) -- (0,2.5) (3.8,0) -- (3.8,2.5);
+  % Đỉnh
+  \node[above left] at (0,2.5) {$A$};
+  \node[above right] at (3.8,2.5) {$B$};
+  \node[below right] at (3.8,0) {$C$};
+  \node[below left] at (0,0) {$D$};
+  % Kích thước
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,2.9) -- (3.8,2.9) node[midway, above] {$16\,\text{cm}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (-0.36,0) -- (-0.36,2.5) node[midway, left] {$10\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% Mã 506: HCN 24cm x 16cm, Q trung điểm AD, N trung điểm BC, M trên AB, P trên CD, tô đậm MNPQ
+\newcommand{\hinhMeoNamZeroSau}{%
+\begin{tikzpicture}[scale=0.88, every node/.style={font=\footnotesize}]
+  \coordinate (A) at (0,3.0);
+  \coordinate (B) at (4.6,3.0);
+  \coordinate (C) at (4.6,0);
+  \coordinate (D) at (0,0);
+  \coordinate (Q) at (0,1.5);
+  \coordinate (N) at (4.6,1.5);
+  \coordinate (M) at (1.5,3.0);
+  \coordinate (P) at (3.3,0);
+  \fill[gray!28] (M) -- (N) -- (P) -- (Q) -- cycle;
+  \draw[line width=0.8pt] (A) rectangle (C);
+  \draw[line width=0.75pt] (M) -- (N) -- (P) -- (Q) -- cycle;
+  % Ký hiệu trung điểm Q, N
+  \draw[thin] (-0.09,2.25) -- (0.09,2.25);
+  \draw[thin] (-0.09,0.75) -- (0.09,0.75);
+  \draw[thin] (4.51,2.25) -- (4.69,2.25);
+  \draw[thin] (4.51,0.75) -- (4.69,0.75);
+  % Đỉnh
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+  \node[above] at (M) {$M$};
+  \node[below] at (P) {$P$};
+  \node[left] at (Q) {$Q$};
+  \node[right] at (N) {$N$};
+  % Kích thước
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,3.55) -- (4.6,3.55) node[midway, above] {$24\,\text{cm}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (5.12,0) -- (5.12,3.0) node[midway, right] {$16\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% Mã 507: Mảnh đất HCN 28m x 15m có lối đi hình bình hành MNPQ đáy 4m
+\newcommand{\hinhMeoNamZeroBay}{%
+\begin{tikzpicture}[scale=0.88, every node/.style={font=\footnotesize}]
+  \coordinate (A) at (0,2.85);
+  \coordinate (B) at (4.85,2.85);
+  \coordinate (C) at (4.85,0);
+  \coordinate (D) at (0,0);
+  \coordinate (M) at (1.55,2.85);
+  \coordinate (N) at (2.30,2.85);
+  \coordinate (Q) at (2.40,0);
+  \coordinate (P) at (3.15,0);
+  \fill[gray!28] (A) -- (M) -- (Q) -- (D) -- cycle;
+  \fill[gray!28] (N) -- (B) -- (C) -- (P) -- cycle;
+  \draw[line width=0.8pt] (A) rectangle (C);
+  \draw[line width=0.7pt] (M) -- (Q) (N) -- (P);
+  % Đỉnh
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+  \node[above] at (M) {$M$};
+  \node[above] at (N) {$N$};
+  \node[below] at (Q) {$Q$};
+  \node[below] at (P) {$P$};
+  % Kích thước
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,3.45) -- (4.85,3.45) node[midway, above] {$28\,\text{m}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (5.20,0) -- (5.20,2.85) node[midway, right] {$15\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (2.40,-0.58) -- (3.15,-0.58) node[midway, below] {$4\,\text{m}$};
+\end{tikzpicture}%
+}
+
 \begin{document}
-\pagestyle{empty}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 5 - TUẦN 15}}
 \fontsize{10.2pt}{13.2pt}\selectfont
 % =============================================================================
-% ========================= MÃ ĐỀ: 501 ========================================
+% ========================= MÃ ĐỀ: 1501 =======================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 5 (TUẦN 15)} & \textbf{MÃ ĐỀ: 501} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1501 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -143,24 +334,24 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$56{,}38 + 27{,}85$} & 
-\oDatTinh[4]{b)}{$94{,}2 - 48{,}76$} & 
-\oDatTinh[4]{c)}{$28{,}5 \times 3{,}4$} & 
-\oDatTinh[4]{d)}{$89{,}6 : 3{,}2$} \tabularnewline
+\oDatTinh[5]{a)}{$56{,}38 + 27{,}85$} & 
+\oDatTinh[5]{b)}{$94{,}2 - 48{,}76$} & 
+\oDatTinh[5]{c)}{$28{,}5 \times 3{,}4$} & 
+\oDatTinh[5]{d)}{$89{,}6 : 3{,}2$} \tabularnewline
 \hline
-\oDatTinh[4]{e)}{$47{,}65 + 38{,}48$} & 
-\oDatTinh[4]{f)}{$86{,}4 - 39{,}75$} & 
-\oDatTinh[4]{g)}{$34{,}5 \times 2{,}6$} & 
-\oDatTinh[4]{h)}{$91{,}2 : 3{,}8$} \tabularnewline
+\oDatTinh[5]{e)}{$47{,}65 + 38{,}48$} & 
+\oDatTinh[5]{f)}{$86{,}4 - 39{,}75$} & 
+\oDatTinh[5]{g)}{$34{,}5 \times 2{,}6$} & 
+\oDatTinh[5]{h)}{$91{,}2 : 3{,}8$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 501} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1501 - 2} \\
 \hline
 \end{tabularx}
 
@@ -171,9 +362,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 34{,}8 = 82{,}5$} & \oDatTinh[3]{b)}{$x - 28{,}6 = 45{,}7$} & \oDatTinh[3]{c)}{$x \times 4{,}8 = 40{,}8$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 34{,}8 = 82{,}5$} & \oDatTinh[4]{b)}{$x - 28{,}6 = 45{,}7$} & \oDatTinh[4]{c)}{$x \times 4{,}8 = 40{,}8$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 3{,}5 = 16$} & \oDatTinh[3]{e)}{$65{,}4 - x = 28{,}75$} & \oDatTinh[3]{f)}{$x \times 2{,}4 + 5{,}6 = 24{,}8$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 3{,}5 = 16$} & \oDatTinh[5]{e)}{$65{,}4 - x = 28{,}75$} & \oDatTinh[5]{f)}{$x \times 2{,}4 + 5{,}6 = 24{,}8$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -198,68 +389,52 @@
   \textbf{Bài 4 (1,5 điểm).} Một mảnh đất hình thang có đáy lớn $24$ m, đáy bé $16$ m, chiều cao $12$ m. Người ta dành $\frac{1}{4}$ diện tích mảnh đất để làm nhà, phần còn lại lát gạch. Biết tiền gạch và công lát là $180\,000$ đồng mỗi mét vuông. Tính số tiền lát gạch phần còn lại.
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{8}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (10 DÒNG KẺ)
+% BÀI 5: TÍNH MẸO DIỆN TÍCH (CÓ HÌNH VẼ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$A = 0{,}1 + 0{,}2 + 0{,}3 + \dots + 0{,}9$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{10}
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Một mảnh đất hình chữ nhật $ABCD$ có chiều dài $AB = 24\,\text{m}$, chiều rộng $BC = 16\,\text{m}$. Người ta mở hai lối đi hình chữ nhật rộng $2\,\text{m}$ cắt nhau vuông góc (song song với các cạnh) như hình bên. Tính diện tích phần đất trồng hoa (phần tô đậm).
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{7}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{4mm}\centering
+    \hinhMeoNamZeroMot
+  \end{minipage}
 }
 
 \newpage
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 502 ========================================
+% ========================= MÃ ĐỀ: 1502 =======================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 5 (TUẦN 15)} & \textbf{MÃ ĐỀ: 502} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1502 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -285,24 +460,24 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$64{,}45 + 32{,}68$} & 
-\oDatTinh[4]{b)}{$88{,}5 - 39{,}84$} & 
-\oDatTinh[4]{c)}{$32{,}5 \times 2{,}8$} & 
-\oDatTinh[4]{d)}{$98{,}8 : 2{,}6$} \tabularnewline
+\oDatTinh[5]{a)}{$64{,}45 + 32{,}68$} & 
+\oDatTinh[5]{b)}{$88{,}5 - 39{,}84$} & 
+\oDatTinh[5]{c)}{$32{,}5 \times 2{,}8$} & 
+\oDatTinh[5]{d)}{$98{,}8 : 2{,}6$} \tabularnewline
 \hline
-\oDatTinh[4]{e)}{$53{,}84 + 29{,}67$} & 
-\oDatTinh[4]{f)}{$91{,}3 - 45{,}68$} & 
-\oDatTinh[4]{g)}{$26{,}4 \times 3{,}5$} & 
-\oDatTinh[4]{h)}{$86{,}4 : 3{,}6$} \tabularnewline
+\oDatTinh[5]{e)}{$53{,}84 + 29{,}67$} & 
+\oDatTinh[5]{f)}{$91{,}3 - 45{,}68$} & 
+\oDatTinh[5]{g)}{$26{,}4 \times 3{,}5$} & 
+\oDatTinh[5]{h)}{$86{,}4 : 3{,}6$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 502} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1502 - 2} \\
 \hline
 \end{tabularx}
 
@@ -313,9 +488,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 28{,}6 = 75{,}4$} & \oDatTinh[3]{b)}{$x - 35{,}7 = 52{,}8$} & \oDatTinh[3]{c)}{$x \times 5{,}4 = 45{,}9$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 28{,}6 = 75{,}4$} & \oDatTinh[4]{b)}{$x - 35{,}7 = 52{,}8$} & \oDatTinh[4]{c)}{$x \times 5{,}4 = 45{,}9$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 4{,}2 = 18$} & \oDatTinh[3]{e)}{$72{,}5 - x = 34{,}86$} & \oDatTinh[3]{f)}{$x \times 3{,}2 - 4{,}8 = 24$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 4{,}2 = 18$} & \oDatTinh[5]{e)}{$72{,}5 - x = 34{,}86$} & \oDatTinh[5]{f)}{$x \times 3{,}2 - 4{,}8 = 24$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -340,68 +515,52 @@
   \textbf{Bài 4 (1,5 điểm).} Một khu vườn hình chữ nhật có chiều dài $30$ m, chiều rộng $20$ m. Ở giữa vườn người ta đào một cái ao hình tam giác có đáy $8$ m và chiều cao $5$ m. Phần đất còn lại trồng cỏ, mỗi mét vuông cỏ hết $25\,000$ đồng. Tính số tiền trồng cỏ.
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{8}
 }
 
 \vspace{0.4mm}
 
-% BÀI 5: TOÁN NÂNG CAO (10 DÒNG KẺ)
+% BÀI 5: TÍNH MẸO DIỆN TÍCH (CÓ HÌNH VẼ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$B = 1{,}25 \times 3{,}7 + 1{,}25 \times 6{,}3$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{10}
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Cho hình chữ nhật $ABCD$ có $AB = 20\,\text{cm}$, $BC = 12\,\text{cm}$. Trên cạnh $AB$ lấy điểm $M$ bất kỳ; trên cạnh $CD$ lấy hai điểm $P, Q$ theo thứ tự $D, P, Q, C$ như hình bên. Tính tổng diện tích ba tam giác tô đậm ($ADP$, $MPQ$ và $BCQ$).
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{7}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{4mm}\centering
+    \hinhMeoNamZeroHai
+  \end{minipage}
 }
 
 \newpage
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 503 ========================================
+% ========================= MÃ ĐỀ: 1503 =======================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 5 (TUẦN 15)} & \textbf{MÃ ĐỀ: 503} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1503 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -427,24 +586,24 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$72{,}56 + 35{,}84$} & 
-\oDatTinh[4]{b)}{$95{,}4 - 46{,}78$} & 
-\oDatTinh[4]{c)}{$36{,}5 \times 3{,}2$} & 
-\oDatTinh[4]{d)}{$108 : 3{,}6$} \tabularnewline
+\oDatTinh[5]{a)}{$72{,}56 + 35{,}84$} & 
+\oDatTinh[5]{b)}{$95{,}4 - 46{,}78$} & 
+\oDatTinh[5]{c)}{$36{,}5 \times 3{,}2$} & 
+\oDatTinh[5]{d)}{$108 : 3{,}6$} \tabularnewline
 \hline
-\oDatTinh[4]{e)}{$64{,}75 + 28{,}56$} & 
-\oDatTinh[4]{f)}{$83{,}2 - 47{,}65$} & 
-\oDatTinh[4]{g)}{$42{,}5 \times 1{,}8$} & 
-\oDatTinh[4]{h)}{$95{,}2 : 3{,}4$} \tabularnewline
+\oDatTinh[5]{e)}{$64{,}75 + 28{,}56$} & 
+\oDatTinh[5]{f)}{$83{,}2 - 47{,}65$} & 
+\oDatTinh[5]{g)}{$42{,}5 \times 1{,}8$} & 
+\oDatTinh[5]{h)}{$95{,}2 : 3{,}4$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 503} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1503 - 2} \\
 \hline
 \end{tabularx}
 
@@ -455,9 +614,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 36{,}5 = 94{,}2$} & \oDatTinh[3]{b)}{$x - 42{,}8 = 56{,}5$} & \oDatTinh[3]{c)}{$x \times 6{,}2 = 52{,}7$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 36{,}5 = 94{,}2$} & \oDatTinh[4]{b)}{$x - 42{,}8 = 56{,}5$} & \oDatTinh[4]{c)}{$x \times 6{,}2 = 52{,}7$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 5{,}4 = 15$} & \oDatTinh[3]{e)}{$84{,}2 - x = 39{,}65$} & \oDatTinh[3]{f)}{$x \times 2{,}5 + 8{,}5 = 38{,}5$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 5{,}4 = 15$} & \oDatTinh[5]{e)}{$84{,}2 - x = 39{,}65$} & \oDatTinh[5]{f)}{$x \times 2{,}5 + 8{,}5 = 38{,}5$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -479,71 +638,55 @@
 
 % BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
 \khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một mảnh đất gồm hình chữ nhật có chiều dài $18$ m, chiều rộng $12$ m và một hình tam giác ghép vào có đáy bằng chiều rộng hình chữ nhật, chiều cao $6$ m. Người ta lát gạch toàn bộ mảnh đất với giá $150\,000$ đồng mỗi mét vuông. Tính số tiền lát gạch.
+  \textbf{Bài 4 (1,5 điểm).} Một mảnh đất hình chữ nhật có chiều dài $18$ m, chiều rộng $12$ m. Người ta dành một phần đất hình tam giác có đáy bằng chiều rộng hình chữ nhật và chiều cao $6$ m để trồng hoa, phần đất còn lại dùng để lát gạch với giá $150\,000$ đồng mỗi mét vuông. Tính số tiền lát gạch phần đất còn lại.
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{8}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (10 DÒNG KẺ)
+% BÀI 5: TÍNH MẸO DIỆN TÍCH (CÓ HÌNH VẼ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$C = 0{,}25 \times 0{,}4 \times 8 \times 12{,}5$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{10}
+  \noindent
+  \begin{minipage}[t]{0.62\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Cho hình vuông $ABCD$ cạnh $10\,\text{cm}$. Tại bốn đỉnh $A, B, C, D$, người ta vẽ $4$ phần tư hình tròn cùng bán kính $5\,\text{cm}$ nằm bên trong hình vuông (tiếp xúc nhau tại trung điểm các cạnh) như hình bên. Tính diện tích phần tô đậm ở giữa (lấy $\pi = 3{,}14$).
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{7}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.36\linewidth}
+    \vspace{3mm}\centering
+    \hinhMeoNamZeroBa
+  \end{minipage}
 }
 
 \newpage
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 504 ========================================
+% ========================= MÃ ĐỀ: 1504 =======================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 5 (TUẦN 15)} & \textbf{MÃ ĐỀ: 504} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1504 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -569,24 +712,24 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$78{,}48 + 36{,}75$} & 
-\oDatTinh[4]{b)}{$102{,}5 - 54{,}86$} & 
-\oDatTinh[4]{c)}{$42{,}5 \times 2{,}6$} & 
-\oDatTinh[4]{d)}{$124{,}8 : 3{,}9$} \tabularnewline
+\oDatTinh[5]{a)}{$78{,}48 + 36{,}75$} & 
+\oDatTinh[5]{b)}{$102{,}5 - 54{,}86$} & 
+\oDatTinh[5]{c)}{$42{,}5 \times 2{,}6$} & 
+\oDatTinh[5]{d)}{$124{,}8 : 3{,}9$} \tabularnewline
 \hline
-\oDatTinh[4]{e)}{$58{,}94 + 34{,}78$} & 
-\oDatTinh[4]{f)}{$96{,}5 - 58{,}74$} & 
-\oDatTinh[4]{g)}{$36{,}8 \times 2{,}5$} & 
-\oDatTinh[4]{h)}{$109{,}2 : 4{,}2$} \tabularnewline
+\oDatTinh[5]{e)}{$58{,}94 + 34{,}78$} & 
+\oDatTinh[5]{f)}{$96{,}5 - 58{,}74$} & 
+\oDatTinh[5]{g)}{$36{,}8 \times 2{,}5$} & 
+\oDatTinh[5]{h)}{$109{,}2 : 4{,}2$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 504} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1504 - 2} \\
 \hline
 \end{tabularx}
 
@@ -597,9 +740,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 42{,}5 = 106{,}2$} & \oDatTinh[3]{b)}{$x - 48{,}7 = 64{,}6$} & \oDatTinh[3]{c)}{$x \times 7{,}4 = 62{,}9$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 42{,}5 = 106{,}2$} & \oDatTinh[4]{b)}{$x - 48{,}7 = 64{,}6$} & \oDatTinh[4]{c)}{$x \times 7{,}4 = 62{,}9$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 6{,}2 = 18$} & \oDatTinh[3]{e)}{$91{,}6 - x = 46{,}85$} & \oDatTinh[3]{f)}{$x \times 1{,}8 + 7{,}4 = 29$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 6{,}2 = 18$} & \oDatTinh[5]{e)}{$91{,}6 - x = 46{,}85$} & \oDatTinh[5]{f)}{$x \times 1{,}8 + 7{,}4 = 29$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -624,68 +767,52 @@
   \textbf{Bài 4 (1,5 điểm).} Một thửa đất hình thang có đáy lớn $35$ m, đáy bé $25$ m, chiều cao $20$ m. Người ta trồng rau trên thửa đất đó, cứ $5$ m$^2$ thu được $40\,000$ đồng. Tính số tiền thu được từ thửa đất.
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{8}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (10 DÒNG KẺ)
+% BÀI 5: TÍNH MẸO DIỆN TÍCH (CÓ HÌNH VẼ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$D = 2{,}5 \times 4{,}8 + 2{,}5 \times 5{,}2$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{10}
+  \noindent
+  \begin{minipage}[t]{0.59\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Cho hai hình vuông $ABCD$ (cạnh $12\,\text{cm}$) và $CEFG$ (cạnh $8\,\text{cm}$) đặt sát nhau sao cho $B, C, E$ thẳng hàng như hình bên. Tính diện tích phần tô đậm (tam giác $BDF$).
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{8}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.39\linewidth}
+    \vspace{4mm}\centering
+    \hinhMeoNamZeroBon
+  \end{minipage}
 }
 
 \newpage
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 505 ========================================
+% ========================= MÃ ĐỀ: 1505 =======================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 5 (TUẦN 15)} & \textbf{MÃ ĐỀ: 505} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1505 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -711,24 +838,24 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$84{,}65 + 43{,}86$} & 
-\oDatTinh[4]{b)}{$115{,}4 - 63{,}75$} & 
-\oDatTinh[4]{c)}{$48{,}5 \times 2{,}4$} & 
-\oDatTinh[4]{d)}{$135 : 4{,}5$} \tabularnewline
+\oDatTinh[5]{a)}{$84{,}65 + 43{,}86$} & 
+\oDatTinh[5]{b)}{$115{,}4 - 63{,}75$} & 
+\oDatTinh[5]{c)}{$48{,}5 \times 2{,}4$} & 
+\oDatTinh[5]{d)}{$135 : 4{,}5$} \tabularnewline
 \hline
-\oDatTinh[4]{e)}{$67{,}48 + 25{,}85$} & 
-\oDatTinh[4]{f)}{$89{,}4 - 52{,}68$} & 
-\oDatTinh[4]{g)}{$28{,}6 \times 3{,}5$} & 
-\oDatTinh[4]{h)}{$119{,}6 : 4{,}6$} \tabularnewline
+\oDatTinh[5]{e)}{$67{,}48 + 25{,}85$} & 
+\oDatTinh[5]{f)}{$89{,}4 - 52{,}68$} & 
+\oDatTinh[5]{g)}{$28{,}6 \times 3{,}5$} & 
+\oDatTinh[5]{h)}{$119{,}6 : 4{,}6$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 505} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1505 - 2} \\
 \hline
 \end{tabularx}
 
@@ -739,9 +866,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 48{,}6 = 118{,}4$} & \oDatTinh[3]{b)}{$x - 54{,}8 = 72{,}5$} & \oDatTinh[3]{c)}{$x \times 8{,}2 = 69{,}7$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 48{,}6 = 118{,}4$} & \oDatTinh[4]{b)}{$x - 54{,}8 = 72{,}5$} & \oDatTinh[4]{c)}{$x \times 8{,}2 = 69{,}7$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 7{,}5 = 20$} & \oDatTinh[3]{e)}{$78{,}5 - x = 32{,}74$} & \oDatTinh[3]{f)}{$x \times 3{,}5 - 9{,}5 = 32{,}5$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 7{,}5 = 20$} & \oDatTinh[5]{e)}{$78{,}5 - x = 32{,}74$} & \oDatTinh[5]{f)}{$x \times 3{,}5 - 9{,}5 = 32{,}5$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -766,68 +893,52 @@
   \textbf{Bài 4 (1,5 điểm).} Một sân hình chữ nhật có chiều dài $40$ m, chiều rộng $25$ m. Người ta làm một bồn hoa hình tròn đường kính $10$ m ở giữa sân (lấy $\pi = 3{,}14$). Phần còn lại lát gạch với giá $120\,000$ đồng mỗi mét vuông. Tính số tiền lát gạch.
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{8}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (10 DÒNG KẺ)
+% BÀI 5: TÍNH MẸO DIỆN TÍCH (CÓ HÌNH VẼ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$E = 0{,}5 + 0{,}5 + 0{,}5 + 0{,}5 + 0{,}5 + 0{,}5$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{10}
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Cho hình chữ nhật $ABCD$ có $AB = 16\,\text{cm}$, $BC = 10\,\text{cm}$. Khoét lõm nửa hình tròn đường kính $AD$ vào trong (phần trắng) và ghép lồi nửa hình tròn đường kính $BC$ ra ngoài (tô đậm cùng phần còn lại của hình chữ nhật) như hình bên. Tính diện tích phần tô đậm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{7}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{6mm}\centering
+    \hinhMeoNamZeroNam
+  \end{minipage}
 }
 
 \newpage
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 506 ========================================
+% ========================= MÃ ĐỀ: 1506 =======================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 5 (TUẦN 15)} & \textbf{MÃ ĐỀ: 506} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1506 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -838,7 +949,7 @@
 \cauTN{5}{Kết quả của phép tính $88{,}7 + 36{,}58$ là:}{$125{,}28$}{$124{,}28$}{$125{,}18$}{$124{,}38$}
 \cauTN{6}{Giá trị của biểu thức $28{,}5 \times 4 - 17{,}4 : 2$ là:}{$104{,}3$}{$105{,}5$}{$106{,}3$}{$105{,}3$}
 \cauTN{7}{Một tam giác có đáy $26\,\text{cm}$, chiều cao $18\,\text{cm}$. Diện tích tam giác đó là:}{$220\,\text{cm}^2$}{$468\,\text{cm}^2$}{$234\,\text{cm}^2$}{$117\,\text{cm}^2$}
-\cauTN{8}{Một hình thang có đáy lớn $40\,\text{cm}$, đáy bé $30\,\text{cm}$, chiều cao $18\,\text{cm}$. Diện tích hình thang đó là:}{$1\\,260\,\text{cm}^2$}{$630\,\text{cm}^2$}{$600\,\text{cm}^2$}{$650\,\text{cm}^2$}
+\cauTN{8}{Một hình thang có đáy lớn $40\,\text{cm}$, đáy bé $30\,\text{cm}$, chiều cao $18\,\text{cm}$. Diện tích hình thang đó là:}{$1\,260\,\text{cm}^2$}{$630\,\text{cm}^2$}{$600\,\text{cm}^2$}{$650\,\text{cm}^2$}
 \cauTN{9}{Một hình tròn có bán kính $10\,\text{cm}$. Diện tích của hình tròn đó là:}{$628\,\text{cm}^2$}{$100\,\text{cm}^2$}{$62{,}8\,\text{cm}^2$}{$314\,\text{cm}^2$}
 \cauTN{10}{Một mảnh đất gồm hình chữ nhật $18\,\text{m} \times 10\,\text{m}$ ghép với một tam giác đáy $18\,\text{m}$, chiều cao $8\,\text{m}$. Diện tích mảnh đất là:}{$250\,\text{m}^2$}{$242\,\text{m}^2$}{$252\,\text{m}^2$}{$262\,\text{m}^2$}
 \cauTN{11}{Một căn phòng dài $14\,\text{m}$, rộng $8\,\text{m}$. Lát bằng gạch vuông cạnh $40\,\text{cm}$ thì cần số viên gạch là:}{$700\,\text{viên}$}{$650\,\text{viên}$}{$750\,\text{viên}$}{$600\,\text{viên}$}
@@ -853,24 +964,24 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$92{,}58 + 48{,}76$} & 
-\oDatTinh[4]{b)}{$124{,}6 - 75{,}84$} & 
-\oDatTinh[4]{c)}{$54{,}5 \times 2{,}8$} & 
-\oDatTinh[4]{d)}{$153{,}6 : 4{,}8$} \tabularnewline
+\oDatTinh[5]{a)}{$92{,}58 + 48{,}76$} & 
+\oDatTinh[5]{b)}{$124{,}6 - 75{,}84$} & 
+\oDatTinh[5]{c)}{$54{,}5 \times 2{,}8$} & 
+\oDatTinh[5]{d)}{$153{,}6 : 4{,}8$} \tabularnewline
 \hline
-\oDatTinh[4]{e)}{$74{,}56 + 38{,}79$} & 
-\oDatTinh[4]{f)}{$97{,}2 - 49{,}85$} & 
-\oDatTinh[4]{g)}{$46{,}5 \times 2{,}4$} & 
-\oDatTinh[4]{h)}{$129{,}6 : 5{,}4$} \tabularnewline
+\oDatTinh[5]{e)}{$74{,}56 + 38{,}79$} & 
+\oDatTinh[5]{f)}{$97{,}2 - 49{,}85$} & 
+\oDatTinh[5]{g)}{$46{,}5 \times 2{,}4$} & 
+\oDatTinh[5]{h)}{$129{,}6 : 5{,}4$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 506} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1506 - 2} \\
 \hline
 \end{tabularx}
 
@@ -881,9 +992,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 54{,}8 = 132{,}6$} & \oDatTinh[3]{b)}{$x - 62{,}5 = 81{,}7$} & \oDatTinh[3]{c)}{$x \times 9{,}4 = 89{,}3$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 54{,}8 = 132{,}6$} & \oDatTinh[4]{b)}{$x - 62{,}5 = 81{,}7$} & \oDatTinh[4]{c)}{$x \times 9{,}4 = 89{,}3$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 8{,}4 = 22$} & \oDatTinh[3]{e)}{$86{,}4 - x = 41{,}85$} & \oDatTinh[3]{f)}{$x \times 4{,}2 + 6{,}4 = 48{,}4$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 8{,}4 = 22$} & \oDatTinh[5]{e)}{$86{,}4 - x = 41{,}85$} & \oDatTinh[5]{f)}{$x \times 4{,}2 + 6{,}4 = 48{,}4$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -908,68 +1019,52 @@
   \textbf{Bài 4 (1,5 điểm).} Một mảnh đất hình thang có đáy lớn $28$ m, đáy bé $12$ m, chiều cao $15$ m. Người ta chia mảnh đất thành hai phần: phần hình tam giác có đáy $12$ m (bằng đáy bé) và chiều cao $15$ m để làm sân, phần còn lại trồng hoa với giá $30\,000$ đồng mỗi mét vuông. Tính số tiền trồng hoa.
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{8}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (10 DÒNG KẺ)
+% BÀI 5: TÍNH MẸO DIỆN TÍCH (CÓ HÌNH VẼ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$F = 0{,}12 \times 5 + 0{,}12 \times 95$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{10}
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Cho hình chữ nhật $ABCD$ có $AB = 24\,\text{cm}$, $BC = 16\,\text{cm}$. Biết $Q$ là trung điểm cạnh $AD$, $N$ là trung điểm cạnh $BC$; lấy điểm $M$ bất kỳ trên cạnh $AB$ và điểm $P$ bất kỳ trên cạnh $CD$ như hình bên. Tính diện tích tứ giác $MNPQ$ (phần tô đậm).
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{7}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{4mm}\centering
+    \hinhMeoNamZeroSau
+  \end{minipage}
 }
 
 \newpage
 
 % =============================================================================
-% ========================= MÃ ĐỀ: 507 ========================================
+% ========================= MÃ ĐỀ: 1507 =======================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 5 (TUẦN 15)} & \textbf{MÃ ĐỀ: 507} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1507 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Mã học sinh:} \dotfill \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
@@ -980,7 +1075,7 @@
 \cauTN{5}{Kết quả của phép tính $96{,}8 + 45{,}75$ là:}{$142{,}45$}{$141{,}65$}{$142{,}55$}{$141{,}55$}
 \cauTN{6}{Giá trị của biểu thức $32{,}5 \times 4 - 19{,}6 : 2$ là:}{$120{,}5$}{$120{,}2$}{$121{,}2$}{$119{,}2$}
 \cauTN{7}{Một tam giác có đáy $28\,\text{cm}$, chiều cao $20\,\text{cm}$. Diện tích tam giác đó là:}{$560\,\text{cm}^2$}{$140\,\text{cm}^2$}{$260\,\text{cm}^2$}{$280\,\text{cm}^2$}
-\cauTN{8}{Một hình thang có đáy lớn $45\,\text{cm}$, đáy bé $35\,\text{cm}$, chiều cao $20\,\text{cm}$. Diện tích hình thang đó là:}{$800\,\text{cm}^2$}{$750\,\text{cm}^2$}{$850\,\text{cm}^2$}{$1\\,600\,\text{cm}^2$}
+\cauTN{8}{Một hình thang có đáy lớn $45\,\text{cm}$, đáy bé $35\,\text{cm}$, chiều cao $20\,\text{cm}$. Diện tích hình thang đó là:}{$800\,\text{cm}^2$}{$750\,\text{cm}^2$}{$850\,\text{cm}^2$}{$1\,600\,\text{cm}^2$}
 \cauTN{9}{Một hình tròn có bán kính $12\,\text{cm}$. Diện tích của hình tròn đó là:}{$452{,}16\,\text{cm}^2$}{$144\,\text{cm}^2$}{$75{,}36\,\text{cm}^2$}{$904{,}32\,\text{cm}^2$}
 \cauTN{10}{Một mảnh đất gồm hình chữ nhật $20\,\text{m} \times 12\,\text{m}$ ghép với một tam giác đáy $20\,\text{m}$, chiều cao $8\,\text{m}$. Diện tích mảnh đất là:}{$310\,\text{m}^2$}{$330\,\text{m}^2$}{$300\,\text{m}^2$}{$320\,\text{m}^2$}
 \cauTN{11}{Một căn phòng dài $15\,\text{m}$, rộng $8\,\text{m}$. Lát bằng gạch vuông cạnh $50\,\text{cm}$ thì cần số viên gạch là:}{$500\,\text{viên}$}{$480\,\text{viên}$}{$460\,\text{viên}$}{$450\,\text{viên}$}
@@ -995,24 +1090,24 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$104{,}65 + 56{,}88$} & 
-\oDatTinh[4]{b)}{$138{,}2 - 84{,}65$} & 
-\oDatTinh[4]{c)}{$62{,}5 \times 3{,}2$} & 
-\oDatTinh[4]{d)}{$184 : 4{,}6$} \tabularnewline
+\oDatTinh[5]{a)}{$104{,}65 + 56{,}88$} & 
+\oDatTinh[5]{b)}{$138{,}2 - 84{,}65$} & 
+\oDatTinh[5]{c)}{$62{,}5 \times 3{,}2$} & 
+\oDatTinh[5]{d)}{$184 : 4{,}6$} \tabularnewline
 \hline
-\oDatTinh[4]{e)}{$82{,}74 + 45{,}68$} & 
-\oDatTinh[4]{f)}{$105{,}3 - 67{,}85$} & 
-\oDatTinh[4]{g)}{$52{,}4 \times 2{,}5$} & 
-\oDatTinh[4]{h)}{$145{,}6 : 5{,}6$} \tabularnewline
+\oDatTinh[5]{e)}{$82{,}74 + 45{,}68$} & 
+\oDatTinh[5]{f)}{$105{,}3 - 67{,}85$} & 
+\oDatTinh[5]{g)}{$52{,}4 \times 2{,}5$} & 
+\oDatTinh[5]{h)}{$145{,}6 : 5{,}6$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 15} & \textbf{MÃ ĐỀ: 507} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1507 - 2} \\
 \hline
 \end{tabularx}
 
@@ -1023,9 +1118,9 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|}
 \hline
-\oDatTinh[3]{a)}{$x + 62{,}4 = 148{,}6$} & \oDatTinh[3]{b)}{$x - 71{,}6 = 94{,}8$} & \oDatTinh[3]{c)}{$x \times 9{,}8 = 102{,}9$} \tabularnewline
+\oDatTinh[4]{a)}{$x + 62{,}4 = 148{,}6$} & \oDatTinh[4]{b)}{$x - 71{,}6 = 94{,}8$} & \oDatTinh[4]{c)}{$x \times 9{,}8 = 102{,}9$} \tabularnewline
 \hline
-\oDatTinh[3]{d)}{$x : 9{,}5 = 25$} & \oDatTinh[3]{e)}{$95{,}2 - x = 53{,}64$} & \oDatTinh[3]{f)}{$x \times 2{,}8 - 6{,}4 = 35{,}6$} \tabularnewline
+\oDatTinh[5]{d)}{$x : 9{,}5 = 25$} & \oDatTinh[5]{e)}{$95{,}2 - x = 53{,}64$} & \oDatTinh[5]{f)}{$x \times 2{,}8 - 6{,}4 = 35{,}6$} \tabularnewline
 \hline
 \end{tabularx}
 
@@ -1050,17 +1145,25 @@
   \textbf{Bài 4 (1,5 điểm).} Một khu đất hình chữ nhật có chiều dài $50$ m, chiều rộng $30$ m. Người ta dùng $\frac{2}{5}$ diện tích để xây nhà, phần còn lại chia đều thành các ô đất hình tam giác có đáy $4$ m, chiều cao $5$ m để trồng cây. Mỗi ô đất trồng cây tốn $200\,000$ đồng. Tính tổng số tiền trồng cây.
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{13}
+  \dongke{8}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (10 DÒNG KẺ)
+% BÀI 5: TÍNH MẸO DIỆN TÍCH (CÓ HÌNH VẼ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính bằng cách thuận tiện nhất:\par\vspace{0.5mm}\centerline{$G = 0{,}25 \times 1{,}2 + 0{,}25 \times 8{,}8$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{10}
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Mảnh đất hình chữ nhật $ABCD$ có chiều dài $AB = 28\,\text{m}$, chiều rộng $BC = 15\,\text{m}$. Người ta mở một lối đi hình bình hành $MNPQ$ xuyên qua mảnh đất với độ rộng đáy $MN = QP = 4\,\text{m}$ như hình bên. Tính diện tích phần đất trồng cỏ (phần tô đậm).
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{7}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{4mm}\centering
+    \hinhMeoNamZeroBay
+  \end{minipage}
 }
 
 \newpage

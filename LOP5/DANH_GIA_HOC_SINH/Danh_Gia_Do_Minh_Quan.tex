@@ -1,0 +1,142 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage[table]{xcolor}
+\usepackage[top=0.75cm, bottom=0.75cm, left=0.95cm, right=0.95cm]{geometry}
+
+\definecolor{navy}{RGB}{24, 68, 107}
+\definecolor{navyLight}{RGB}{236, 243, 249}
+\definecolor{tealAccent}{RGB}{20, 110, 104}
+\definecolor{amberAccent}{RGB}{176, 98, 18}
+\definecolor{amberBg}{RGB}{254, 248, 238}
+\definecolor{borderGray}{RGB}{185, 198, 210}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{5.5pt}
+\setlength{\fboxrule}{0.6pt}
+
+\newcommand{\oTheoDoi}{%
+  \begin{tikzpicture}[baseline=-0.22em]
+    \draw[navy, line width=0.7pt, rounded corners=0.8pt] (0,-0.15) rectangle (0.31,0.16);
+  \end{tikzpicture}\;%
+}
+
+\newcommand{\tieuDeMuc}[1]{%
+  \vspace{3.0mm}%
+  \noindent\begin{tikzpicture}
+    \fill[navy] (0,0) rectangle (0.14,0.62);
+    \fill[navyLight] (0.14,0) rectangle (\linewidth,0.62);
+    \node[anchor=west, text=navy, font=\bfseries\normalsize] at (0.32,0.31) {#1};
+  \end{tikzpicture}\par\vspace{1.8mm}%
+}
+
+\newcommand{\yNho}[2]{%
+  \noindent\textcolor{#1}{$\bullet$}\;#2\par\vspace{1.1mm}%
+}
+
+\begin{document}
+\pagestyle{empty}
+\fontsize{10.2pt}{13.6pt}\selectfont
+
+% ==================== HEADER BANNER ====================
+\noindent
+\begin{tikzpicture}
+  \fill[navy] (0,0) rectangle (\linewidth, 1.55);
+  \node[anchor=west, text=white, font=\bfseries\large] at (0.35, 1.05) {TRUNG TÂM TOÁN THẦY LĨNH};
+  \node[anchor=west, text=white!85, font=\itshape\small] at (0.35, 0.45) {Hồ sơ đánh giá \& Lộ trình đồng hành -- Lớp Toán 5};
+  \node[anchor=east, text=white, font=\bfseries\large] at (\linewidth-0.35, 1.05) {ĐÁNH GIÁ HỌC SINH};
+  \node[anchor=east, text=white!85, font=\itshape\small] at (\linewidth-0.35, 0.45) {Cuối Học kì I -- Năm học 2026 - 2027};
+\end{tikzpicture}
+
+\vspace{2.4mm}
+
+% ==================== THÔNG TIN HỌC SINH ====================
+\noindent
+\arrayrulecolor{borderGray}
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\rule[-1.8mm]{0pt}{6.8mm}\textbf{\textcolor{navy}{Học sinh:}} \textbf{Đỗ Minh Quân} & \textbf{\textcolor{navy}{Khối / Lớp:}} Lớp 5 \\
+\hline
+\rule[-1.8mm]{0pt}{6.8mm}\textbf{\textcolor{navy}{Phụ huynh:}} Lê Thị Thương & \textbf{\textcolor{navy}{Kênh phối hợp:}} Zalo riêng định kỳ \& Gọi điện khi cần \\
+\hline
+\end{tabularx}
+
+% ==================== PHẦN 1 ====================
+\tieuDeMuc{1. CHÂN DUNG NẾP HỌC \& TÂM LÝ HỌC TẬP}
+
+\noindent
+\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
+\hline
+\multicolumn{1}{|c|}{\rule[-1.6mm]{0pt}{6.2mm}\textbf{\textcolor{tealAccent}{ĐIỂM SÁNG CẦN PHÁT HUY}}} &
+\multicolumn{1}{c|}{\rule[-1.6mm]{0pt}{6.2mm}\textbf{\textcolor{amberAccent}{NÚT THẮT CẦN THÁO GỠ}}} \\
+\hline
+\vspace{1.2mm}
+\yNho{tealAccent}{\textbf{Có nền tự giác \& hứng thú với Toán:} Biết tự phân bổ thời gian, có khung giờ học cố định; có niềm hứng thú khi đi học Toán và thích chinh phục bài mới (lượng phiếu hiện tại vừa sức).}
+\yNho{tealAccent}{\textbf{Không lệ thuộc thiết bị điện tử:} Không bị ảnh hưởng bởi điện thoại/game, chỉ hơi dễ xao nhãng bởi đồ dùng xung quanh.}
+\yNho{tealAccent}{\textbf{Rất nhạy với lời khen:} Có động lực bứt phá rất mạnh khi được thầy cô và bố mẹ ghi nhận kịp thời.}
+\vspace{0.6mm} &
+\vspace{1.2mm}
+\yNho{amberAccent}{\textbf{Tâm lý tự trọng cao, dễ tự ái khi sai:} Khi bị nhắc lỗi sai hoặc điểm chưa như ý, con dễ buồn/giận, khóc hoặc ngại cho bố mẹ xem bài.}
+\yNho{amberAccent}{\textbf{Sợ sai nên hay né bài khó:} Gặp bài dài/lạ là nản sớm, để trống hoặc hỏi ngay bố mẹ muốn được chỉ từng bước cho chắc ăn.}
+\yNho{amberAccent}{\textbf{Hay làm vội để đi chơi:} Hay thương lượng giờ vào bàn và làm nhanh cho xong nên dễ mất điểm lỗi vặt.}
+\vspace{0.6mm} \tabularnewline
+\hline
+\end{tabularx}
+
+% ==================== PHẦN 2 ====================
+\tieuDeMuc{2. CHẨN ĐOÁN TRỌNG TÂM KIẾN THỨC}
+
+\noindent
+\begin{tikzpicture}
+  \node[inner sep=0pt] (box) {%
+    \colorbox{amberBg}{%
+      \parbox{\dimexpr\linewidth-2\fboxsep-0.14cm\relax}{%
+        \vspace{0.5mm}
+        \textbf{Mảng kiến thức cần lưu ý:} Con đang mất điểm rải rác ở \textbf{đặt tính số thập phân}, \textbf{Tìm $x$ hai bước}, \textbf{bài toán lời văn}, và đặc biệt là \textbf{Hình học -- kỹ năng vẽ hình} (đúng như gia đình gửi gắm).\par\vspace{1.2mm}
+        \textbf{Nhận định chuyên môn:} Minh Quân thuộc nhóm \textbf{``tự trọng cao -- thích làm đúng nhưng sợ sai''}. Con làm tốt phần đổi đơn vị đo và có hứng thú với Toán, nhưng vì làm vội + chưa tự tin ở các dạng chưa hiểu kỹ (nhất là vẽ hình), con dễ chùn bước khi gặp bài dài. Chỉ cần gỡ tâm lý sợ sai và rèn cách trình bày từng bước chắc chắn, con sẽ tiến bộ rất nhanh.
+        \vspace{0.5mm}
+      }%
+    }%
+  };
+  \fill[amberAccent] (box.south west) rectangle ([xshift=0.14cm]box.north west);
+\end{tikzpicture}
+
+% ==================== PHẦN 3 ====================
+\tieuDeMuc{3. LỘ TRÌNH PHỐI HỢP: KỶ LUẬT RIÊNG TƯ + KHEN CÔNG KHAI}
+
+\noindent
+\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
+\hline
+\multicolumn{1}{|c|}{\rule[-1.6mm]{0pt}{6.2mm}\textbf{\textcolor{navy}{TẠI LỚP -- THẦY LĨNH TRỰC TIẾP RÈN}}} &
+\multicolumn{1}{c|}{\rule[-1.6mm]{0pt}{6.2mm}\textbf{\textcolor{navy}{TẠI NHÀ -- GIA ĐÌNH CÙNG PHỐI HỢP}}} \\
+\hline
+\vspace{1.2mm}
+\yNho{navy}{\textbf{1. Góp ý riêng tư -- Khen công khai:} Vì con dễ tự ái, Thầy rèn kỷ luật hoàn thiện bài một cách điềm đạm 1--1 (tránh chê trước lớp), đồng thời khen công khai ngay khi con làm cẩn thận hoặc vẽ hình đẹp.}
+\yNho{navy}{\textbf{2. Rèn kỹ năng vẽ hình bài bản:} Hướng dẫn con dùng thước chấm đỉnh, ký hiệu góc vuông và ghi kích thước trực tiếp lên hình trước khi tính toán để hết ngại dạng Hình học.}
+\yNho{navy}{\textbf{3. Gỡ triệt để dạng chưa hiểu:} Kiểm tra nhanh các lỗi ở đặt tính, Tìm $x$ hai bước và chia nhỏ bước đọc đề bài toán lời văn để con tự tin tự giải.}
+\vspace{0.6mm} &
+\vspace{1.2mm}
+\yNho{navy}{\textbf{1. Bình thường hóa lỗi sai:} Khi con nhận điểm chưa như ý, tránh hỏi dồn hay trách mắng ngay; hãy khen phần con đã làm tốt trước rồi cùng xem lỗi sai như ``cơ hội sửa để lần sau không mất điểm''.}
+\yNho{navy}{\textbf{2. Dọn gọn bàn học \& giữ giờ cố định:} Cất đồ chơi/đồ dùng dễ gây phân tâm trước giờ học; chốt khung giờ vào bàn cố định không thương lượng.}
+\yNho{navy}{\textbf{3. Gợi mở thay vì chỉ từng bước:} Khi con hỏi bài khó, động viên con tự vẽ nháp hoặc viết bước 1 trước, chỉ gợi ý ngắn để con tự cảm nhận niềm vui chinh phục.}
+\vspace{0.6mm} \tabularnewline
+\hline
+\end{tabularx}
+
+% ==================== PHẦN 4 ====================
+\tieuDeMuc{4. MỤC TIÊU THEO DÕI TRONG 4 TUẦN TỚI}
+
+\noindent\hspace{2mm}\parbox[t]{\dimexpr\linewidth-2mm\relax}{%
+  \oTheoDoi \textbf{Về tâm lý học tập:} Con cởi mở đưa phiếu bài tập cho bố mẹ xem, bình tĩnh tiếp nhận và tự sửa lỗi sai mà không tự ái hay giấu bài.\par\vspace{1.3mm}
+  \oTheoDoi \textbf{Về kỹ năng Hình học \& cẩn thận:} Vẽ hình ngay ngắn bằng thước, ghi đủ ký hiệu; giảm rõ rệt lỗi tính vội ở đặt tính và Tìm $x$.\par\vspace{1.3mm}
+  \oTheoDoi \textbf{Về tính chủ động:} Tự đọc đề và mạnh dạn viết nháp ít nhất 1--2 bước đầu ở bài toán lời văn trước khi nhờ hỗ trợ.%
+}
+
+\vfill
+\noindent\textcolor{borderGray}{\rule{\linewidth}{0.5pt}}\par\vspace{1.2mm}
+\noindent\small\textit{\textcolor{navy}{Trung tâm Toán Thầy Lĩnh -- Đồng hành cùng sự tiến bộ bền vững của từng học sinh}}\hfill\small\textit{Ngày lập hồ sơ: 10/12/2026}
+
+\end{document}

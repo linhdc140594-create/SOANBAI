@@ -13,7 +13,8 @@ PREAMBLE = r'''\documentclass[12pt,a4paper]{article}
 \usepackage{tabularx}
 \usepackage{tikz}
 \usepackage{xcolor}
-\usepackage[top=0.6cm, bottom=0.6cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
 \usepackage[dethi]{ex_test}
 
 \SAOPTN{widthSA=2.8,heightSA=0.62}
@@ -37,21 +38,33 @@ PREAMBLE = r'''\documentclass[12pt,a4paper]{article}
   \dongke{#1}%
 }
 
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
 \begin{document}
-\pagestyle{empty}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
 '''
 
-def build_session_tex(buoi_num, c11_title, c12_title, codes_data, dk11=6, dk12a=5, dk12b=6, dk13=10, dk14=8):
-    parts = [PREAMBLE]
+def build_session_tex(buoi_num, c11_title, c12_title, codes_data, dk11=6, dk12a=5, dk12b=6, dk13=10, dk14=7):
+    parts = [PREAMBLE, rf"\fancyfoot[C]{{\small\textbf{{TOÁN 7 - TUẦN 14 - BUỔI {buoi_num}}}}}" + "\n"]
     for idx, d in enumerate(codes_data):
         code = d["code"]
         if idx > 0:
             parts.append("\\newpage\n")
         parts.append(rf'''% ==================== MA DE {code} - TRANG 1/2 ====================
 \noindent
-\begin{{tabularx}}{{\linewidth}}{{|X|c|}}
+\begin{{tabularx}}{{\linewidth}}{{|X|c|c|}}
 \hline
-\textbf{{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 7 - TUẦN 14 - BUỔI {buoi_num}}} & \textbf{{Mã đề: {code} - Trang 1/2}} \\
+\rule[-4.2mm]{{0pt}}{{11.4mm}}\textbf{{Họ \& Tên:}} & \textbf{{Mã HS:}}\;\oMaHS & \textbf{{{code} - 1}} \\
 \hline
 \end{{tabularx}}
 
@@ -88,9 +101,9 @@ def build_session_tex(buoi_num, c11_title, c12_title, codes_data, dk11=6, dk12a=
 \newpage
 % ==================== MA DE {code} - TRANG 2/2 ====================
 \noindent
-\begin{{tabularx}}{{\linewidth}}{{|X|}}
+\begin{{tabularx}}{{\linewidth}}{{|X|c|c|}}
 \hline
-\centering\textbf{{TOÁN 7 - TUẦN 14 - BUỔI {buoi_num} | Mã đề: {code} - Trang 2/2}} \tabularnewline
+\rule[-4.2mm]{{0pt}}{{11.4mm}}\textbf{{Họ \& Tên:}} & \textbf{{Mã HS:}}\;\oMaHS & \textbf{{{code} - 2}} \\
 \hline
 \end{{tabularx}}
 

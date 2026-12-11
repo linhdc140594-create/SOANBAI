@@ -1,0 +1,145 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.55cm, left=0.75cm, right=0.75cm]{geometry}
+\DeclareUnicodeCharacter{00B2}{\ensuremath{^2}}
+\DeclareUnicodeCharacter{00B3}{\ensuremath{^3}}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4pt}
+\setlength{\fboxrule}{0.55pt}
+\renewcommand{\arraystretch}{1.1}
+
+% Dòng kẻ chấm mờ cự ly chuẩn viết tay tiểu học (18pt)
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.2pt%
+  \vspace{0.5mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!55}\dotfill}\par%
+  }%
+  \vspace{0.4mm}%
+  \endgroup%
+}
+
+\begin{document}
+\pagestyle{empty}
+\fontsize{10.2pt}{13.4pt}\selectfont
+
+% ==================== TRANG 1: MẶT TRƯỚC ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG HỢP BÀI TOÁN DIỆN TÍCH (BÀI 4)} & \textbf{TOÁN LỚP 5 -- TUẦN 15} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Tờ bài giảng -- Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|p{4.5cm}|}
+\hline
+\rule[-2mm]{0pt}{7.2mm}\textbf{Họ và tên:} \dotfill & \textbf{Lớp / Ngày:} \dotfill \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\fbox{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \vspace{0.2mm}
+    \textbf{Kiến thức cần nhớ (4 công thức diện tích trọng tâm):}\par\vspace{0.4mm}
+    $\bullet$ $S_{\text{HCN}} = a \times b$;\quad
+    $S_{\text{tam giác}} = \dfrac{a \times h}{2}$;\quad
+    $S_{\text{hình thang}} = \dfrac{(a + b) \times h}{2}$;\quad
+    $S_{\text{hình tròn}} = r \times r \times 3{,}14$ (với $r = d : 2$).\par\vspace{0.4mm}
+    $\bullet$ \textbf{Các bước giải bài toán thực tế:} (1) Tính diện tích hình lớn $\to$ (2) Tính diện tích phần tách ra hoặc ghép thêm $\to$ (3) Tính diện tích phần cần lát/trồng $\to$ (4) Tính tổng số tiền theo đơn giá.
+    \vspace{0.2mm}
+  }%
+}
+
+\vspace{1.6mm}
+
+% HÀNG 1: BÀI 1 (MÃ 501) & BÀI 2 (MÃ 502)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 1 (Mã 1501).} Một mảnh đất hình thang có đáy lớn $24\,\text{m}$, đáy bé $16\,\text{m}$, chiều cao $12\,\text{m}$. Người ta dành $\dfrac{1}{4}$ diện tích mảnh đất để làm nhà, phần còn lại lát gạch. Biết tiền gạch và công lát là $180\,000$ đồng mỗi mét vuông. Tính số tiền lát gạch phần còn lại.\par\vspace{0.4mm}
+\noindent\textit{Bài giải:}
+\dongke{12} &
+\vspace{0.4mm}
+\textbf{Bài 2 (Mã 1502).} Một khu vườn hình chữ nhật có chiều dài $30\,\text{m}$, chiều rộng $20\,\text{m}$. Ở giữa vườn người ta đào một cái ao hình tam giác có đáy $8\,\text{m}$ và chiều cao $5\,\text{m}$. Phần đất còn lại trồng cỏ, mỗi mét vuông cỏ hết $25\,000$ đồng. Tính số tiền trồng cỏ.\par\vspace{0.4mm}
+\noindent\textit{Bài giải:}
+\dongke{13} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+% HÀNG 2: BÀI 3 (MÃ 503) & BÀI 4 (MÃ 504)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 3 (Mã 1503).} Một mảnh đất hình chữ nhật có chiều dài $18\,\text{m}$, chiều rộng $12\,\text{m}$. Người ta dành một phần đất hình tam giác có đáy bằng chiều rộng hình chữ nhật và chiều cao $6\,\text{m}$ để trồng hoa, phần đất còn lại dùng để lát gạch với giá $150\,000$ đồng mỗi mét vuông. Tính số tiền lát gạch phần đất còn lại.\par\vspace{0.4mm}
+\noindent\textit{Bài giải:}
+\dongke{12} &
+\vspace{0.4mm}
+\textbf{Bài 4 (Mã 1504).} Một thửa đất hình thang có đáy lớn $35\,\text{m}$, đáy bé $25\,\text{m}$, chiều cao $20\,\text{m}$. Người ta trồng rau trên thửa đất đó, cứ $5\,\text{m}^2$ thu được $40\,000$ đồng. Tính số tiền thu được từ thửa đất.\par\vspace{0.4mm}
+\noindent\textit{Bài giải:}
+\dongke{13} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+
+% ==================== TRANG 2: MẶT SAU ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG HỢP BÀI TOÁN DIỆN TÍCH (BÀI 4)} & \textbf{TOÁN 5 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+% HÀNG 3: BÀI 5 (MÃ 505) & BÀI 6 (MÃ 506)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 5 (Mã 1505).} Một sân hình chữ nhật có chiều dài $40\,\text{m}$, chiều rộng $25\,\text{m}$. Người ta làm một bồn hoa hình tròn đường kính $10\,\text{m}$ ở giữa sân (lấy $\pi = 3{,}14$). Phần còn lại lát gạch với giá $120\,000$ đồng mỗi mét vuông. Tính số tiền lát gạch.\par\vspace{0.4mm}
+\noindent\textit{Bài giải:}
+\dongke{17} &
+\vspace{0.4mm}
+\textbf{Bài 6 (Mã 1506).} Một mảnh đất hình thang có đáy lớn $28\,\text{m}$, đáy bé $12\,\text{m}$, chiều cao $15\,\text{m}$. Người ta chia mảnh đất thành hai phần: phần hình tam giác có đáy $12\,\text{m}$ (bằng đáy bé) và chiều cao $15\,\text{m}$ để làm sân, phần còn lại trồng hoa với giá $30\,000$ đồng mỗi mét vuông. Tính số tiền trồng hoa.\par\vspace{0.4mm}
+\noindent\textit{Bài giải:}
+\dongke{16} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+% HÀNG 4: BÀI 7 (MÃ 507) & BÀI 8 (TỔNG HỢP MỞ RỘNG)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 7 (Mã 1507).} Một khu đất hình chữ nhật có chiều dài $50\,\text{m}$, chiều rộng $30\,\text{m}$. Người ta dùng $\dfrac{2}{5}$ diện tích để xây nhà, phần còn lại chia đều thành các ô đất hình tam giác có đáy $4\,\text{m}$, chiều cao $5\,\text{m}$ để trồng cây. Mỗi ô đất trồng cây tốn $200\,000$ đồng. Tính tổng số tiền trồng cây.\par\vspace{0.4mm}
+\noindent\textit{Bài giải:}
+\dongke{15} &
+\vspace{0.4mm}
+\textbf{Bài 8 (Mở rộng).} Một sân chơi hình thang có đáy lớn $32\,\text{m}$, đáy bé $18\,\text{m}$, chiều cao $16\,\text{m}$. Ở giữa sân người ta xây một đài phun nước hình tròn bán kính $4\,\text{m}$ (lấy $\pi = 3{,}14$). Phần sân còn lại lát gạch với giá $150\,000$ đồng mỗi mét vuông. Tính số tiền lát gạch phần sân còn lại.\par\vspace{0.4mm}
+\noindent\textit{Bài giải:}
+\dongke{16} \tabularnewline
+\hline
+\end{tabularx}
+
+\end{document}
