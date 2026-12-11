@@ -61,12 +61,14 @@
   - Diện tích mảnh vườn là: $30 \times 20 = 600$ (m$^2$).
   - Số ki-lô-gam rau thu hoạch được là: $600 \times 5 = 3\,000$ (kg). Đổi $3\,000\,\text{kg} = \mathbf{30\,\text{tạ}}$. Đáp số: $30$ tạ rau.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Tính bằng cách thuận tiện nhất)**
-- *Đề bài:* $A = 10 + 20 + 30 + 40 + 50 + 60 + 70 + 80 + 90$
-  - Bước 1: $A = (10 + 90) + (20 + 80) + (30 + 70) + (40 + 60) + 50$
-  - Bước 2: $= 100 + 100 + 100 + 100 + 50$
-  - Đáp số / Kết luận: $= 450$. Vậy $\mathbf{A = 450}$.
-
+**Bài 5 (1,0 điểm): Hình học tư duy (Lối đi chữ thập -- Dồn lối đi)**
+- *Đề bài:* Một mảnh vườn hình chữ nhật dài $20\,\text{m}$, rộng $12\,\text{m}$. Người ta làm hai lối đi hình chữ nhật cắt nhau vuông góc: lối đi ngang rộng $2\,\text{m}$, lối đi dọc rộng $3\,\text{m}$. Tính diện tích phần trồng hoa (phần tô đậm).
+- *Lời giải chi tiết:*
+  - Khi dồn hai lối đi về sát hai cạnh mép vườn, $4$ mảnh trồng hoa ghép khít lại thành một hình chữ nhật mới. *(0,25đ)*
+  - Chiều dài phần trồng hoa là: $20 - 3 = 17\text{ (m)}$. *(0,25đ)*
+  - Chiều rộng phần trồng hoa là: $12 - 2 = 10\text{ (m)}$. *(0,25đ)*
+  - Diện tích phần trồng hoa là: $17 \times 10 = \mathbf{170\text{ (m}^2\text{)}}$. *(0,25đ)*
+  - *(Cách 2 -- Bù trừ: $20 \times 12 - (20 \times 2 + 12 \times 3 - 3 \times 2) = 240 - 70 = 170\text{ m}^2$.)*
 ---
 
 ### 📌 MÃ ĐỀ: 1502
@@ -104,12 +106,13 @@
   - Diện tích thửa ruộng là: $40 \times 30 = 1\,200$ (m$^2$).
   - Số ki-lô-gam thóc thu hoạch được là: $(1\,200 : 10) \times 6 = \mathbf{720}$ (kg). Đáp số: $720$ kg thóc.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Tính bằng cách thuận tiện nhất)**
-- *Đề bài:* $B = 125 \times 37 + 125 \times 63$
-  - Bước 1: $B = 125 \times (37 + 63)$
-  - Bước 2: $= 125 \times 100$
-  - Đáp số / Kết luận: $= 12\,500$. Vậy $\mathbf{B = 12\,500}$.
-
+**Bài 5 (1,0 điểm): Hình học tư duy (Hình bậc thang -- Mẹo đẩy cạnh)**
+- *Đề bài:* Hình bậc thang gồm $3$ bậc bằng nhau, mỗi bậc ngang $4\,\text{cm}$, cao $2\,\text{cm}$ (các góc đều vuông). Tính chu vi và diện tích hình bậc thang đó.
+- *Lời giải chi tiết:*
+  - Đẩy các đoạn nằm ngang lên cạnh trên và các đoạn thẳng đứng sang cạnh phải, chu vi hình bậc thang bằng chu vi hình chữ nhật bao ngoài. *(0,25đ)*
+  - Chiều dài bao ngoài: $4 \times 3 = 12\text{ (cm)}$; chiều cao bao ngoài: $2 \times 3 = 6\text{ (cm)}$. Chu vi hình bậc thang là: $(12 + 6) \times 2 = \mathbf{36\text{ (cm)}}$. *(0,25đ)*
+  - Chia hình thành $3$ hình chữ nhật nằm ngang cao $2\,\text{cm}$, chiều dài lần lượt là $12\,\text{cm}, 8\,\text{cm}, 4\,\text{cm}$. *(0,25đ)*
+  - Diện tích hình bậc thang là: $(12 + 8 + 4) \times 2 = \mathbf{48\text{ (cm}^2\text{)}}$. *(0,25đ)*
 ---
 
 ### 📌 MÃ ĐỀ: 1503
@@ -147,12 +150,13 @@
   - Diện tích làm lối đi là: $800 : 4 = 200$ (m$^2$); Diện tích trồng hoa là: $800 - 200 = 600$ (m$^2$).
   - Tổng số cây hoa trồng được là: $600 \times 4 = \mathbf{2\,400}$ (cây). Đáp số: $2\,400$ cây hoa.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Tính bằng cách thuận tiện nhất)**
-- *Đề bài:* $C = 25 \times 4 \times 8 \times 125$
-  - Bước 1: $C = (25 \times 4) \times (8 \times 125)$
-  - Bước 2: $= 100 \times 1\,000$
-  - Đáp số / Kết luận: $= 100\,000$. Vậy $\mathbf{C = 100\,000}$.
-
+**Bài 5 (1,0 điểm): Hình học tư duy (Ghép 5 hình chữ nhật nhỏ bằng nhau)**
+- *Đề bài:* Hình chữ nhật $ABCD$ được ghép khít bởi $5$ hình chữ nhật nhỏ giống hệt nhau (2 nằm ngang xếp chồng bên trái, 3 dựng đứng bên phải). Biết chu vi $ABCD$ là $56\,\text{cm}$. Tính diện tích $ABCD$.
+- *Lời giải chi tiết:*
+  - Coi chiều rộng hình nhỏ là $1$ phần. Vì $2$ hình nằm ngang xếp chồng có tổng chiều rộng bằng chiều dài hình nhỏ nên chiều dài hình nhỏ bằng $2$ phần. *(0,25đ)*
+  - Suy ra chiều rộng $AD$ ứng với $2$ phần; chiều dài $AB$ ứng với $2 + 1 + 1 + 1 = 5$ phần. *(0,25đ)*
+  - Nửa chu vi $ABCD$ là: $56 : 2 = 28\text{ (cm)}$ (ứng với $5 + 2 = 7$ phần). Giá trị $1$ phần là: $28 : 7 = 4\text{ (cm)}$. Do đó $AD = 8\,\text{cm}$, $AB = 20\,\text{cm}$. *(0,25đ)*
+  - Diện tích hình chữ nhật $ABCD$ là: $20 \times 8 = \mathbf{160\text{ (cm}^2\text{)}}$. *(0,25đ)*
 ---
 
 ### 📌 MÃ ĐỀ: 1504
@@ -190,12 +194,13 @@
   - Diện tích đào ao là: $1\,500 : 5 = 300$ (m$^2$); Diện tích trồng rau là: $1\,500 - 300 = 1\,200$ (m$^2$).
   - Số rau thu hoạch được là: $1\,200 \times 3 = 3\,600$ (kg). Đổi $3\,600\,\text{kg} = \mathbf{36\,\text{tạ}}$. Đáp số: $36$ tạ rau.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Tính bằng cách thuận tiện nhất)**
-- *Đề bài:* $D = 250 \times 48 + 250 \times 52$
-  - Bước 1: $D = 250 \times (48 + 52)$
-  - Bước 2: $= 250 \times 100$
-  - Đáp số / Kết luận: $= 25\,000$. Vậy $\mathbf{D = 25\,000}$.
-
+**Bài 5 (1,0 điểm): Hình học tư duy (Mở rộng hình vuông)**
+- *Đề bài:* Kéo dài hai cạnh kề nhau của một hình vuông, mỗi cạnh thêm $3\,\text{cm}$ được hình vuông mới có diện tích tăng thêm $51\,\text{cm}^2$. Tính diện tích hình vuông ban đầu.
+- *Lời giải chi tiết:*
+  - Chia phần tô đậm thành $2$ hình chữ nhật bằng nhau (rộng $3\,\text{cm}$, dài bằng cạnh hình vuông cũ) và $1$ hình vuông nhỏ góc cạnh $3\,\text{cm}$. *(0,25đ)*
+  - Diện tích hình vuông nhỏ ở góc là: $3 \times 3 = 9\text{ (cm}^2\text{)}$. *(0,25đ)*
+  - Diện tích mỗi hình chữ nhật tăng thêm là: $(51 - 9) : 2 = 21\text{ (cm}^2\text{)}$. Cạnh hình vuông ban đầu là: $21 : 3 = 7\text{ (cm)}$. *(0,25đ)*
+  - Diện tích hình vuông ban đầu là: $7 \times 7 = \mathbf{49\text{ (cm}^2\text{)}}$. *(0,25đ)*
 ---
 
 ### 📌 MÃ ĐỀ: 1505
@@ -233,12 +238,13 @@
   - Diện tích cánh đồng là: $50 \times 40 = 2\,000$ (m$^2$).
   - Số ki-lô-gam ngô thu hoạch được là: $(2\,000 : 5) \times 4 = 1\,600$ (kg). Đổi $1\,600\,\text{kg} = \mathbf{16\,\text{tạ}}$. Đáp số: $16$ tạ ngô.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Tính bằng cách thuận tiện nhất)**
-- *Đề bài:* $E = 1\,245 + 3\,680 + 755 + 1\,320$
-  - Bước 1: $E = (1\,245 + 755) + (3\,680 + 1\,320)$
-  - Bước 2: $= 2\,000 + 5\,000$
-  - Đáp số / Kết luận: $= 7\,000$. Vậy $\mathbf{E = 7\,000}$.
-
+**Bài 5 (1,0 điểm): Hình học tư duy (Lối đi bao quanh -- Tránh bẫy trừ 1 lần)**
+- *Đề bài:* Mảnh đất hình chữ nhật dài $30\,\text{m}$, rộng $20\,\text{m}$ có lối đi rộng đều $2\,\text{m}$ chạy sát mép trong bao quanh mảnh đất. Tính diện tích lối đi.
+- *Lời giải chi tiết:*
+  - Vì lối đi nằm ở cả hai phía đối nhau của mỗi chiều nên mỗi kích thước của phần đất trong giảm đi $2 \times 2 = 4\text{ (m)}$. *(0,25đ)*
+  - Chiều dài phần đất trong: $30 - 4 = 26\text{ (m)}$; chiều rộng phần đất trong: $20 - 4 = 16\text{ (m)}$. *(0,25đ)*
+  - Diện tích cả mảnh đất: $30 \times 20 = 600\text{ (m}^2\text{)}$; diện tích phần đất trong: $26 \times 16 = 416\text{ (m}^2\text{)}$. *(0,25đ)*
+  - Diện tích lối đi là: $600 - 416 = \mathbf{184\text{ (m}^2\text{)}}$. *(0,25đ)*
 ---
 
 ### 📌 MÃ ĐỀ: 1506
@@ -276,12 +282,13 @@
   - Diện tích xây nhà kho là: $1\,000 : 4 = 250$ (m$^2$); Diện tích trồng cỏ là: $1\,000 - 250 = 750$ (m$^2$).
   - Số tiền mua cỏ giống là: $750 \times 8\,000 = \mathbf{6\,000\,000}$ (đồng). Đáp số: $6\,000\,000$ đồng.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Tính bằng cách thuận tiện nhất)**
-- *Đề bài:* $F = 120 \times 5 + 120 \times 95$
-  - Bước 1: $F = 120 \times (5 + 95)$
-  - Bước 2: $= 120 \times 100$
-  - Đáp số / Kết luận: $= 12\,000$. Vậy $\mathbf{F = 12\,000}$.
-
+**Bài 5 (1,0 điểm): Hình học tư duy (Hình chữ U -- Cắt lõm giữa cạnh)**
+- *Đề bài:* Hình chữ nhật dài $16\,\text{cm}$, rộng $10\,\text{cm}$ bị cắt bỏ một hình chữ nhật ở giữa cạnh dài (rộng $6\,\text{cm}$, sâu $4\,\text{cm}$) tạo thành hình chữ U. Tính chu vi và diện tích hình chữ U.
+- *Lời giải chi tiết:*
+  - Đẩy đáy vết lõm $6\,\text{cm}$ lên cạnh trên, chu vi hình chữ U bằng chu vi hình chữ nhật ban đầu cộng thêm $2$ lần chiều sâu vết lõm ($2 \times 4\,\text{cm}$). *(0,25đ)*
+  - Chu vi hình chữ U là: $(16 + 10) \times 2 + 2 \times 4 = 52 + 8 = \mathbf{60\text{ (cm)}}$. *(0,25đ)*
+  - Diện tích hình chữ nhật ban đầu: $16 \times 10 = 160\text{ (cm}^2\text{)}$; diện tích phần cắt bỏ: $6 \times 4 = 24\text{ (cm}^2\text{)}$. *(0,25đ)*
+  - Diện tích hình chữ U là: $160 - 24 = \mathbf{136\text{ (cm}^2\text{)}}$. *(0,25đ)*
 ---
 
 ### 📌 MÃ ĐỀ: 1507
@@ -319,10 +326,11 @@
   - Diện tích làm sân là: $2\,400 : 6 = 400$ (m$^2$); Diện tích trồng cây là: $2\,400 - 400 = 2\,000$ (m$^2$).
   - Số cây ăn quả trồng được là: $2\,000 : 4 = \mathbf{500}$ (cây). Đáp số: $500$ cây ăn quả.
 
-**Bài 5 (1,0 điểm): Bài toán nâng cao (Tính bằng cách thuận tiện nhất)**
-- *Đề bài:* $G = 25 \times 12 + 25 \times 88$
-  - Bước 1: $G = 25 \times (12 + 88)$
-  - Bước 2: $= 25 \times 100$
-  - Đáp số / Kết luận: $= 2\,500$. Vậy $\mathbf{G = 2\,500}$.
-
+**Bài 5 (1,0 điểm): Hình học tư duy (Hai hình vuông chồng nhau -- Bù trừ)**
+- *Đề bài:* Hai hình vuông cạnh $9\,\text{cm}$ và $7\,\text{cm}$ đặt chồng lên nhau một phần; phần chung là hình vuông cạnh $3\,\text{cm}$. Tính diện tích toàn bộ hình tạo bởi hai hình vuông đó.
+- *Lời giải chi tiết:*
+  - Diện tích hình vuông lớn là: $9 \times 9 = 81\text{ (cm}^2\text{)}$. *(0,25đ)*
+  - Diện tích hình vuông nhỏ là: $7 \times 7 = 49\text{ (cm}^2\text{)}$. *(0,25đ)*
+  - Diện tích phần chung bị chồng lên nhau là: $3 \times 3 = 9\text{ (cm}^2\text{)}$. *(0,25đ)*
+  - Vì phần chung được tính $2$ lần nên diện tích toàn bộ hình là: $81 + 49 - 9 = \mathbf{121\text{ (cm}^2\text{)}}$. *(0,25đ)*
 ---
