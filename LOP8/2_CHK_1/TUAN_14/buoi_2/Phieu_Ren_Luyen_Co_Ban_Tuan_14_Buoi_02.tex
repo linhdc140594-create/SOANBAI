@@ -1,0 +1,356 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\setlength{\parskip}{0pt}
+
+% 4 ô Mã HS chuẩn (TLTT | 14 | 05 | 2013)
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+% Dòng kẻ chấm mờ chuẩn viết tay
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTapMot}[3][5]{%
+  \vspace{2.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+\newcommand{\oBaiTapHai}[3][6]{%
+  \vspace{0.8mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 8 - TUẦN 14 - BUỔI 2}}
+
+\begin{document}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+\noindent\textbf{Bài 1 (5,0 điểm). Phân tích các đa thức sau thành nhân tử:}
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTapMot[5]{a) (0,5 điểm)}{$3x^2 - 9x$} &
+\oBaiTapMot[5]{b) (0,5 điểm)}{$2x^2y + 2xy^2$} \\
+\hline
+\oBaiTapMot[5]{c) (0,5 điểm)}{$3x^2 - 48$} &
+\oBaiTapMot[5]{d) (0,5 điểm)}{$x(x - 2) + 3(2 - x)$} \\
+\hline
+\oBaiTapMot[5]{e) (0,5 điểm)}{$x^2 + 2x + 3x + 6$} &
+\oBaiTapMot[5]{f) (0,5 điểm)}{$x^2 - 8x + 16 - y^2$} \\
+\hline
+\oBaiTapMot[5]{g) (0,5 điểm)}{$x^2 - y^2 + 3x - 3y$} &
+\oBaiTapMot[5]{h) (0,5 điểm)}{$x^3 - 8$} \\
+\hline
+\oBaiTapMot[5]{i) (0,5 điểm)}{$x^2 - 6x + 8$} &
+\oBaiTapMot[5]{j) (0,5 điểm)}{$x^2 + x - 6$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+\noindent\textbf{Bài 2 (5,0 điểm). Rút gọn các biểu thức sau (với điều kiện các phân thức có nghĩa):}
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTapHai[5]{a) (0,5 điểm)}{$(x + 2)^2 - (x - 2)(x + 2)$} &
+\oBaiTapHai[5]{b) (0,5 điểm)}{$(x - 3)^2 + (x + 3)^2 - 2x^2$} \\
+\hline
+\oBaiTapHai[6]{c) (0,5 điểm)}{$(x + 2)(x^2 - 2x + 4) - x^3$} &
+\oBaiTapHai[6]{d) (0,5 điểm)}{$\dfrac{x^2 - 9}{x^2 + 6x + 9}$} \\
+\hline
+\oBaiTapHai[6]{e) (0,5 điểm)}{$\dfrac{3x - 9}{x^2 - 9}$} &
+\oBaiTapHai[6]{f) (0,5 điểm)}{$\dfrac{3x}{x - 2} - \dfrac{6}{x - 2}$} \\
+\hline
+\oBaiTapHai[6]{g) (0,5 điểm)}{$\dfrac{x^2}{x - 3} + \dfrac{9}{3 - x}$} &
+\oBaiTapHai[6]{h) (0,5 điểm)}{$\dfrac{1}{x - 4} - \dfrac{8}{x^2 - 16}$} \\
+\hline
+\oBaiTapHai[6]{i) (0,5 điểm)}{$\dfrac{x^2 - 9}{2x + 4} \cdot \dfrac{x + 2}{x - 3}$} &
+\oBaiTapHai[6]{j) (0,5 điểm)}{$\dfrac{x^2 + 4x + 4}{x - 4} : \dfrac{x + 2}{x^2 - 16}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+\noindent\textbf{Bài 1 (5,0 điểm). Phân tích các đa thức sau thành nhân tử:}
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTapMot[5]{a) (0,5 điểm)}{$4x^2 - 16x$} &
+\oBaiTapMot[5]{b) (0,5 điểm)}{$3x^2y + 3xy^2$} \\
+\hline
+\oBaiTapMot[5]{c) (0,5 điểm)}{$4x^2 - 100$} &
+\oBaiTapMot[5]{d) (0,5 điểm)}{$x(x - 3) + 4(3 - x)$} \\
+\hline
+\oBaiTapMot[5]{e) (0,5 điểm)}{$x^2 + 3x + 4x + 12$} &
+\oBaiTapMot[5]{f) (0,5 điểm)}{$x^2 - 10x + 25 - y^2$} \\
+\hline
+\oBaiTapMot[5]{g) (0,5 điểm)}{$x^2 - y^2 + 4x - 4y$} &
+\oBaiTapMot[5]{h) (0,5 điểm)}{$x^3 - 27$} \\
+\hline
+\oBaiTapMot[5]{i) (0,5 điểm)}{$x^2 - 8x + 15$} &
+\oBaiTapMot[5]{j) (0,5 điểm)}{$x^2 + x - 12$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+\noindent\textbf{Bài 2 (5,0 điểm). Rút gọn các biểu thức sau (với điều kiện các phân thức có nghĩa):}
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTapHai[5]{a) (0,5 điểm)}{$(x + 3)^2 - (x - 3)(x + 3)$} &
+\oBaiTapHai[5]{b) (0,5 điểm)}{$(x - 4)^2 + (x + 4)^2 - 2x^2$} \\
+\hline
+\oBaiTapHai[6]{c) (0,5 điểm)}{$(x + 3)(x^2 - 3x + 9) - x^3$} &
+\oBaiTapHai[6]{d) (0,5 điểm)}{$\dfrac{x^2 - 16}{x^2 + 8x + 16}$} \\
+\hline
+\oBaiTapHai[6]{e) (0,5 điểm)}{$\dfrac{4x - 16}{x^2 - 16}$} &
+\oBaiTapHai[6]{f) (0,5 điểm)}{$\dfrac{4x}{x - 3} - \dfrac{12}{x - 3}$} \\
+\hline
+\oBaiTapHai[6]{g) (0,5 điểm)}{$\dfrac{x^2}{x - 4} + \dfrac{16}{4 - x}$} &
+\oBaiTapHai[6]{h) (0,5 điểm)}{$\dfrac{1}{x - 5} - \dfrac{10}{x^2 - 25}$} \\
+\hline
+\oBaiTapHai[6]{i) (0,5 điểm)}{$\dfrac{x^2 - 16}{3x + 9} \cdot \dfrac{x + 3}{x - 4}$} &
+\oBaiTapHai[6]{j) (0,5 điểm)}{$\dfrac{x^2 + 6x + 9}{x - 5} : \dfrac{x + 3}{x^2 - 25}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+\noindent\textbf{Bài 1 (5,0 điểm). Phân tích các đa thức sau thành nhân tử:}
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTapMot[5]{a) (0,5 điểm)}{$5x^2 - 20x$} &
+\oBaiTapMot[5]{b) (0,5 điểm)}{$4x^2y + 4xy^2$} \\
+\hline
+\oBaiTapMot[5]{c) (0,5 điểm)}{$5x^2 - 125$} &
+\oBaiTapMot[5]{d) (0,5 điểm)}{$x(x - 2) + 4(2 - x)$} \\
+\hline
+\oBaiTapMot[5]{e) (0,5 điểm)}{$x^2 + 2x + 4x + 8$} &
+\oBaiTapMot[5]{f) (0,5 điểm)}{$x^2 - 10x + 25 - y^2$} \\
+\hline
+\oBaiTapMot[5]{g) (0,5 điểm)}{$x^2 - y^2 + 5x - 5y$} &
+\oBaiTapMot[5]{h) (0,5 điểm)}{$x^3 - 8$} \\
+\hline
+\oBaiTapMot[5]{i) (0,5 điểm)}{$x^2 - 7x + 10$} &
+\oBaiTapMot[5]{j) (0,5 điểm)}{$x^2 + 2x - 8$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+\noindent\textbf{Bài 2 (5,0 điểm). Rút gọn các biểu thức sau (với điều kiện các phân thức có nghĩa):}
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTapHai[5]{a) (0,5 điểm)}{$(x + 2)^2 - (x - 2)(x + 2)$} &
+\oBaiTapHai[5]{b) (0,5 điểm)}{$(x - 4)^2 + (x + 4)^2 - 2x^2$} \\
+\hline
+\oBaiTapHai[6]{c) (0,5 điểm)}{$(x + 2)(x^2 - 2x + 4) - x^3$} &
+\oBaiTapHai[6]{d) (0,5 điểm)}{$\dfrac{x^2 - 16}{x^2 + 8x + 16}$} \\
+\hline
+\oBaiTapHai[6]{e) (0,5 điểm)}{$\dfrac{5x - 20}{x^2 - 16}$} &
+\oBaiTapHai[6]{f) (0,5 điểm)}{$\dfrac{5x}{x - 2} - \dfrac{10}{x - 2}$} \\
+\hline
+\oBaiTapHai[6]{g) (0,5 điểm)}{$\dfrac{x^2}{x - 4} + \dfrac{16}{4 - x}$} &
+\oBaiTapHai[6]{h) (0,5 điểm)}{$\dfrac{1}{x - 5} - \dfrac{10}{x^2 - 25}$} \\
+\hline
+\oBaiTapHai[6]{i) (0,5 điểm)}{$\dfrac{x^2 - 16}{4x + 8} \cdot \dfrac{x + 2}{x - 4}$} &
+\oBaiTapHai[6]{j) (0,5 điểm)}{$\dfrac{x^2 + 4x + 4}{x - 5} : \dfrac{x + 2}{x^2 - 25}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+\noindent\textbf{Bài 1 (5,0 điểm). Phân tích các đa thức sau thành nhân tử:}
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTapMot[5]{a) (0,5 điểm)}{$6x^2 - 30x$} &
+\oBaiTapMot[5]{b) (0,5 điểm)}{$5x^2y + 5xy^2$} \\
+\hline
+\oBaiTapMot[5]{c) (0,5 điểm)}{$6x^2 - 216$} &
+\oBaiTapMot[5]{d) (0,5 điểm)}{$x(x - 3) + 5(3 - x)$} \\
+\hline
+\oBaiTapMot[5]{e) (0,5 điểm)}{$x^2 + 3x + 5x + 15$} &
+\oBaiTapMot[5]{f) (0,5 điểm)}{$x^2 - 12x + 36 - y^2$} \\
+\hline
+\oBaiTapMot[5]{g) (0,5 điểm)}{$x^2 - y^2 + 6x - 6y$} &
+\oBaiTapMot[5]{h) (0,5 điểm)}{$x^3 - 27$} \\
+\hline
+\oBaiTapMot[5]{i) (0,5 điểm)}{$x^2 - 9x + 18$} &
+\oBaiTapMot[5]{j) (0,5 điểm)}{$x^2 + 2x - 15$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+\noindent\textbf{Bài 2 (5,0 điểm). Rút gọn các biểu thức sau (với điều kiện các phân thức có nghĩa):}
+\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTapHai[5]{a) (0,5 điểm)}{$(x + 3)^2 - (x - 3)(x + 3)$} &
+\oBaiTapHai[5]{b) (0,5 điểm)}{$(x - 5)^2 + (x + 5)^2 - 2x^2$} \\
+\hline
+\oBaiTapHai[6]{c) (0,5 điểm)}{$(x + 3)(x^2 - 3x + 9) - x^3$} &
+\oBaiTapHai[6]{d) (0,5 điểm)}{$\dfrac{x^2 - 25}{x^2 + 10x + 25}$} \\
+\hline
+\oBaiTapHai[6]{e) (0,5 điểm)}{$\dfrac{6x - 30}{x^2 - 25}$} &
+\oBaiTapHai[6]{f) (0,5 điểm)}{$\dfrac{6x}{x - 3} - \dfrac{18}{x - 3}$} \\
+\hline
+\oBaiTapHai[6]{g) (0,5 điểm)}{$\dfrac{x^2}{x - 5} + \dfrac{25}{5 - x}$} &
+\oBaiTapHai[6]{h) (0,5 điểm)}{$\dfrac{1}{x - 6} - \dfrac{12}{x^2 - 36}$} \\
+\hline
+\oBaiTapHai[6]{i) (0,5 điểm)}{$\dfrac{x^2 - 25}{5x + 15} \cdot \dfrac{x + 3}{x - 5}$} &
+\oBaiTapHai[6]{j) (0,5 điểm)}{$\dfrac{x^2 + 6x + 9}{x - 6} : \dfrac{x + 3}{x^2 - 36}$} \\
+\hline
+\end{tabularx}
+\end{document}
