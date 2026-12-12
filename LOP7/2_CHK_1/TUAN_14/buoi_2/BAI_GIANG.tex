@@ -1,0 +1,149 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+% Dòng kẻ chấm mờ chuẩn viết tay
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.9mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.5mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][7]{%
+  \vspace{1.2mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 7 -- TUẦN 14 -- BUỔI 2 (DÃY TỈ SỐ BẰNG NHAU)}}
+
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+
+% ==================== TRANG 1: MẶT TRƯỚC (CÂU 12) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- DÃY TỈ SỐ BẰNG NHAU (CÂU 12, 13, 14)} & \textbf{TOÁN LỚP 7 -- TUẦN 14} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 2 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.3mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\hline
+\rule[-2mm]{0pt}{7.2mm}\textbf{Họ và tên:} \dotfill & \textbf{Lớp / Ngày:} \dotfill \\
+\hline
+\end{tabularx}
+
+\vspace{1.3mm}
+
+\noindent\fbox{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \vspace{0.2mm}
+    \textbf{Kiến thức \& phương pháp giải nhanh cần nhớ:}\par\vspace{0.5mm}
+    $\bullet$ \textbf{Tính chất dãy tỉ số bằng nhau:} $\dfrac{a}{b} = \dfrac{c}{d} = \dfrac{a + c}{b + d} = \dfrac{a - c}{b - d}$;\quad $\dfrac{x}{a} = \dfrac{y}{b} = \dfrac{z}{c} = \dfrac{x + y - z}{a + b - c}$ (khi các mẫu khác $0$).\par\vspace{0.4mm}
+    $\bullet$ \textbf{Đổi tích về tỉ lệ thức:} $ax = by \Rightarrow \dfrac{x}{b} = \dfrac{y}{a}$;\quad \textbf{Nối hai tỉ lệ thức:} đưa mẫu của biến chung ($y$) về cùng BCNN.\par\vspace{0.4mm}
+    $\bullet$ \textbf{Chứng minh đẳng thức tỉ lệ thức:} Đặt $\dfrac{a}{b} = \dfrac{c}{d} = k \Rightarrow a = bk,\; c = dk$, rồi tính riêng VT và VP theo $k$.
+    \vspace{0.2mm}
+  }%
+}
+
+\vspace{1.8mm}
+
+\noindent\textbf{\large PHẦN I. TÌM $x, y$ (VÀ $z$) ỨNG DỤNG TÍNH CHẤT DÃY TỈ SỐ BẰNG NHAU (DẠNG CÂU 12)}\par\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[8]{a)}{$5x = 3y$ và $y - x = 14$} &
+\oBaiTap[8]{b)}{$3x = 7y$ và $x + y = 50$} \\
+\hline
+\oBaiTap[8]{c)}{$\dfrac{x}{4} = \dfrac{y}{5}$ và $2x + y = 39$} &
+\oBaiTap[8]{d)}{$\dfrac{x}{5} = \dfrac{y}{2}$ và $3x - 2y = 33$} \\
+\hline
+\oBaiTap[9]{e)}{$\dfrac{x}{4} = \dfrac{y}{3} = \dfrac{z}{5}$ và $x + y - z = 14$} &
+\oBaiTap[9]{f)}{$\dfrac{x}{3} = \dfrac{y}{4};\; \dfrac{y}{6} = \dfrac{z}{5}$ và $x + y + z = 62$} \\
+\hline
+\end{tabularx}
+
+\newpage
+
+% ==================== TRANG 2: MẶT SAU (CÂU 13 & CÂU 14) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- DÃY TỈ SỐ BẰNG NHAU (CÂU 12, 13, 14)} & \textbf{TOÁN 7 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+\noindent\textbf{\large PHẦN II. BÀI TOÁN THỰC TẾ ỨNG DỤNG DÃY TỈ SỐ BẰNG NHAU (DẠNG CÂU 13)}\par\vspace{0.8mm}
+
+% BÀI 1 (DẠNG CÂU 13 - BIẾT HIỆU)
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 1 (Dạng biết hiệu).} Ba lớp 7A, 7B, 7C tham gia quyên góp truyện tranh xây dựng tủ sách lớp học. Biết số quyển truyện của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $4;\; 5;\; 6$ và lớp 7C quyên góp nhiều hơn lớp 7A là $18$ quyển.\par\vspace{0.3mm}
+\textbf{a)} Tính số quyển truyện mỗi lớp đã quyên góp.\par\vspace{0.3mm}
+\textbf{b)} Tính tổng số quyển truyện cả ba lớp và số ngăn tủ cần dùng để xếp hết số truyện đó, biết mỗi ngăn xếp được $15$ quyển.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{8}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+% BÀI 2 (DẠNG CÂU 13 - BIẾT TỔNG)
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 2 (Dạng biết tổng).} Ba đội công nhân tham gia trồng cây gây rừng, số cây trồng được của ba đội I, II, III lần lượt tỉ lệ với $3;\; 5;\; 7$. Biết tổng số cây cả ba đội trồng được là $180$ cây.\par\vspace{0.3mm}
+\textbf{a)} Tính số cây mỗi đội đã trồng được.\par\vspace{0.3mm}
+\textbf{b)} Tính tổng số tiền công trả cho cả ba đội, biết tiền công trồng mỗi cây là $15\,000$ đồng.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{8}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.8mm}
+
+\noindent\textbf{\large PHẦN III. CHỨNG MINH ĐẲNG THỨC TỪ DÃY TỈ SỐ BẰNG NHAU (DẠNG CÂU 14)}\par\vspace{0.8mm}
+
+% BÀI 3 (DẠNG CÂU 14 - ĐÚNG 1 BÀI)
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Bài 3.} Cho tỉ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$ ($b, d \neq 0$). Chứng minh rằng $\dfrac{a^2 + 2c^2}{b^2 + 2d^2} = \dfrac{ac}{bd}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+
+\end{document}
