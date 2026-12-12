@@ -4,7 +4,8 @@
 \usepackage{tabularx}
 \usepackage{tikz}
 \usepackage{xcolor}
-\usepackage[top=0.6cm, bottom=0.6cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
 \usepackage[dethi]{ex_test}
 
 \SAOPTN{widthSA=2.8,heightSA=0.62}
@@ -28,13 +29,26 @@
   \dongke{#1}%
 }
 
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
 \begin{document}
-\pagestyle{empty}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 7 - TUẦN 14 - BUỔI 2}}
 % ==================== MA DE 101 - TRANG 1/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 7 - TUẦN 14 - BUỔI 2} & \textbf{Mã đề: 101 - Trang 1/2} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
 \hline
 \end{tabularx}
 
@@ -61,39 +75,39 @@
 \noindent\textbf{Câu 10 (0,25 điểm).} Cho $\dfrac{x}{2} = \dfrac{y}{5}$ và $x + y = 21$. Giá trị của $y$ là: \shortans{15}\par\vspace{1.0mm}
 
 \vspace{1.2mm}
-\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (hợp lý nếu có thể):}
+\noindent\textbf{Câu 11 (3,0 điểm). Tìm $x$ (và $y$) trong các tỉ lệ thức sau:}
 \vspace{0.5mm}
 
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|}
 \hline
-\oBaiTap[6]{a)}{$\dfrac{3}{5} + \dfrac{7}{4} + \dfrac{2}{5} - \dfrac{3}{4}$} & \oBaiTap[6]{b)}{$\dfrac{5}{7} \cdot \dfrac{11}{3} - \dfrac{5}{7} \cdot \dfrac{4}{3}$} \\
+\oBaiTap[5]{a)}{$\dfrac{x - 3}{4} = \dfrac{5}{2}$} & \oBaiTap[5]{b)}{$\dfrac{x + 1}{3} = \dfrac{x - 2}{2}$} \\
 \hline
-\oBaiTap[6]{c)}{$\sqrt{49} + |-3| - 2^3$} & \oBaiTap[6]{d)}{$\left(\dfrac{1}{2}\right)^2 \cdot 12 - \sqrt{25} : 5$} \\
+\oBaiTap[5]{c)}{$\dfrac{x}{4} = \dfrac{16}{x}$} & \oBaiTap[5]{d)}{$\dfrac{3x - 2}{4} = \dfrac{5}{2}$} \\
 \hline
-\oBaiTap[6]{e)}{$\dfrac{3}{4} \cdot 15{,}5 - \dfrac{3}{4} \cdot 3{,}5$} & \oBaiTap[6]{f)}{$|-2{,}4| + \sqrt{0{,}36} - (-3)^2$} \\
+\oBaiTap[5]{e)}{$\dfrac{x}{3} = \dfrac{y}{5}$ và $x + y = 32$} & \oBaiTap[5]{f)}{$\dfrac{x}{7} = \dfrac{y}{4}$ và $x - y = 15$} \\
 \hline
 \end{tabularx}
 \newpage
 % ==================== MA DE 101 - TRANG 2/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\centering\textbf{TOÁN 7 - TUẦN 14 - BUỔI 2 | Mã đề: 101 - Trang 2/2} \tabularnewline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
 \hline
 \end{tabularx}
 
 \vspace{1.2mm}
 
-\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:}
 \vspace{0.5mm}
 
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|}
 \hline
-\oBaiTap[5]{a)}{$\dfrac{x - 3}{4} = \dfrac{5}{2}$} & \oBaiTap[5]{b)}{$|x - 1| = 4$} \\
+\oBaiTap[5]{a)}{$3x = 5y$ và $x - y = 12$} & \oBaiTap[5]{b)}{$\dfrac{x}{3} = \dfrac{y}{4}$ và $2x + y = 30$} \\
 \hline
-\oBaiTap[6]{c)}{$(x + 2)^2 = 9$} & \oBaiTap[6]{d)}{$\dfrac{2x + 1}{3} = \dfrac{7}{3}$} \\
+\oBaiTap[6]{c)}{$\dfrac{x}{3} = \dfrac{y}{4} = \dfrac{z}{5}$ và $x + y - z = 12$} & \oBaiTap[6]{d)}{$\dfrac{x}{2} = \dfrac{y}{3};\; \dfrac{y}{4} = \dfrac{z}{5}$ và $x + y + z = 70$} \\
 \hline
 \end{tabularx}
 
@@ -103,11 +117,11 @@
 \begin{tabularx}{\linewidth}{|X|}
 \hline
 \vspace{0.4mm}
-\textbf{Câu 13 (2,0 điểm).} Lượng mưa trung bình (đơn vị: mm) tại một địa phương trong 4 tháng đầu năm lần lượt là: Tháng 1: $20\text{ mm}$; Tháng 2: $30\text{ mm}$; Tháng 3: $50\text{ mm}$; Tháng 4: $100\text{ mm}$.\par\vspace{0.3mm}
-\textbf{a) (1,0 điểm)} Tính tổng lượng mưa và lượng mưa trung bình mỗi tháng trong 4 tháng đó.\par\vspace{0.3mm}
-\textbf{b) (1,0 điểm)} Tính tỉ số phần trăm lượng mưa của Tháng 4 so với tổng lượng mưa cả 4 tháng và nhận xét xu thế lượng mưa từ Tháng 1 đến Tháng 4.\par
+\textbf{Câu 13 (2,0 điểm).} Ba lớp 7A, 7B, 7C cùng tham gia trồng cây xanh. Biết số cây trồng được của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $3;\; 4;\; 5$ và lớp 7C trồng nhiều hơn lớp 7A là $16$ cây.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Tính số cây trồng được của mỗi lớp.\par\vspace{0.3mm}
+\textbf{b) (0,75 điểm)} Tính tổng số cây cả ba lớp đã trồng và tổng kinh phí mua cây giống, biết giá mỗi cây giống là $25\,000$ đồng.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{10}
+\noindent\textit{Bài giải:}\dongke{9}
 \\ \hline
 \end{tabularx}
 
@@ -117,17 +131,17 @@
 \begin{tabularx}{\linewidth}{|X|}
 \hline
 \vspace{0.4mm}
-\textbf{Câu 14 (0,5 điểm).} Tìm giá trị nhỏ nhất của biểu thức $P = |x - 2| + |x - 7| + 3$.\par
+\textbf{Câu 14 (0,5 điểm).} Cho tỉ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$ ($b, d \neq 0$, các tỉ số đều có nghĩa). Chứng minh rằng $\dfrac{a^2 + c^2}{b^2 + d^2} = \dfrac{ac}{bd}$.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{8}
+\noindent\textit{Bài giải:}\dongke{7}
 \\ \hline
 \end{tabularx}
 \newpage
 % ==================== MA DE 102 - TRANG 1/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 7 - TUẦN 14 - BUỔI 2} & \textbf{Mã đề: 102 - Trang 1/2} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
 \hline
 \end{tabularx}
 
@@ -154,39 +168,39 @@
 \noindent\textbf{Câu 10 (0,25 điểm).} Cho $\dfrac{x}{3} = \dfrac{y}{4}$ và $x + y = 35$. Giá trị của $y$ là: \shortans{20}\par\vspace{1.0mm}
 
 \vspace{1.2mm}
-\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (hợp lý nếu có thể):}
+\noindent\textbf{Câu 11 (3,0 điểm). Tìm $x$ (và $y$) trong các tỉ lệ thức sau:}
 \vspace{0.5mm}
 
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|}
 \hline
-\oBaiTap[6]{a)}{$\dfrac{4}{7} + \dfrac{9}{5} + \dfrac{3}{7} - \dfrac{4}{5}$} & \oBaiTap[6]{b)}{$\dfrac{4}{9} \cdot \dfrac{13}{2} - \dfrac{4}{9} \cdot \dfrac{4}{2}$} \\
+\oBaiTap[5]{a)}{$\dfrac{x - 4}{6} = \dfrac{3}{2}$} & \oBaiTap[5]{b)}{$\dfrac{x + 2}{4} = \dfrac{x - 1}{3}$} \\
 \hline
-\oBaiTap[6]{c)}{$\sqrt{64} + |-5| - 3^2$} & \oBaiTap[6]{d)}{$\left(\dfrac{1}{3}\right)^2 \cdot 18 - \sqrt{36} : 3$} \\
+\oBaiTap[5]{c)}{$\dfrac{x}{3} = \dfrac{27}{x}$} & \oBaiTap[5]{d)}{$\dfrac{2x + 3}{6} = \dfrac{5}{2}$} \\
 \hline
-\oBaiTap[6]{e)}{$\dfrac{2}{5} \cdot 17{,}5 - \dfrac{2}{5} \cdot 2{,}5$} & \oBaiTap[6]{f)}{$|-3{,}2| + \sqrt{0{,}64} - (-2)^3$} \\
+\oBaiTap[5]{e)}{$\dfrac{x}{2} = \dfrac{y}{7}$ và $x + y = 45$} & \oBaiTap[5]{f)}{$\dfrac{x}{8} = \dfrac{y}{3}$ và $x - y = 25$} \\
 \hline
 \end{tabularx}
 \newpage
 % ==================== MA DE 102 - TRANG 2/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\centering\textbf{TOÁN 7 - TUẦN 14 - BUỔI 2 | Mã đề: 102 - Trang 2/2} \tabularnewline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
 \hline
 \end{tabularx}
 
 \vspace{1.2mm}
 
-\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:}
 \vspace{0.5mm}
 
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|}
 \hline
-\oBaiTap[5]{a)}{$\dfrac{x - 4}{6} = \dfrac{3}{2}$} & \oBaiTap[5]{b)}{$|x - 2| = 5$} \\
+\oBaiTap[5]{a)}{$4x = 7y$ và $x - y = 15$} & \oBaiTap[5]{b)}{$\dfrac{x}{2} = \dfrac{y}{5}$ và $3x + y = 44$} \\
 \hline
-\oBaiTap[6]{c)}{$(x + 1)^2 = 16$} & \oBaiTap[6]{d)}{$\dfrac{2x + 3}{5} = \dfrac{9}{5}$} \\
+\oBaiTap[6]{c)}{$\dfrac{x}{4} = \dfrac{y}{5} = \dfrac{z}{6}$ và $x + y - z = 15$} & \oBaiTap[6]{d)}{$\dfrac{x}{3} = \dfrac{y}{2};\; \dfrac{y}{5} = \dfrac{z}{4}$ và $x + y + z = 99$} \\
 \hline
 \end{tabularx}
 
@@ -196,11 +210,11 @@
 \begin{tabularx}{\linewidth}{|X|}
 \hline
 \vspace{0.4mm}
-\textbf{Câu 13 (2,0 điểm).} Lượng mưa trung bình (đơn vị: mm) tại một địa phương trong 4 tháng đầu năm lần lượt là: Tháng 1: $25\text{ mm}$; Tháng 2: $45\text{ mm}$; Tháng 3: $80\text{ mm}$; Tháng 4: $100\text{ mm}$.\par\vspace{0.3mm}
-\textbf{a) (1,0 điểm)} Tính tổng lượng mưa và lượng mưa trung bình mỗi tháng trong 4 tháng đó.\par\vspace{0.3mm}
-\textbf{b) (1,0 điểm)} Tính tỉ số phần trăm lượng mưa của Tháng 4 so với tổng lượng mưa cả 4 tháng và nhận xét xu thế lượng mưa từ Tháng 1 đến Tháng 4.\par
+\textbf{Câu 13 (2,0 điểm).} Ba lớp 7A, 7B, 7C quyên góp sách ủng hộ vùng cao. Biết số quyển sách của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $4;\; 5;\; 7$ và lớp 7C quyên góp nhiều hơn lớp 7A là $27$ quyển.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Tính số quyển sách mỗi lớp đã quyên góp.\par\vspace{0.3mm}
+\textbf{b) (0,75 điểm)} Tính tổng số sách cả ba lớp quyên góp và số thùng đựng sách cần dùng, biết mỗi thùng xếp được $12$ quyển sách.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{10}
+\noindent\textit{Bài giải:}\dongke{9}
 \\ \hline
 \end{tabularx}
 
@@ -210,17 +224,17 @@
 \begin{tabularx}{\linewidth}{|X|}
 \hline
 \vspace{0.4mm}
-\textbf{Câu 14 (0,5 điểm).} Tìm giá trị nhỏ nhất của biểu thức $P = |x - 3| + |x - 9| + 4$.\par
+\textbf{Câu 14 (0,5 điểm).} Cho tỉ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$ ($b, d \neq 0,\; b \neq \pm d$, các tỉ số đều có nghĩa). Chứng minh rằng $\dfrac{a^2 - c^2}{b^2 - d^2} = \dfrac{ac}{bd}$.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{8}
+\noindent\textit{Bài giải:}\dongke{7}
 \\ \hline
 \end{tabularx}
 \newpage
 % ==================== MA DE 103 - TRANG 1/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 7 - TUẦN 14 - BUỔI 2} & \textbf{Mã đề: 103 - Trang 1/2} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
 \hline
 \end{tabularx}
 
@@ -247,39 +261,39 @@
 \noindent\textbf{Câu 10 (0,25 điểm).} Cho $\dfrac{x}{2} = \dfrac{y}{3}$ và $x + y = 40$. Giá trị của $y$ là: \shortans{24}\par\vspace{1.0mm}
 
 \vspace{1.2mm}
-\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (hợp lý nếu có thể):}
+\noindent\textbf{Câu 11 (3,0 điểm). Tìm $x$ (và $y$) trong các tỉ lệ thức sau:}
 \vspace{0.5mm}
 
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|}
 \hline
-\oBaiTap[6]{a)}{$\dfrac{5}{8} + \dfrac{7}{3} + \dfrac{3}{8} - \dfrac{4}{3}$} & \oBaiTap[6]{b)}{$\dfrac{3}{5} \cdot \dfrac{14}{4} - \dfrac{3}{5} \cdot \dfrac{4}{4}$} \\
+\oBaiTap[5]{a)}{$\dfrac{x - 5}{8} = \dfrac{3}{4}$} & \oBaiTap[5]{b)}{$\dfrac{x + 3}{5} = \dfrac{x - 1}{3}$} \\
 \hline
-\oBaiTap[6]{c)}{$\sqrt{81} + |-4| - 2^3$} & \oBaiTap[6]{d)}{$\left(\dfrac{1}{2}\right)^3 \cdot 24 - \sqrt{49} : 7$} \\
+\oBaiTap[5]{c)}{$\dfrac{x}{2} = \dfrac{18}{x}$} & \oBaiTap[5]{d)}{$\dfrac{3x - 1}{8} = \dfrac{7}{4}$} \\
 \hline
-\oBaiTap[6]{e)}{$\dfrac{4}{7} \cdot 18{,}5 - \dfrac{4}{7} \cdot 4{,}5$} & \oBaiTap[6]{f)}{$|-4{,}3| + \sqrt{0{,}49} - (-2)^2$} \\
+\oBaiTap[5]{e)}{$\dfrac{x}{4} = \dfrac{y}{5}$ và $x + y = 54$} & \oBaiTap[5]{f)}{$\dfrac{x}{9} = \dfrac{y}{5}$ và $x - y = 24$} \\
 \hline
 \end{tabularx}
 \newpage
 % ==================== MA DE 103 - TRANG 2/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\centering\textbf{TOÁN 7 - TUẦN 14 - BUỔI 2 | Mã đề: 103 - Trang 2/2} \tabularnewline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
 \hline
 \end{tabularx}
 
 \vspace{1.2mm}
 
-\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:}
 \vspace{0.5mm}
 
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|}
 \hline
-\oBaiTap[5]{a)}{$\dfrac{x - 5}{8} = \dfrac{3}{4}$} & \oBaiTap[5]{b)}{$|x - 3| = 6$} \\
+\oBaiTap[5]{a)}{$2x = 5y$ và $x + y = 28$} & \oBaiTap[5]{b)}{$\dfrac{x}{5} = \dfrac{y}{3}$ và $2x - y = 21$} \\
 \hline
-\oBaiTap[6]{c)}{$(x + 3)^2 = 25$} & \oBaiTap[6]{d)}{$\dfrac{2x + 5}{7} = \dfrac{11}{7}$} \\
+\oBaiTap[6]{c)}{$\dfrac{x}{2} = \dfrac{y}{5} = \dfrac{z}{4}$ và $x + y - z = 18$} & \oBaiTap[6]{d)}{$\dfrac{x}{2} = \dfrac{y}{5};\; \dfrac{y}{2} = \dfrac{z}{3}$ và $x + y + z = 58$} \\
 \hline
 \end{tabularx}
 
@@ -289,11 +303,11 @@
 \begin{tabularx}{\linewidth}{|X|}
 \hline
 \vspace{0.4mm}
-\textbf{Câu 13 (2,0 điểm).} Lượng mưa trung bình (đơn vị: mm) tại một địa phương trong 4 tháng đầu năm lần lượt là: Tháng 1: $30\text{ mm}$; Tháng 2: $50\text{ mm}$; Tháng 3: $100\text{ mm}$; Tháng 4: $120\text{ mm}$.\par\vspace{0.3mm}
-\textbf{a) (1,0 điểm)} Tính tổng lượng mưa và lượng mưa trung bình mỗi tháng trong 4 tháng đó.\par\vspace{0.3mm}
-\textbf{b) (1,0 điểm)} Tính tỉ số phần trăm lượng mưa của Tháng 4 so với tổng lượng mưa cả 4 tháng và nhận xét xu thế lượng mưa từ Tháng 1 đến Tháng 4.\par
+\textbf{Câu 13 (2,0 điểm).} Ba lớp 7A, 7B, 7C thu gom giấy vụn làm kế hoạch nhỏ. Biết khối lượng giấy vụn của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $5;\; 6;\; 8$ và lớp 7C thu gom nhiều hơn lớp 7A là $36\text{ kg}$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Tính khối lượng giấy vụn mỗi lớp đã thu gom.\par\vspace{0.3mm}
+\textbf{b) (0,75 điểm)} Tính tổng khối lượng giấy vụn cả ba lớp và tổng số tiền bán giấy, biết mỗi ki-lô-gam giấy vụn bán được $5\,000$ đồng.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{10}
+\noindent\textit{Bài giải:}\dongke{9}
 \\ \hline
 \end{tabularx}
 
@@ -303,17 +317,17 @@
 \begin{tabularx}{\linewidth}{|X|}
 \hline
 \vspace{0.4mm}
-\textbf{Câu 14 (0,5 điểm).} Tìm giá trị nhỏ nhất của biểu thức $P = |x - 1| + |x - 8| + 5$.\par
+\textbf{Câu 14 (0,5 điểm).} Cho tỉ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$ ($b, d \neq 0,\; b + d \neq 0$, các tỉ số đều có nghĩa). Chứng minh rằng $\dfrac{(a + c)^2}{(b + d)^2} = \dfrac{a^2 + c^2}{b^2 + d^2}$.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{8}
+\noindent\textit{Bài giải:}\dongke{7}
 \\ \hline
 \end{tabularx}
 \newpage
 % ==================== MA DE 104 - TRANG 1/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 7 - TUẦN 14 - BUỔI 2} & \textbf{Mã đề: 104 - Trang 1/2} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
 \hline
 \end{tabularx}
 
@@ -340,39 +354,39 @@
 \noindent\textbf{Câu 10 (0,25 điểm).} Cho $\dfrac{x}{4} = \dfrac{y}{5}$ và $x + y = 45$. Giá trị của $y$ là: \shortans{25}\par\vspace{1.0mm}
 
 \vspace{1.2mm}
-\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (hợp lý nếu có thể):}
+\noindent\textbf{Câu 11 (3,0 điểm). Tìm $x$ (và $y$) trong các tỉ lệ thức sau:}
 \vspace{0.5mm}
 
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|}
 \hline
-\oBaiTap[6]{a)}{$\dfrac{2}{9} + \dfrac{11}{5} + \dfrac{7}{9} - \dfrac{6}{5}$} & \oBaiTap[6]{b)}{$\dfrac{5}{8} \cdot \dfrac{17}{3} - \dfrac{5}{8} \cdot \dfrac{5}{3}$} \\
+\oBaiTap[5]{a)}{$\dfrac{x - 6}{10} = \dfrac{4}{5}$} & \oBaiTap[5]{b)}{$\dfrac{x + 4}{6} = \dfrac{x - 2}{4}$} \\
 \hline
-\oBaiTap[6]{c)}{$\sqrt{100} + |-6| - 4^2$} & \oBaiTap[6]{d)}{$\left(\dfrac{1}{4}\right)^2 \cdot 32 - \sqrt{64} : 4$} \\
+\oBaiTap[5]{c)}{$\dfrac{x}{5} = \dfrac{20}{x}$} & \oBaiTap[5]{d)}{$\dfrac{2x + 1}{9} = \dfrac{5}{3}$} \\
 \hline
-\oBaiTap[6]{e)}{$\dfrac{3}{8} \cdot 21{,}5 - \dfrac{3}{8} \cdot 5{,}5$} & \oBaiTap[6]{f)}{$|-5{,}1| + \sqrt{0{,}81} - (-3)^2$} \\
+\oBaiTap[5]{e)}{$\dfrac{x}{3} = \dfrac{y}{4}$ và $x + y = 42$} & \oBaiTap[5]{f)}{$\dfrac{x}{7} = \dfrac{y}{2}$ và $x - y = 30$} \\
 \hline
 \end{tabularx}
 \newpage
 % ==================== MA DE 104 - TRANG 2/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\centering\textbf{TOÁN 7 - TUẦN 14 - BUỔI 2 | Mã đề: 104 - Trang 2/2} \tabularnewline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
 \hline
 \end{tabularx}
 
 \vspace{1.2mm}
 
-\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:}
 \vspace{0.5mm}
 
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|}
 \hline
-\oBaiTap[5]{a)}{$\dfrac{x - 6}{10} = \dfrac{4}{5}$} & \oBaiTap[5]{b)}{$|x - 4| = 7$} \\
+\oBaiTap[5]{a)}{$3x = 4y$ và $x + y = 35$} & \oBaiTap[5]{b)}{$\dfrac{x}{4} = \dfrac{y}{3}$ và $3x - 2y = 24$} \\
 \hline
-\oBaiTap[6]{c)}{$(x + 4)^2 = 36$} & \oBaiTap[6]{d)}{$\dfrac{2x + 7}{9} = \dfrac{13}{9}$} \\
+\oBaiTap[6]{c)}{$\dfrac{x}{3} = \dfrac{y}{6} = \dfrac{z}{5}$ và $x + y - z = 20$} & \oBaiTap[6]{d)}{$\dfrac{x}{4} = \dfrac{y}{3};\; \dfrac{y}{2} = \dfrac{z}{5}$ và $x + y + z = 87$} \\
 \hline
 \end{tabularx}
 
@@ -382,11 +396,11 @@
 \begin{tabularx}{\linewidth}{|X|}
 \hline
 \vspace{0.4mm}
-\textbf{Câu 13 (2,0 điểm).} Lượng mưa trung bình (đơn vị: mm) tại một địa phương trong 4 tháng đầu năm lần lượt là: Tháng 1: $40\text{ mm}$; Tháng 2: $60\text{ mm}$; Tháng 3: $100\text{ mm}$; Tháng 4: $200\text{ mm}$.\par\vspace{0.3mm}
-\textbf{a) (1,0 điểm)} Tính tổng lượng mưa và lượng mưa trung bình mỗi tháng trong 4 tháng đó.\par\vspace{0.3mm}
-\textbf{b) (1,0 điểm)} Tính tỉ số phần trăm lượng mưa của Tháng 4 so với tổng lượng mưa cả 4 tháng và nhận xét xu thế lượng mưa từ Tháng 1 đến Tháng 4.\par
+\textbf{Câu 13 (2,0 điểm).} Ba lớp 7A, 7B, 7C quyên góp vở trắng tặng học sinh có hoàn cảnh khó khăn. Biết số quyển vở của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $3;\; 5;\; 7$ và lớp 7C quyên góp nhiều hơn lớp 7A là $40$ quyển.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Tính số quyển vở mỗi lớp đã quyên góp.\par\vspace{0.3mm}
+\textbf{b) (0,75 điểm)} Tính tổng số vở cả ba lớp quyên góp và tổng giá trị phần quà, biết mỗi quyển vở có giá $8\,000$ đồng.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{10}
+\noindent\textit{Bài giải:}\dongke{9}
 \\ \hline
 \end{tabularx}
 
@@ -396,9 +410,9 @@
 \begin{tabularx}{\linewidth}{|X|}
 \hline
 \vspace{0.4mm}
-\textbf{Câu 14 (0,5 điểm).} Tìm giá trị nhỏ nhất của biểu thức $P = |x - 4| + |x - 10| + 6$.\par
+\textbf{Câu 14 (0,5 điểm).} Cho tỉ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$ ($b, d \neq 0,\; b - d \neq 0$, các tỉ số đều có nghĩa). Chứng minh rằng $\dfrac{(a - c)^2}{(b - d)^2} = \dfrac{a^2 + c^2}{b^2 + d^2}$.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{8}
+\noindent\textit{Bài giải:}\dongke{7}
 \\ \hline
 \end{tabularx}
 \end{document}
