@@ -1,0 +1,301 @@
+\documentclass[11.5pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{geometry}
+\geometry{a4paper, top=1.0cm, bottom=1.0cm, left=1.1cm, right=1.1cm}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc, positioning, arrows.meta, angles, quotes}
+\usepackage{tabularx}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Bảng màu phong cách sách bài tập tinh tế (đồng bộ Bài Hình 01--09)
+\definecolor{bookred}{RGB}{198, 56, 56}
+\definecolor{booknavy}{RGB}{32, 58, 92}
+\definecolor{boxborder}{RGB}{115, 125, 138}
+\definecolor{auxblue}{RGB}{24, 96, 168}
+\definecolor{rulegray}{RGB}{185, 192, 200}
+\definecolor{softbg}{RGB}{247, 249, 252}
+\definecolor{amber}{RGB}{235, 165, 35}
+
+% Icon quyển vở & cây bút
+\newcommand{\notebookicon}{%
+  \begin{tikzpicture}[scale=0.38, baseline=-0.5ex]
+    \fill[brown!55!black, rounded corners=1.2pt] (0,0) rectangle (1.35,1.45);
+    \fill[orange!20!white] (0.18,0.12) rectangle (1.22,1.33);
+    \foreach \y in {0.35, 0.6, 0.85, 1.1} {
+      \draw[brown!60!black, line width=0.4pt] (0.3, \y) -- (1.1, \y);
+    }
+    \foreach \y in {0.25, 0.55, 0.85, 1.15} {
+      \fill[brown!30!black] (0.04, \y) circle (0.07);
+    }
+    \begin{scope}[shift={(1.05,0.65)}, rotate=-35]
+      \fill[amber!80!orange, draw=brown!60!black, line width=0.4pt] (-0.12,0) rectangle (0.12,1.1);
+      \fill[orange!25!white, draw=brown!60!black, line width=0.4pt] (-0.12,0) -- (0,-0.32) -- (0.12,0) -- cycle;
+      \fill[black] (-0.04,-0.22) -- (0,-0.32) -- (0.04,-0.22) -- cycle;
+      \fill[bookred!80] (-0.12,1.1) rectangle (0.12,1.28);
+    \end{scope}
+  \end{tikzpicture}%
+}
+
+% Dòng kẻ ngang chia 2 cột có vạch phân cách mảnh ở giữa
+\newcommand{\dongkevoHaiCot}[1]{%
+  \par\vspace{1.4mm}%
+  \noindent\begin{tikzpicture}
+    \foreach \i in {1,...,#1} {
+      \draw[rulegray, line width=0.55pt] (0, -\i*0.65cm) -- (0.484\linewidth, -\i*0.65cm);
+      \draw[rulegray, line width=0.55pt] (0.516\linewidth, -\i*0.65cm) -- (\linewidth, -\i*0.65cm);
+    }
+    \draw[rulegray!90, line width=0.6pt] (0.5\linewidth, -0.45cm) -- (0.5\linewidth, -#1*0.65cm - 0.05cm);
+  \end{tikzpicture}\par%
+}
+
+% Style chung cho các ô sơ đồ phân tích đi lên
+\tikzset{
+  fbox/.style={
+    rectangle,
+    draw=boxborder,
+    line width=0.65pt,
+    fill=white,
+    rounded corners=1.2pt,
+    inner xsep=4.5pt,
+    inner ysep=3.5pt,
+    align=center,
+    font=\small
+  },
+  fgoal/.style={
+    fbox,
+    draw=booknavy,
+    line width=0.95pt,
+    fill=softbg,
+    font=\small\bfseries
+  },
+  faux/.style={
+    fbox,
+    draw=auxblue,
+    dashed,
+    line width=0.75pt,
+    fill=blue!4,
+    font=\small
+  },
+  farr/.style={
+    -{Stealth[length=2.3mm, width=1.6mm]},
+    draw=bookred,
+    line width=0.75pt
+  }
+}
+
+% Số trang góc phải kiểu sách
+\newcommand{\pagefooter}[1]{%
+  \vfill
+  \noindent\hfill
+  \begin{tikzpicture}[baseline=-0.5ex]
+    \node[fill=gray!18, text=booknavy, font=\small\bfseries, inner xsep=6pt, inner ysep=3pt, rounded corners=1pt] {#1};
+  \end{tikzpicture}
+}
+
+\begin{document}
+
+% =============================================================================
+% TRANG 1: ĐỀ BÀI + SƠ ĐỒ TƯ DUY & HÌNH VẼ Ý b1) + TRÌNH BÀY 2 CỘT
+% =============================================================================
+\noindent
+\begin{tikzpicture}
+  \node[anchor=west, inner sep=0pt, font=\footnotesize\bfseries\color{bookred!85!black}] at (0,0) {CHUYÊN ĐỀ HÌNH HỌC 9+ \;\textbullet\; PHƯƠNG PHÁP SƠ ĐỒ PHÂN TÍCH ĐI LÊN};
+  \node[anchor=east, inner sep=0pt, font=\bfseries\color{bookred}] at (\linewidth,0) {\Large\textbf{+}};
+  \draw[bookred!60, line width=0.7pt] (0,-0.25) -- (\linewidth,-0.25);
+\end{tikzpicture}
+
+\vspace{2.5mm}
+
+% Khung đề bài
+\begin{tcolorbox}[
+  colback=softbg,
+  colframe=booknavy!55,
+  boxrule=0.65pt,
+  arc=2pt,
+  left=6.5pt, right=6.5pt, top=5.5pt, bottom=5.5pt
+]
+\textbf{\color{booknavy}BÀI HÌNH 10.} Cho đường tròn $(O;R)$ và đường thẳng $d$ không đi qua $O$ cắt $(O)$ tại hai điểm $A, B$. Trên tia đối của tia $BA$ lấy điểm $M$; qua $M$ kẻ hai tiếp tuyến $MC, MD$ với đường tròn $(O)$ ($C, D$ là các tiếp điểm). Gọi $H$ là trung điểm của $AB$.\\
+\textbf{a)} Chứng minh tứ giác $OMCH$ nội tiếp.\\
+\textbf{b)} $OM$ cắt $CD$ tại $K$. Đường thẳng qua $O$ vuông góc với $OM$, cắt tia $MC$ và $MD$ lần lượt tại $P$ và $Q$. Chứng minh $OK \cdot OM = R^2$ và tính độ dài $OM$ theo $R$ sao cho diện tích tam giác $MPQ$ nhỏ nhất.
+\end{tcolorbox}
+
+\vspace{2.6mm}
+
+% ========================== MỤC b1) ==========================
+\noindent\textbf{\color{booknavy}b1) Chứng minh $OK \cdot OM = R^2$.}
+\vspace{2.0mm}
+
+\noindent
+\begin{minipage}[c]{0.59\linewidth}
+\centering
+\begin{tikzpicture}[node distance=4.6mm and 2.8mm]
+  \node[fgoal] (b0) {$OK \cdot OM = R^2$ \;{\normalfont\scriptsize (tức $OK \cdot OM = OC^2$)}};
+  \node[fbox, below=of b0] (b1) {$\dfrac{OK}{OC} = \dfrac{OC}{OM}$};
+  \node[fbox, below=of b1] (b2) {$\triangle OKC \backsim \triangle OCM$ \;\textit{\scriptsize (g-g)}\\[-0.5pt]{\scriptsize ($\widehat{OKC} = \widehat{OCM} = 90^\circ$ \;và\; $\widehat{COM}$ chung)}};
+
+  \node[faux, below=5.0mm of b2, xshift=-27mm] (b3l) {$OM \perp CD$ tại $K$\\[-0.5pt]{\scriptsize ($OM$ là trung trực của $CD$)}};
+  \node[fbox, below=5.0mm of b2, xshift=27mm] (b3r) {$OC \perp MC$ tại $C$\\[-0.5pt]{\scriptsize ($MC$ là tiếp tuyến của $(O)$)}};
+
+  \node[fbox, below=4.5mm of b3l] (b4l) {$MC = MD$ {\scriptsize (2 tiếp tuyến)} \;và\; $OC = OD = R$};
+
+  \draw[farr] (b1.north) -- (b0.south);
+  \draw[farr] (b2.north) -- (b1.south);
+  \draw[farr] (b3l.north) -- ($(b2.south)+(-1.5,0)$);
+  \draw[farr] (b3r.north) -- ($(b2.south)+(1.5,0)$);
+  \draw[farr] (b4l.north) -- (b3l.south);
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.39\linewidth}
+\centering
+\begin{tikzpicture}[scale=1.05, font=\footnotesize]
+  % Tọa độ chính xác đã kiểm chứng Python (R = 1.6)
+  \coordinate (O) at (0.0, 0.0);
+  \coordinate (M) at (-3.0, 0.0);
+  \coordinate (K) at (-0.853, 0.000);
+  \coordinate (C) at (-0.853, 1.353);
+  \coordinate (D) at (-0.853, -1.353);
+  \coordinate (A) at (-1.547, 0.407);
+  \coordinate (B) at (1.111, 1.151);
+  \coordinate (H) at (-0.218, 0.779);
+
+  % Đường tròn (O; R)
+  \draw[black!55, line width=0.65pt] (O) circle (1.6);
+
+  % Cát tuyến M-A-H-B (mờ làm nền)
+  \draw[black!45, line width=0.55pt] (M) -- (B);
+  \draw[black!40, dashed, line width=0.5pt] (O) -- (H);
+
+  % Hai tiếp tuyến MC, MD
+  \draw[black!80, line width=0.75pt] (M) -- (C);
+  \draw[black!80, line width=0.75pt] (M) -- (D);
+
+  % Các đoạn nổi bật: OM (đỏ), OC và CD (xanh dương)
+  \draw[bookred, line width=0.95pt] (M) -- (O);
+  \draw[auxblue, line width=0.95pt] (O) -- (C);
+  \draw[auxblue, line width=0.85pt] (C) -- (D);
+
+  % Ký hiệu góc vuông tại C và K
+  \pic[draw=auxblue, angle radius=1.8mm, line width=0.55pt] {right angle=O--C--M};
+  \pic[draw=bookred, angle radius=1.8mm, line width=0.6pt] {right angle=O--K--C};
+
+  % Điểm & nhãn
+  \fill (O) circle (1.15pt) node[right=1.5pt] {$O$};
+  \fill (M) circle (1.2pt) node[left=1.5pt] {$M$};
+  \fill[auxblue] (C) circle (1.25pt) node[above=1.5pt] {$C$};
+  \fill (D) circle (1.15pt) node[below=1.5pt] {$D$};
+  \fill[bookred] (K) circle (1.25pt) node[below right=0.5pt] {$K$};
+  \fill (A) circle (1.05pt) node[above left=0.3pt] {$A$};
+  \fill (B) circle (1.05pt) node[above right=0.5pt] {$B$};
+  \fill (H) circle (1.05pt) node[above=1pt] {$H$};
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{2.0mm}
+\noindent\notebookicon\hspace{2mm}{\small\color{gray!85!black}\textit{Trình bày lời giải xuôi ý b1) (đọc sơ đồ từ dưới lên trên — chia 2 cột):}}
+\dongkevoHaiCot{21}
+
+\pagefooter{1}
+
+\newpage
+
+% =============================================================================
+% TRANG 2: SƠ ĐỒ TƯ DUY, HÌNH VẼ & PHẦN TRÌNH BÀY 2 CỘT Ý b2) (CỰC TRỊ 9+)
+% =============================================================================
+\noindent
+\begin{tikzpicture}
+  \node[anchor=west, inner sep=0pt, font=\footnotesize\bfseries\color{bookred!85!black}] at (0,0) {CHUYÊN ĐỀ HÌNH HỌC 9+ \;\textbullet\; BÀI HÌNH 10 (TIẾP THEO)};
+  \node[anchor=east, inner sep=0pt, font=\bfseries\color{bookred}] at (\linewidth,0) {\Large\textbf{+}};
+  \draw[bookred!60, line width=0.7pt] (0,-0.25) -- (\linewidth,-0.25);
+\end{tikzpicture}
+
+\vspace{2.6mm}
+
+\noindent\textbf{\color{booknavy}b2) Tính độ dài $OM$ theo $R$ sao cho diện tích tam giác $MPQ$ nhỏ nhất.}
+
+\vspace{2.2mm}
+
+\noindent
+\begin{minipage}[c]{0.61\linewidth}
+\centering
+\begin{tikzpicture}[node distance=4.6mm and 2.5mm]
+  % Hàng 3 làm mốc ngang để 2 cột tuyệt đối không bao giờ chạm nhau
+  \node[fbox] (c2l) {$\triangle MPQ$ cân tại $M$, $MO \perp PQ$\\[-0.5pt]{\scriptsize ($MO$ là phân giác $\widehat{PMQ}$)}};
+  \node[faux, right=3.2mm of c2l] (c2r) {$(MC + CP)^2 \ge 4 MC \cdot CP = 4R^2$\\[-0.5pt]{\scriptsize ($C$ giữa $M, P \Rightarrow MP = MC + CP$)}};
+
+  % Hàng 4 dưới nhánh phải
+  \node[fbox, below=4.8mm of c2r] (c3r) {$MC \cdot CP = OC^2 = R^2$\\[-0.5pt]{\scriptsize ($\triangle MCO \backsim \triangle OCP$ (g-g))}};
+
+  % Hàng 2 căn chính giữa từng nhánh
+  \node[fbox, above=5.0mm of c2l] (c1l) {$S_{\triangle MPQ} = 2S_{\triangle MOP} = R \cdot MP$\\[-0.5pt]{\scriptsize ($O$ trung điểm $PQ$; $OC \perp MP$)}};
+  \node[fgoal, above=5.0mm of c2r] (c1r) {$MP \ge 2R$\\[-0.5pt]{\normalfont\scriptsize (dấu ``$=$'' $\Leftrightarrow MC = CP = R$)}};
+
+  % Đỉnh chung căn giữa hai nhánh
+  \node[fgoal, above=5.2mm of $(c1l.north)!0.5!(c1r.north)$] (c0) {$\min S_{\triangle MPQ} = 2R^2 \;\Longleftrightarrow\; OM = R\sqrt{2}$\\[-0.5pt]{\normalfont\scriptsize (duy nhất $M$ trên tia đối tia $BA$ vì $OM = R\sqrt{2} > R$)}};
+
+  \draw[farr] (c1l.north) -- ($(c0.south)+(-2.1,0)$);
+  \draw[farr] (c1r.north) -- ($(c0.south)+(2.1,0)$);
+  \draw[farr] (c2l.north) -- (c1l.south);
+  \draw[farr] (c2r.north) -- (c1r.south);
+  \draw[farr] (c3r.north) -- (c2r.south);
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.37\linewidth}
+\centering
+\begin{tikzpicture}[scale=1.02, font=\footnotesize]
+  \coordinate (O) at (0.0, 0.0);
+  \coordinate (M) at (-3.0, 0.0);
+  \coordinate (K) at (-0.853, 0.000);
+  \coordinate (C) at (-0.853, 1.353);
+  \coordinate (D) at (-0.853, -1.353);
+  \coordinate (P) at (0.000, 1.891);
+  \coordinate (Q) at (0.000, -1.891);
+
+  % Tô nền nhẹ tam giác vuông MOP
+  \fill[auxblue!9] (M) -- (O) -- (P) -- cycle;
+
+  % Đường tròn (O; R)
+  \draw[black!45, line width=0.6pt] (O) circle (1.6);
+
+  % Tam giác cân MPQ nổi bật màu đỏ
+  \draw[bookred, line width=1.05pt] (M) -- (P) -- (Q) -- cycle;
+
+  % Đường cao MO và bán kính OC (xanh dương đậm)
+  \draw[auxblue, line width=0.95pt] (M) -- (O);
+  \draw[auxblue, line width=0.95pt] (O) -- (C);
+  \draw[black!40, dashed, line width=0.55pt] (C) -- (D);
+
+  % Ký hiệu góc vuông tại O và C
+  \pic[draw=auxblue, angle radius=1.9mm, line width=0.6pt] {right angle=M--O--P};
+  \pic[draw=auxblue, angle radius=1.8mm, line width=0.6pt] {right angle=O--C--M};
+
+  % Nhãn bán kính R trên đoạn OC
+  \node[font=\scriptsize\bfseries, text=auxblue, fill=white, inner sep=0.6pt] at ($(O)!0.5!(C)+(0.20,0.08)$) {$R$};
+
+  % Điểm & nhãn
+  \fill (O) circle (1.15pt) node[right=1.5pt] {$O$};
+  \fill[bookred] (M) circle (1.25pt) node[left=1.5pt] {$M$};
+  \fill[bookred] (P) circle (1.25pt) node[above right=0.5pt] {$P$};
+  \fill[bookred] (Q) circle (1.25pt) node[below right=0.5pt] {$Q$};
+  \fill[auxblue] (C) circle (1.25pt) node[above left=0.5pt] {$C$};
+  \fill (D) circle (1.1pt) node[below left=0.5pt] {$D$};
+\end{tikzpicture}
+\par\vspace{1.0mm}
+{\scriptsize\color{auxblue}\textit{Gợi ý: Trong $\triangle MOP$ vuông tại $O$, đường cao $OC = R$ cho $MC \cdot CP = R^2$.}}
+\end{minipage}
+
+\vspace{2.2mm}
+\noindent\notebookicon\hspace{2mm}{\small\color{gray!85!black}\textit{Trình bày lời giải xuôi ý b2) (đi ngược từ đáy sơ đồ lên đỉnh — chia 2 cột):}}
+\dongkevoHaiCot{27}
+
+\pagefooter{2}
+
+\end{document}
