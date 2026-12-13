@@ -1,0 +1,144 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+% Dòng kẻ chấm mờ chuẩn viết tay
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.9mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.5mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][6]{%
+  \vspace{1.1mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 6 -- TUẦN 14 -- BUỔI 2 (SỐ NGUYÊN \& ƯCLN)}}
+
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+
+% ==================== TRANG 1: MẶT TRƯỚC (CÂU 11) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG ÔN SỐ NGUYÊN \& ƯCLN (CÂU 11--14)} & \textbf{TOÁN LỚP 6 -- TUẦN 14} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 2 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.3mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|p{4.8cm}|}
+\hline
+\rule[-2mm]{0pt}{7.2mm}\textbf{Họ và tên:} \dotfill & \textbf{Lớp / Ngày:} \dotfill \\
+\hline
+\end{tabularx}
+
+\vspace{1.3mm}
+
+\noindent\fbox{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \vspace{0.2mm}
+    \textbf{Lưu ý phương pháp giải nhanh:}
+    $\bullet$ Tính hợp lý: nhóm số đối nhau, đặt thừa số chung $a\cdot b + a\cdot c = a\cdot(b+c)$, tính thứ tự $() \to [] \to \{\}$.\par\vspace{0.35mm}
+    $\bullet$ Tìm ước số nguyên: lấy đủ cả ước âm và ước dương;\quad Chia phần thưởng nhiều nhất $\to$ tìm $\text{ƯCLN}$;\quad Phương trình $xy + ax + by = c \to$ cộng thêm $ab$ hai vế để đưa về tích $(x+b)(y+a) = c + ab$.
+    \vspace{0.2mm}
+  }%
+}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 11. Thực hiện phép tính (hợp lý nếu có thể):}\par\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[9]{a)}{$145 + (-29) - 145 + 69$} &
+\oBaiTap[9]{b)}{$(-25) \cdot 38 + (-25) \cdot 62$} \\
+\hline
+\oBaiTap[9]{c)}{$50 - (-3)^2 \cdot 5 + (-36) : 6$} &
+\oBaiTap[9]{d)}{$180 : \{45 - [20 - (9 - 4)]\}$} \\
+\hline
+\oBaiTap[9]{e)}{$27 \cdot (13 - 41) - 41 \cdot (-27)$} &
+\oBaiTap[9]{f)}{$(-2)^4 \cdot 3 + (-3)^3 - (-18) : (-6)$} \\
+\hline
+\end{tabularx}
+
+\newpage
+
+% ==================== TRANG 2: MẶT SAU (CÂU 12, 13, 14) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG ÔN SỐ NGUYÊN \& ƯCLN (CÂU 11--14)} & \textbf{TOÁN 6 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12. Tìm số nguyên $x$, biết:}\par\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$x - 17 = -35$} &
+\oBaiTap[5]{b)}{$4x + 15 = (-5)^2 + 10$} \\
+\hline
+\oBaiTap[6]{c)}{$x \ \vdots \ 5 \text{ và } -15 < x \le 10$} &
+\oBaiTap[6]{d)}{$8 \ \vdots \ (x + 3)$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+% CÂU 13
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13.} Nhân dịp tổng kết học kì I, cô giáo chủ nhiệm muốn chia đều $90$ quyển vở và $54$ chiếc bút bi thành các phần thưởng như nhau để tặng học sinh đạt thành tích tốt.\par\vspace{0.3mm}
+\textbf{a)} Hỏi cô giáo có thể chia được nhiều nhất thành bao nhiêu phần thưởng?\par\vspace{0.3mm}
+\textbf{b)} Khi chia được nhiều phần thưởng nhất, mỗi phần thưởng có bao nhiêu quyển vở và bao nhiêu chiếc bút bi?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+% CÂU 14 (ĐÚNG 1 BÀI)
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14.} Tìm tất cả các cặp số nguyên $(x, y)$ thỏa mãn: $xy + 4x + 3y = -9$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{9}
+\\ \hline
+\end{tabularx}
+
+\end{document}
