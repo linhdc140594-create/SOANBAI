@@ -1,0 +1,297 @@
+\documentclass[11.5pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{geometry}
+\geometry{a4paper, top=1.0cm, bottom=1.0cm, left=1.1cm, right=1.1cm}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc, positioning, arrows.meta, angles, quotes}
+\usepackage{tabularx}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Bảng màu phong cách sách bài tập tinh tế (đồng bộ Bài Hình 01--15)
+\definecolor{bookred}{RGB}{198, 56, 56}
+\definecolor{booknavy}{RGB}{32, 58, 92}
+\definecolor{boxborder}{RGB}{115, 125, 138}
+\definecolor{auxblue}{RGB}{24, 96, 168}
+\definecolor{rulegray}{RGB}{185, 192, 200}
+\definecolor{softbg}{RGB}{247, 249, 252}
+\definecolor{amber}{RGB}{235, 165, 35}
+
+% Icon quyển vở & cây bút
+\newcommand{\notebookicon}{%
+  \begin{tikzpicture}[scale=0.38, baseline=-0.5ex]
+    \fill[brown!55!black, rounded corners=1.2pt] (0,0) rectangle (1.35,1.45);
+    \fill[orange!20!white] (0.18,0.12) rectangle (1.22,1.33);
+    \foreach \y in {0.35, 0.6, 0.85, 1.1} {
+      \draw[brown!60!black, line width=0.4pt] (0.3, \y) -- (1.1, \y);
+    }
+    \foreach \y in {0.25, 0.55, 0.85, 1.15} {
+      \fill[brown!30!black] (0.04, \y) circle (0.07);
+    }
+    \begin{scope}[shift={(1.05,0.65)}, rotate=-35]
+      \fill[amber!80!orange, draw=brown!60!black, line width=0.4pt] (-0.12,0) rectangle (0.12,1.1);
+      \fill[orange!25!white, draw=brown!60!black, line width=0.4pt] (-0.12,0) -- (0,-0.32) -- (0.12,0) -- cycle;
+      \fill[black] (-0.04,-0.22) -- (0,-0.32) -- (0.04,-0.22) -- cycle;
+      \fill[bookred!80] (-0.12,1.1) rectangle (0.12,1.28);
+    \end{scope}
+  \end{tikzpicture}%
+}
+
+% Dòng kẻ ngang chia 2 cột có vạch phân cách mảnh ở giữa
+\newcommand{\dongkevoHaiCot}[1]{%
+  \par\vspace{1.4mm}%
+  \noindent\begin{tikzpicture}
+    \foreach \i in {1,...,#1} {
+      \draw[rulegray, line width=0.55pt] (0, -\i*0.65cm) -- (0.484\linewidth, -\i*0.65cm);
+      \draw[rulegray, line width=0.55pt] (0.516\linewidth, -\i*0.65cm) -- (\linewidth, -\i*0.65cm);
+    }
+    \draw[rulegray!90, line width=0.6pt] (0.5\linewidth, -0.45cm) -- (0.5\linewidth, -#1*0.65cm - 0.05cm);
+  \end{tikzpicture}\par%
+}
+
+% Style chung cho các ô sơ đồ phân tích đi lên
+\tikzset{
+  fbox/.style={
+    rectangle,
+    draw=boxborder,
+    line width=0.65pt,
+    fill=white,
+    rounded corners=1.2pt,
+    inner xsep=4.5pt,
+    inner ysep=3.5pt,
+    align=center,
+    font=\small
+  },
+  fgoal/.style={
+    fbox,
+    draw=booknavy,
+    line width=0.95pt,
+    fill=softbg,
+    font=\small\bfseries
+  },
+  faux/.style={
+    fbox,
+    draw=auxblue,
+    dashed,
+    line width=0.75pt,
+    fill=blue!4,
+    font=\small
+  },
+  farr/.style={
+    -{Stealth[length=2.3mm, width=1.6mm]},
+    draw=bookred,
+    line width=0.75pt
+  }
+}
+
+% Số trang góc phải kiểu sách
+\newcommand{\pagefooter}[1]{%
+  \vfill
+  \noindent\hfill
+  \begin{tikzpicture}[baseline=-0.5ex]
+    \node[fill=gray!18, text=booknavy, font=\small\bfseries, inner xsep=6pt, inner ysep=3pt, rounded corners=1pt] {#1};
+  \end{tikzpicture}
+}
+
+\begin{document}
+
+% =============================================================================
+% TRANG 1: ĐỀ BÀI + SƠ ĐỒ BƯỚC ĐỆM CÂU 2 (∠AHB = 90° & IMHN NỘI TIẾP)
+% =============================================================================
+\noindent
+\begin{tikzpicture}
+  \node[anchor=west, inner sep=0pt, font=\footnotesize\bfseries\color{bookred!85!black}] at (0,0) {CHUYÊN ĐỀ HÌNH HỌC 9+ \;\textbullet\; PHƯƠNG PHÁP SƠ ĐỒ PHÂN TÍCH ĐI LÊN};
+  \node[anchor=east, inner sep=0pt, font=\bfseries\color{bookred}] at (\linewidth,0) {\Large\textbf{+}};
+  \draw[bookred!60, line width=0.7pt] (0,-0.25) -- (\linewidth,-0.25);
+\end{tikzpicture}
+
+\vspace{2.5mm}
+
+% Khung đề bài
+\begin{tcolorbox}[
+  colback=softbg,
+  colframe=booknavy!55,
+  boxrule=0.65pt,
+  arc=2pt,
+  left=6.5pt, right=6.5pt, top=5.5pt, bottom=5.5pt
+]
+\textbf{\color{booknavy}BÀI HÌNH 13.} Cho nửa đường tròn tâm $O$ đường kính $AB = 2R$. Trên nửa mặt phẳng bờ $AB$, cùng phía với nửa đường tròn vẽ $Ax, By$ lần lượt là các tia tiếp tuyến của $(O)$ tại $A$ và $B$. Gọi $I$ là trung điểm của $AO$. Lấy hai điểm $P, Q$ nằm trên $Ax, By$ sao cho $\widehat{PIQ} = 90^\circ$. Gọi $H$ là hình chiếu vuông góc của $I$ lên $PQ$.\\
+\textbf{1)} Chứng minh tứ giác $APHI$ nội tiếp.\\
+\textbf{2)} Gọi $M, N$ lần lượt là giao điểm của $AH$ với $PI$ và $BH$ với $IQ$. Chứng minh $MN \parallel AB$.
+\end{tcolorbox}
+
+\vspace{2.6mm}
+
+% ========================== BƯỚC ĐỆM CÂU 2 ==========================
+\noindent\textbf{\color{booknavy}2a) Bước đệm quan trọng: Chứng minh $\widehat{AHB} = 90^\circ$ và tứ giác $IMHN$ nội tiếp.}
+\vspace{2.0mm}
+
+\noindent
+\begin{minipage}[c]{0.60\linewidth}
+\centering
+\begin{tikzpicture}[node distance=4.6mm and 2.5mm]
+  % Hàng đáy 2 ô mốc ngang
+  \node[fbox] (b3l) {$\widehat{AHI} = \widehat{API}$\\[-0.5pt]{\scriptsize ($APHI$ nội tiếp — câu 1)}};
+  \node[fbox, right=3.5mm of b3l] (b3r) {$\widehat{BHI} = \widehat{BQI}$\\[-0.5pt]{\scriptsize ($BQHI$ nội tiếp đk $IQ$)}};
+
+  \node[faux, below=4.6mm of $(b3l.south)!0.5!(b3r.south)$] (b4) {$\widehat{API} + \widehat{BQI} = 90^\circ$\\[-0.5pt]{\scriptsize ($\widehat{BQI}=90^\circ-\widehat{BIQ}=\widehat{AIP}$; $\widehat{API}+\widehat{AIP}=90^\circ$)}};
+
+  \node[fbox, above=5.0mm of $(b3l.north)!0.5!(b3r.north)$] (b2) {$\widehat{AHB} = \widehat{AHI} + \widehat{BHI} = 90^\circ$\\[-0.5pt]{\scriptsize (tia $HI$ nằm giữa $HA, HB$ vì $I \in$ đoạn $AB$)}};
+  \node[fgoal, above=4.8mm of b2] (b1) {Tứ giác $IMHN$ nội tiếp đường tròn đường kính $MN$\\[-0.5pt]{\normalfont\scriptsize ($\widehat{MIN} = \widehat{PIQ} = 90^\circ$ \;và\; $\widehat{MHN} = \widehat{AHB} = 90^\circ$)}};
+
+  \draw[farr] (b2.north) -- (b1.south);
+  \draw[farr] (b3l.north) -- ($(b2.south)+(-1.4,0)$);
+  \draw[farr] (b3r.north) -- ($(b2.south)+(1.4,0)$);
+  \draw[farr] (b4.north) -- (b2.south);
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.38\linewidth}
+\centering
+\begin{tikzpicture}[scale=1.02, font=\footnotesize]
+  % Tọa độ chính xác đã kiểm chứng Python (R = 2.2)
+  \coordinate (O) at (0.0, 0.0);
+  \coordinate (A) at (-2.2, 0.0);
+  \coordinate (B) at (2.2, 0.0);
+  \coordinate (I) at (-1.1, 0.0);
+  \coordinate (P) at (-2.2, 2.6);
+  \coordinate (Q) at (2.2, 1.396);
+  \coordinate (H) at (-0.515, 2.139);
+  \coordinate (M) at (-1.484, 0.908);
+  \coordinate (N) at (1.047, 0.908);
+
+  % Nửa đường tròn (O) & hình thang vuông ABQP
+  \draw[black!45, line width=0.6pt] (2.2,0) arc (0:180:2.2);
+  \draw[black!80, line width=0.75pt] (A) -- (B) -- (Q) -- (P) -- cycle;
+
+  % Các đoạn PI, QI, IH (xanh dương) & HA, HB (đỏ)
+  \draw[auxblue, line width=0.85pt] (P) -- (I) -- (Q);
+  \draw[auxblue!85, line width=0.75pt] (I) -- (H);
+  \draw[bookred, line width=0.95pt] (A) -- (H) -- (B);
+
+  % Ký hiệu góc vuông tại A, B, I, H (PIQ, IHP, AHB)
+  \pic[draw=black!75, angle radius=1.7mm, line width=0.55pt] {right angle=P--A--I};
+  \pic[draw=black!75, angle radius=1.7mm, line width=0.55pt] {right angle=Q--B--I};
+  \pic[draw=auxblue, angle radius=1.8mm, line width=0.6pt] {right angle=P--I--Q};
+  \pic[draw=auxblue, angle radius=1.6mm, line width=0.55pt] {right angle=I--H--P};
+  \pic[draw=bookred, angle radius=1.9mm, line width=0.6pt] {right angle=A--H--B};
+
+  % Điểm & nhãn
+  \fill (O) circle (1.1pt) node[below=1.5pt] {$O$};
+  \fill (A) circle (1.15pt) node[below left=0.5pt] {$A$};
+  \fill (B) circle (1.15pt) node[below right=0.5pt] {$B$};
+  \fill[auxblue] (I) circle (1.2pt) node[below=1.5pt] {$I$};
+  \fill (P) circle (1.15pt) node[above left=0.5pt] {$P$};
+  \fill (Q) circle (1.15pt) node[above right=0.5pt] {$Q$};
+  \fill[bookred] (H) circle (1.25pt) node[above=1.5pt] {$H$};
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{2.2mm}
+\noindent\notebookicon\hspace{2mm}{\small\color{gray!85!black}\textit{Trình bày bước đệm $\widehat{AHB} = 90^\circ$ và tứ giác $IMHN$ nội tiếp (chia 2 cột):}}
+\dongkevoHaiCot{21}
+
+\pagefooter{1}
+
+\newpage
+
+% =============================================================================
+% TRANG 2: SƠ ĐỒ TƯ DUY, HÌNH VẼ & PHẦN TRÌNH BÀY 2 CỘT ĐÍCH CÂU 2 (MN // AB)
+% =============================================================================
+\noindent
+\begin{tikzpicture}
+  \node[anchor=west, inner sep=0pt, font=\footnotesize\bfseries\color{bookred!85!black}] at (0,0) {CHUYÊN ĐỀ HÌNH HỌC 9+ \;\textbullet\; BÀI HÌNH 13 (TIẾP THEO)};
+  \node[anchor=east, inner sep=0pt, font=\bfseries\color{bookred}] at (\linewidth,0) {\Large\textbf{+}};
+  \draw[bookred!60, line width=0.7pt] (0,-0.25) -- (\linewidth,-0.25);
+\end{tikzpicture}
+
+\vspace{2.6mm}
+
+\noindent\textbf{\color{booknavy}2b) Hoàn thiện câu 2: Chứng minh $MN \parallel AB$.}
+
+\vspace{2.4mm}
+
+\noindent
+\begin{minipage}[c]{0.60\linewidth}
+\centering
+\begin{tikzpicture}[node distance=4.8mm and 2.5mm]
+  % Hàng đáy 2 ô mốc ngang
+  \node[faux] (c3l) {Tứ giác $IMHN$ nội tiếp\\[-0.5pt]{\scriptsize ($\widehat{MIN}=\widehat{MHN}=90^\circ$ — Trang 1)}};
+  \node[fbox, right=3.5mm of c3l] (c3r) {$BQHI$ nội tiếp \;và\; $\widehat{PIQ}=90^\circ$\\[-0.5pt]{\scriptsize ($\Rightarrow \widehat{IHB}=\widehat{IQB}=90^\circ-\widehat{BIQ}=\widehat{AIP}$)}};
+
+  \node[fbox, above=5.0mm of c3l] (c2l) {$\widehat{IMN} = \widehat{IHN}$\\[-0.5pt]{\scriptsize (cùng chắn cung $IN$)}};
+  \node[fbox, above=5.0mm of c3r] (c2r) {$\widehat{IHN} = \widehat{AIM}$\\[-0.5pt]{\scriptsize ($\widehat{IHN}=\widehat{IHB}=\widehat{IQB}=\widehat{AIP}$)}};
+
+  \node[fbox, above=5.2mm of $(c2l.north)!0.5!(c2r.north)$] (c1) {$\widehat{IMN} = \widehat{MIA}$ \;{\scriptsize (hai góc so le trong; $N, A$ khác phía $PI$)}};
+  \node[fgoal, above=5.0mm of c1] (c0) {$MN \parallel AB$ \;{\normalfont\scriptsize (hay $MN \parallel AI$)}};
+
+  \draw[farr] (c1.north) -- (c0.south);
+  \draw[farr] (c2l.north) -- ($(c1.south)+(-1.5,0)$);
+  \draw[farr] (c2r.north) -- ($(c1.south)+(1.5,0)$);
+  \draw[farr] (c3l.north) -- (c2l.south);
+  \draw[farr] (c3r.north) -- (c2r.south);
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.38\linewidth}
+\centering
+\begin{tikzpicture}[scale=1.02, font=\footnotesize]
+  \coordinate (O) at (0.0, 0.0);
+  \coordinate (A) at (-2.2, 0.0);
+  \coordinate (B) at (2.2, 0.0);
+  \coordinate (I) at (-1.1, 0.0);
+  \coordinate (P) at (-2.2, 2.6);
+  \coordinate (Q) at (2.2, 1.396);
+  \coordinate (H) at (-0.515, 2.139);
+  \coordinate (M) at (-1.484, 0.908);
+  \coordinate (N) at (1.047, 0.908);
+  \coordinate (MidMN) at (-0.219, 0.908); % tâm đường tròn đk MN (r = 1.2655)
+
+  % Nửa đường tròn (O) mờ làm nền
+  \draw[black!30, line width=0.5pt] (2.2,0) arc (0:180:2.2);
+
+  % Hình thang ABQP & các đường
+  \draw[black!75, line width=0.75pt] (A) -- (B);
+  \draw[black!50, line width=0.55pt] (B) -- (Q) -- (P) -- (A);
+  \draw[black!60, line width=0.6pt] (P) -- (I) -- (Q);
+  \draw[black!55, line width=0.55pt] (A) -- (H) -- (B);
+  \draw[black!55, line width=0.55pt] (I) -- (H);
+
+  % Đường tròn ngoại tiếp IMHN (xanh đứt) & đoạn MN tô đỏ nổi bật
+  \draw[auxblue!70, dashed, line width=0.7pt] (MidMN) circle (1.2655);
+  \draw[bookred, line width=1.1pt] (M) -- (N);
+
+  % Đánh dấu cặp góc so le trong bằng nhau: ∠IMN và ∠MIA
+  \pic[draw=amber!90!black, fill=amber!25, angle radius=3.5mm, line width=0.6pt] {angle=I--M--N};
+  \pic[draw=amber!90!black, fill=amber!25, angle radius=3.5mm, line width=0.6pt] {angle=M--I--A};
+
+  % Điểm & nhãn
+  \fill (A) circle (1.15pt) node[below left=0.5pt] {$A$};
+  \fill (B) circle (1.15pt) node[below right=0.5pt] {$B$};
+  \fill (O) circle (1.05pt) node[below=1.5pt] {$O$};
+  \fill (I) circle (1.2pt) node[below=1.5pt] {$I$};
+  \fill (P) circle (1.1pt) node[above left=0.5pt] {$P$};
+  \fill (Q) circle (1.1pt) node[above right=0.5pt] {$Q$};
+  \fill[auxblue] (H) circle (1.2pt) node[above=1.5pt] {$H$};
+  \fill[bookred] (M) circle (1.3pt);
+  \node[font=\footnotesize\bfseries, text=bookred, fill=white, inner sep=0.5pt] at ($(M)+(-0.26,0.06)$) {$M$};
+  \fill[bookred] (N) circle (1.3pt);
+  \node[font=\footnotesize\bfseries, text=bookred, fill=white, inner sep=0.5pt] at ($(N)+(0.26,0.06)$) {$N$};
+\end{tikzpicture}
+\par\vspace{1.0mm}
+{\scriptsize\color{auxblue}\textit{Gợi ý: $IMHN$ nội tiếp cho $\widehat{IMN}=\widehat{IHN}=\widehat{IQB}=\widehat{AIM}$.}}
+\end{minipage}
+
+\vspace{2.4mm}
+\noindent\notebookicon\hspace{2mm}{\small\color{gray!85!black}\textit{Trình bày lời giải xuôi đích $MN \parallel AB$ (đi ngược từ đáy sơ đồ lên đỉnh — chia 2 cột):}}
+\dongkevoHaiCot{26}
+
+\pagefooter{2}
+
+\end{document}

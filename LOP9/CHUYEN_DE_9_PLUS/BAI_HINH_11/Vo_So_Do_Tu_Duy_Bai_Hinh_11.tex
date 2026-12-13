@@ -1,0 +1,308 @@
+\documentclass[11.5pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{geometry}
+\geometry{a4paper, top=1.0cm, bottom=1.0cm, left=1.1cm, right=1.1cm}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc, positioning, arrows.meta, angles, quotes}
+\usepackage{tabularx}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Bảng màu phong cách sách bài tập tinh tế (đồng bộ Bài Hình 01--15)
+\definecolor{bookred}{RGB}{198, 56, 56}
+\definecolor{booknavy}{RGB}{32, 58, 92}
+\definecolor{boxborder}{RGB}{115, 125, 138}
+\definecolor{auxblue}{RGB}{24, 96, 168}
+\definecolor{rulegray}{RGB}{185, 192, 200}
+\definecolor{softbg}{RGB}{247, 249, 252}
+\definecolor{amber}{RGB}{235, 165, 35}
+
+% Icon quyển vở & cây bút
+\newcommand{\notebookicon}{%
+  \begin{tikzpicture}[scale=0.38, baseline=-0.5ex]
+    \fill[brown!55!black, rounded corners=1.2pt] (0,0) rectangle (1.35,1.45);
+    \fill[orange!20!white] (0.18,0.12) rectangle (1.22,1.33);
+    \foreach \y in {0.35, 0.6, 0.85, 1.1} {
+      \draw[brown!60!black, line width=0.4pt] (0.3, \y) -- (1.1, \y);
+    }
+    \foreach \y in {0.25, 0.55, 0.85, 1.15} {
+      \fill[brown!30!black] (0.04, \y) circle (0.07);
+    }
+    \begin{scope}[shift={(1.05,0.65)}, rotate=-35]
+      \fill[amber!80!orange, draw=brown!60!black, line width=0.4pt] (-0.12,0) rectangle (0.12,1.1);
+      \fill[orange!25!white, draw=brown!60!black, line width=0.4pt] (-0.12,0) -- (0,-0.32) -- (0.12,0) -- cycle;
+      \fill[black] (-0.04,-0.22) -- (0,-0.32) -- (0.04,-0.22) -- cycle;
+      \fill[bookred!80] (-0.12,1.1) rectangle (0.12,1.28);
+    \end{scope}
+  \end{tikzpicture}%
+}
+
+% Dòng kẻ ngang chia 2 cột có vạch phân cách mảnh ở giữa
+\newcommand{\dongkevoHaiCot}[1]{%
+  \par\vspace{1.4mm}%
+  \noindent\begin{tikzpicture}
+    \foreach \i in {1,...,#1} {
+      \draw[rulegray, line width=0.55pt] (0, -\i*0.65cm) -- (0.484\linewidth, -\i*0.65cm);
+      \draw[rulegray, line width=0.55pt] (0.516\linewidth, -\i*0.65cm) -- (\linewidth, -\i*0.65cm);
+    }
+    \draw[rulegray!90, line width=0.6pt] (0.5\linewidth, -0.45cm) -- (0.5\linewidth, -#1*0.65cm - 0.05cm);
+  \end{tikzpicture}\par%
+}
+
+% Style chung cho các ô sơ đồ phân tích đi lên
+\tikzset{
+  fbox/.style={
+    rectangle,
+    draw=boxborder,
+    line width=0.65pt,
+    fill=white,
+    rounded corners=1.2pt,
+    inner xsep=4.5pt,
+    inner ysep=3.5pt,
+    align=center,
+    font=\small
+  },
+  fgoal/.style={
+    fbox,
+    draw=booknavy,
+    line width=0.95pt,
+    fill=softbg,
+    font=\small\bfseries
+  },
+  faux/.style={
+    fbox,
+    draw=auxblue,
+    dashed,
+    line width=0.75pt,
+    fill=blue!4,
+    font=\small
+  },
+  farr/.style={
+    -{Stealth[length=2.3mm, width=1.6mm]},
+    draw=bookred,
+    line width=0.75pt
+  }
+}
+
+% Số trang góc phải kiểu sách
+\newcommand{\pagefooter}[1]{%
+  \vfill
+  \noindent\hfill
+  \begin{tikzpicture}[baseline=-0.5ex]
+    \node[fill=gray!18, text=booknavy, font=\small\bfseries, inner xsep=6pt, inner ysep=3pt, rounded corners=1pt] {#1};
+  \end{tikzpicture}
+}
+
+\begin{document}
+
+% =============================================================================
+% TRANG 1: ĐỀ BÀI + SƠ ĐỒ TƯ DUY & HÌNH VẼ Ý 2a) + TRÌNH BÀY 2 CỘT
+% =============================================================================
+\noindent
+\begin{tikzpicture}
+  \node[anchor=west, inner sep=0pt, font=\footnotesize\bfseries\color{bookred!85!black}] at (0,0) {CHUYÊN ĐỀ HÌNH HỌC 9+ \;\textbullet\; PHƯƠNG PHÁP SƠ ĐỒ PHÂN TÍCH ĐI LÊN};
+  \node[anchor=east, inner sep=0pt, font=\bfseries\color{bookred}] at (\linewidth,0) {\Large\textbf{+}};
+  \draw[bookred!60, line width=0.7pt] (0,-0.25) -- (\linewidth,-0.25);
+\end{tikzpicture}
+
+\vspace{2.5mm}
+
+% Khung đề bài
+\begin{tcolorbox}[
+  colback=softbg,
+  colframe=booknavy!55,
+  boxrule=0.65pt,
+  arc=2pt,
+  left=6.5pt, right=6.5pt, top=5.5pt, bottom=5.5pt
+]
+\textbf{\color{booknavy}BÀI HÌNH 11.} Cho tam giác $ABC$ nhọn nội tiếp đường tròn $(O)$. Các đường cao $BD$ và $CE$ cắt nhau tại $H$. Gọi $M, N$ lần lượt là trung điểm của $BC$ và $AH$.\\
+\textbf{1)} Chứng minh tứ giác $BCDE$ nội tiếp.\\
+\textbf{2)} Chứng minh $\widehat{NDM} = \widehat{NEM}$. Gọi $K, L$ lần lượt là giao điểm của hai đường thẳng $OM$ và $CE$, $MN$ và $BD$. Chứng minh $KL$ song song với $AC$.
+\end{tcolorbox}
+
+\vspace{2.6mm}
+
+% ========================== MỤC 2a) ==========================
+\noindent\textbf{\color{booknavy}2a) Chứng minh $\widehat{NDM} = \widehat{NEM}$ \textit{\normalfont\small (và suy ra $MN$ là đường trung trực của $DE$)}.}
+\vspace{2.0mm}
+
+\noindent
+\begin{minipage}[c]{0.60\linewidth}
+\centering
+\begin{tikzpicture}[node distance=4.8mm and 2.5mm]
+  % Hàng đáy 2 ô mốc ngang
+  \node[fbox] (b3l) {$ND = NE = \dfrac{AH}{2}$\\[-0.5pt]{\scriptsize (trung tuyến cạnh huyền $\triangle ADH,\; \triangle AEH$)}};
+  \node[fbox, right=3.0mm of b3l] (b3r) {$MD = ME = \dfrac{BC}{2}$\\[-0.5pt]{\scriptsize (trung tuyến cạnh huyền $\triangle BDC,\; \triangle BEC$)}};
+
+  \node[fbox, above=5.0mm of $(b3l.north)!0.5!(b3r.north)$] (b2) {$\triangle NDM = \triangle NEM$ \;\textit{\scriptsize (c-c-c: $ND=NE,\; MD=ME,\; MN$ chung)}};
+  \node[fgoal, above=5.0mm of b2] (b0) {$\widehat{NDM} = \widehat{NEM}$ \;{\normalfont\scriptsize (đồng thời $MN$ là đường trung trực của $DE$)}};
+
+  \draw[farr] (b2.north) -- (b0.south);
+  \draw[farr] (b3l.north) -- ($(b2.south)+(-1.8,0)$);
+  \draw[farr] (b3r.north) -- ($(b2.south)+(1.8,0)$);
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.38\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.92, font=\footnotesize]
+  % Tọa độ chính xác đã kiểm chứng Python (R = 2.2)
+  \coordinate (O) at (0.0, 0.0);
+  \coordinate (A) at (-0.930, 1.994);
+  \coordinate (B) at (-1.994, -0.930);
+  \coordinate (C) at (1.994, -0.930);
+  \coordinate (D) at (0.000, 1.064);
+  \coordinate (E) at (-1.527, 0.352);
+  \coordinate (H) at (-0.930, 0.134);
+  \coordinate (M) at (0.000, -0.930);
+  \coordinate (N) at (-0.930, 1.064);
+
+  % Đường tròn (O) & tam giác ABC
+  \draw[black!45, line width=0.6pt] (O) circle (2.2);
+  \draw[black!80, line width=0.75pt] (A) -- (B) -- (C) -- cycle;
+
+  % Đường cao BD, CE, AH
+  \draw[black!55, line width=0.55pt] (B) -- (D);
+  \draw[black!55, line width=0.55pt] (C) -- (E);
+  \draw[black!55, dashed, line width=0.55pt] (A) -- (H);
+
+  % Hai tam giác bằng nhau NDM & NEM tô đỏ + trung trực MN (xanh)
+  \draw[bookred, line width=0.95pt] (N) -- (D) -- (M) -- (E) -- cycle;
+  \draw[auxblue, line width=0.95pt] (M) -- (N);
+  \draw[black!55, dashed, line width=0.55pt] (D) -- (E);
+
+  % Ký hiệu góc vuông tại D, E (NDM = NEM = 90°)
+  \pic[draw=bookred, angle radius=1.7mm, line width=0.55pt] {right angle=N--D--M};
+  \pic[draw=bookred, angle radius=1.7mm, line width=0.55pt] {right angle=N--E--M};
+
+  % Điểm & nhãn
+  \fill (O) circle (1.05pt) node[right=1.5pt] {$O$};
+  \fill (A) circle (1.15pt) node[above=1pt] {$A$};
+  \fill (B) circle (1.15pt) node[below left=0.5pt] {$B$};
+  \fill (C) circle (1.15pt) node[below right=0.5pt] {$C$};
+  \fill (H) circle (1.1pt) node[below left=0.5pt] {$H$};
+  \fill[bookred] (D) circle (1.2pt) node[above right=0.5pt] {$D$};
+  \fill[bookred] (E) circle (1.2pt) node[above left=0.5pt] {$E$};
+  \fill[auxblue] (M) circle (1.25pt) node[below=1.5pt] {$M$};
+  \fill[auxblue] (N) circle (1.25pt) node[above left=0.3pt] {$N$};
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{2.2mm}
+\noindent\notebookicon\hspace{2mm}{\small\color{gray!85!black}\textit{Trình bày lời giải xuôi ý 2a) (đọc sơ đồ từ dưới lên trên — chia 2 cột):}}
+\dongkevoHaiCot{21}
+
+\pagefooter{1}
+
+\newpage
+
+% =============================================================================
+% TRANG 2: SƠ ĐỒ TƯ DUY, HÌNH VẼ & PHẦN TRÌNH BÀY 2 CỘT Ý 2b) (KL // AC)
+% =============================================================================
+\noindent
+\begin{tikzpicture}
+  \node[anchor=west, inner sep=0pt, font=\footnotesize\bfseries\color{bookred!85!black}] at (0,0) {CHUYÊN ĐỀ HÌNH HỌC 9+ \;\textbullet\; BÀI HÌNH 11 (TIẾP THEO)};
+  \node[anchor=east, inner sep=0pt, font=\bfseries\color{bookred}] at (\linewidth,0) {\Large\textbf{+}};
+  \draw[bookred!60, line width=0.7pt] (0,-0.25) -- (\linewidth,-0.25);
+\end{tikzpicture}
+
+\vspace{2.5mm}
+
+\noindent\textbf{\color{booknavy}2b) Gọi $K = OM \cap CE$, $L = MN \cap BD$. Chứng minh $KL \parallel AC$.}
+
+\vspace{2.0mm}
+
+\noindent
+\begin{minipage}[c]{0.62\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.88, transform shape, node distance=4.4mm and 2.4mm]
+  % Hàng đáy 2 ô mốc ngang
+  \node[fbox] (c4l) {$L \in MN$ (trung trực $DE$) $\Rightarrow LE = LD$\\[-0.5pt]{\scriptsize $\Rightarrow \widehat{LED}=\widehat{LDE}=\widehat{BDE}=\widehat{BCE}$ ($BCDE$ nội tiếp)}};
+  \node[fbox, right=2.6mm of c4l] (c4r) {$K \in OM$ (trung trực $BC$) $\Rightarrow KB = KC$\\[-0.5pt]{\scriptsize $\Rightarrow \widehat{KBC}=\widehat{KCB}=\widehat{BCE}$}};
+
+  \node[fbox, above=4.5mm of c4l] (c3l) {$\widehat{BLE} = 2\widehat{BCE}$\\[-0.5pt]{\scriptsize (góc ngoài $\triangle LED$; $L \in$ đoạn $BD$)}};
+  \node[fbox, above=4.5mm of c4r] (c3r) {$\widehat{BKE} = 2\widehat{BCE}$\\[-0.5pt]{\scriptsize (góc ngoài $\triangle KBC$; $K \in$ đoạn $CE$)}};
+
+  \node[faux, above=4.8mm of $(c3l.north)!0.5!(c3r.north)$] (c2) {Tứ giác $BELK$ nội tiếp đường tròn đường kính $BK$\\[-0.5pt]{\scriptsize ($\widehat{BLE}=\widehat{BKE}$ với $L, K$ cùng phía $BE$; và $\widehat{BEK}=90^\circ$)}};
+
+  \node[fbox, above=4.5mm of c2] (c1) {$\widehat{BLK} = 90^\circ \;\Longrightarrow\; KL \perp BD$ \;{\scriptsize (mà $AC \perp BD$)}};
+  \node[fgoal, above=4.5mm of c1] (c0) {$KL \parallel AC$};
+
+  \draw[farr] (c1.north) -- (c0.south);
+  \draw[farr] (c2.north) -- (c1.south);
+  \draw[farr] (c3l.north) -- ($(c2.south)+(-1.8,0)$);
+  \draw[farr] (c3r.north) -- ($(c2.south)+(1.8,0)$);
+  \draw[farr] (c4l.north) -- (c3l.south);
+  \draw[farr] (c4r.north) -- (c3r.south);
+\end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.36\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.95, font=\footnotesize]
+  \coordinate (O) at (0.0, 0.0);
+  \coordinate (A) at (-0.930, 1.994);
+  \coordinate (B) at (-1.994, -0.930);
+  \coordinate (C) at (1.994, -0.930);
+  \coordinate (D) at (0.000, 1.064);
+  \coordinate (E) at (-1.527, 0.352);
+  \coordinate (H) at (-0.930, 0.134);
+  \coordinate (M) at (0.000, -0.930);
+  \coordinate (N) at (-0.930, 1.064);
+  \coordinate (K) at (0.000, -0.204);
+  \coordinate (L) at (-0.634, 0.430);
+  \coordinate (MidBK) at (-0.997, -0.567); % tâm đường tròn đk BK qua B,E,L,K,M (r = 1.061)
+
+  % Đường tròn (O) mờ làm nền
+  \draw[black!35, line width=0.55pt] (O) circle (2.2);
+
+  % Tam giác ABC & đường cao BD, CE
+  \draw[black!75, line width=0.75pt] (A) -- (B) -- (C) -- cycle;
+  \draw[black!55, line width=0.6pt] (B) -- (D);
+  \draw[black!55, line width=0.6pt] (C) -- (E);
+  \draw[black!45, line width=0.55pt] (O) -- (M);
+  \draw[black!45, line width=0.55pt] (M) -- (N);
+
+  % Đường tròn đường kính BK qua B, E, L, K, M (xanh đứt)
+  \draw[auxblue!75, dashed, line width=0.75pt] (MidBK) circle (1.061);
+  \draw[auxblue, line width=0.8pt] (B) -- (K);
+  \draw[auxblue!85, line width=0.75pt] (L) -- (E);
+
+  % Đoạn KL // AC tô đỏ đậm
+  \draw[bookred, line width=1.1pt] (K) -- (L);
+
+  % Ký hiệu góc vuông tại L (BLK) và E (BEK)
+  \pic[draw=bookred, angle radius=1.7mm, line width=0.6pt] {right angle=B--L--K};
+  \pic[draw=auxblue, angle radius=1.6mm, line width=0.55pt] {right angle=B--E--K};
+
+  % Điểm & nhãn
+  \fill (O) circle (1.05pt) node[above right=0.5pt] {$O$};
+  \fill (A) circle (1.1pt) node[above=1pt] {$A$};
+  \fill (B) circle (1.15pt) node[below left=0.5pt] {$B$};
+  \fill (C) circle (1.15pt) node[below right=0.5pt] {$C$};
+  \fill (D) circle (1.1pt) node[above right=0.5pt] {$D$};
+  \fill[auxblue] (E) circle (1.2pt) node[above left=0.5pt] {$E$};
+  \fill (M) circle (1.1pt) node[below=1.5pt] {$M$};
+  \fill (N) circle (1.1pt) node[above left=0.3pt] {$N$};
+  \fill[bookred] (K) circle (1.25pt);
+  \node[font=\footnotesize\bfseries, text=bookred, fill=white, inner sep=0.4pt] at ($(K)+(0.24,-0.02)$) {$K$};
+  \fill[bookred] (L) circle (1.25pt);
+  \node[font=\footnotesize\bfseries, text=bookred, fill=white, inner sep=0.4pt] at ($(L)+(0.10,0.24)$) {$L$};
+\end{tikzpicture}
+\par\vspace{1.0mm}
+{\scriptsize\color{auxblue}\textit{Gợi ý: $B, E, L, K, M$ cùng thuộc đường tròn đường kính $BK \Rightarrow \widehat{BLK}=90^\circ$.}}
+\end{minipage}
+
+\vspace{2.2mm}
+\noindent\notebookicon\hspace{2mm}{\small\color{gray!85!black}\textit{Trình bày lời giải xuôi ý 2b) (đi ngược từ đáy sơ đồ lên đỉnh — chia 2 cột):}}
+\dongkevoHaiCot{25}
+
+\pagefooter{2}
+
+\end{document}
