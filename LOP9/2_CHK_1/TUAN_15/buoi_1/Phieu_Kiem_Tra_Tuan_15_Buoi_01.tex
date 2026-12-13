@@ -1,0 +1,368 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.6,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\dongkeHaiCot}[1]{%
+  \par\vspace{0.5mm}%
+  \noindent%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+  \hfill%
+  {\color{gray!60}\vrule}%
+  \hfill%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+}
+
+\newcommand{\oBaiTap}[3][19]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 9 - TUẦN 15 - BUỔI 1}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của căn thức $\sqrt{2x - 6}$ là: \shortans{x \ge 3}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(3 - \sqrt{5})^2} + \sqrt[3]{-8}$ là: \shortans{1 - \sqrt{5}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm lớn của phương trình $(x - 4)(2x + 3) = 0$ là: \shortans{4}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $3x - 12 \le 0$ là: \shortans{x \le 4}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 6, AC = 8$. Giá trị $\sin B$ là: \shortans{\dfrac{4}{5}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 10\text{ cm}, \widehat{B} = 30^\circ$. Độ dài $AC$ là: \shortans{5\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Trong $(O; 5\text{ cm})$, dây $AB$ cách $O$ là $3\text{ cm}$. Độ dài dây $AB$ là: \shortans{8\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $(O; 6\text{ cm})$ và đường thẳng $d$ cách $O$ là $4\text{ cm}$ có mấy điểm chung? \shortans{2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung tròn $60^\circ$ của đường tròn $(O; 6\text{ cm})$ là: \shortans{2\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn $60^\circ$ bán kính $R = 6\text{ cm}$ là: \shortans{6\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 2x + y = 8 \\ 3x - y = 7 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} + 2} - \dfrac{1}{x + 2\sqrt{x}}\right) : \dfrac{\sqrt{x} - 1}{2\sqrt{x} + 4}$ với $x > 0, x \ne 1$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Theo kế hoạch, hai tổ sản xuất phải làm tổng cộng $600$ sản phẩm. Khi thực hiện, tổ I vượt mức $10\%$ và tổ II vượt mức $20\%$ so với kế hoạch nên cả hai tổ làm được $680$ sản phẩm. Tính số sản phẩm mỗi tổ phải làm theo kế hoạch.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Từ điểm $M$ nằm ngoài đường tròn $(O; R)$, kẻ hai tiếp tuyến $MA, MB$ với $(O)$ ($A, B$ là các tiếp điểm). Gọi $H$ là giao điểm của $OM$ và $AB$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $M, A, O, B$ cùng thuộc một đường tròn và $OM \perp AB$ tại $H$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $OH \cdot OM = R^2$ và $MA^2 = MH \cdot MO$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của căn thức $\sqrt{3x - 12}$ là: \shortans{x \ge 4}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(4 - \sqrt{7})^2} + \sqrt[3]{-27}$ là: \shortans{1 - \sqrt{7}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm lớn của phương trình $(x - 5)(3x + 2) = 0$ là: \shortans{5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $2x - 10 \le 0$ là: \shortans{x \le 5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 8, AC = 6$. Giá trị $\sin B$ là: \shortans{\dfrac{3}{5}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 12\text{ cm}, \widehat{B} = 30^\circ$. Độ dài $AC$ là: \shortans{6\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Trong $(O; 10\text{ cm})$, dây $AB$ cách $O$ là $6\text{ cm}$. Độ dài dây $AB$ là: \shortans{16\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $(O; 5\text{ cm})$ và đường thẳng $d$ cách $O$ là $5\text{ cm}$ có mấy điểm chung? \shortans{1}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung tròn $90^\circ$ của đường tròn $(O; 8\text{ cm})$ là: \shortans{4\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn $90^\circ$ bán kính $R = 8\text{ cm}$ là: \shortans{16\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 3x + y = 10 \\ 2x - y = 5 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} + 1} - \dfrac{1}{x + \sqrt{x}}\right) : \dfrac{\sqrt{x} - 1}{2\sqrt{x} + 2}$ với $x > 0, x \ne 1$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Theo kế hoạch, hai tổ sản xuất phải làm tổng cộng $700$ sản phẩm. Khi thực hiện, tổ I vượt mức $10\%$ và tổ II vượt mức $15\%$ so với kế hoạch nên cả hai tổ làm được $790$ sản phẩm. Tính số sản phẩm mỗi tổ phải làm theo kế hoạch.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Từ điểm $S$ nằm ngoài đường tròn $(O; R)$, kẻ hai tiếp tuyến $SA, SB$ với $(O)$ ($A, B$ là các tiếp điểm). Gọi $K$ là giao điểm của $OS$ và $AB$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $S, A, O, B$ cùng thuộc một đường tròn và $OS \perp AB$ tại $K$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $OK \cdot OS = R^2$ và $SA^2 = SK \cdot SO$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của căn thức $\sqrt{4x - 20}$ là: \shortans{x \ge 5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(5 - \sqrt{6})^2} + \sqrt[3]{-64}$ là: \shortans{1 - \sqrt{6}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm lớn của phương trình $(x - 6)(2x + 5) = 0$ là: \shortans{6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $4x - 12 \le 0$ là: \shortans{x \le 3}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 5, AC = 12$. Giá trị $\sin B$ là: \shortans{\dfrac{12}{13}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 14\text{ cm}, \widehat{B} = 30^\circ$. Độ dài $AC$ là: \shortans{7\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Trong $(O; 13\text{ cm})$, dây $AB$ cách $O$ là $5\text{ cm}$. Độ dài dây $AB$ là: \shortans{24\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $(O; 4\text{ cm})$ và đường thẳng $d$ cách $O$ là $6\text{ cm}$ có mấy điểm chung? \shortans{0}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung tròn $120^\circ$ của đường tròn $(O; 6\text{ cm})$ là: \shortans{4\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn $120^\circ$ bán kính $R = 6\text{ cm}$ là: \shortans{12\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 4x + y = 11 \\ x - y = 4 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} + 3} - \dfrac{1}{x + 3\sqrt{x}}\right) : \dfrac{\sqrt{x} - 1}{3\sqrt{x} + 9}$ với $x > 0, x \ne 1$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Theo kế hoạch, hai tổ sản xuất phải làm tổng cộng $800$ sản phẩm. Khi thực hiện, tổ I vượt mức $15\%$ và tổ II vượt mức $20\%$ so với kế hoạch nên cả hai tổ làm được $940$ sản phẩm. Tính số sản phẩm mỗi tổ phải làm theo kế hoạch.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Từ điểm $P$ nằm ngoài đường tròn $(O; R)$, kẻ hai tiếp tuyến $PC, PD$ với $(O)$ ($C, D$ là các tiếp điểm). Gọi $I$ là giao điểm của $OP$ và $CD$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $P, C, O, D$ cùng thuộc một đường tròn và $OP \perp CD$ tại $I$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $OI \cdot OP = R^2$ và $PC^2 = PI \cdot PO$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của căn thức $\sqrt{5x - 10}$ là: \shortans{x \ge 2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(3 - \sqrt{2})^2} + \sqrt[3]{-1}$ là: \shortans{2 - \sqrt{2}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm lớn của phương trình $(x - 7)(4x + 1) = 0$ là: \shortans{7}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $5x - 30 \le 0$ là: \shortans{x \le 6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 12, AC = 5$. Giá trị $\sin B$ là: \shortans{\dfrac{5}{13}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 16\text{ cm}, \widehat{B} = 30^\circ$. Độ dài $AC$ là: \shortans{8\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Trong $(O; 5\text{ cm})$, dây $AB$ cách $O$ là $4\text{ cm}$. Độ dài dây $AB$ là: \shortans{6\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $(O; 7\text{ cm})$ và đường thẳng $d$ cách $O$ là $5\text{ cm}$ có mấy điểm chung? \shortans{2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung tròn $45^\circ$ của đường tròn $(O; 8\text{ cm})$ là: \shortans{2\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn $45^\circ$ bán kính $R = 8\text{ cm}$ là: \shortans{8\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} x + 2y = 8 \\ 3x - 2y = 8 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} + 4} - \dfrac{1}{x + 4\sqrt{x}}\right) : \dfrac{\sqrt{x} - 1}{4\sqrt{x} + 16}$ với $x > 0, x \ne 1$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Theo kế hoạch, hai tổ sản xuất phải làm tổng cộng $900$ sản phẩm. Khi thực hiện, tổ I vượt mức $10\%$ và tổ II vượt mức $20\%$ so với kế hoạch nên cả hai tổ làm được $1030$ sản phẩm. Tính số sản phẩm mỗi tổ phải làm theo kế hoạch.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Từ điểm $K$ nằm ngoài đường tròn $(O; R)$, kẻ hai tiếp tuyến $KE, KF$ với $(O)$ ($E, F$ là các tiếp điểm). Gọi $M$ là giao điểm của $OK$ và $EF$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $K, E, O, F$ cùng thuộc một đường tròn và $OK \perp EF$ tại $M$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $OM \cdot OK = R^2$ và $KE^2 = KM \cdot KO$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\end{document}

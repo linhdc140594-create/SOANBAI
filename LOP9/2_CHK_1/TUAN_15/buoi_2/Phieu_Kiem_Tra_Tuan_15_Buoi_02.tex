@@ -1,0 +1,368 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.6,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\dongkeHaiCot}[1]{%
+  \par\vspace{0.5mm}%
+  \noindent%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+  \hfill%
+  {\color{gray!60}\vrule}%
+  \hfill%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+}
+
+\newcommand{\oBaiTap}[3][19]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 9 - TUẦN 15 - BUỔI 2}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Trục căn thức ở mẫu biểu thức $\dfrac{6}{\sqrt{3}}$ ta được: \shortans{2\sqrt{3}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt[3]{27} - \sqrt[3]{-64}$ là: \shortans{7}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm $(x; y)$ của hệ $\begin{cases} x + y = 7 \\ x - y = 3 \end{cases}$ là: \shortans{(5; 2)}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $-2x + 8 > 0$ là: \shortans{x < 4}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của $\tan 45^\circ + \cos 60^\circ$ là: \shortans{\dfrac{3}{2}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 6\text{ cm}, \widehat{B} = 60^\circ$. Độ dài $BC$ là: \shortans{12\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $(O; 5\text{ cm})$ và $(O'; 3\text{ cm})$ tiếp xúc ngoài thì $OO'$ bằng: \shortans{8\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hai tiếp tuyến $MA, MB$ của $(O)$ có $\widehat{AMB} = 60^\circ$. Số đo $\widehat{AOB}$ là: \shortans{120^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Diện tích hình vành khuyên giới hạn bởi $(O; 5\text{ cm})$ và $(O; 3\text{ cm})$ là: \shortans{16\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Góc ở tâm chắn cung $AB$ là $80^\circ$. Góc nội tiếp chắn cung $AB$ là: \shortans{40^\circ}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 2x + 3y = 12 \\ x - y = 1 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{2}{\sqrt{x} - 2} - \dfrac{\sqrt{x} + 4}{x - 4}\right) : \dfrac{\sqrt{x}}{\sqrt{x} + 2}$ với $x > 0, x \ne 4$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Một ca nô chạy trên sông xuôi dòng $60\text{ km}$ và ngược dòng $60\text{ km}$ hết tổng thời gian $5$ giờ. Cũng trên khúc sông đó, ca nô chạy xuôi dòng $90\text{ km}$ và ngược dòng $40\text{ km}$ hết tổng thời gian $5$ giờ. Tính vận tốc riêng của ca nô và vận tốc dòng nước.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho nửa đường tròn tâm $O$ đường kính $AB = 2R$. Kẻ hai tiếp tuyến $Ax, By$ với nửa đường tròn ($Ax, By$ cùng thuộc nửa mặt phẳng bờ $AB$ chứa nửa đường tròn). Lấy điểm $M$ thuộc nửa đường tròn ($M \ne A, B$), tiếp tuyến tại $M$ cắt $Ax, By$ lần lượt tại $C$ và $D$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng $\widehat{COD} = 90^\circ$ và $CD = AC + BD$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $AC \cdot BD = R^2$ và đường tròn đường kính $CD$ tiếp xúc với $AB$ tại $O$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Trục căn thức ở mẫu biểu thức $\dfrac{10}{\sqrt{5}}$ ta được: \shortans{2\sqrt{5}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt[3]{64} - \sqrt[3]{-27}$ là: \shortans{7}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm $(x; y)$ của hệ $\begin{cases} x + y = 9 \\ x - y = 1 \end{cases}$ là: \shortans{(5; 4)}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $-3x + 15 > 0$ là: \shortans{x < 5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của $\tan 45^\circ + \sin 30^\circ$ là: \shortans{\dfrac{3}{2}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 7\text{ cm}, \widehat{B} = 60^\circ$. Độ dài $BC$ là: \shortans{14\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $(O; 7\text{ cm})$ và $(O'; 4\text{ cm})$ tiếp xúc ngoài thì $OO'$ bằng: \shortans{11\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hai tiếp tuyến $MA, MB$ của $(O)$ có $\widehat{AMB} = 70^\circ$. Số đo $\widehat{AOB}$ là: \shortans{110^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Diện tích hình vành khuyên giới hạn bởi $(O; 6\text{ cm})$ và $(O; 4\text{ cm})$ là: \shortans{20\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Góc ở tâm chắn cung $AB$ là $100^\circ$. Góc nội tiếp chắn cung $AB$ là: \shortans{50^\circ}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 3x + 2y = 14 \\ x - y = 3 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{2}{\sqrt{x} - 3} - \dfrac{\sqrt{x} + 6}{x - 9}\right) : \dfrac{\sqrt{x}}{\sqrt{x} + 3}$ với $x > 0, x \ne 9$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Một ca nô chạy trên sông xuôi dòng $48\text{ km}$ và ngược dòng $54\text{ km}$ hết tổng thời gian $5$ giờ. Cũng trên khúc sông đó, ca nô chạy xuôi dòng $72\text{ km}$ và ngược dòng $36\text{ km}$ hết tổng thời gian $5$ giờ. Tính vận tốc riêng của ca nô và vận tốc dòng nước.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho nửa đường tròn tâm $O$ đường kính $MN = 2R$. Kẻ hai tiếp tuyến $Mx, Ny$ với nửa đường tròn ($Mx, Ny$ cùng thuộc nửa mặt phẳng bờ $MN$ chứa nửa đường tròn). Lấy điểm $K$ thuộc nửa đường tròn ($K \ne M, N$), tiếp tuyến tại $K$ cắt $Mx, Ny$ lần lượt tại $P$ và $Q$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng $\widehat{POQ} = 90^\circ$ và $PQ = MP + NQ$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $MP \cdot NQ = R^2$ và đường tròn đường kính $PQ$ tiếp xúc với $MN$ tại $O$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Trục căn thức ở mẫu biểu thức $\dfrac{8}{\sqrt{2}}$ ta được: \shortans{4\sqrt{2}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt[3]{125} - \sqrt[3]{-8}$ là: \shortans{7}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm $(x; y)$ của hệ $\begin{cases} x + y = 8 \\ x - y = 4 \end{cases}$ là: \shortans{(6; 2)}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $-4x + 12 > 0$ là: \shortans{x < 3}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của $\cot 45^\circ + \cos 60^\circ$ là: \shortans{\dfrac{3}{2}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 8\text{ cm}, \widehat{B} = 60^\circ$. Độ dài $BC$ là: \shortans{16\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $(O; 9\text{ cm})$ và $(O'; 5\text{ cm})$ tiếp xúc trong thì $OO'$ bằng: \shortans{4\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hai tiếp tuyến $MA, MB$ của $(O)$ có $\widehat{AMB} = 50^\circ$. Số đo $\widehat{AOB}$ là: \shortans{130^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Diện tích hình vành khuyên giới hạn bởi $(O; 5\text{ cm})$ và $(O; 2\text{ cm})$ là: \shortans{21\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Góc ở tâm chắn cung $AB$ là $120^\circ$. Góc nội tiếp chắn cung $AB$ là: \shortans{60^\circ}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 2x + 5y = 16 \\ x - y = 1 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{2}{\sqrt{x} - 1} - \dfrac{\sqrt{x} + 2}{x - 1}\right) : \dfrac{\sqrt{x}}{\sqrt{x} + 1}$ với $x > 0, x \ne 1$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Một ca nô chạy trên sông xuôi dòng $50\text{ km}$ và ngược dòng $45\text{ km}$ hết tổng thời gian $5$ giờ. Cũng trên khúc sông đó, ca nô chạy xuôi dòng $75\text{ km}$ và ngược dòng $30\text{ km}$ hết tổng thời gian $5$ giờ. Tính vận tốc riêng của ca nô và vận tốc dòng nước.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho nửa đường tròn tâm $O$ đường kính $EF = 2R$. Kẻ hai tiếp tuyến $Ex, Fy$ với nửa đường tròn ($Ex, Fy$ cùng thuộc nửa mặt phẳng bờ $EF$ chứa nửa đường tròn). Lấy điểm $H$ thuộc nửa đường tròn ($H \ne E, F$), tiếp tuyến tại $H$ cắt $Ex, Fy$ lần lượt tại $A$ và $B$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng $\widehat{AOB} = 90^\circ$ và $AB = EA + FB$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $EA \cdot FB = R^2$ và đường tròn đường kính $AB$ tiếp xúc với $EF$ tại $O$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Trục căn thức ở mẫu biểu thức $\dfrac{12}{\sqrt{6}}$ ta được: \shortans{2\sqrt{6}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt[3]{8} - \sqrt[3]{-125}$ là: \shortans{7}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm $(x; y)$ của hệ $\begin{cases} x + y = 10 \\ x - y = 2 \end{cases}$ là: \shortans{(6; 4)}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $-5x + 30 > 0$ là: \shortans{x < 6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của $\cot 45^\circ + \sin 30^\circ$ là: \shortans{\dfrac{3}{2}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 9\text{ cm}, \widehat{B} = 60^\circ$. Độ dài $BC$ là: \shortans{18\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $(O; 10\text{ cm})$ và $(O'; 3\text{ cm})$ tiếp xúc trong thì $OO'$ bằng: \shortans{7\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hai tiếp tuyến $MA, MB$ của $(O)$ có $\widehat{AMB} = 80^\circ$. Số đo $\widehat{AOB}$ là: \shortans{100^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Diện tích hình vành khuyên giới hạn bởi $(O; 7\text{ cm})$ và $(O; 5\text{ cm})$ là: \shortans{24\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Góc ở tâm chắn cung $AB$ là $70^\circ$. Góc nội tiếp chắn cung $AB$ là: \shortans{35^\circ}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 3x + 4y = 20 \\ x - y = 2 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{2}{\sqrt{x} - 4} - \dfrac{\sqrt{x} + 8}{x - 16}\right) : \dfrac{\sqrt{x}}{\sqrt{x} + 4}$ với $x > 0, x \ne 16$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Một ca nô chạy trên sông xuôi dòng $72\text{ km}$ và ngược dòng $72\text{ km}$ hết tổng thời gian $5$ giờ. Cũng trên khúc sông đó, ca nô chạy xuôi dòng $108\text{ km}$ và ngược dòng $48\text{ km}$ hết tổng thời gian $5$ giờ. Tính vận tốc riêng của ca nô và vận tốc dòng nước.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho nửa đường tròn tâm $O$ đường kính $PQ = 2R$. Kẻ hai tiếp tuyến $Px, Qy$ với nửa đường tròn ($Px, Qy$ cùng thuộc nửa mặt phẳng bờ $PQ$ chứa nửa đường tròn). Lấy điểm $I$ thuộc nửa đường tròn ($I \ne P, Q$), tiếp tuyến tại $I$ cắt $Px, Qy$ lần lượt tại $C$ và $D$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng $\widehat{COD} = 90^\circ$ và $CD = PC + QD$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $PC \cdot QD = R^2$ và đường tròn đường kính $CD$ tiếp xúc với $PQ$ tại $O$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\end{document}

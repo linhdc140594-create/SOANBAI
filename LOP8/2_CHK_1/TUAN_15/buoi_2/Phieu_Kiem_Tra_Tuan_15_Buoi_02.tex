@@ -1,0 +1,418 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.8,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][6]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 8 - TUẦN 15 - BUỔI 2}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của phân thức $\tfrac{3x}{x^2 - 9}$ là: \shortans{x \ne \pm 3}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Rút gọn phân thức $\tfrac{6x^2y}{9xy^2}$ ta được: \shortans{\frac{2x}{3y}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Kết quả của phép cộng $\tfrac{2x + 1}{x - 3} + \tfrac{x - 10}{x - 3}$ là: \shortans{3}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Kết quả của phép trừ $\tfrac{5x}{x + 2} - \tfrac{3x - 4}{x + 2}$ là: \shortans{2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của phân thức $\tfrac{x^2 - 1}{x + 1}$ tại $x = 5$ là: \shortans{4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ ($MN \parallel BC$): $AM=4, MB=6, AN=6$. Tính $NC$: \shortans{9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle ABC$ ($DE \parallel BC$): $AD=3, AB=9, BC=15$. Tính $DE$: \shortans{5}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường trung bình $MN$ của $\triangle ABC$ dài $6{,}5\text{ cm}$. Cạnh $BC$: \shortans{13\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$, phân giác $AD$: $AB=6, AC=9, DB=4$. Tính $DC$: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} $\triangle ABC$, phân giác $AD$: $AB=8, AC=12, BC=10$. Tính $DB$: \shortans{4}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính và rút gọn các biểu thức sau (với ĐKXĐ):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{3x + 2}{x + 1} + \dfrac{x + 2}{x + 1}$} & \oBaiTap[6]{b)}{$\dfrac{x^2}{x - 2} - \dfrac{4}{x - 2}$} \\
+\hline
+\oBaiTap[6]{c)}{$\dfrac{x^2 - 9}{2x} \cdot \dfrac{4x^2}{x + 3}$} & \oBaiTap[6]{d)}{$\dfrac{x^2 - 4x + 4}{x + 5} : \dfrac{x - 2}{2x + 10}$} \\
+\hline
+\oBaiTap[6]{e)}{$\left(\dfrac{1}{x - 1} + \dfrac{1}{x + 1}\right) \cdot \dfrac{x^2 - 1}{2x}$} & \oBaiTap[6]{f)}{$\left(\dfrac{x}{x - 2} - \dfrac{2}{x + 2}\right) : \dfrac{x^2 + 4}{x^2 - 4}$} \\
+\hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Rút gọn, tính giá trị biểu thức (ý a--b) và tìm $x$ (ý c--d):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{Rút gọn rồi tính $A = \dfrac{x^2 - 4}{x^2 - 4x + 4}$ tại $x = 4$} & \oBaiTap[5]{b)}{Rút gọn $B = \dfrac{x}{x - 3} + \dfrac{3}{3 - x}$} \\
+\hline
+\oBaiTap[6]{c)}{Tìm $x$ biết $(x - 3)(2x + 5) = 0$} & \oBaiTap[6]{d)}{Tìm $x$ biết $\dfrac{x^2 - 9}{x - 3} = 0$ (ĐKXĐ: $x \ne 3$)} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle ABC$ có $AB = 6\text{ cm}, AC = 12\text{ cm}, BC = 15\text{ cm}$, đường phân giác $AD$ ($D \in BC$). Qua $D$ kẻ $DE \parallel AB$ ($E \in AC$).\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính độ dài các đoạn thẳng $DB, DC$ và $DE$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Chứng minh $\triangle ADE$ cân tại $E$ và $\dfrac{1}{AB} + \dfrac{1}{AC} = \dfrac{1}{DE}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho $a, b, c \ne 0$ thỏa mãn $a + b + c = 0$. Chứng minh $a^3 + b^3 + c^3 = 3abc$ và tính giá trị biểu thức $Q = \dfrac{a^2}{bc} + \dfrac{b^2}{ca} + \dfrac{c^2}{ab}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của phân thức $\tfrac{2x}{x^2 - 16}$ là: \shortans{x \ne \pm 4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Rút gọn phân thức $\tfrac{8x^2y}{12xy^2}$ ta được: \shortans{\frac{2x}{3y}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Kết quả của phép cộng $\tfrac{3x + 2}{x - 2} + \tfrac{x - 10}{x - 2}$ là: \shortans{4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Kết quả của phép trừ $\tfrac{4x}{x + 3} - \tfrac{2x - 6}{x + 3}$ là: \shortans{2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của phân thức $\tfrac{x^2 - 4}{x + 2}$ tại $x = 7$ là: \shortans{5}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ ($MN \parallel BC$): $AM=3, MB=6, AN=5$. Tính $NC$: \shortans{10}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle ABC$ ($DE \parallel BC$): $AD=4, AB=12, BC=18$. Tính $DE$: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường trung bình $MN$ của $\triangle ABC$ dài $7{,}5\text{ cm}$. Cạnh $BC$: \shortans{15\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$, phân giác $AD$: $AB=8, AC=12, DB=6$. Tính $DC$: \shortans{9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} $\triangle ABC$, phân giác $AD$: $AB=6, AC=9, BC=10$. Tính $DB$: \shortans{4}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính và rút gọn các biểu thức sau (với ĐKXĐ):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{2x + 3}{x + 2} + \dfrac{x + 3}{x + 2}$} & \oBaiTap[6]{b)}{$\dfrac{x^2}{x - 3} - \dfrac{9}{x - 3}$} \\
+\hline
+\oBaiTap[6]{c)}{$\dfrac{x^2 - 16}{3x} \cdot \dfrac{6x^2}{x + 4}$} & \oBaiTap[6]{d)}{$\dfrac{x^2 - 6x + 9}{x + 4} : \dfrac{x - 3}{3x + 12}$} \\
+\hline
+\oBaiTap[6]{e)}{$\left(\dfrac{1}{x - 2} + \dfrac{1}{x + 2}\right) \cdot \dfrac{x^2 - 4}{2x}$} & \oBaiTap[6]{f)}{$\left(\dfrac{x}{x - 3} - \dfrac{3}{x + 3}\right) : \dfrac{x^2 + 9}{x^2 - 9}$} \\
+\hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Rút gọn, tính giá trị biểu thức (ý a--b) và tìm $x$ (ý c--d):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{Rút gọn rồi tính $A = \dfrac{x^2 - 9}{x^2 - 6x + 9}$ tại $x = 6$} & \oBaiTap[5]{b)}{Rút gọn $B = \dfrac{x}{x - 4} + \dfrac{4}{4 - x}$} \\
+\hline
+\oBaiTap[6]{c)}{Tìm $x$ biết $(x + 4)(3x - 2) = 0$} & \oBaiTap[6]{d)}{Tìm $x$ biết $\dfrac{x^2 - 16}{x - 4} = 0$ (ĐKXĐ: $x \ne 4$)} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle ABC$ có $AB = 10\text{ cm}, AC = 15\text{ cm}, BC = 20\text{ cm}$, đường phân giác $AD$ ($D \in BC$). Qua $D$ kẻ $DE \parallel AB$ ($E \in AC$).\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính độ dài các đoạn thẳng $DB, DC$ và $DE$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Chứng minh $\triangle ADE$ cân tại $E$ và $\dfrac{1}{AB} + \dfrac{1}{AC} = \dfrac{1}{DE}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho $a, b, c \ne 0$ thỏa mãn $a + b + c = 0$. Chứng minh $a^3 + b^3 + c^3 = 3abc$ và tính giá trị biểu thức $Q = \dfrac{2a^2}{bc} + \dfrac{2b^2}{ca} + \dfrac{2c^2}{ab}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của phân thức $\tfrac{5x}{x^2 - 25}$ là: \shortans{x \ne \pm 5}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Rút gọn phân thức $\tfrac{10x^2y}{15xy^2}$ ta được: \shortans{\frac{2x}{3y}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Kết quả của phép cộng $\tfrac{4x + 1}{x - 1} + \tfrac{x - 6}{x - 1}$ là: \shortans{5}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Kết quả của phép trừ $\tfrac{5x}{x + 4} - \tfrac{2x - 12}{x + 4}$ là: \shortans{3}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của phân thức $\tfrac{x^2 - 9}{x + 3}$ tại $x = 8$ là: \shortans{5}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ ($MN \parallel BC$): $AM=5, MB=10, AN=4$. Tính $NC$: \shortans{8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle ABC$ ($DE \parallel BC$): $AD=5, AB=15, BC=21$. Tính $DE$: \shortans{7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường trung bình $MN$ của $\triangle ABC$ dài $8{,}5\text{ cm}$. Cạnh $BC$: \shortans{17\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$, phân giác $AD$: $AB=9, AC=12, DB=6$. Tính $DC$: \shortans{8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} $\triangle ABC$, phân giác $AD$: $AB=10, AC=15, BC=15$. Tính $DB$: \shortans{6}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính và rút gọn các biểu thức sau (với ĐKXĐ):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{4x + 5}{x + 3} + \dfrac{x + 10}{x + 3}$} & \oBaiTap[6]{b)}{$\dfrac{x^2}{x - 4} - \dfrac{16}{x - 4}$} \\
+\hline
+\oBaiTap[6]{c)}{$\dfrac{x^2 - 25}{4x} \cdot \dfrac{8x^2}{x + 5}$} & \oBaiTap[6]{d)}{$\dfrac{x^2 - 2x + 1}{x + 3} : \dfrac{x - 1}{4x + 12}$} \\
+\hline
+\oBaiTap[6]{e)}{$\left(\dfrac{1}{x - 3} + \dfrac{1}{x + 3}\right) \cdot \dfrac{x^2 - 9}{2x}$} & \oBaiTap[6]{f)}{$\left(\dfrac{x}{x - 1} - \dfrac{1}{x + 1}\right) : \dfrac{x^2 + 1}{x^2 - 1}$} \\
+\hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Rút gọn, tính giá trị biểu thức (ý a--b) và tìm $x$ (ý c--d):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{Rút gọn rồi tính $A = \dfrac{x^2 - 16}{x^2 - 8x + 16}$ tại $x = 6$} & \oBaiTap[5]{b)}{Rút gọn $B = \dfrac{x}{x - 5} + \dfrac{5}{5 - x}$} \\
+\hline
+\oBaiTap[6]{c)}{Tìm $x$ biết $(x - 5)(2x - 7) = 0$} & \oBaiTap[6]{d)}{Tìm $x$ biết $\dfrac{x^2 - 25}{x - 5} = 0$ (ĐKXĐ: $x \ne 5$)} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle ABC$ có $AB = 9\text{ cm}, AC = 18\text{ cm}, BC = 21\text{ cm}$, đường phân giác $AD$ ($D \in BC$). Qua $D$ kẻ $DE \parallel AB$ ($E \in AC$).\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính độ dài các đoạn thẳng $DB, DC$ và $DE$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Chứng minh $\triangle ADE$ cân tại $E$ và $\dfrac{1}{AB} + \dfrac{1}{AC} = \dfrac{1}{DE}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho $a, b, c \ne 0$ thỏa mãn $a + b + c = 0$. Chứng minh $a^3 + b^3 + c^3 = 3abc$ và tính giá trị biểu thức $Q = \dfrac{3a^2}{bc} + \dfrac{3b^2}{ca} + \dfrac{3c^2}{ab}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của phân thức $\tfrac{4x}{x^2 - 4}$ là: \shortans{x \ne \pm 2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Rút gọn phân thức $\tfrac{12x^2y}{18xy^2}$ ta được: \shortans{\frac{2x}{3y}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Kết quả của phép cộng $\tfrac{2x - 1}{x - 4} + \tfrac{x - 11}{x - 4}$ là: \shortans{3}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Kết quả của phép trừ $\tfrac{6x}{x + 1} - \tfrac{3x - 3}{x + 1}$ là: \shortans{3}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của phân thức $\tfrac{x^2 - 16}{x + 4}$ tại $x = 10$ là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ ($MN \parallel BC$): $AM=6, MB=9, AN=4$. Tính $NC$: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle ABC$ ($DE \parallel BC$): $AD=6, AB=18, BC=24$. Tính $DE$: \shortans{8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường trung bình $MN$ của $\triangle ABC$ dài $9{,}5\text{ cm}$. Cạnh $BC$: \shortans{19\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$, phân giác $AD$: $AB=10, AC=15, DB=8$. Tính $DC$: \shortans{12}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} $\triangle ABC$, phân giác $AD$: $AB=12, AC=18, BC=20$. Tính $DB$: \shortans{8}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính và rút gọn các biểu thức sau (với ĐKXĐ):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{3x + 4}{x + 2} + \dfrac{x + 4}{x + 2}$} & \oBaiTap[6]{b)}{$\dfrac{x^2}{x - 5} - \dfrac{25}{x - 5}$} \\
+\hline
+\oBaiTap[6]{c)}{$\dfrac{x^2 - 4}{5x} \cdot \dfrac{10x^2}{x + 2}$} & \oBaiTap[6]{d)}{$\dfrac{x^2 - 8x + 16}{x + 2} : \dfrac{x - 4}{5x + 10}$} \\
+\hline
+\oBaiTap[6]{e)}{$\left(\dfrac{1}{x - 4} + \dfrac{1}{x + 4}\right) \cdot \dfrac{x^2 - 16}{2x}$} & \oBaiTap[6]{f)}{$\left(\dfrac{x}{x - 4} - \dfrac{4}{x + 4}\right) : \dfrac{x^2 + 16}{x^2 - 16}$} \\
+\hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Rút gọn, tính giá trị biểu thức (ý a--b) và tìm $x$ (ý c--d):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{Rút gọn rồi tính $A = \dfrac{x^2 - 25}{x^2 - 10x + 25}$ tại $x = 7$} & \oBaiTap[5]{b)}{Rút gọn $B = \dfrac{x}{x - 6} + \dfrac{6}{6 - x}$} \\
+\hline
+\oBaiTap[6]{c)}{Tìm $x$ biết $(x + 6)(4x - 3) = 0$} & \oBaiTap[6]{d)}{Tìm $x$ biết $\dfrac{x^2 - 36}{x - 6} = 0$ (ĐKXĐ: $x \ne 6$)} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle ABC$ có $AB = 12\text{ cm}, AC = 24\text{ cm}, BC = 27\text{ cm}$, đường phân giác $AD$ ($D \in BC$). Qua $D$ kẻ $DE \parallel AB$ ($E \in AC$).\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính độ dài các đoạn thẳng $DB, DC$ và $DE$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Chứng minh $\triangle ADE$ cân tại $E$ và $\dfrac{1}{AB} + \dfrac{1}{AC} = \dfrac{1}{DE}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho $a, b, c \ne 0$ thỏa mãn $a + b + c = 0$. Chứng minh $a^3 + b^3 + c^3 = 3abc$ và tính giá trị biểu thức $Q = \dfrac{4a^2}{bc} + \dfrac{4b^2}{ca} + \dfrac{4c^2}{ab}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\end{document}

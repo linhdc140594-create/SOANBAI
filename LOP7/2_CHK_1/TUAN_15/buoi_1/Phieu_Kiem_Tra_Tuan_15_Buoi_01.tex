@@ -1,0 +1,418 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.8,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][6]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 7 - TUẦN 15 - BUỔI 1}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Giá trị của biểu thức $\sqrt{64} + |-12|$ là: \shortans{20}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kết quả của phép tính $\left(-\tfrac{1}{2}\right)^3 \cdot 16$ là: \shortans{-2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số hữu tỉ $x$ thỏa mãn $\tfrac{x}{6} = \tfrac{-5}{3}$ là: \shortans{-10}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Số hữu tỉ $x$ thỏa mãn $\tfrac{12}{x} = \tfrac{4}{5}$ là: \shortans{15}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị dương của $x$ thỏa mãn $\tfrac{x}{4} = \tfrac{9}{x}$ là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Cho $\tfrac{x}{3} = \tfrac{y}{5}$ và $x + y = 32$. Giá trị của $x$ là: \shortans{12}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Cho $\tfrac{x}{2} = \tfrac{y}{3} = \tfrac{z}{4}$ và $x + y + z = 45$. Giá trị của $z$ là: \shortans{20}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Làm tròn số $12{,}468$ đến chữ số thập phân thứ nhất ta được: \shortans{12,5}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Tam giác $ABC$ có $\widehat{A} = 50^\circ, \widehat{B} = 65^\circ$. Số đo góc $\widehat{C}$ là: \shortans{65^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=45^\circ, \widehat{B}=75^\circ$) bằng: \shortans{120^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{3}{7} + \left(-\dfrac{5}{9}\right) + \dfrac{4}{7} - \dfrac{4}{9}$} & \oBaiTap[6]{b)}{$\dfrac{5}{11} \cdot \dfrac{-7}{13} + \dfrac{5}{11} \cdot \dfrac{-6}{13} + \dfrac{5}{11}$} \\
+\hline
+\oBaiTap[6]{c)}{$\left(\dfrac{1}{2}\right)^2 \cdot 12 - \sqrt{49} + \left|-\dfrac{3}{2}\right| \cdot 2$} & \oBaiTap[6]{d)}{$\dfrac{4^3 \cdot 9^2}{6^4 \cdot 2^2}$} \\
+\hline
+\oBaiTap[6]{e)}{$1{,}5 - \left(\dfrac{3}{4} - \dfrac{5}{2}\right) + \sqrt{0{,}25}$} & \oBaiTap[6]{f)}{$\left|-\dfrac{2}{3}\right| : \dfrac{4}{9} - \left(-\dfrac{1}{2}\right)^2 \cdot 8 + \sqrt{16}$} \\
+\hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$ (và $y$ nếu có), biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$\dfrac{2}{3}x - \dfrac{1}{2} = \dfrac{5}{6}$} & \oBaiTap[5]{b)}{$\dfrac{2x - 1}{5} = \dfrac{3}{1}$} \\
+\hline
+\oBaiTap[6]{c)}{$|2x - 3| = 7$} & \oBaiTap[6]{d)}{$\dfrac{x}{3} = \dfrac{y}{4}$ và $2x + y = 30$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Hưởng ứng phong trào Tết trồng cây, ba lớp 7A, 7B, 7C trồng được tổng cộng $180$ cây xanh. Biết số cây trồng được của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $4; 5; 6$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính số cây xanh mỗi lớp 7A, 7B, 7C đã trồng.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Hỏi lớp 7C trồng nhiều hơn lớp 7A bao nhiêu phần trăm số cây của lớp 7A?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho tỉ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$ ($a,b,c,d \ne 0$ và các mẫu số đều khác $0$). Chứng minh rằng $\dfrac{2a + 3b}{2a - 3b} = \dfrac{2c + 3d}{2c - 3d}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Giá trị của biểu thức $\sqrt{81} + |-15|$ là: \shortans{24}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kết quả của phép tính $\left(-\tfrac{1}{3}\right)^2 \cdot 27$ là: \shortans{3}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số hữu tỉ $x$ thỏa mãn $\tfrac{x}{8} = \tfrac{-3}{4}$ là: \shortans{-6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Số hữu tỉ $x$ thỏa mãn $\tfrac{15}{x} = \tfrac{5}{7}$ là: \shortans{21}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị dương của $x$ thỏa mãn $\tfrac{x}{2} = \tfrac{18}{x}$ là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Cho $\tfrac{x}{4} = \tfrac{y}{5}$ và $x + y = 36$. Giá trị của $x$ là: \shortans{16}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Cho $\tfrac{x}{3} = \tfrac{y}{4} = \tfrac{z}{5}$ và $x + y + z = 60$. Giá trị của $z$ là: \shortans{25}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Làm tròn số $18{,}742$ đến chữ số thập phân thứ nhất ta được: \shortans{18,7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Tam giác $ABC$ có $\widehat{A} = 40^\circ, \widehat{B} = 70^\circ$. Số đo góc $\widehat{C}$ là: \shortans{70^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=55^\circ, \widehat{B}=60^\circ$) bằng: \shortans{115^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{5}{8} + \left(-\dfrac{4}{7}\right) + \dfrac{3}{8} - \dfrac{3}{7}$} & \oBaiTap[6]{b)}{$\dfrac{7}{12} \cdot \dfrac{-5}{9} + \dfrac{7}{12} \cdot \dfrac{-4}{9} + \dfrac{7}{12}$} \\
+\hline
+\oBaiTap[6]{c)}{$\left(\dfrac{1}{3}\right)^2 \cdot 18 - \sqrt{36} + \left|-\dfrac{5}{2}\right| \cdot 2$} & \oBaiTap[6]{d)}{$\dfrac{8^2 \cdot 9^3}{6^4 \cdot 3^2}$} \\
+\hline
+\oBaiTap[6]{e)}{$2{,}5 - \left(\dfrac{1}{4} - \dfrac{3}{2}\right) + \sqrt{0{,}25}$} & \oBaiTap[6]{f)}{$\left|-\dfrac{3}{4}\right| : \dfrac{9}{8} - \left(-\dfrac{1}{2}\right)^2 \cdot 12 + \sqrt{25}$} \\
+\hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$ (và $y$ nếu có), biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$\dfrac{3}{4}x - \dfrac{1}{2} = \dfrac{7}{4}$} & \oBaiTap[5]{b)}{$\dfrac{3x - 2}{4} = \dfrac{5}{2}$} \\
+\hline
+\oBaiTap[6]{c)}{$|2x + 1| = 9$} & \oBaiTap[6]{d)}{$\dfrac{x}{2} = \dfrac{y}{5}$ và $2x + y = 27$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Hưởng ứng phong trào quyên góp sách thư viện, ba lớp 7A, 7B, 7C quyên góp được tổng cộng $180$ quyển sách. Biết số sách của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $3; 4; 5$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính số quyển sách mỗi lớp 7A, 7B, 7C đã quyên góp.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Hỏi lớp 7C quyên góp nhiều hơn lớp 7B bao nhiêu phần trăm số sách của lớp 7B?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho tỉ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$ ($a,b,c,d \ne 0$ và các mẫu số đều khác $0$). Chứng minh rằng $\dfrac{3a + 2b}{3a - 2b} = \dfrac{3c + 2d}{3c - 2d}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Giá trị của biểu thức $\sqrt{49} + |-18|$ là: \shortans{25}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kết quả của phép tính $\left(-\tfrac{1}{2}\right)^4 \cdot 32$ là: \shortans{2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số hữu tỉ $x$ thỏa mãn $\tfrac{x}{9} = \tfrac{-4}{3}$ là: \shortans{-12}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Số hữu tỉ $x$ thỏa mãn $\tfrac{18}{x} = \tfrac{6}{5}$ là: \shortans{15}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị dương của $x$ thỏa mãn $\tfrac{x}{3} = \tfrac{27}{x}$ là: \shortans{9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Cho $\tfrac{x}{2} = \tfrac{y}{7}$ và $x + y = 45$. Giá trị của $x$ là: \shortans{10}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Cho $\tfrac{x}{2} = \tfrac{y}{5} = \tfrac{z}{3}$ và $x + y + z = 50$. Giá trị của $y$ là: \shortans{25}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Làm tròn số $24{,}356$ đến chữ số thập phân thứ nhất ta được: \shortans{24,4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Tam giác $ABC$ có $\widehat{A} = 55^\circ, \widehat{B} = 65^\circ$. Số đo góc $\widehat{C}$ là: \shortans{60^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=65^\circ, \widehat{B}=50^\circ$) bằng: \shortans{115^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{4}{9} + \left(-\dfrac{3}{5}\right) + \dfrac{5}{9} - \dfrac{2}{5}$} & \oBaiTap[6]{b)}{$\dfrac{3}{10} \cdot \dfrac{-8}{11} + \dfrac{3}{10} \cdot \dfrac{-3}{11} + \dfrac{3}{10}$} \\
+\hline
+\oBaiTap[6]{c)}{$\left(\dfrac{1}{2}\right)^2 \cdot 20 - \sqrt{64} + \left|-\dfrac{7}{2}\right| \cdot 2$} & \oBaiTap[6]{d)}{$\dfrac{4^4 \cdot 3^4}{6^4 \cdot 2^2}$} \\
+\hline
+\oBaiTap[6]{e)}{$3{,}5 - \left(\dfrac{3}{4} - \dfrac{3}{2}\right) + \sqrt{0{,}25}$} & \oBaiTap[6]{f)}{$\left|-\dfrac{4}{5}\right| : \dfrac{8}{15} - \left(-\dfrac{1}{3}\right)^2 \cdot 18 + \sqrt{9}$} \\
+\hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$ (và $y$ nếu có), biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$\dfrac{4}{5}x - \dfrac{3}{5} = 1$} & \oBaiTap[5]{b)}{$\dfrac{2x + 3}{5} = \dfrac{9}{3}$} \\
+\hline
+\oBaiTap[6]{c)}{$|3x - 2| = 7$} & \oBaiTap[6]{d)}{$\dfrac{x}{4} = \dfrac{y}{3}$ và $2x + y = 33$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Hưởng ứng phong trào thu gom giấy vụn, ba lớp 7A, 7B, 7C thu gom được tổng cộng $180\text{ kg}$ giấy. Biết khối lượng giấy của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $5; 6; 7$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính khối lượng giấy vụn mỗi lớp 7A, 7B, 7C đã thu gom.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Hỏi lớp 7C thu gom nhiều hơn lớp 7A bao nhiêu phần trăm khối lượng của lớp 7A?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho tỉ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$ ($a,b,c,d \ne 0$ và các mẫu số đều khác $0$). Chứng minh rằng $\dfrac{5a + 2b}{5a - 2b} = \dfrac{5c + 2d}{5c - 2d}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Giá trị của biểu thức $\sqrt{100} + |-14|$ là: \shortans{24}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kết quả của phép tính $\left(-\tfrac{1}{3}\right)^3 \cdot 54$ là: \shortans{-2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số hữu tỉ $x$ thỏa mãn $\tfrac{x}{10} = \tfrac{-3}{5}$ là: \shortans{-6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Số hữu tỉ $x$ thỏa mãn $\tfrac{24}{x} = \tfrac{8}{3}$ là: \shortans{9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị dương của $x$ thỏa mãn $\tfrac{x}{4} = \tfrac{16}{x}$ là: \shortans{8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Cho $\tfrac{x}{5} = \tfrac{y}{3}$ và $x + y = 40$. Giá trị của $x$ là: \shortans{25}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Cho $\tfrac{x}{4} = \tfrac{y}{3} = \tfrac{z}{2}$ và $x + y + z = 54$. Giá trị của $x$ là: \shortans{24}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Làm tròn số $31{,}684$ đến chữ số thập phân thứ nhất ta được: \shortans{31,7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Tam giác $ABC$ có $\widehat{A} = 70^\circ, \widehat{B} = 55^\circ$. Số đo góc $\widehat{C}$ là: \shortans{55^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=50^\circ, \widehat{B}=80^\circ$) bằng: \shortans{130^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{6}{11} + \left(-\dfrac{2}{7}\right) + \dfrac{5}{11} - \dfrac{5}{7}$} & \oBaiTap[6]{b)}{$\dfrac{4}{9} \cdot \dfrac{-6}{13} + \dfrac{4}{9} \cdot \dfrac{-7}{13} + \dfrac{4}{9}$} \\
+\hline
+\oBaiTap[6]{c)}{$\left(\dfrac{1}{2}\right)^2 \cdot 16 - \sqrt{81} + \left|-\dfrac{9}{2}\right| \cdot 2$} & \oBaiTap[6]{d)}{$\dfrac{2^6 \cdot 9^2}{6^4 \cdot 2^2}$} \\
+\hline
+\oBaiTap[6]{e)}{$4{,}5 - \left(\dfrac{5}{4} - \dfrac{5}{2}\right) + \sqrt{0{,}25}$} & \oBaiTap[6]{f)}{$\left|-\dfrac{5}{6}\right| : \dfrac{10}{9} - \left(-\dfrac{1}{2}\right)^2 \cdot 16 + \sqrt{36}$} \\
+\hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$ (và $y$ nếu có), biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$\dfrac{5}{6}x - \dfrac{1}{3} = \dfrac{4}{3}$} & \oBaiTap[5]{b)}{$\dfrac{3x + 2}{5} = \dfrac{8}{2}$} \\
+\hline
+\oBaiTap[6]{c)}{$|2x - 5| = 9$} & \oBaiTap[6]{d)}{$\dfrac{x}{5} = \dfrac{y}{2}$ và $2x + y = 36$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Hưởng ứng phong trào ủng hộ đồng bào vùng cao, ba lớp 7A, 7B, 7C quyên góp được tổng cộng $180$ chiếc áo ấm. Biết số áo của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $3; 5; 7$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính số chiếc áo ấm mỗi lớp 7A, 7B, 7C đã quyên góp.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Hỏi lớp 7C quyên góp nhiều hơn lớp 7B bao nhiêu phần trăm số áo của lớp 7B?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho tỉ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$ ($a,b,c,d \ne 0$ và các mẫu số đều khác $0$). Chứng minh rằng $\dfrac{4a + 3b}{4a - 3b} = \dfrac{4c + 3d}{4c - 3d}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\end{document}
