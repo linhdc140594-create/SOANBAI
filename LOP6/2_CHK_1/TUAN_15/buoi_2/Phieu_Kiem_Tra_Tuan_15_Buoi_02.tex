@@ -4,7 +4,8 @@
 \usepackage{tabularx}
 \usepackage{tikz}
 \usepackage{xcolor}
-\usepackage[top=0.6cm, bottom=0.6cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
 \usepackage[dethi]{ex_test}
 
 \SAOPTN{widthSA=2.8,heightSA=0.62}
@@ -28,13 +29,27 @@
   \dongke{#1}%
 }
 
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
 \begin{document}
-\pagestyle{empty}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 6 - TUẦN 15 - BUỔI 2}}
 % ==================== MA DE 101 - TRANG 1/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 6 - TUẦN 15 - BUỔI 2} & \textbf{Mã đề: 101 - Trang 1/2} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
 \hline
 \end{tabularx}
 
@@ -77,9 +92,9 @@
 \newpage
 % ==================== MA DE 101 - TRANG 2/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\centering\textbf{TOÁN 6 - TUẦN 15 - BUỔI 2 | Mã đề: 101 - Trang 2/2} \tabularnewline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
 \hline
 \end{tabularx}
 
@@ -107,7 +122,7 @@
 \textbf{a) (1,0 điểm)} Tính diện tích mảnh vườn và diện tích phần đất dùng để trồng cỏ.\par\vspace{0.3mm}
 \textbf{b) (1,0 điểm)} Biết giá trồng cỏ là $50\,000\text{ đồng/m}^2$. Tính tổng số tiền bác Bình phải trả để trồng cỏ hết phần đất còn lại.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{10}
+\noindent\textit{Bài giải:}\dongke{9}
 \\ \hline
 \end{tabularx}
 
@@ -119,15 +134,15 @@
 \vspace{0.4mm}
 \textbf{Câu 14 (0,5 điểm).} Tìm tất cả các cặp số nguyên $(x; y)$ thỏa mãn $xy + 2x + 3y = 1$.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{8}
+\noindent\textit{Bài giải:}\dongke{7}
 \\ \hline
 \end{tabularx}
 \newpage
 % ==================== MA DE 102 - TRANG 1/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 6 - TUẦN 15 - BUỔI 2} & \textbf{Mã đề: 102 - Trang 1/2} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
 \hline
 \end{tabularx}
 
@@ -170,9 +185,9 @@
 \newpage
 % ==================== MA DE 102 - TRANG 2/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\centering\textbf{TOÁN 6 - TUẦN 15 - BUỔI 2 | Mã đề: 102 - Trang 2/2} \tabularnewline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
 \hline
 \end{tabularx}
 
@@ -200,7 +215,7 @@
 \textbf{a) (1,0 điểm)} Tính diện tích mảnh vườn và diện tích phần đất dùng để trồng cỏ.\par\vspace{0.3mm}
 \textbf{b) (1,0 điểm)} Biết giá trồng cỏ là $60\,000\text{ đồng/m}^2$. Tính tổng số tiền bác Nam phải trả để trồng cỏ hết phần đất còn lại.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{10}
+\noindent\textit{Bài giải:}\dongke{9}
 \\ \hline
 \end{tabularx}
 
@@ -212,15 +227,15 @@
 \vspace{0.4mm}
 \textbf{Câu 14 (0,5 điểm).} Tìm tất cả các cặp số nguyên $(x; y)$ thỏa mãn $xy + 3x + 2y = 1$.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{8}
+\noindent\textit{Bài giải:}\dongke{7}
 \\ \hline
 \end{tabularx}
 \newpage
 % ==================== MA DE 103 - TRANG 1/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 6 - TUẦN 15 - BUỔI 2} & \textbf{Mã đề: 103 - Trang 1/2} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
 \hline
 \end{tabularx}
 
@@ -263,9 +278,9 @@
 \newpage
 % ==================== MA DE 103 - TRANG 2/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\centering\textbf{TOÁN 6 - TUẦN 15 - BUỔI 2 | Mã đề: 103 - Trang 2/2} \tabularnewline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
 \hline
 \end{tabularx}
 
@@ -293,7 +308,7 @@
 \textbf{a) (1,0 điểm)} Tính diện tích mảnh vườn và diện tích phần đất dùng để trồng cỏ.\par\vspace{0.3mm}
 \textbf{b) (1,0 điểm)} Biết giá trồng cỏ là $45\,000\text{ đồng/m}^2$. Tính tổng số tiền bác Hùng phải trả để trồng cỏ hết phần đất còn lại.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{10}
+\noindent\textit{Bài giải:}\dongke{9}
 \\ \hline
 \end{tabularx}
 
@@ -305,15 +320,15 @@
 \vspace{0.4mm}
 \textbf{Câu 14 (0,5 điểm).} Tìm tất cả các cặp số nguyên $(x; y)$ thỏa mãn $xy + 2x + 5y = -3$.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{8}
+\noindent\textit{Bài giải:}\dongke{7}
 \\ \hline
 \end{tabularx}
 \newpage
 % ==================== MA DE 104 - TRANG 1/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU KIỂM TRA ĐỊNH KỲ TOÁN 6 - TUẦN 15 - BUỔI 2} & \textbf{Mã đề: 104 - Trang 1/2} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
 \hline
 \end{tabularx}
 
@@ -356,9 +371,9 @@
 \newpage
 % ==================== MA DE 104 - TRANG 2/2 ====================
 \noindent
-\begin{tabularx}{\linewidth}{|X|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\centering\textbf{TOÁN 6 - TUẦN 15 - BUỔI 2 | Mã đề: 104 - Trang 2/2} \tabularnewline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
 \hline
 \end{tabularx}
 
@@ -386,7 +401,7 @@
 \textbf{a) (1,0 điểm)} Tính diện tích mảnh vườn và diện tích phần đất dùng để trồng cỏ.\par\vspace{0.3mm}
 \textbf{b) (1,0 điểm)} Biết giá trồng cỏ là $55\,000\text{ đồng/m}^2$. Tính tổng số tiền bác Sơn phải trả để trồng cỏ hết phần đất còn lại.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{10}
+\noindent\textit{Bài giải:}\dongke{9}
 \\ \hline
 \end{tabularx}
 
@@ -398,7 +413,7 @@
 \vspace{0.4mm}
 \textbf{Câu 14 (0,5 điểm).} Tìm tất cả các cặp số nguyên $(x; y)$ thỏa mãn $xy + 3x + 4y = -5$.\par
 \vspace{0.4mm}
-\noindent\textit{Bài giải:}\dongke{8}
+\noindent\textit{Bài giải:}\dongke{7}
 \\ \hline
 \end{tabularx}
 \end{document}
