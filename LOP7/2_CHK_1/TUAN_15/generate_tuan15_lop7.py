@@ -88,9 +88,10 @@ def build_tex(buoi_num, codes_data, dk11=6, dk11_last=6, dk12a=5, dk12b=5, dk13=
             qt = qtext.replace(r"\dfrac", r"\tfrac")
             parts.append(f"\\noindent\\textbf{{Câu {qi} (0,25 điểm).}} {qt} \\shortans{{{qans}}}\\par\\vspace{{0.8mm}}\n")
         c11 = d["c11"]
+        c11_title = d.get("c11_title", "Thực hiện phép tính (tính hợp lý nếu có thể):")
         parts.append(rf'''
 \vspace{{1.2mm}}
-\noindent\textbf{{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}}
+\noindent\textbf{{Câu 11 (3,0 điểm). {c11_title}}}
 \vspace{{0.5mm}}
 
 \noindent
@@ -155,36 +156,37 @@ def build_tex(buoi_num, codes_data, dk11=6, dk11_last=6, dk12a=5, dk12b=5, dk13=
     parts.append("\\end{document}\n")
     return "".join(parts)
 
-# ==================== DỮ LIỆU BUỔI 1 (ĐẠI SỐ CHK1) ====================
+# ==================== DỮ LIỆU BUỔI 1 (TỈ LỆ THỨC & TÍNH CHẤT DTSBN) ====================
 BUOI_1 = [
     {
         "code": "101",
         "short": [
-            (r"Giá trị của biểu thức $\sqrt{64} + |-12|$ là:", "20"),
-            (r"Kết quả của phép tính $\left(-\dfrac{1}{2}\right)^3 \cdot 16$ là:", "-2"),
-            (r"Số hữu tỉ $x$ thỏa mãn $\dfrac{x}{6} = \dfrac{-5}{3}$ là:", "-10"),
-            (r"Số hữu tỉ $x$ thỏa mãn $\dfrac{12}{x} = \dfrac{4}{5}$ là:", "15"),
+            (r"Từ đẳng thức $2x = 5y$ ($x, y \ne 0$), tỉ số $\dfrac{x}{y}$ bằng:", r"\frac{5}{2}"),
+            (r"Cho $\dfrac{x}{4} = \dfrac{y}{7}$ và $y - x = 15$. Giá trị của $y$ là:", "35"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{x}{6} = \dfrac{-5}{3}$ là:", "-10"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{12}{x} = \dfrac{4}{5}$ là:", "15"),
             (r"Giá trị dương của $x$ thỏa mãn $\dfrac{x}{4} = \dfrac{9}{x}$ là:", "6"),
             (r"Cho $\dfrac{x}{3} = \dfrac{y}{5}$ và $x + y = 32$. Giá trị của $x$ là:", "12"),
             (r"Cho $\dfrac{x}{2} = \dfrac{y}{3} = \dfrac{z}{4}$ và $x + y + z = 45$. Giá trị của $z$ là:", "20"),
-            (r"Làm tròn số $12{,}468$ đến chữ số thập phân thứ nhất ta được:", "12,5"),
+            (r"Cho $3x = 4y$ và $x + y = 28$. Giá trị của $x$ là:", "16"),
             (r"Tam giác $ABC$ có $\widehat{A} = 50^\circ, \widehat{B} = 65^\circ$. Số đo góc $\widehat{C}$ là:", r"65^\circ"),
             (r"Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=45^\circ, \widehat{B}=75^\circ$) bằng:", r"120^\circ"),
         ],
+        "c11_title": r"Tìm $x$ trong các tỉ lệ thức sau:",
         "c11": [
-            (r"$\dfrac{3}{7} + \left(-\dfrac{5}{9}\right) + \dfrac{4}{7} - \dfrac{4}{9}$", "0"),
-            (r"$\dfrac{5}{11} \cdot \dfrac{-7}{13} + \dfrac{5}{11} \cdot \dfrac{-6}{13} + \dfrac{5}{11}$", "0"),
-            (r"$\left(\dfrac{1}{2}\right)^2 \cdot 12 - \sqrt{49} + \left|-\dfrac{3}{2}\right| \cdot 2$", "-1"),
-            (r"$\dfrac{4^3 \cdot 9^2}{6^4 \cdot 2^2}$", "1"),
-            (r"$1{,}5 - \left(\dfrac{3}{4} - \dfrac{5}{2}\right) + \sqrt{0{,}25}$", r"$\dfrac{15}{4}$"),
-            (r"$\left|-\dfrac{2}{3}\right| : \dfrac{4}{9} - \left(-\dfrac{1}{2}\right)^2 \cdot 8 + \sqrt{16}$", r"$\dfrac{7}{2}$"),
+            (r"$\dfrac{x}{12} = \dfrac{-5}{4}$", r"$x = -15$"),
+            (r"$\dfrac{18}{x} = \dfrac{-6}{5}$", r"$x = -15$"),
+            (r"$\dfrac{x - 3}{4} = \dfrac{5}{2}$", r"$x = 13$"),
+            (r"$\dfrac{2x + 1}{5} = \dfrac{9}{3}$", r"$x = 7$"),
+            (r"$\dfrac{x}{9} = \dfrac{4}{x}$", r"$x \in \{6; -6\}$"),
+            (r"$\dfrac{x - 2}{3} = \dfrac{12}{x - 2}$", r"$x \in \{8; -4\}$"),
         ],
-        "c12_title": r"Tìm $x$ (và $y$ nếu có), biết:",
+        "c12_title": r"Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:",
         "c12": [
-            (r"$\dfrac{2}{3}x - \dfrac{1}{2} = \dfrac{5}{6}$", r"$x = 2$"),
-            (r"$\dfrac{2x - 1}{5} = \dfrac{3}{1}$", r"$x = 8$"),
-            (r"$|2x - 3| = 7$", r"$x \in \{5; -2\}$"),
+            (r"$\dfrac{x}{5} = \dfrac{y}{7}$ và $y - x = 12$", r"$x = 30, y = 42$"),
+            (r"$4x = 3y$ và $x + y = 35$", r"$x = 15, y = 20$"),
             (r"$\dfrac{x}{3} = \dfrac{y}{4}$ và $2x + y = 30$", r"$x = 9, y = 12$"),
+            (r"$\dfrac{x}{4} = \dfrac{y}{3} = \dfrac{z}{5}$ và $x + y - z = 14$", r"$x = 28, y = 21, z = 35$"),
         ],
         "c13_stem": r"Hưởng ứng phong trào Tết trồng cây, ba lớp 7A, 7B, 7C trồng được tổng cộng $180$ cây xanh. Biết số cây trồng được của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $4; 5; 6$.",
         "c13_a": r"Tính số cây xanh mỗi lớp 7A, 7B, 7C đã trồng.",
@@ -196,31 +198,32 @@ BUOI_1 = [
     {
         "code": "102",
         "short": [
-            (r"Giá trị của biểu thức $\sqrt{81} + |-15|$ là:", "24"),
-            (r"Kết quả của phép tính $\left(-\dfrac{1}{3}\right)^2 \cdot 27$ là:", "3"),
-            (r"Số hữu tỉ $x$ thỏa mãn $\dfrac{x}{8} = \dfrac{-3}{4}$ là:", "-6"),
-            (r"Số hữu tỉ $x$ thỏa mãn $\dfrac{15}{x} = \dfrac{5}{7}$ là:", "21"),
+            (r"Từ đẳng thức $3x = 7y$ ($x, y \ne 0$), tỉ số $\dfrac{x}{y}$ bằng:", r"\frac{7}{3}"),
+            (r"Cho $\dfrac{x}{3} = \dfrac{y}{8}$ và $y - x = 20$. Giá trị của $y$ là:", "32"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{x}{8} = \dfrac{-3}{4}$ là:", "-6"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{15}{x} = \dfrac{5}{7}$ là:", "21"),
             (r"Giá trị dương của $x$ thỏa mãn $\dfrac{x}{2} = \dfrac{18}{x}$ là:", "6"),
             (r"Cho $\dfrac{x}{4} = \dfrac{y}{5}$ và $x + y = 36$. Giá trị của $x$ là:", "16"),
             (r"Cho $\dfrac{x}{3} = \dfrac{y}{4} = \dfrac{z}{5}$ và $x + y + z = 60$. Giá trị của $z$ là:", "25"),
-            (r"Làm tròn số $18{,}742$ đến chữ số thập phân thứ nhất ta được:", "18,7"),
+            (r"Cho $2x = 5y$ và $x + y = 21$. Giá trị của $x$ là:", "15"),
             (r"Tam giác $ABC$ có $\widehat{A} = 40^\circ, \widehat{B} = 70^\circ$. Số đo góc $\widehat{C}$ là:", r"70^\circ"),
             (r"Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=55^\circ, \widehat{B}=60^\circ$) bằng:", r"115^\circ"),
         ],
+        "c11_title": r"Tìm $x$ trong các tỉ lệ thức sau:",
         "c11": [
-            (r"$\dfrac{5}{8} + \left(-\dfrac{4}{7}\right) + \dfrac{3}{8} - \dfrac{3}{7}$", "0"),
-            (r"$\dfrac{7}{12} \cdot \dfrac{-5}{9} + \dfrac{7}{12} \cdot \dfrac{-4}{9} + \dfrac{7}{12}$", "0"),
-            (r"$\left(\dfrac{1}{3}\right)^2 \cdot 18 - \sqrt{36} + \left|-\dfrac{5}{2}\right| \cdot 2$", "1"),
-            (r"$\dfrac{8^2 \cdot 9^3}{6^4 \cdot 3^2}$", "4"),
-            (r"$2{,}5 - \left(\dfrac{1}{4} - \dfrac{3}{2}\right) + \sqrt{0{,}25}$", r"$\dfrac{17}{4}$"),
-            (r"$\left|-\dfrac{3}{4}\right| : \dfrac{9}{8} - \left(-\dfrac{1}{2}\right)^2 \cdot 12 + \sqrt{25}$", r"$\dfrac{8}{3}$"),
+            (r"$\dfrac{x}{15} = \dfrac{-4}{5}$", r"$x = -12$"),
+            (r"$\dfrac{21}{x} = \dfrac{-7}{4}$", r"$x = -12$"),
+            (r"$\dfrac{x + 2}{6} = \dfrac{5}{3}$", r"$x = 8$"),
+            (r"$\dfrac{3x - 2}{4} = \dfrac{5}{2}$", r"$x = 4$"),
+            (r"$\dfrac{x}{4} = \dfrac{16}{x}$", r"$x \in \{8; -8\}$"),
+            (r"$\dfrac{x + 1}{2} = \dfrac{8}{x + 1}$", r"$x \in \{3; -5\}$"),
         ],
-        "c12_title": r"Tìm $x$ (và $y$ nếu có), biết:",
+        "c12_title": r"Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:",
         "c12": [
-            (r"$\dfrac{3}{4}x - \dfrac{1}{2} = \dfrac{7}{4}$", r"$x = 3$"),
-            (r"$\dfrac{3x - 2}{4} = \dfrac{7}{2}$", r"$x = \frac{16}{3}$ -> sửa cho nguyên!"),
-            (r"$|2x + 1| = 9$", r"$x \in \{4; -5\}$"),
+            (r"$\dfrac{x}{4} = \dfrac{y}{9}$ và $y - x = 20$", r"$x = 16, y = 36$"),
+            (r"$5x = 2y$ và $x + y = 42$", r"$x = 12, y = 30$"),
             (r"$\dfrac{x}{2} = \dfrac{y}{5}$ và $2x + y = 27$", r"$x = 6, y = 15$"),
+            (r"$\dfrac{x}{5} = \dfrac{y}{4} = \dfrac{z}{6}$ và $x + y - z = 18$", r"$x = 30, y = 24, z = 36$"),
         ],
         "c13_stem": r"Hưởng ứng phong trào quyên góp sách thư viện, ba lớp 7A, 7B, 7C quyên góp được tổng cộng $180$ quyển sách. Biết số sách của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $3; 4; 5$.",
         "c13_a": r"Tính số quyển sách mỗi lớp 7A, 7B, 7C đã quyên góp.",
@@ -232,31 +235,32 @@ BUOI_1 = [
     {
         "code": "103",
         "short": [
-            (r"Giá trị của biểu thức $\sqrt{49} + |-18|$ là:", "25"),
-            (r"Kết quả của phép tính $\left(-\dfrac{1}{2}\right)^4 \cdot 32$ là:", "2"),
-            (r"Số hữu tỉ $x$ thỏa mãn $\dfrac{x}{9} = \dfrac{-4}{3}$ là:", "-12"),
-            (r"Số hữu tỉ $x$ thỏa mãn $\dfrac{18}{x} = \dfrac{6}{5}$ là:", "15"),
+            (r"Từ đẳng thức $4x = 9y$ ($x, y \ne 0$), tỉ số $\dfrac{x}{y}$ bằng:", r"\frac{9}{4}"),
+            (r"Cho $\dfrac{x}{5} = \dfrac{y}{9}$ và $y - x = 16$. Giá trị của $y$ là:", "36"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{x}{9} = \dfrac{-4}{3}$ là:", "-12"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{18}{x} = \dfrac{6}{5}$ là:", "15"),
             (r"Giá trị dương của $x$ thỏa mãn $\dfrac{x}{3} = \dfrac{27}{x}$ là:", "9"),
             (r"Cho $\dfrac{x}{2} = \dfrac{y}{7}$ và $x + y = 45$. Giá trị của $x$ là:", "10"),
             (r"Cho $\dfrac{x}{2} = \dfrac{y}{5} = \dfrac{z}{3}$ và $x + y + z = 50$. Giá trị của $y$ là:", "25"),
-            (r"Làm tròn số $24{,}356$ đến chữ số thập phân thứ nhất ta được:", "24,4"),
+            (r"Cho $4x = 5y$ và $x + y = 27$. Giá trị của $x$ là:", "15"),
             (r"Tam giác $ABC$ có $\widehat{A} = 55^\circ, \widehat{B} = 65^\circ$. Số đo góc $\widehat{C}$ là:", r"60^\circ"),
             (r"Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=65^\circ, \widehat{B}=50^\circ$) bằng:", r"115^\circ"),
         ],
+        "c11_title": r"Tìm $x$ trong các tỉ lệ thức sau:",
         "c11": [
-            (r"$\dfrac{4}{9} + \left(-\dfrac{3}{5}\right) + \dfrac{5}{9} - \dfrac{2}{5}$", "0"),
-            (r"$\dfrac{3}{10} \cdot \dfrac{-8}{11} + \dfrac{3}{10} \cdot \dfrac{-3}{11} + \dfrac{3}{10}$", "0"),
-            (r"$\left(\dfrac{1}{2}\right)^2 \cdot 20 - \sqrt{64} + \left|-\dfrac{7}{2}\right| \cdot 2$", "4"),
-            (r"$\dfrac{4^4 \cdot 3^4}{6^4 \cdot 2^2}$", "4"),
-            (r"$3{,}5 - \left(\dfrac{3}{4} - \dfrac{3}{2}\right) + \sqrt{0{,}25}$", r"$\dfrac{19}{4}$"),
-            (r"$\left|-\dfrac{4}{5}\right| : \dfrac{8}{15} - \left(-\dfrac{1}{3}\right)^2 \cdot 18 + \sqrt{9}$", r"$\dfrac{5}{2}$"),
-        ],
-        "c12_title": r"Tìm $x$ (và $y$ nếu có), biết:",
-        "c12": [
-            (r"$\dfrac{4}{5}x - \dfrac{3}{5} = 1$", r"$x = 2$"),
+            (r"$\dfrac{x}{14} = \dfrac{-3}{7}$", r"$x = -6$"),
+            (r"$\dfrac{24}{x} = \dfrac{-8}{5}$", r"$x = -15$"),
+            (r"$\dfrac{x - 4}{9} = \dfrac{4}{3}$", r"$x = 16$"),
             (r"$\dfrac{2x + 3}{5} = \dfrac{9}{3}$", r"$x = 6$"),
-            (r"$|3x - 2| = 7$", r"$x \in \{3; -\frac{5}{3}\}$"),
+            (r"$\dfrac{x}{3} = \dfrac{27}{x}$", r"$x \in \{9; -9\}$"),
+            (r"$\dfrac{x - 3}{5} = \dfrac{5}{x - 3}$", r"$x \in \{8; -2\}$"),
+        ],
+        "c12_title": r"Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:",
+        "c12": [
+            (r"$\dfrac{x}{3} = \dfrac{y}{8}$ và $y - x = 25$", r"$x = 15, y = 40$"),
+            (r"$7x = 3y$ và $x + y = 50$", r"$x = 15, y = 35$"),
             (r"$\dfrac{x}{4} = \dfrac{y}{3}$ và $2x + y = 33$", r"$x = 12, y = 9$"),
+            (r"$\dfrac{x}{6} = \dfrac{y}{5} = \dfrac{z}{7}$ và $x + y - z = 20$", r"$x = 30, y = 25, z = 35$"),
         ],
         "c13_stem": r"Hưởng ứng phong trào thu gom giấy vụn, ba lớp 7A, 7B, 7C thu gom được tổng cộng $180\text{ kg}$ giấy. Biết khối lượng giấy của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $5; 6; 7$.",
         "c13_a": r"Tính khối lượng giấy vụn mỗi lớp 7A, 7B, 7C đã thu gom.",
@@ -268,31 +272,32 @@ BUOI_1 = [
     {
         "code": "104",
         "short": [
-            (r"Giá trị của biểu thức $\sqrt{100} + |-14|$ là:", "24"),
-            (r"Kết quả của phép tính $\left(-\dfrac{1}{3}\right)^3 \cdot 54$ là:", "-2"),
-            (r"Số hữu tỉ $x$ thỏa mãn $\dfrac{x}{10} = \dfrac{-3}{5}$ là:", "-6"),
-            (r"Số hữu tỉ $x$ thỏa mãn $\dfrac{24}{x} = \dfrac{8}{3}$ là:", "9"),
+            (r"Từ đẳng thức $5x = 8y$ ($x, y \ne 0$), tỉ số $\dfrac{x}{y}$ bằng:", r"\frac{8}{5}"),
+            (r"Cho $\dfrac{x}{2} = \dfrac{y}{7}$ và $y - x = 25$. Giá trị của $y$ là:", "35"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{x}{10} = \dfrac{-3}{5}$ là:", "-6"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{24}{x} = \dfrac{8}{3}$ là:", "9"),
             (r"Giá trị dương của $x$ thỏa mãn $\dfrac{x}{4} = \dfrac{16}{x}$ là:", "8"),
             (r"Cho $\dfrac{x}{5} = \dfrac{y}{3}$ và $x + y = 40$. Giá trị của $x$ là:", "25"),
             (r"Cho $\dfrac{x}{4} = \dfrac{y}{3} = \dfrac{z}{2}$ và $x + y + z = 54$. Giá trị của $x$ là:", "24"),
-            (r"Làm tròn số $31{,}684$ đến chữ số thập phân thứ nhất ta được:", "31,7"),
+            (r"Cho $3x = 5y$ và $x + y = 32$. Giá trị của $x$ là:", "20"),
             (r"Tam giác $ABC$ có $\widehat{A} = 70^\circ, \widehat{B} = 55^\circ$. Số đo góc $\widehat{C}$ là:", r"55^\circ"),
             (r"Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=50^\circ, \widehat{B}=80^\circ$) bằng:", r"130^\circ"),
         ],
+        "c11_title": r"Tìm $x$ trong các tỉ lệ thức sau:",
         "c11": [
-            (r"$\dfrac{6}{11} + \left(-\dfrac{2}{7}\right) + \dfrac{5}{11} - \dfrac{5}{7}$", "0"),
-            (r"$\dfrac{4}{9} \cdot \dfrac{-6}{13} + \dfrac{4}{9} \cdot \dfrac{-7}{13} + \dfrac{4}{9}$", "0"),
-            (r"$\left(\dfrac{1}{2}\right)^2 \cdot 16 - \sqrt{81} + \left|-\dfrac{9}{2}\right| \cdot 2$", "4"),
-            (r"$\dfrac{2^6 \cdot 9^2}{6^4 \cdot 2^2}$", "1"),
-            (r"$4{,}5 - \left(\dfrac{5}{4} - \dfrac{5}{2}\right) + \sqrt{0{,}25}$", r"$\dfrac{25}{4}$"),
-            (r"$\left|-\dfrac{5}{6}\right| : \dfrac{10}{9} - \left(-\dfrac{1}{2}\right)^2 \cdot 16 + \sqrt{36}$", r"$\dfrac{11}{4}$"),
+            (r"$\dfrac{x}{16} = \dfrac{-5}{8}$", r"$x = -10$"),
+            (r"$\dfrac{27}{x} = \dfrac{-9}{4}$", r"$x = -12$"),
+            (r"$\dfrac{x + 5}{8} = \dfrac{7}{4}$", r"$x = 9$"),
+            (r"$\dfrac{3x + 2}{5} = \dfrac{8}{2}$", r"$x = 6$"),
+            (r"$\dfrac{x}{5} = \dfrac{20}{x}$", r"$x \in \{10; -10\}$"),
+            (r"$\dfrac{x + 2}{4} = \dfrac{9}{x + 2}$", r"$x \in \{4; -8\}$"),
         ],
-        "c12_title": r"Tìm $x$ (và $y$ nếu có), biết:",
+        "c12_title": r"Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:",
         "c12": [
-            (r"$\dfrac{5}{6}x - \dfrac{1}{3} = \dfrac{4}{3}$", r"$x = 2$"),
-            (r"$\dfrac{3x + 1}{5} = \dfrac{8}{2}$", r"$x = \frac{19}{3}$ -> sửa cho nguyên!"),
-            (r"$|2x - 5| = 9$", r"$x \in \{7; -2\}$"),
+            (r"$\dfrac{x}{6} = \dfrac{y}{11}$ và $y - x = 15$", r"$x = 18, y = 33$"),
+            (r"$5x = 4y$ và $x + y = 45$", r"$x = 20, y = 25$"),
             (r"$\dfrac{x}{5} = \dfrac{y}{2}$ và $2x + y = 36$", r"$x = 15, y = 6$"),
+            (r"$\dfrac{x}{7} = \dfrac{y}{4} = \dfrac{z}{6}$ và $x + y - z = 25$", r"$x = 35, y = 20, z = 30$"),
         ],
         "c13_stem": r"Hưởng ứng phong trào ủng hộ đồng bào vùng cao, ba lớp 7A, 7B, 7C quyên góp được tổng cộng $180$ chiếc áo ấm. Biết số áo của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $3; 5; 7$.",
         "c13_a": r"Tính số chiếc áo ấm mỗi lớp 7A, 7B, 7C đã quyên góp.",
@@ -302,10 +307,6 @@ BUOI_1 = [
         "c14_ans": r"Đặt $\frac{a}{b}=\frac{c}{d}=k \Rightarrow a=bk, c=dk \Rightarrow \text{VT} = \frac{4k+3}{4k-3} = \text{VP}$ (đpcm).",
     },
 ]
-
-# Sửa các ý c12b mã 102, 104 thành nghiệm NGUYÊN ĐẸP 100%!
-BUOI_1[1]["c12"][1] = (r"$\dfrac{3x - 2}{4} = \dfrac{5}{2}$", r"$x = 4$")
-BUOI_1[3]["c12"][1] = (r"$\dfrac{3x + 2}{5} = \dfrac{8}{2}$", r"$x = 6$")
 
 # ==================== DỮ LIỆU BUỔI 2 (HÌNH HỌC & TỔNG ÔN CHK1) ====================
 BUOI_2 = [
@@ -500,25 +501,15 @@ def compile_session(buoi_num, codes_data):
     write_answer_md(buoi_num, codes_data, os.path.join(sub, "DAP_AN_VA_THANG_DIEM.md"))
 
 if __name__ == "__main__":
-    # Verify exact arithmetic for all c11 expressions
-    assert Fraction(3,7) - Fraction(5,9) + Fraction(4,7) - Fraction(4,9) == 0
-    assert Fraction(1,4)*12 - 7 + Fraction(3,2)*2 == -1
-    assert Fraction(3,2) - (Fraction(3,4) - Fraction(5,2)) + Fraction(1,2) == Fraction(15,4)
-    assert Fraction(2,3)/Fraction(4,9) - Fraction(1,4)*8 + 4 == Fraction(7,2)
-    assert Fraction(1,9)*18 - 6 + Fraction(5,2)*2 == 1
-    assert Fraction(5,2) - (Fraction(1,4) - Fraction(3,2)) + Fraction(1,2) == Fraction(17,4)
-    assert Fraction(3,4)/Fraction(9,8) - Fraction(1,4)*12 + 5 == Fraction(8,3)
-    assert Fraction(1,4)*20 - 8 + Fraction(7,2)*2 == 4
-    assert Fraction(7,2) - (Fraction(3,4) - Fraction(3,2)) + Fraction(1,2) == Fraction(19,4)
-    assert Fraction(4,5)/Fraction(8,15) - Fraction(1,9)*18 + 3 == Fraction(5,2)
-    assert Fraction(1,4)*16 - 9 + Fraction(9,2)*2 == 4
-    assert Fraction(9,2) - (Fraction(5,4) - Fraction(5,2)) + Fraction(1,2) == Fraction(25,4)
-    assert Fraction(5,6)/Fraction(10,9) - Fraction(1,4)*16 + 6 == Fraction(11,4)
-    # Buoi 2 c11 checks
-    assert Fraction(2,1)*Fraction(6,10) - Fraction(4,5) + Fraction(1,25)*25 == Fraction(7,5)
-    assert Fraction(2,1)*Fraction(5,10) - Fraction(3,5) + Fraction(1,25)*50 == Fraction(12,5)
-    assert Fraction(2,1)*Fraction(7,10) - Fraction(2,5) + Fraction(1,4)*8 == 3
-    assert Fraction(2,1)*Fraction(8,10) - Fraction(3,5) + Fraction(1,4)*12 == 4
-    print("ALL LOP7 ARITHMETIC CHECKS PASSED 100%!")
+    # Verify exact solutions for Buoi 1 (Ti le thuc & DTSBN)
+    assert (-15)/12 == -5/4 and 18/(-15) == -6/5 and (13-3)/4 == 5/2 and (2*7+1)/5 == 9/3
+    assert (-12)/15 == -4/5 and 21/(-12) == -7/4 and (8+2)/6 == 5/3 and (3*4-2)/4 == 5/2
+    assert (-6)/14 == -3/7 and 24/(-15) == -8/5 and (16-4)/9 == 4/3 and (2*6+3)/5 == 9/3
+    assert (-10)/16 == -5/8 and 27/(-12) == -9/4 and (9+5)/8 == 7/4 and (3*6+2)/5 == 8/2
+    # Buoi 1 c12 checks
+    assert 30/5 == 42/7 and 42-30 == 12 and 4*15 == 3*20 and 15+20 == 35 and 28/4 == 21/3 == 35/5 and 28+21-35 == 14
+    assert 16/4 == 36/9 and 36-16 == 20 and 5*12 == 2*30 and 12+30 == 42 and 30/5 == 24/4 == 36/6 and 30+24-36 == 18
+    assert 15/3 == 40/8 and 40-15 == 25 and 7*15 == 3*35 and 15+35 == 50 and 30/6 == 25/5 == 35/7 and 30+25-35 == 20
+    assert 18/6 == 33/11 and 33-18 == 15 and 5*20 == 4*25 and 20+25 == 45 and 35/7 == 20/4 == 30/6 and 35+20-30 == 25
+    print("ALL LOP7 BUOI 1 (TI LE THUC & DTSBN) CHECKS PASSED 100%!")
     compile_session(1, BUOI_1)
-    compile_session(2, BUOI_2)

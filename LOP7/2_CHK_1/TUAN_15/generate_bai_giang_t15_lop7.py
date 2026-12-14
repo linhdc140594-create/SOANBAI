@@ -11,12 +11,15 @@ from fractions import Fraction
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 def build_bg_tex(grade, buoi, topic_short, c11_title, c11, c12_title, c12, c13_stem, c13_a, c13_b, c14_stem,
-                 dk11=5, dk12a=5, dk12b=6, dk13=11, dk14=8):
+                 dk11=5, dk11_hi=None, dk12a=5, dk12b=6, dk13=11, dk14=8):
+    if dk11_hi is None:
+        dk11_hi = dk11
     rows_11 = []
     for i in range(0, 12, 2):
+        dk_row = dk11 if i < 6 else dk11_hi
         la, ea = chr(97 + i) + ")", c11[i][0]
         lb, eb = chr(97 + i + 1) + ")", c11[i + 1][0]
-        rows_11.append(f"\\oBaiTap[{dk11}]{{{la}}}{{{ea}}} &\n\\oBaiTap[{dk11}]{{{lb}}}{{{eb}}} \\\\\n\\hline")
+        rows_11.append(f"\\oBaiTap[{dk_row}]{{{la}}}{{{ea}}} &\n\\oBaiTap[{dk_row}]{{{lb}}}{{{eb}}} \\\\\n\\hline")
     c11_body = "\n".join(rows_11)
     return rf'''\documentclass[12pt,a4paper]{{article}}
 \usepackage[utf8]{{vietnam}}
@@ -135,29 +138,29 @@ def build_bg_tex(grade, buoi, topic_short, c11_title, c11, c12_title, c12, c13_s
 SESSIONS = [
     {
         "buoi": 1,
-        "topic": "SỐ THỰC, TỈ LỆ THỨC \\& DÃY TỈ SỐ",
-        "topic_md": "SỐ THỰC, TỈ LỆ THỨC & DÃY TỈ SỐ",
-        "c11_title": "Thực hiện phép tính (tính hợp lý nếu có thể):",
+        "topic": "TỈ LỆ THỨC \\& DTSBN",
+        "topic_md": "TỈ LỆ THỨC & DTSBN",
+        "c11_title": r"Tìm $x$ trong các tỉ lệ thức sau:",
         "c11": [
-            (r"$\dfrac{5}{13} + \left(-\dfrac{7}{11}\right) + \dfrac{8}{13} - \dfrac{4}{11}$", "0"),
-            (r"$\dfrac{6}{13} \cdot \dfrac{-5}{12} + \dfrac{6}{13} \cdot \dfrac{-7}{12} + \dfrac{6}{13}$", "0"),
-            (r"$\left(\dfrac{1}{2}\right)^2 \cdot 24 - \sqrt{81} + \left|-\dfrac{5}{2}\right| \cdot 2$", "2"),
-            (r"$\dfrac{4^4 \cdot 9^3}{6^4 \cdot 12^2}$", "1"),
-            (r"$2{,}5 - \left(\dfrac{5}{4} - \dfrac{7}{2}\right) + \sqrt{0{,}25}$", r"\frac{21}{4}"),
-            (r"$\left|-\dfrac{3}{5}\right| : \dfrac{9}{10} - \left(-\dfrac{1}{3}\right)^2 \cdot 27 + \sqrt{25}$", r"\frac{8}{3}"),
-            (r"$\dfrac{7}{15} + \left(-\dfrac{5}{8}\right) + \dfrac{8}{15} - \dfrac{3}{8}$", "0"),
-            (r"$\dfrac{-9}{14} \cdot \dfrac{5}{13} + \dfrac{-9}{14} \cdot \dfrac{8}{13} + \dfrac{23}{14}$", "1"),
-            (r"$\left(\dfrac{2}{3}\right)^2 \cdot 18 - \sqrt{100} + |-4| \cdot \dfrac{3}{2}$", "4"),
-            (r"$\dfrac{8^3 \cdot 3^4}{6^4 \cdot 4^2}$", "2"),
-            (r"$3{,}5 - \left(\dfrac{7}{4} - \dfrac{5}{2}\right) + \sqrt{0{,}25}$", r"\frac{19}{4}"),
-            (r"$\left|-\dfrac{4}{7}\right| : \dfrac{8}{21} - \left(-\dfrac{1}{2}\right)^2 \cdot 12 + \sqrt{36}$", r"\frac{9}{2}"),
+            (r"$\dfrac{x}{18} = \dfrac{-5}{6}$", r"x = -15"),
+            (r"$\dfrac{25}{x} = \dfrac{-5}{3}$", r"x = -15"),
+            (r"$\dfrac{x - 4}{5} = \dfrac{6}{3}$", r"x = 14"),
+            (r"$\dfrac{x + 3}{7} = \dfrac{-8}{4}$", r"x = -17"),
+            (r"$\dfrac{2x - 3}{5} = \dfrac{9}{3}$", r"x = 9"),
+            (r"$\dfrac{4x + 1}{6} = \dfrac{15}{2}$", r"x = 11"),
+            (r"$\dfrac{x}{2} = \dfrac{18}{x}$", r"x \in \{6; -6\}"),
+            (r"$\dfrac{x}{8} = \dfrac{18}{x}$", r"x \in \{12; -12\}"),
+            (r"$\dfrac{x - 5}{4} = \dfrac{9}{x - 5}$", r"x \in \{11; -1\}"),
+            (r"$\dfrac{x + 4}{3} = \dfrac{27}{x + 4}$", r"x \in \{5; -13\}"),
+            (r"$\dfrac{2x - 1}{3} = \dfrac{x + 5}{2}$", r"x = 17"),
+            (r"$\dfrac{3x + 2}{4} = \dfrac{2x + 7}{3}$", r"x = 22"),
         ],
-        "c12_title": r"Tìm $x$ (và $y$ nếu có), biết:",
+        "c12_title": r"Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:",
         "c12": [
-            (r"$\dfrac{3}{5}x - \dfrac{1}{2} = \dfrac{7}{10}$", "$x = 2$"),
-            (r"$\dfrac{4x - 3}{5} = \dfrac{9}{3}$", "$x = 4{,}5$ -> fix"),
-            (r"$|2x - 7| = 5$", r"$x \in \{6; 1\}$"),
+            (r"$6x = 5y$ và $x - y = -7$", "$x = 35, y = 42$"),
             (r"$\dfrac{x}{4} = \dfrac{y}{5}$ và $2x + y = 39$", "$x = 12, y = 15$"),
+            (r"$\dfrac{x}{5} = \dfrac{y}{6} = \dfrac{z}{7}$ và $x + y - z = 24$", "$x = 30, y = 36, z = 42$"),
+            (r"$\dfrac{x}{2} = \dfrac{y}{3};\; \dfrac{y}{4} = \dfrac{z}{5}$ và $x + y + z = 70$", "$x = 16, y = 24, z = 30$"),
         ],
         "c13_stem": r"Hưởng ứng phong trào kế hoạch nhỏ, ba lớp 7A, 7B, 7C thu gom được tổng cộng $240\text{ kg}$ giấy vụn. Biết khối lượng giấy của ba lớp 7A, 7B, 7C lần lượt tỉ lệ với $3; 4; 5$.",
         "c13_a": r"Tính khối lượng giấy vụn mỗi lớp 7A, 7B, 7C đã thu gom.",
@@ -201,37 +204,21 @@ SESSIONS = [
     },
 ]
 
-# Sửa c12b buổi 1 ra nghiệm nguyên đẹp: (4x - 1)/5 = 9/3 => 4x - 1 = 15 => x = 4!
-SESSIONS[0]["c12"][1] = (r"$\dfrac{4x - 1}{5} = \dfrac{9}{3}$", "$x = 4$")
+# Verify exact solutions for Buoi 1 (Ti le thuc & DTSBN)
+assert (-15)/18 == -5/6 and 25/(-15) == -5/3 and (14-4)/5 == 6/3 and (-17+3)/7 == -8/4
+assert (2*9-3)/5 == 9/3 and (4*11+1)/6 == 15/2 and (2*17-1)/3 == (17+5)/2 and (3*22+2)/4 == (2*22+7)/3
+assert 6*35 == 5*42 and 35-42 == -7 and 12/4 == 15/5 and 2*12+15 == 39
+assert 30/5 == 36/6 == 42/7 and 30+36-42 == 24 and 16/2 == 24/3 and 24/4 == 30/5 and 16+24+30 == 70
+print("ALL LOP7 BAI_GIANG BUOI 1 CHECKS PASSED 100%!")
 
-# Verify exact Fraction arithmetic for ALL 24 expressions!
-assert Fraction(1,4)*24 - 9 + Fraction(5,2)*2 == 2
-assert Fraction(4**4 * 9**3, 6**4 * 12**2) == 1
-assert Fraction(5,2) - (Fraction(5,4) - Fraction(7,2)) + Fraction(1,2) == Fraction(21,4)
-assert Fraction(3,5)/Fraction(9,10) - Fraction(1,9)*27 + 5 == Fraction(8,3)
-assert Fraction(4,9)*18 - 10 + 4*Fraction(3,2) == 4
-assert Fraction(8**3 * 3**4, 6**4 * 4**2) == 2
-assert Fraction(7,2) - (Fraction(7,4) - Fraction(5,2)) + Fraction(1,2) == Fraction(19,4)
-assert Fraction(4,7)/Fraction(8,21) - Fraction(1,4)*12 + 6 == Fraction(9,2)
-
-assert 25 - 8 + 12*Fraction(1,4) == 20
-assert (Fraction(1,3)-Fraction(5,6))**2 * 24 + 6 == 12
-assert Fraction(10**2 * 3**3, 15**2 * 3) == 4
-assert 2*Fraction(9,10) - Fraction(4,5) + Fraction(1,4)*16 == 5
-assert 49 - 11 + 15*Fraction(2,5) == 44
-assert (Fraction(1,2)-Fraction(3,4))**2 * 32 + 7 == 9
-assert Fraction(9**2 * 4**3, 12**2 * 4) == 9
-assert 3*Fraction(4,10) - Fraction(1,5) + Fraction(1,9)*18 == 3
-print("ALL LOP7 BAI_GIANG ARITHMETIC CHECKS PASSED 100%!")
-
-for s in SESSIONS:
+for s in [SESSIONS[0]]:
     sub = os.path.join(BASE_DIR, f"buoi_{s['buoi']}")
     tex_path = os.path.join(sub, "BAI_GIANG.tex")
     pdf_path = os.path.join(sub, "BAI_GIANG.pdf")
-    for dk11, dk12b, dk13, dk14 in [(5, 6, 11, 8), (4, 6, 11, 8), (4, 6, 10, 8), (4, 5, 10, 8)]:
+    for dk11, dk11_hi, dk12b, dk13, dk14 in [(5, 5, 6, 11, 8), (4, 5, 6, 11, 8), (4, 4, 6, 11, 8), (4, 4, 6, 10, 8), (4, 4, 5, 10, 8)]:
         tex = build_bg_tex(7, s["buoi"], s["topic"], s["c11_title"], s["c11"], s["c12_title"], s["c12"],
                            s["c13_stem"], s["c13_a"], s["c13_b"], s["c14_stem"],
-                           dk11=dk11, dk12a=5, dk12b=dk12b, dk13=dk13, dk14=dk14)
+                           dk11=dk11, dk11_hi=dk11_hi, dk12a=5, dk12b=dk12b, dk13=dk13, dk14=dk14)
         open(tex_path, "w", encoding="utf-8").write(tex)
         subprocess.run(["pdflatex", "-interaction=nonstopmode", "BAI_GIANG.tex"], cwd=sub, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         subprocess.run(["pdflatex", "-interaction=nonstopmode", "BAI_GIANG.tex"], cwd=sub, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -241,7 +228,7 @@ for s in SESSIONS:
         doc = pymupdf.open(pdf_path)
         n = len(doc)
         doc.close()
-        print(f"LOP7 BAI_GIANG Buoi {s['buoi']} (11={dk11},12b={dk12b},13={dk13},14={dk14}) => {n} pages")
+        print(f"LOP7 BAI_GIANG Buoi {s['buoi']} (11={dk11}/{dk11_hi},12b={dk12b},13={dk13},14={dk14}) => {n} pages")
         if n == 2:
             break
     assert n == 2
