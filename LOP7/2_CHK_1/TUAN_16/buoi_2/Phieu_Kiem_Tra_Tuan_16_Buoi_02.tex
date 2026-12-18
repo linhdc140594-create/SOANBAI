@@ -1,0 +1,443 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.8,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][6]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 7 - TUẦN 16 - BUỔI 2}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Làm tròn số $12{,}468$ với độ chính xác $0{,}05$ (đến hàng phần mười): \shortans{12{,}5}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $|-7{,}5| + \sqrt{2{,}25}$ là: \shortans{9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Giá trị của $x$ thỏa mãn $\tfrac{x}{6} = \tfrac{15}{9}$ là: \shortans{10}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho $y = 5x$. Khi $y = -35$ thì giá trị của $x$ là: \shortans{-7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho $xy = 48$. Khi $x = 12$ thì giá trị của $y$ là: \shortans{4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ cân tại $A$ có $\widehat{A} = 40^\circ$. Số đo góc $\widehat{B}$ bằng: \shortans{70^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle ABC = \triangle DEF$ có $AB = 7\text{ cm}, EF = 9\text{ cm}$. Độ dài $BC$ là: \shortans{9\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường trung trực của $AB = 12\text{ cm}$ cắt $AB$ tại $M$. Độ dài $AM$: \shortans{6\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=50^\circ, \widehat{B}=65^\circ$) bằng: \shortans{115^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Tia $Oz$ là phân giác của $\widehat{xOy} = 110^\circ$. Số đo $\widehat{xOz}$ bằng: \shortans{55^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{3}{14} + \left(-\dfrac{5}{8}\right) + \dfrac{11}{14} - \dfrac{3}{8}$} &
+\oBaiTap[6]{b)}{$\dfrac{-5}{9} \cdot \dfrac{7}{12} + \dfrac{-5}{9} \cdot \dfrac{5}{12} + \dfrac{14}{9}$} \\
+\hline
+\oBaiTap[6]{c)}{$4^2 - \sqrt{81} + |-15| \cdot \dfrac{2}{3}$} &
+\oBaiTap[6]{d)}{$\left(\dfrac{1}{2} - \dfrac{3}{4}\right)^2 \cdot 16 + \sqrt{25}$} \\
+\hline
+\oBaiTap[6]{e)}{$\dfrac{6^3 \cdot 4^2}{12^2 \cdot 3}$} &
+\oBaiTap[6]{f)}{$3 \cdot \sqrt{0{,}36} - \left|-\dfrac{4}{5}\right| + \left(-\dfrac{1}{2}\right)^3 \cdot 8$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$ (và $y, z$ nếu có), biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$\dfrac{2}{3}x - \dfrac{1}{2} = \dfrac{5}{6}$} &
+\oBaiTap[5]{b)}{$|2x - 3| = 7$} \\
+\hline
+\oBaiTap[6]{c)}{$(x - 4)^2 = 25$} &
+\oBaiTap[6]{d)}{$\dfrac{x}{2} = \dfrac{y}{3} = \dfrac{z}{4}$ và $x + y - z = 12$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle ABC$ cân tại $A$ ($\widehat{A} < 90^\circ$). Gọi $M$ là trung điểm của cạnh $BC$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh $\triangle ABM = \triangle ACM$, từ đó suy ra $AM \perp BC$ và $AM$ là tia phân giác của $\widehat{BAC}$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Kẻ $ME \perp AB$ ($E \in AB$) và $MF \perp AC$ ($F \in AC$). Chứng minh $\triangle MBE = \triangle MCF$, suy ra $ME = MF$ và $EF \parallel BC$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị nhỏ nhất của biểu thức $A = |x - 2| + |x - 7| + 3$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Làm tròn số $15{,}372$ với độ chính xác $0{,}05$ (đến hàng phần mười): \shortans{15{,}4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $|-6{,}5| + \sqrt{6{,}25}$ là: \shortans{9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Giá trị của $x$ thỏa mãn $\tfrac{x}{8} = \tfrac{15}{12}$ là: \shortans{10}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho $y = 4x$. Khi $y = -28$ thì giá trị của $x$ là: \shortans{-7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho $xy = 54$. Khi $x = 9$ thì giá trị của $y$ là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ cân tại $A$ có $\widehat{A} = 50^\circ$. Số đo góc $\widehat{B}$ bằng: \shortans{65^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle MNP = \triangle IJK$ có $MN = 6\text{ cm}, JK = 11\text{ cm}$. Độ dài $NP$ là: \shortans{11\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường trung trực của $MN = 16\text{ cm}$ cắt $MN$ tại $I$. Độ dài $MI$: \shortans{8\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=45^\circ, \widehat{B}=75^\circ$) bằng: \shortans{120^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Tia $Oz$ là phân giác của $\widehat{xOy} = 130^\circ$. Số đo $\widehat{xOz}$ bằng: \shortans{65^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{5}{16} + \left(-\dfrac{7}{10}\right) + \dfrac{11}{16} - \dfrac{3}{10}$} &
+\oBaiTap[6]{b)}{$\dfrac{-4}{7} \cdot \dfrac{5}{11} + \dfrac{-4}{7} \cdot \dfrac{6}{11} + \dfrac{18}{7}$} \\
+\hline
+\oBaiTap[6]{c)}{$5^2 - \sqrt{64} + |-12| \cdot \dfrac{3}{4}$} &
+\oBaiTap[6]{d)}{$\left(\dfrac{1}{3} - \dfrac{2}{3}\right)^2 \cdot 27 + \sqrt{36}$} \\
+\hline
+\oBaiTap[6]{e)}{$\dfrac{8^2 \cdot 9^2}{12^2 \cdot 4}$} &
+\oBaiTap[6]{f)}{$5 \cdot \sqrt{0{,}16} - |-1| + \left(-\dfrac{1}{2}\right)^3 \cdot 8$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$ (và $y, z$ nếu có), biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$\dfrac{3}{4}x - \dfrac{1}{3} = \dfrac{7}{6}$} &
+\oBaiTap[5]{b)}{$|2x - 5| = 9$} \\
+\hline
+\oBaiTap[6]{c)}{$(x + 3)^2 = 36$} &
+\oBaiTap[6]{d)}{$\dfrac{x}{3} = \dfrac{y}{4} = \dfrac{z}{5}$ và $x + y - z = 14$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle MNP$ cân tại $M$ ($\widehat{M} < 90^\circ$). Gọi $I$ là trung điểm của cạnh $NP$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh $\triangle MNI = \triangle MPI$, từ đó suy ra $MI \perp NP$ và $MI$ là tia phân giác của $\widehat{NMP}$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Kẻ $IH \perp MN$ ($H \in MN$) và $IK \perp MP$ ($K \in MP$). Chứng minh $\triangle INH = \triangle IPK$, suy ra $IH = IK$ và $HK \parallel NP$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị nhỏ nhất của biểu thức $A = |x - 1| + |x - 6| + 4$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Làm tròn số $18{,}643$ với độ chính xác $0{,}05$ (đến hàng phần mười): \shortans{18{,}6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $|-5{,}5| + \sqrt{2{,}25}$ là: \shortans{7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Giá trị của $x$ thỏa mãn $\tfrac{x}{9} = \tfrac{16}{12}$ là: \shortans{12}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho $y = 6x$. Khi $y = -42$ thì giá trị của $x$ là: \shortans{-7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho $xy = 60$. Khi $x = 15$ thì giá trị của $y$ là: \shortans{4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ cân tại $A$ có $\widehat{A} = 64^\circ$. Số đo góc $\widehat{B}$ bằng: \shortans{58^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle DEF = \triangle PQR$ có $DE = 5\text{ cm}, QR = 13\text{ cm}$. Độ dài $EF$ là: \shortans{13\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường trung trực của $EF = 18\text{ cm}$ cắt $EF$ tại $K$. Độ dài $EK$: \shortans{9\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=55^\circ, \widehat{B}=70^\circ$) bằng: \shortans{125^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Tia $Oz$ là phân giác của $\widehat{xOy} = 140^\circ$. Số đo $\widehat{xOz}$ bằng: \shortans{70^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{7}{18} + \left(-\dfrac{4}{9}\right) + \dfrac{11}{18} - \dfrac{5}{9}$} &
+\oBaiTap[6]{b)}{$\dfrac{-6}{11} \cdot \dfrac{4}{13} + \dfrac{-6}{11} \cdot \dfrac{9}{13} + \dfrac{17}{11}$} \\
+\hline
+\oBaiTap[6]{c)}{$6^2 - \sqrt{100} + |-16| \cdot \dfrac{3}{4}$} &
+\oBaiTap[6]{d)}{$\left(\dfrac{1}{2} - \dfrac{5}{6}\right)^2 \cdot 18 + \sqrt{49}$} \\
+\hline
+\oBaiTap[6]{e)}{$\dfrac{10^2 \cdot 6^2}{15^2 \cdot 4}$} &
+\oBaiTap[6]{f)}{$2 \cdot \sqrt{0{,}81} - \left|-\dfrac{4}{5}\right| + \left(-\dfrac{1}{2}\right)^3 \cdot 8$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$ (và $y, z$ nếu có), biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$\dfrac{4}{5}x - \dfrac{2}{3} = \dfrac{14}{15}$} &
+\oBaiTap[5]{b)}{$|2x + 1| = 7$} \\
+\hline
+\oBaiTap[6]{c)}{$(x - 5)^2 = 16$} &
+\oBaiTap[6]{d)}{$\dfrac{x}{4} = \dfrac{y}{5} = \dfrac{z}{6}$ và $x + y - z = 15$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle DEF$ cân tại $D$ ($\widehat{D} < 90^\circ$). Gọi $K$ là trung điểm của cạnh $EF$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh $\triangle DEK = \triangle DFK$, từ đó suy ra $DK \perp EF$ và $DK$ là tia phân giác của $\widehat{EDF}$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Kẻ $KP \perp DE$ ($P \in DE$) và $KQ \perp DF$ ($Q \in DF$). Chứng minh $\triangle KEP = \triangle KFQ$, suy ra $KP = KQ$ và $PQ \parallel EF$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị nhỏ nhất của biểu thức $A = |x + 2| + |x - 5| + 1$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Làm tròn số $21{,}784$ với độ chính xác $0{,}05$ (đến hàng phần mười): \shortans{21{,}8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $|-4{,}5| + \sqrt{6{,}25}$ là: \shortans{7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Giá trị của $x$ thỏa mãn $\tfrac{x}{10} = \tfrac{18}{15}$ là: \shortans{12}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cho $y = 3x$. Khi $y = -27$ thì giá trị của $x$ là: \shortans{-9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho $xy = 72$. Khi $x = 12$ thì giá trị của $y$ là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ cân tại $A$ có $\widehat{A} = 80^\circ$. Số đo góc $\widehat{B}$ bằng: \shortans{50^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle PQR = \triangle ABC$ có $PQ = 8\text{ cm}, BC = 14\text{ cm}$. Độ dài $QR$ là: \shortans{14\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường trung trực của $QR = 20\text{ cm}$ cắt $QR$ tại $H$. Độ dài $QH$: \shortans{10\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Góc ngoài tại đỉnh $C$ của $\triangle ABC$ ($\widehat{A}=60^\circ, \widehat{B}=50^\circ$) bằng: \shortans{110^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Tia $Oz$ là phân giác của $\widehat{xOy} = 150^\circ$. Số đo $\widehat{xOz}$ bằng: \shortans{75^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$\dfrac{9}{20} + \left(-\dfrac{5}{12}\right) + \dfrac{11}{20} - \dfrac{7}{12}$} &
+\oBaiTap[6]{b)}{$\dfrac{-5}{12} \cdot \dfrac{7}{15} + \dfrac{-5}{12} \cdot \dfrac{8}{15} + \dfrac{29}{12}$} \\
+\hline
+\oBaiTap[6]{c)}{$7^2 - \sqrt{121} + |-15| \cdot \dfrac{2}{5}$} &
+\oBaiTap[6]{d)}{$\left(\dfrac{1}{4} - \dfrac{3}{4}\right)^2 \cdot 24 + \sqrt{64}$} \\
+\hline
+\oBaiTap[6]{e)}{$\dfrac{12^2 \cdot 5^2}{15^2 \cdot 4}$} &
+\oBaiTap[6]{f)}{$4 \cdot \sqrt{0{,}25} - |-1| + \left(-\dfrac{1}{2}\right)^3 \cdot 8$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$ (và $y, z$ nếu có), biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$\dfrac{5}{6}x - \dfrac{1}{2} = \dfrac{7}{6}$} &
+\oBaiTap[5]{b)}{$|2x + 3| = 9$} \\
+\hline
+\oBaiTap[6]{c)}{$(x + 4)^2 = 49$} &
+\oBaiTap[6]{d)}{$\dfrac{x}{5} = \dfrac{y}{6} = \dfrac{z}{7}$ và $x + y - z = 16$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle PQR$ cân tại $P$ ($\widehat{P} < 90^\circ$). Gọi $H$ là trung điểm của cạnh $QR$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh $\triangle PQH = \triangle PRH$, từ đó suy ra $PH \perp QR$ và $PH$ là tia phân giác của $\widehat{QPR}$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Kẻ $HE \perp PQ$ ($E \in PQ$) và $HF \perp PR$ ($F \in PR$). Chứng minh $\triangle HQE = \triangle HRF$, suy ra $HE = HF$ và $EF \parallel QR$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị nhỏ nhất của biểu thức $A = |x + 3| + |x - 4| + 2$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+
+\end{document}

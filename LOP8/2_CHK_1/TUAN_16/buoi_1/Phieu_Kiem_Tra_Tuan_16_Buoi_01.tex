@@ -1,0 +1,443 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.8,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][6]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 8 - TUẦN 16 - BUỔI 1}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Khai triển $(x - 4)^2$ ta được đa thức: \shortans{x^2 - 8x + 16}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $x^2 - 6x + 9$ tại $x = 13$ là: \shortans{100}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Kết quả của phép chia $(6x^3 y^2) : (2x y^2)$ là: \shortans{3x^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Phân tích đa thức $x^2 - 25$ thành nhân tử được: \shortans{(x-5)(x+5)}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Điều kiện xác định của phân thức $\tfrac{x + 1}{x - 7}$ là: \shortans{x \ne 7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Giá trị của $x$ thỏa mãn $x^2 - 4x = 0$ ($x > 0$) là: \shortans{4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tứ giác $ABCD$ có $\widehat{A}=80^\circ, \widehat{B}=110^\circ, \widehat{C}=70^\circ$. Góc $\widehat{D}$ bằng: \shortans{100^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình chữ nhật có hai cạnh $6\text{ cm}$ và $8\text{ cm}$. Độ dài đường chéo là: \shortans{10\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$ có đường trung bình $MN = 7\text{ cm}$ ($MN \parallel BC$). $BC$ bằng: \shortans{14\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Hình vuông có cạnh $5\text{ cm}$. Chu vi hình vuông đó là: \shortans{20\text{ cm}}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Rút gọn biểu thức (ý a, b, c) và phân tích đa thức thành nhân tử (ý d, e, f):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$(x + 3)^2 - (x - 2)(x + 2)$} &
+\oBaiTap[6]{b)}{$(2x - 1)^2 - 4x(x - 3)$} \\
+\hline
+\oBaiTap[6]{c)}{$(x + 2)(x^2 - 2x + 4) - x^3$} &
+\oBaiTap[6]{d)}{$3x^2 - 12x$} \\
+\hline
+\oBaiTap[7]{e)}{$x^2 - 4y^2 + 2x + 4y$} &
+\oBaiTap[7]{f)}{$x^2 - 7x + 10$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(x + 4)^2 - x(x - 2) = 36$} &
+\oBaiTap[5]{b)}{$x(x - 5) + 2(x - 5) = 0$} \\
+\hline
+\oBaiTap[6]{c)}{$(2x - 1)^2 - (x + 3)^2 = 0$} &
+\oBaiTap[6]{d)}{$x^2 - 6x + 8 = 0$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle ABC$ vuông tại $A$, đường cao $AH$. Kẻ $HD \perp AB$ tại $D$ ($D \in AB$) và $HE \perp AC$ tại $E$ ($E \in AC$).\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh tứ giác $ADHE$ là hình chữ nhật và suy ra $AH = DE$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Lấy điểm $F$ sao cho $E$ là trung điểm của đoạn thẳng $AF$. Chứng minh tứ giác $DHEF$ là hình bình hành và tìm điều kiện của $\triangle ABC$ để tứ giác $ADHE$ là hình vuông.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức $Q = \dfrac{12}{x^2 - 4x + 7}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Khai triển $(x - 5)^2$ ta được đa thức: \shortans{x^2 - 10x + 25}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $x^2 - 8x + 16$ tại $x = 14$ là: \shortans{100}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Kết quả của phép chia $(8x^3 y^2) : (4x y^2)$ là: \shortans{2x^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Phân tích đa thức $x^2 - 36$ thành nhân tử được: \shortans{(x-6)(x+6)}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Điều kiện xác định của phân thức $\tfrac{x + 2}{x - 9}$ là: \shortans{x \ne 9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Giá trị của $x$ thỏa mãn $x^2 - 6x = 0$ ($x > 0$) là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tứ giác $ABCD$ có $\widehat{A}=75^\circ, \widehat{B}=105^\circ, \widehat{C}=85^\circ$. Góc $\widehat{D}$ bằng: \shortans{95^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình chữ nhật có hai cạnh $5\text{ cm}$ và $12\text{ cm}$. Độ dài đường chéo là: \shortans{13\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$ có đường trung bình $MN = 9\text{ cm}$ ($MN \parallel BC$). $BC$ bằng: \shortans{18\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Hình vuông có cạnh $7\text{ cm}$. Chu vi hình vuông đó là: \shortans{28\text{ cm}}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Rút gọn biểu thức (ý a, b, c) và phân tích đa thức thành nhân tử (ý d, e, f):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$(x + 4)^2 - (x - 3)(x + 3)$} &
+\oBaiTap[6]{b)}{$(3x - 1)^2 - 9x(x - 2)$} \\
+\hline
+\oBaiTap[6]{c)}{$(x + 3)(x^2 - 3x + 9) - x^3$} &
+\oBaiTap[6]{d)}{$4x^2 - 20x$} \\
+\hline
+\oBaiTap[7]{e)}{$x^2 - 9y^2 + 3x + 9y$} &
+\oBaiTap[7]{f)}{$x^2 - 8x + 12$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(x + 3)^2 - x(x - 4) = 29$} &
+\oBaiTap[5]{b)}{$x(x - 6) + 3(x - 6) = 0$} \\
+\hline
+\oBaiTap[6]{c)}{$(2x + 1)^2 - (x - 2)^2 = 0$} &
+\oBaiTap[6]{d)}{$x^2 - 7x + 12 = 0$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle MNP$ vuông tại $M$, đường cao $MH$. Kẻ $HI \perp MN$ tại $I$ ($I \in MN$) và $HK \perp MP$ tại $K$ ($K \in MP$).\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh tứ giác $MIHK$ là hình chữ nhật và suy ra $MH = IK$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Lấy điểm $Q$ sao cho $K$ là trung điểm của đoạn thẳng $MQ$. Chứng minh tứ giác $IHKQ$ là hình bình hành và tìm điều kiện của $\triangle MNP$ để tứ giác $MIHK$ là hình vuông.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức $Q = \dfrac{15}{x^2 + 6x + 14}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Khai triển $(x - 6)^2$ ta được đa thức: \shortans{x^2 - 12x + 36}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $x^2 - 4x + 4$ tại $x = 12$ là: \shortans{100}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Kết quả của phép chia $(12x^3 y^2) : (3x y^2)$ là: \shortans{4x^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Phân tích đa thức $x^2 - 49$ thành nhân tử được: \shortans{(x-7)(x+7)}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Điều kiện xác định của phân thức $\tfrac{x - 1}{x + 8}$ là: \shortans{x \ne -8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Giá trị của $x$ thỏa mãn $x^2 - 7x = 0$ ($x > 0$) là: \shortans{7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tứ giác $ABCD$ có $\widehat{A}=90^\circ, \widehat{B}=80^\circ, \widehat{C}=110^\circ$. Góc $\widehat{D}$ bằng: \shortans{80^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình chữ nhật có hai cạnh $9\text{ cm}$ và $12\text{ cm}$. Độ dài đường chéo là: \shortans{15\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$ có đường trung bình $MN = 8\text{ cm}$ ($MN \parallel BC$). $BC$ bằng: \shortans{16\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Hình vuông có cạnh $9\text{ cm}$. Chu vi hình vuông đó là: \shortans{36\text{ cm}}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Rút gọn biểu thức (ý a, b, c) và phân tích đa thức thành nhân tử (ý d, e, f):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$(x + 5)^2 - (x - 4)(x + 4)$} &
+\oBaiTap[6]{b)}{$(2x + 1)^2 - 4x(x + 3)$} \\
+\hline
+\oBaiTap[6]{c)}{$(x - 2)(x^2 + 2x + 4) - x^3$} &
+\oBaiTap[6]{d)}{$5x^2 - 15x$} \\
+\hline
+\oBaiTap[7]{e)}{$x^2 - 16y^2 + 4x + 16y$} &
+\oBaiTap[7]{f)}{$x^2 - 9x + 14$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(x + 5)^2 - x(x - 2) = 49$} &
+\oBaiTap[5]{b)}{$x(x - 7) + 4(x - 7) = 0$} \\
+\hline
+\oBaiTap[6]{c)}{$(2x - 3)^2 - (x + 1)^2 = 0$} &
+\oBaiTap[6]{d)}{$x^2 - 8x + 15 = 0$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle DEF$ vuông tại $D$, đường cao $DH$. Kẻ $HM \perp DE$ tại $M$ ($M \in DE$) và $HN \perp DF$ tại $N$ ($N \in DF$).\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh tứ giác $DMHN$ là hình chữ nhật và suy ra $DH = MN$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Lấy điểm $K$ sao cho $N$ là trung điểm của đoạn thẳng $DK$. Chứng minh tứ giác $MHNK$ là hình bình hành và tìm điều kiện của $\triangle DEF$ để tứ giác $DMHN$ là hình vuông.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức $Q = \dfrac{18}{x^2 - 2x + 7}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Khai triển $(x - 7)^2$ ta được đa thức: \shortans{x^2 - 14x + 49}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $x^2 - 10x + 25$ tại $x = 15$ là: \shortans{100}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Kết quả của phép chia $(15x^3 y^2) : (3x y^2)$ là: \shortans{5x^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Phân tích đa thức $x^2 - 64$ thành nhân tử được: \shortans{(x-8)(x+8)}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Điều kiện xác định của phân thức $\tfrac{x + 3}{x - 6}$ là: \shortans{x \ne 6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Giá trị của $x$ thỏa mãn $x^2 - 8x = 0$ ($x > 0$) là: \shortans{8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tứ giác $ABCD$ có $\widehat{A}=65^\circ, \widehat{B}=115^\circ, \widehat{C}=95^\circ$. Góc $\widehat{D}$ bằng: \shortans{85^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình chữ nhật có hai cạnh $8\text{ cm}$ và $15\text{ cm}$. Độ dài đường chéo là: \shortans{17\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$ có đường trung bình $MN = 11\text{ cm}$ ($MN \parallel BC$). $BC$ bằng: \shortans{22\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Hình vuông có cạnh $11\text{ cm}$. Chu vi hình vuông đó là: \shortans{44\text{ cm}}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Rút gọn biểu thức (ý a, b, c) và phân tích đa thức thành nhân tử (ý d, e, f):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$(x + 6)^2 - (x - 5)(x + 5)$} &
+\oBaiTap[6]{b)}{$(3x + 1)^2 - 9x(x + 2)$} \\
+\hline
+\oBaiTap[6]{c)}{$(x - 3)(x^2 + 3x + 9) - x^3$} &
+\oBaiTap[6]{d)}{$6x^2 - 24x$} \\
+\hline
+\oBaiTap[7]{e)}{$x^2 - 25y^2 + 5x + 25y$} &
+\oBaiTap[7]{f)}{$x^2 - 10x + 16$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(x + 2)^2 - x(x - 6) = 34$} &
+\oBaiTap[5]{b)}{$x(x - 8) + 5(x - 8) = 0$} \\
+\hline
+\oBaiTap[6]{c)}{$(2x + 3)^2 - (x - 1)^2 = 0$} &
+\oBaiTap[6]{d)}{$x^2 - 9x + 20 = 0$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle PQR$ vuông tại $P$, đường cao $PH$. Kẻ $HE \perp PQ$ tại $E$ ($E \in PQ$) và $HF \perp PR$ tại $F$ ($F \in PR$).\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh tứ giác $PEHF$ là hình chữ nhật và suy ra $PH = EF$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Lấy điểm $K$ sao cho $F$ là trung điểm của đoạn thẳng $PK$. Chứng minh tứ giác $EHFK$ là hình bình hành và tìm điều kiện của $\triangle PQR$ để tứ giác $PEHF$ là hình vuông.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức $Q = \dfrac{20}{x^2 + 4x + 8}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+
+\end{document}

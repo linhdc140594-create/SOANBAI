@@ -1,0 +1,443 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.8,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][6]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 6 - TUẦN 16 - BUỔI 2}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả của phép tính $(-45) + 18$ là: \shortans{-27}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Thương của phép chia $(-96) : 8$ là: \shortans{-12}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Giá trị của $x$ thỏa mãn $x + 14 = -6$ là: \shortans{-20}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Số ước nguyên dương của số $18$ là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của biểu thức $(-2)^4 - 3^2$ là: \shortans{7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hình bình hành có cạnh đáy $12\text{ cm}$ và chiều cao $7\text{ cm}$. Diện tích là: \shortans{84\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình vuông có chu vi $36\text{ cm}$. Diện tích hình vuông đó là: \shortans{81\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình thoi có cạnh dài $9\text{ cm}$. Chu vi hình thoi là: \shortans{36\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình thoi có mấy trục đối xứng? \shortans{2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Trong HCN, hình bình hành, hình thang cân: mấy hình có tâm ĐX? \shortans{2}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$(-74) + 128 + (-26) + 72$} &
+\oBaiTap[6]{b)}{$(215 - 48) - (215 + 52)$} \\
+\hline
+\oBaiTap[6]{c)}{$36 \cdot (-27) + 36 \cdot (-73)$} &
+\oBaiTap[6]{d)}{$(-19) \cdot 45 + 19 \cdot (-55) + 1900$} \\
+\hline
+\oBaiTap[7]{e)}{$120 : \{54 - [50 : 2 - (3^2 - 2 \cdot 4)]\}$} &
+\oBaiTap[7]{f)}{$(-5)^2 \cdot 4 - (-3)^3 \cdot 2 + (-154)$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$2x - 15 = -31$} &
+\oBaiTap[5]{b)}{$(x - 5)(2x + 8) = 0$} \\
+\hline
+\oBaiTap[6]{c)}{$(2x - 1)^2 = 49$} &
+\oBaiTap[6]{d)}{$x \in \text{BC}(12, 15)$ và $100 < x < 150$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Một sân chơi hình chữ nhật có chiều dài $20\text{ m}$ và chiều rộng $12\text{ m}$. Ở chính giữa sân người ta xây một bồn hoa hình thoi có độ dài hai đường chéo là $8\text{ m}$ và $6\text{ m}$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính diện tích bồn hoa hình thoi và diện tích phần sân còn lại cần lát gạch.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Người ta lát phần sân còn lại bằng gạch vuông cạnh $50\text{ cm}$ với giá $25\,000$ đồng/viên. Tính tổng số tiền mua gạch.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Chứng minh rằng với mọi số tự nhiên $n$, hai số $2n + 1$ và $3n + 2$ là hai số nguyên tố cùng nhau.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả của phép tính $(-52) + 19$ là: \shortans{-33}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Thương của phép chia $(-108) : 9$ là: \shortans{-12}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Giá trị của $x$ thỏa mãn $x + 17 = -8$ là: \shortans{-25}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Số ước nguyên dương của số $20$ là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của biểu thức $(-3)^2 - 2^4$ là: \shortans{-7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hình bình hành có cạnh đáy $14\text{ cm}$ và chiều cao $6\text{ cm}$. Diện tích là: \shortans{84\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình vuông có chu vi $40\text{ cm}$. Diện tích hình vuông đó là: \shortans{100\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình thoi có cạnh dài $11\text{ cm}$. Chu vi hình thoi là: \shortans{44\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình thang cân có mấy trục đối xứng? \shortans{1}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Trong hình vuông, hình thoi, tam giác đều: mấy hình có tâm ĐX? \shortans{2}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$(-63) + 145 + (-37) + 55$} &
+\oBaiTap[6]{b)}{$(324 - 63) - (324 + 37)$} \\
+\hline
+\oBaiTap[6]{c)}{$42 \cdot (-31) + 42 \cdot (-69)$} &
+\oBaiTap[6]{d)}{$(-23) \cdot 62 + 23 \cdot (-38) + 2300$} \\
+\hline
+\oBaiTap[7]{e)}{$150 : \{60 - [40 : 2 + (5^2 - 3 \cdot 5)]\}$} &
+\oBaiTap[7]{f)}{$(-4)^2 \cdot 5 - (-2)^3 \cdot 5 + (-120)$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$3x - 14 = -35$} &
+\oBaiTap[5]{b)}{$(x - 6)(3x + 9) = 0$} \\
+\hline
+\oBaiTap[6]{c)}{$(2x + 1)^2 = 25$} &
+\oBaiTap[6]{d)}{$x \in \text{BC}(10, 14)$ và $100 < x < 160$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Một sân chơi hình chữ nhật có chiều dài $18\text{ m}$ và chiều rộng $10\text{ m}$. Ở chính giữa sân người ta xây một bồn hoa hình thoi có độ dài hai đường chéo là $10\text{ m}$ và $4\text{ m}$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính diện tích bồn hoa hình thoi và diện tích phần sân còn lại cần lát gạch.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Người ta lát phần sân còn lại bằng gạch vuông cạnh $50\text{ cm}$ với giá $30\,000$ đồng/viên. Tính tổng số tiền mua gạch.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Chứng minh rằng với mọi số tự nhiên $n$, hai số $3n + 1$ và $4n + 1$ là hai số nguyên tố cùng nhau.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả của phép tính $(-61) + 25$ là: \shortans{-36}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Thương của phép chia $(-112) : 7$ là: \shortans{-16}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Giá trị của $x$ thỏa mãn $x + 19 = -5$ là: \shortans{-24}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Số ước nguyên dương của số $12$ là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của biểu thức $(-2)^4 - 4^2$ là: \shortans{0}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hình bình hành có cạnh đáy $15\text{ cm}$ và chiều cao $8\text{ cm}$. Diện tích là: \shortans{120\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình vuông có chu vi $28\text{ cm}$. Diện tích hình vuông đó là: \shortans{49\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình thoi có cạnh dài $13\text{ cm}$. Chu vi hình thoi là: \shortans{52\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình bình hành (tổng quát) có mấy trục đối xứng? \shortans{0}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Trong HCN, hình thoi, lục giác đều: mấy hình có tâm ĐX? \shortans{3}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$(-82) + 137 + (-18) + 63$} &
+\oBaiTap[6]{b)}{$(417 - 71) - (417 + 29)$} \\
+\hline
+\oBaiTap[6]{c)}{$55 \cdot (-43) + 55 \cdot (-57)$} &
+\oBaiTap[6]{d)}{$(-27) \cdot 76 + 27 \cdot (-24) + 2700$} \\
+\hline
+\oBaiTap[7]{e)}{$200 : \{70 - [60 : 3 + (4^2 - 2 \cdot 3)]\}$} &
+\oBaiTap[7]{f)}{$(-6)^2 \cdot 3 - (-2)^3 \cdot 4 + (-140)$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$4x - 17 = -41$} &
+\oBaiTap[5]{b)}{$(x - 7)(2x + 6) = 0$} \\
+\hline
+\oBaiTap[6]{c)}{$(2x - 3)^2 = 25$} &
+\oBaiTap[6]{d)}{$x \in \text{BC}(12, 18)$ và $100 < x < 160$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Một sân chơi hình chữ nhật có chiều dài $24\text{ m}$ và chiều rộng $15\text{ m}$. Ở chính giữa sân người ta xây một bồn hoa hình thoi có độ dài hai đường chéo là $12\text{ m}$ và $6\text{ m}$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính diện tích bồn hoa hình thoi và diện tích phần sân còn lại cần lát gạch.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Người ta lát phần sân còn lại bằng gạch vuông cạnh $50\text{ cm}$ với giá $20\,000$ đồng/viên. Tính tổng số tiền mua gạch.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Chứng minh rằng với mọi số tự nhiên $n$, hai số $2n + 3$ và $3n + 5$ là hai số nguyên tố cùng nhau.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả của phép tính $(-58) + 22$ là: \shortans{-36}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Thương của phép chia $(-120) : 8$ là: \shortans{-15}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Giá trị của $x$ thỏa mãn $x + 21 = -7$ là: \shortans{-28}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Số ước nguyên dương của số $28$ là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của biểu thức $(-3)^2 + (-2)^3$ là: \shortans{1}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hình bình hành có cạnh đáy $16\text{ cm}$ và chiều cao $5\text{ cm}$. Diện tích là: \shortans{80\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình vuông có chu vi $44\text{ cm}$. Diện tích hình vuông đó là: \shortans{121\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình thoi có cạnh dài $15\text{ cm}$. Chu vi hình thoi là: \shortans{60\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình chữ nhật có mấy tâm đối xứng? \shortans{1}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Trong hình thang cân, tam giác đều, HBH: mấy hình có tâm ĐX? \shortans{1}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$(-91) + 154 + (-9) + 46$} &
+\oBaiTap[6]{b)}{$(518 - 64) - (518 + 36)$} \\
+\hline
+\oBaiTap[6]{c)}{$48 \cdot (-39) + 48 \cdot (-61)$} &
+\oBaiTap[6]{d)}{$(-31) \cdot 83 + 31 \cdot (-17) + 3100$} \\
+\hline
+\oBaiTap[7]{e)}{$160 : \{65 - [45 : 3 + (5^2 - 3 \cdot 5)]\}$} &
+\oBaiTap[7]{f)}{$(-5)^2 \cdot 6 - (-3)^3 \cdot 2 + (-204)$} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$5x - 18 = -43$} &
+\oBaiTap[5]{b)}{$(x - 8)(3x + 12) = 0$} \\
+\hline
+\oBaiTap[6]{c)}{$(2x + 3)^2 = 49$} &
+\oBaiTap[6]{d)}{$x \in \text{BC}(15, 20)$ và $100 < x < 160$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Một sân chơi hình chữ nhật có chiều dài $16\text{ m}$ và chiều rộng $12\text{ m}$. Ở chính giữa sân người ta xây một bồn hoa hình thoi có độ dài hai đường chéo là $8\text{ m}$ và $3\text{ m}$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính diện tích bồn hoa hình thoi và diện tích phần sân còn lại cần lát gạch.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Người ta lát phần sân còn lại bằng gạch vuông cạnh $50\text{ cm}$ với giá $25\,000$ đồng/viên. Tính tổng số tiền mua gạch.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Chứng minh rằng với mọi số tự nhiên $n$, hai số $4n + 1$ và $5n + 1$ là hai số nguyên tố cùng nhau.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+
+\end{document}

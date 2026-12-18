@@ -13,7 +13,7 @@ Tiếp nối Tuần 15 (Hình thoi $AEBM$ & Phân giác Thalès), **Tuần 16** 
    - **Câu 1–10 (`\shortans` – 2,5đ):** 6 câu Đại số (7 HĐT, phân tích đa thức thành nhân tử, chia đa thức, tính giá trị biểu thức, ĐKXĐ phân thức) + 4 câu Hình học (HCN, hình vuông, hình thoi, đường trung bình tam giác, định lí Thalès).
    - **Câu 11 (3,0đ – Trang 1 – 6 ý `a–f`):** 3 ý *Rút gọn biểu thức đa thức dùng HĐT* + 3 ý *Phân tích đa thức thành nhân tử* (nhóm hạng tử kết hợp $A^2 - B^2$, tách hạng tử $x^2 + bx + c$).
    - **Câu 12 (2,0đ – Trang 2 – 4 ý `a–d`):** Tìm $x$: a) khai triển HĐT triệt tiêu $x^2$; b) đặt nhân tử chung nhóm hạng tử; c) hiệu hai bình phương $(2x - a)^2 - (x + b)^2 = 0$; d) tách hạng tử bậc hai $x^2 + bx + c = 0$.
-   - **Câu 13 (2,0đ – Trang 2 – Hình học Hình chữ nhật – Hình vuông kinh điển CHK1):** Cho $\triangle ABC$ vuông tại $A$ ($AB < AC$), đường cao $AH$. Kẻ $HD \perp AB$ tại $D$, $HE \perp AC$ tại $E$.
+   - **Câu 13 (2,0đ – Trang 2 – Hình học Hình chữ nhật – Hình vuông kinh điển CHK1):** Cho $\triangle ABC$ vuông tại $A$, đường cao $AH$. Kẻ $HD \perp AB$ tại $D$, $HE \perp AC$ tại $E$.
      - **a) (1,0đ)** Chứng minh tứ giác $ADHE$ là hình chữ nhật và suy ra $AH = DE$.
      - **b) (1,0đ)** Lấy điểm $F$ sao cho $E$ là trung điểm của đoạn thẳng $AF$. Chứng minh tứ giác $DHEF$ là hình bình hành và tìm điều kiện của $\triangle ABC$ để tứ giác $ADHE$ là hình vuông. *(Kiểm chứng chặt chẽ qua API `claude-sonnet-5-5`)*.
    - **Câu 14 (0,5đ – Trang 2 – Điểm 10):** Tìm GTLN của phân thức bậc hai dạng $Q = \dfrac{k}{x^2 - 2ax + m}$ (đưa mẫu về $(x - a)^2 + r \ge r > 0$, kiểm chứng qua API `claude-sonnet-5-5`).

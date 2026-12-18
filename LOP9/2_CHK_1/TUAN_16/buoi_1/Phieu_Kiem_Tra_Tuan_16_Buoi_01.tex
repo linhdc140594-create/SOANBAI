@@ -1,0 +1,369 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.6,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\dongkeHaiCot}[1]{%
+  \par\vspace{0.5mm}%
+  \noindent%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+  \hfill%
+  {\color{gray!60}\vrule}%
+  \hfill%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+}
+
+\newcommand{\oBaiTap}[3][19]{%
+  \vspace{1.0mm}%
+  {\raggedright\noindent\textbf{#2} #3\par}%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 9 - TUẦN 16 - BUỔI 1}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của căn thức $\sqrt{3x - 9}$ là: \shortans{x \ge 3}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(4 - \sqrt{5})^2} + \sqrt[3]{-27}$ là: \shortans{1 - \sqrt{5}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm lớn của phương trình $(x - 5)(3x + 2) = 0$ là: \shortans{5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $4x - 20 \le 0$ là: \shortans{x \le 5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 9, AC = 12$. Giá trị $\cos B$ là: \shortans{\dfrac{3}{5}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 12\text{ cm}, \widehat{B} = 60^\circ$. Độ dài $AB$ là: \shortans{6\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Trong $(O; 10\text{ cm})$, dây $AB$ cách $O$ là $8\text{ cm}$. Độ dài dây $AB$ là: \shortans{12\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $(O; 7\text{ cm})$ và đường thẳng $d$ cách $O$ là $7\text{ cm}$ có mấy điểm chung? \shortans{1}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung tròn $90^\circ$ của đường tròn $(O; 6\text{ cm})$ là: \shortans{3\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn $90^\circ$ bán kính $R = 6\text{ cm}$ là: \shortans{9\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 2x + 3y = 13 \\ 3x - y = 3 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{\sqrt{x}}{\sqrt{x} - 2} - \dfrac{2}{\sqrt{x} + 2}\right) : \dfrac{x + 4}{2\sqrt{x} + 4}$ với $x \ge 0,\, x \ne 4$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Hai vòi nước cùng chảy vào một bể cạn thì sau $12$ giờ đầy bể. Nếu mở vòi I chảy trong $4$ giờ rồi khóa lại và mở tiếp vòi II chảy trong $9$ giờ thì được $\dfrac{1}{2}$ bể. Hỏi nếu chảy riêng thì mỗi vòi phải chảy bao lâu mới đầy bể?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ và dây $AB < 2R$. Qua $O$ kẻ đường thẳng vuông góc với $AB$ tại $H$, cắt tiếp tuyến tại $A$ của đường tròn $(O)$ ở điểm $C$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng $H$ là trung điểm của $AB$ và $CB$ là tiếp tuyến của đường tròn $(O)$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng bốn điểm $O, A, C, B$ cùng thuộc một đường tròn và $OH \cdot OC = R^2$. Kẻ đường kính $AD$ của $(O)$, chứng minh $BD \parallel OC$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của căn thức $\sqrt{2x - 10}$ là: \shortans{x \ge 5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(5 - \sqrt{7})^2} + \sqrt[3]{-64}$ là: \shortans{1 - \sqrt{7}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm lớn của phương trình $(x - 6)(2x + 3) = 0$ là: \shortans{6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $3x - 18 \le 0$ là: \shortans{x \le 6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 12, AC = 5$. Giá trị $\cos B$ là: \shortans{\dfrac{12}{13}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 14\text{ cm}, \widehat{B} = 60^\circ$. Độ dài $AB$ là: \shortans{7\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Trong $(O; 5\text{ cm})$, dây $AB$ cách $O$ là $4\text{ cm}$. Độ dài dây $AB$ là: \shortans{6\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $(O; 6\text{ cm})$ và đường thẳng $d$ cách $O$ là $8\text{ cm}$ có mấy điểm chung? \shortans{0}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung tròn $60^\circ$ của đường tròn $(O; 9\text{ cm})$ là: \shortans{3\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn $60^\circ$ bán kính $R = 6\text{ cm}$ là: \shortans{6\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 3x + 2y = 16 \\ 2x - y = 6 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{\sqrt{x}}{\sqrt{x} - 3} - \dfrac{3}{\sqrt{x} + 3}\right) : \dfrac{x + 9}{3\sqrt{x} + 9}$ với $x \ge 0,\, x \ne 9$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Hai vòi nước cùng chảy vào một bể cạn thì sau $10$ giờ đầy bể. Nếu mở vòi I chảy trong $3$ giờ rồi khóa lại và mở tiếp vòi II chảy trong $9$ giờ thì được $\dfrac{1}{2}$ bể. Hỏi nếu chảy riêng thì mỗi vòi phải chảy bao lâu mới đầy bể?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ và dây $MN < 2R$. Qua $O$ kẻ đường thẳng vuông góc với $MN$ tại $I$, cắt tiếp tuyến tại $M$ của đường tròn $(O)$ ở điểm $E$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng $I$ là trung điểm của $MN$ và $EN$ là tiếp tuyến của đường tròn $(O)$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng bốn điểm $O, M, E, N$ cùng thuộc một đường tròn và $OI \cdot OE = R^2$. Kẻ đường kính $MK$ của $(O)$, chứng minh $NK \parallel OE$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của căn thức $\sqrt{4x - 16}$ là: \shortans{x \ge 4}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(3 - \sqrt{2})^2} + \sqrt[3]{-8}$ là: \shortans{1 - \sqrt{2}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm lớn của phương trình $(x - 7)(4x + 1) = 0$ là: \shortans{7}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $5x - 35 \le 0$ là: \shortans{x \le 7}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 8, AC = 6$. Giá trị $\cos B$ là: \shortans{\dfrac{4}{5}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 16\text{ cm}, \widehat{B} = 60^\circ$. Độ dài $AB$ là: \shortans{8\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Trong $(O; 13\text{ cm})$, dây $AB$ cách $O$ là $12\text{ cm}$. Độ dài dây $AB$ là: \shortans{10\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $(O; 8\text{ cm})$ và đường thẳng $d$ cách $O$ là $5\text{ cm}$ có mấy điểm chung? \shortans{2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung tròn $120^\circ$ của đường tròn $(O; 9\text{ cm})$ là: \shortans{6\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn $120^\circ$ bán kính $R = 6\text{ cm}$ là: \shortans{12\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 4x + y = 13 \\ 2x - 3y = 3 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{\sqrt{x}}{\sqrt{x} - 1} - \dfrac{1}{\sqrt{x} + 1}\right) : \dfrac{x + 1}{2\sqrt{x} + 2}$ với $x \ge 0,\, x \ne 1$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Hai vòi nước cùng chảy vào một bể cạn thì sau $8$ giờ đầy bể. Nếu mở vòi I chảy trong $3$ giờ rồi khóa lại và mở tiếp vòi II chảy trong $6$ giờ thì được $\dfrac{1}{2}$ bể. Hỏi nếu chảy riêng thì mỗi vòi phải chảy bao lâu mới đầy bể?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ và dây $CD < 2R$. Qua $O$ kẻ đường thẳng vuông góc với $CD$ tại $K$, cắt tiếp tuyến tại $C$ của đường tròn $(O)$ ở điểm $P$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng $K$ là trung điểm của $CD$ và $PD$ là tiếp tuyến của đường tròn $(O)$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng bốn điểm $O, C, P, D$ cùng thuộc một đường tròn và $OK \cdot OP = R^2$. Kẻ đường kính $CE$ của $(O)$, chứng minh $DE \parallel OP$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của căn thức $\sqrt{5x - 10}$ là: \shortans{x \ge 2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(4 - \sqrt{3})^2} + \sqrt[3]{-27}$ là: \shortans{1 - \sqrt{3}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm lớn của phương trình $(x - 8)(3x + 4) = 0$ là: \shortans{8}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $6x - 24 \le 0$ là: \shortans{x \le 4}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 15, AC = 8$. Giá trị $\cos B$ là: \shortans{\dfrac{15}{17}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 18\text{ cm}, \widehat{B} = 60^\circ$. Độ dài $AB$ là: \shortans{9\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Trong $(O; 15\text{ cm})$, dây $AB$ cách $O$ là $9\text{ cm}$. Độ dài dây $AB$ là: \shortans{24\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $(O; 9\text{ cm})$ và đường thẳng $d$ cách $O$ là $9\text{ cm}$ có mấy điểm chung? \shortans{1}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung tròn $45^\circ$ của đường tròn $(O; 12\text{ cm})$ là: \shortans{3\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn $45^\circ$ bán kính $R = 8\text{ cm}$ là: \shortans{8\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 3x - 2y = 5 \\ x + 3y = 9 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{\sqrt{x}}{\sqrt{x} - 4} - \dfrac{4}{\sqrt{x} + 4}\right) : \dfrac{x + 16}{4\sqrt{x} + 16}$ với $x \ge 0,\, x \ne 16$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Hai vòi nước cùng chảy vào một bể cạn thì sau $6$ giờ đầy bể. Nếu mở vòi I chảy trong $2$ giờ rồi khóa lại và mở tiếp vòi II chảy trong $6$ giờ thì được $\dfrac{3}{5}$ bể. Hỏi nếu chảy riêng thì mỗi vòi phải chảy bao lâu mới đầy bể?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ và dây $EF < 2R$. Qua $O$ kẻ đường thẳng vuông góc với $EF$ tại $M$, cắt tiếp tuyến tại $E$ của đường tròn $(O)$ ở điểm $K$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng $M$ là trung điểm của $EF$ và $KF$ là tiếp tuyến của đường tròn $(O)$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng bốn điểm $O, E, K, F$ cùng thuộc một đường tròn và $OM \cdot OK = R^2$. Kẻ đường kính $EN$ của $(O)$, chứng minh $FN \parallel OK$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\end{document}

@@ -1,0 +1,369 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.6,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\dongkeHaiCot}[1]{%
+  \par\vspace{0.5mm}%
+  \noindent%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+  \hfill%
+  {\color{gray!60}\vrule}%
+  \hfill%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+}
+
+\newcommand{\oBaiTap}[3][19]{%
+  \vspace{1.0mm}%
+  {\raggedright\noindent\textbf{#2} #3\par}%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 9 - TUẦN 16 - BUỔI 2}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả trục căn thức ở mẫu của $\tfrac{6}{\sqrt{3}}$ là: \shortans{2\sqrt{3}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt[3]{64} - \sqrt{25}$ là: \shortans{-1}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm của bất phương trình $-2x + 8 \ge 0$ là: \shortans{x \le 4}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cặp số $(x; y)$ thỏa mãn $x + y = 9$ và $x - y = 3$ là: \shortans{(6; 3)}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 6, AC = 6\sqrt{3}$. Số đo góc $\widehat{B}$ là: \shortans{60^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Một cột đèn cao $6\text{ m}$ có bóng trên đất dài $6\text{ m}$. Góc nâng tia nắng là: \shortans{45^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hai đường tròn $(O; 7\text{ cm})$ và $(O'; 3\text{ cm})$ tiếp xúc ngoài thì $OO'$ bằng: \shortans{10\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hai tiếp tuyến $MA, MB$ của $(O)$ có $\widehat{AMB}=60^\circ$. Góc $\widehat{AMO}$ bằng: \shortans{30^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Diện tích hình vành khuyên giới hạn bởi $(O; 5\text{ cm})$ và $(O; 3\text{ cm})$ là: \shortans{16\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Dây $AB = 8\text{ cm}$ của $(O; 5\text{ cm})$. Khoảng cách từ $O$ đến $AB$ là: \shortans{3\text{ cm}}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 2x - 3y = 1 \\ 3x + 2y = 8 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} - 1} + \dfrac{1}{\sqrt{x} + 1}\right) : \dfrac{2\sqrt{x} + 2}{x - 1}$ với $x \ge 0,\, x \ne 1$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Giá niêm yết của một chiếc quạt điện và một chiếc nồi cơm điện tổng cộng là $1\,500\,000$ đồng. Nhân dịp khuyến mãi, quạt điện được giảm giá $10\%$ và nồi cơm điện được giảm giá $20\%$ nên tổng số tiền khách phải trả là $1\,260\,000$ đồng. Tính giá niêm yết của mỗi loại.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ đường kính $AB$. Lấy điểm $C$ thuộc đường tròn $(O)$ sao cho $CA < CB$ ($C \ne A, B$). Tiếp tuyến tại $A$ và tiếp tuyến tại $C$ của đường tròn $(O)$ cắt nhau tại $M$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $M, A, O, C$ cùng thuộc một đường tròn và $OM \perp AC$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $OM \parallel BC$. Gọi $H$ là giao điểm của $OM$ và $AC$, chứng minh $OH \cdot OM = R^2$ và $OM \cdot BC = 2R^2$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả trục căn thức ở mẫu của $\tfrac{10}{\sqrt{5}}$ là: \shortans{2\sqrt{5}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt[3]{27} - \sqrt{36}$ là: \shortans{-3}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm của bất phương trình $-3x + 15 \ge 0$ là: \shortans{x \le 5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cặp số $(x; y)$ thỏa mãn $x + y = 11$ và $x - y = 5$ là: \shortans{(8; 3)}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 5\sqrt{3}, AC = 5$. Số đo góc $\widehat{B}$ là: \shortans{30^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Một cột cờ cao $8\text{ m}$ có bóng trên đất dài $8\text{ m}$. Góc nâng tia nắng là: \shortans{45^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hai đường tròn $(O; 8\text{ cm})$ và $(O'; 3\text{ cm})$ tiếp xúc trong thì $OO'$ bằng: \shortans{5\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hai tiếp tuyến $MA, MB$ của $(O)$ có $\widehat{AMB}=70^\circ$. Góc $\widehat{AMO}$ bằng: \shortans{35^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Diện tích hình vành khuyên giới hạn bởi $(O; 6\text{ cm})$ và $(O; 4\text{ cm})$ là: \shortans{20\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Dây $AB = 16\text{ cm}$ của $(O; 10\text{ cm})$. Khoảng cách từ $O$ đến $AB$ là: \shortans{6\text{ cm}}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 3x - 2y = 5 \\ 2x + 3y = 12 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} - 2} + \dfrac{1}{\sqrt{x} + 2}\right) : \dfrac{2\sqrt{x} + 4}{x - 4}$ với $x \ge 0,\, x \ne 4$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Giá niêm yết của một chiếc bàn học và một chiếc ghế chống gù tổng cộng là $2\,000\,000$ đồng. Nhân dịp khai giảng, bàn học giảm giá $15\%$ và ghế giảm giá $10\%$ nên tổng số tiền phải trả là $1\,760\,000$ đồng. Tính giá niêm yết của mỗi loại.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ đường kính $MN$. Lấy điểm $E$ thuộc đường tròn $(O)$ sao cho $EM < EN$ ($E \ne M, N$). Tiếp tuyến tại $M$ và tiếp tuyến tại $E$ của đường tròn $(O)$ cắt nhau tại $S$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $S, M, O, E$ cùng thuộc một đường tròn và $OS \perp ME$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $OS \parallel EN$. Gọi $I$ là giao điểm của $OS$ và $ME$, chứng minh $OI \cdot OS = R^2$ và $OS \cdot EN = 2R^2$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả trục căn thức ở mẫu của $\tfrac{14}{\sqrt{7}}$ là: \shortans{2\sqrt{7}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt[3]{125} - \sqrt{49}$ là: \shortans{-2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm của bất phương trình $-4x + 24 \ge 0$ là: \shortans{x \le 6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cặp số $(x; y)$ thỏa mãn $x + y = 13$ và $x - y = 3$ là: \shortans{(8; 5)}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 4, AC = 4\sqrt{3}$. Số đo góc $\widehat{B}$ là: \shortans{60^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Một cây cao $10\text{ m}$ có bóng trên đất dài $10\text{ m}$. Góc nâng tia nắng là: \shortans{45^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hai đường tròn $(O; 9\text{ cm})$ và $(O'; 4\text{ cm})$ tiếp xúc ngoài thì $OO'$ bằng: \shortans{13\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hai tiếp tuyến $MA, MB$ của $(O)$ có $\widehat{AMB}=80^\circ$. Góc $\widehat{AMO}$ bằng: \shortans{40^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Diện tích hình vành khuyên giới hạn bởi $(O; 7\text{ cm})$ và $(O; 5\text{ cm})$ là: \shortans{24\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Dây $AB = 24\text{ cm}$ của $(O; 13\text{ cm})$. Khoảng cách từ $O$ đến $AB$ là: \shortans{5\text{ cm}}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 4x - 3y = 5 \\ 3x + 2y = 8 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} - 3} + \dfrac{1}{\sqrt{x} + 3}\right) : \dfrac{2\sqrt{x} + 6}{x - 9}$ với $x \ge 0,\, x \ne 9$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Giá niêm yết của một chiếc máy sấy tóc và một chiếc bàn là tổng cộng là $1\,800\,000$ đồng. Trong tuần lễ giảm giá, máy sấy giảm $10\%$ và bàn là giảm $25\%$ nên tổng số tiền phải trả là $1\,470\,000$ đồng. Tính giá niêm yết của mỗi loại.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ đường kính $CD$. Lấy điểm $K$ thuộc đường tròn $(O)$ sao cho $KC < KD$ ($K \ne C, D$). Tiếp tuyến tại $C$ và tiếp tuyến tại $K$ của đường tròn $(O)$ cắt nhau tại $P$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $P, C, O, K$ cùng thuộc một đường tròn và $OP \perp CK$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $OP \parallel KD$. Gọi $H$ là giao điểm của $OP$ và $CK$, chứng minh $OH \cdot OP = R^2$ và $OP \cdot KD = 2R^2$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả trục căn thức ở mẫu của $\tfrac{12}{\sqrt{6}}$ là: \shortans{2\sqrt{6}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt[3]{8} - \sqrt{64}$ là: \shortans{-6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Nghiệm của bất phương trình $-5x + 35 \ge 0$ là: \shortans{x \le 7}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Cặp số $(x; y)$ thỏa mãn $x + y = 14$ và $x - y = 4$ là: \shortans{(9; 5)}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $AB = 7\sqrt{3}, AC = 7$. Số đo góc $\widehat{B}$ là: \shortans{30^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Một cột điện cao $9\text{ m}$ có bóng trên đất dài $9\text{ m}$. Góc nâng tia nắng là: \shortans{45^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hai đường tròn $(O; 10\text{ cm})$ và $(O'; 4\text{ cm})$ tiếp xúc trong thì $OO'$ bằng: \shortans{6\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hai tiếp tuyến $MA, MB$ của $(O)$ có $\widehat{AMB}=50^\circ$. Góc $\widehat{AMO}$ bằng: \shortans{25^\circ}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Diện tích hình vành khuyên giới hạn bởi $(O; 8\text{ cm})$ và $(O; 6\text{ cm})$ là: \shortans{28\pi\text{ cm}^2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Dây $AB = 12\text{ cm}$ của $(O; 10\text{ cm})$. Khoảng cách từ $O$ đến $AB$ là: \shortans{8\text{ cm}}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 5x - 2y = 11 \\ 2x + 3y = 12 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} - 4} + \dfrac{1}{\sqrt{x} + 4}\right) : \dfrac{2\sqrt{x} + 8}{x - 16}$ với $x \ge 0,\, x \ne 16$.} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Giá niêm yết của một chiếc balo và một đôi giày thể thao tổng cộng là $1\,600\,000$ đồng. Nhân dịp cuối năm, balo giảm giá $20\%$ và giày giảm giá $10\%$ nên tổng số tiền phải trả là $1\,370\,000$ đồng. Tính giá niêm yết của mỗi loại.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ đường kính $EF$. Lấy điểm $Q$ thuộc đường tròn $(O)$ sao cho $QE < QF$ ($Q \ne E, F$). Tiếp tuyến tại $E$ và tiếp tuyến tại $Q$ của đường tròn $(O)$ cắt nhau tại $K$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $K, E, O, Q$ cùng thuộc một đường tròn và $OK \perp EQ$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Chứng minh rằng $OK \parallel QF$. Gọi $M$ là giao điểm của $OK$ và $EQ$, chứng minh $OM \cdot OK = R^2$ và $OK \cdot QF = 2R^2$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\end{document}
