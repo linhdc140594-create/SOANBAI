@@ -5,7 +5,8 @@
 \usepackage{tabularx}
 \usepackage{tikz}
 \usepackage{xcolor}
-\usepackage[top=0.45cm, bottom=0.45cm, left=0.8cm, right=0.8cm]{geometry}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
 \DeclareUnicodeCharacter{00B2}{\ensuremath{^2}}
 \DeclareUnicodeCharacter{00B3}{\ensuremath{^3}}
 
@@ -41,7 +42,7 @@
 }
 
 % Ô bài tập đặt tính
-\newcommand{\oDatTinh}[3][4]{%
+\newcommand{\oDatTinh}[3][5]{%
   \vspace{0.3mm}%
   \noindent\textbf{#2} #3\par%
   \dongke{#1}%
@@ -68,72 +69,185 @@
   \makebox[0.5\linewidth][l]{\textbf{D.} #6}\par\vspace{0.6mm}%
 }
 
+\usetikzlibrary{calc,arrows.meta}
+
+% 4 ô Mã HS chuẩn (TLTT | 14 | 05 | 2013)
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+% ==================== 7 HÌNH VẼ TIKZ BÀI 5 (HÌNH HỌC TƯ DUY TOÁN 4 - TUẦN 16) ====================
+
+% Mã 1601: Mảnh vườn HCN 24m x 14m có 2 lối đi chữ thập (ngang 2m, dọc 4m)
+\newcommand{\hinhTuanSauMot}{%
+\begin{tikzpicture}[scale=0.86, every node/.style={font=\footnotesize}]
+  \fill[gray!28] (0,0) rectangle (4.8,2.8);
+  \fill[white] (1.8,0) rectangle (2.6,2.8);
+  \fill[white] (0,1.2) rectangle (4.8,1.6);
+  \draw[line width=0.8pt] (0,0) rectangle (4.8,2.8);
+  \draw[line width=0.55pt] (1.8,0) -- (1.8,1.2) (1.8,1.6) -- (1.8,2.8);
+  \draw[line width=0.55pt] (2.6,0) -- (2.6,1.2) (2.6,1.6) -- (2.6,2.8);
+  \draw[line width=0.55pt] (0,1.2) -- (1.8,1.2) (2.6,1.2) -- (4.8,1.2);
+  \draw[line width=0.55pt] (0,1.6) -- (1.8,1.6) (2.6,1.6) -- (4.8,1.6);
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,3.15) -- (4.8,3.15) node[midway, above] {$24\,\text{m}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (5.12,0) -- (5.12,2.8) node[midway, right] {$14\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (1.8,-0.28) -- (2.6,-0.28) node[midway, below] {$4\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.28,1.2) -- (-0.28,1.6) node[midway, left] {$2\,\text{m}$};
+\end{tikzpicture}%
+}
+
+% Mã 1602: Hình chữ L từ HCN 18cm x 12cm cắt góc trên phải 8cm x 5cm
+\newcommand{\hinhTuanSauHai}{%
+\begin{tikzpicture}[scale=0.88, every node/.style={font=\footnotesize}]
+  % 18->4.5, 12->3.0, cắt 8->2.0 (từ 2.5 đến 4.5), 5->1.25 (từ 1.75 đến 3.0)
+  \fill[gray!28] (0,0) -- (4.5,0) -- (4.5,1.75) -- (2.5,1.75) -- (2.5,3.0) -- (0,3.0) -- cycle;
+  \draw[dashed, black!60, line width=0.55pt] (2.5,3.0) -- (4.5,3.0) -- (4.5,1.75);
+  \draw[line width=0.8pt] (0,0) -- (4.5,0) -- (4.5,1.75) -- (2.5,1.75) -- (2.5,3.0) -- (0,3.0) -- cycle;
+  \draw[thin] (0,0.2) -- (0.2,0.2) -- (0.2,0);
+  \draw[thin] (4.3,0) -- (4.3,0.2) -- (4.5,0.2);
+  \draw[thin] (2.5,1.95) -- (2.7,1.95) -- (2.7,1.75);
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,-0.32) -- (4.5,-0.32) node[midway, below] {$18\,\text{cm}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (-0.32,0) -- (-0.32,3.0) node[midway, left] {$12\,\text{cm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (2.5,3.30) -- (4.5,3.30) node[midway, above] {$8\,\text{cm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.82,1.75) -- (4.82,3.0) node[midway, right] {$5\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% Mã 1603: HCN ABCD ghép từ 4 HCN nhỏ giống nhau (1 ngang trên, 3 đứng dưới)
+\newcommand{\hinhTuanSauBa}{%
+\begin{tikzpicture}[scale=0.88, every node/.style={font=\footnotesize}]
+  % rộng nhỏ 4 -> 1.1cm, dài nhỏ 12 -> 3.3cm; cao tổng 4.4? scale down: rộng nhỏ 0.85, dài nhỏ 2.55 -> 2.55 x 3.4 (hơi cao) -> đặt 1 đứng trái + 3 ngang phải!
+  % 1 đứng trái (rộng 0.9, cao 2.7), 3 ngang phải (rộng 2.7, mỗi cái cao 0.9) -> tổng ngang 3.6, cao 2.7! Rất cân!
+  \fill[gray!18] (0,0) rectangle (0.9,2.7);
+  \fill[gray!34] (0.9,1.8) rectangle (3.6,2.7);
+  \fill[gray!18] (0.9,0.9) rectangle (3.6,1.8);
+  \fill[gray!34] (0.9,0) rectangle (3.6,0.9);
+  \draw[line width=0.8pt] (0,0) rectangle (3.6,2.7);
+  \draw[line width=0.65pt] (0.9,0) -- (0.9,2.7);
+  \draw[line width=0.65pt] (0.9,0.9) -- (3.6,0.9) (0.9,1.8) -- (3.6,1.8);
+  \node[above left] at (0,2.7) {$A$};
+  \node[above right] at (3.6,2.7) {$B$};
+  \node[below right] at (3.6,0) {$C$};
+  \node[below left] at (0,0) {$D$};
+  \node[below=4pt, font=\scriptsize\itshape] at (1.8,0) {Chu vi $ABCD = 56\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% Mã 1604: Mở rộng hình vuông mỗi cạnh thêm 4cm, phần tăng thêm 72cm^2
+\newcommand{\hinhTuanSauBon}{%
+\begin{tikzpicture}[scale=0.90, every node/.style={font=\footnotesize}]
+  \fill[gray!28] (0,0) rectangle (3.1,3.1);
+  \fill[white] (0,0) rectangle (2.1,2.1);
+  \draw[line width=0.8pt] (0,0) rectangle (3.1,3.1);
+  \draw[line width=0.7pt] (0,2.1) -- (2.1,2.1) -- (2.1,0);
+  \draw[dashed, black!70, line width=0.55pt] (2.1,2.1) -- (3.1,2.1) (2.1,2.1) -- (2.1,3.1);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.28) -- (2.1,-0.28) node[midway, below] {$?$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (2.1,-0.28) -- (3.1,-0.28) node[midway, below] {$4\,\text{cm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (3.40,2.1) -- (3.40,3.1) node[midway, right] {$4\,\text{cm}$};
+  \node[font=\scriptsize] at (1.05,1.10) {Hình vuông};
+  \node[font=\scriptsize] at (1.05,0.78) {ban đầu};
+  \node[above=3pt, font=\scriptsize\itshape] at (1.55,3.1) {Phần tô đậm: $72\,\text{cm}^2$};
+\end{tikzpicture}%
+}
+
+% Mã 1605: Khung tranh HCN 28cm x 20cm, viền rộng đều 3cm
+\newcommand{\hinhTuanSauNam}{%
+\begin{tikzpicture}[scale=0.86, every node/.style={font=\footnotesize}]
+  \fill[gray!28] (0,0) rectangle (4.6,3.2);
+  \fill[white] (0.55,0.55) rectangle (4.05,2.65);
+  \draw[line width=0.8pt] (0,0) rectangle (4.6,3.2);
+  \draw[line width=0.65pt] (0.55,0.55) rectangle (4.05,2.65);
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,3.52) -- (4.6,3.52) node[midway, above] {$28\,\text{cm}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (4.92,0) -- (4.92,3.2) node[midway, right] {$20\,\text{cm}$};
+  \draw[{Latex[length=1.0mm]}-{Latex[length=1.0mm]}, thin] (0,1.6) -- (0.55,1.6);
+  \node[left=1pt, font=\scriptsize] at (0,1.6) {$3\,\text{cm}$};
+  \draw[{Latex[length=1.0mm]}-{Latex[length=1.0mm]}, thin] (2.3,0) -- (2.3,0.55);
+  \node[below=1pt, font=\scriptsize] at (2.3,0) {$3\,\text{cm}$};
+  \node[font=\scriptsize] at (2.3,1.6) {Bức tranh bên trong};
+\end{tikzpicture}%
+}
+
+% Mã 1606: Hình bậc thang 4 bậc bằng nhau (ngang 3cm, cao 2cm)
+\newcommand{\hinhTuanSauSau}{%
+\begin{tikzpicture}[scale=0.88, every node/.style={font=\footnotesize}]
+  % 4 bậc: ngang 1.1cm -> 4.4cm, cao 0.7cm -> 2.8cm
+  \fill[gray!28] (0,0) -- (4.4,0) -- (4.4,0.7) -- (3.3,0.7) -- (3.3,1.4) -- (2.2,1.4) -- (2.2,2.1) -- (1.1,2.1) -- (1.1,2.8) -- (0,2.8) -- cycle;
+  \draw[dashed, black!55, line width=0.55pt] (1.1,2.8) -- (4.4,2.8) -- (4.4,0.7);
+  \draw[line width=0.8pt] (0,0) -- (4.4,0) -- (4.4,0.7) -- (3.3,0.7) -- (3.3,1.4) -- (2.2,1.4) -- (2.2,2.1) -- (1.1,2.1) -- (1.1,2.8) -- (0,2.8) -- cycle;
+  \draw[thin] (0,0.18) -- (0.18,0.18) -- (0.18,0);
+  \draw[thin] (4.22,0) -- (4.22,0.18) -- (4.4,0.18);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,3.12) -- (1.1,3.12) node[midway, above] {$3\,\text{cm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.72,0) -- (4.72,0.7) node[midway, right] {$2\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% Mã 1607: Hai hình vuông cạnh 10cm và 8cm chồng nhau, phần chung là HV cạnh 4cm
+\newcommand{\hinhTuanSauBay}{%
+\begin{tikzpicture}[scale=0.86, every node/.style={font=\footnotesize}]
+  % 10->2.8 ([0,2.8]x[0,2.8]), 8->2.24 ([1.68,3.92]x[1.68,3.92]), chung 4->1.12
+  \fill[gray!22] (0,0) rectangle (2.8,2.8);
+  \fill[gray!22] (1.68,1.68) rectangle (3.92,3.92);
+  \fill[gray!50] (1.68,1.68) rectangle (2.8,2.8);
+  \draw[line width=0.8pt] (0,0) rectangle (2.8,2.8);
+  \draw[line width=0.8pt] (1.68,1.68) rectangle (3.92,3.92);
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (0,-0.30) -- (2.8,-0.30) node[midway, below] {$10\,\text{cm}$};
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (-0.30,0) -- (-0.30,2.8) node[midway, left] {$10\,\text{cm}$};
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (1.68,4.22) -- (3.92,4.22) node[midway, above] {$8\,\text{cm}$};
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (4.22,1.68) -- (4.22,3.92) node[midway, right] {$8\,\text{cm}$};
+  \node[font=\scriptsize\bfseries] at (2.24,2.24) {$4\times 4$};
+\end{tikzpicture}%
+}
+
 \begin{document}
-\pagestyle{empty}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 4 - TUẦN 16}}
 \fontsize{10.2pt}{13.2pt}\selectfont
-
 % =============================================================================
-% ========================= MÃ ĐỀ: 401 ========================================
+% ========================= MÃ ĐỀ: 1601 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 16)} & \textbf{MÃ ĐỀ: 401} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1601 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{3.5cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Lớp:} \makebox[2cm]{\dotfill} \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
-\cauTN{1}{Hình bình hành là hình có:}{Hai cặp cạnh đối diện song song và bằng nhau}{Bốn cạnh bằng nhau}{Bốn góc vuông}{Một cặp cạnh đối diện song song}
-\cauTN{2}{Hình thoi có đặc điểm nào sau đây?}{Có 4 góc vuông}{Có 4 cạnh bằng nhau và hai cặp cạnh đối diện song song}{Có hai đường chéo bằng nhau}{Không có cặp cạnh nào song song}
-\cauTN{3}{Hai đường chéo của hình thoi có tính chất gì?}{Song song với nhau}{Bằng nhau}{Vuông góc với nhau tại trung điểm của mỗi đường}{Trùng nhau}
-\cauTN{4}{Một hình thoi có độ dài cạnh là $12\,\text{cm}$. Chu vi hình thoi đó là:}{$24\,\text{cm}$}{$36\,\text{cm}$}{$48\,\text{cm}$}{$144\,\text{cm}^2$}
-\cauTN{5}{Hình nào dưới đây vừa là hình bình hành vừa có 4 cạnh bằng nhau?}{Hình vuông (hoặc hình thoi)}{Hình chữ nhật}{Hình thang}{Hình tam giác}
-\cauTN{6}{Số thích hợp điền vào chỗ chấm $8\,\text{tấn}\,450\,\text{kg} = \dots\,\text{kg}$ là:}{$845$}{$8\,450$}{$80\,450$}{$84\,500$}
-\cauTN{7}{Số thích hợp điền vào chỗ chấm $9\,\text{m}^2\,25\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{$925$}{$9\,025$}{$9\,250$}{$97$}
-\cauTN{8}{Năm $1010$ Lý Thái Tổ dời đô về Thăng Long thuộc thế kỉ nào?}{Thế kỉ IX}{Thế kỉ X}{Thế kỉ XI}{Thế kỉ XII}
-\cauTN{9}{Giá trị của biểu thức $a + b - c$ với $a = 45\,000, b = 35\,000, c = 20\,000$ là:}{$50\,000$}{$60\,000$}{$70\,000$}{$80\,000$}
-\cauTN{10}{Làm tròn số $748\,620$ đến hàng trăm nghìn ta được số:}{$700\,000$}{$800\,000$}{$750\,000$}{$740\,000$}
-\cauTNhaiDong{11}{Tổng của hai số là $160$, hiệu của hai số là $40$. Số lớn là:}{$90$}{$100$}{$110$}{$120$}
-\cauTNhaiDong{12}{Một mảnh đất hình chữ nhật có chu vi $180\,\text{m}$, chiều dài hơn chiều rộng $20\,\text{m}$. Chiều rộng là:}{$35\,\text{m}$}{$55\,\text{m}$}{$40\,\text{m}$}{$45\,\text{m}$}
+\cauTNhaiDong{1}{Hình bình hành là hình có:}{Hai cặp cạnh đối diện song song và bằng nhau}{Bốn cạnh bằng nhau}{Bốn góc vuông}{Chỉ có một cặp cạnh song song}
+\cauTNhaiDong{2}{Hình thoi có đặc điểm nào sau đây?}{Có 4 góc vuông}{Có 4 cạnh bằng nhau và 2 cặp cạnh đối song song}{Hai đường chéo luôn bằng nhau}{Không có cặp cạnh song song}
+\cauTNhaiDong{3}{Hai đường chéo của hình thoi có tính chất gì?}{Song song với nhau}{Luôn bằng nhau}{Vuông góc tại trung điểm mỗi đường}{Trùng khít lên nhau}
+\cauTN{4}{Một hình thoi có độ dài cạnh là $12\,\text{cm}$. Chu vi hình thoi đó là:}{24\,\text{cm}}{36\,\text{cm}}{48\,\text{cm}}{144\,\text{cm}^2}
+\cauTN{5}{Hình nào dưới đây là hình bình hành có $4$ cạnh bằng nhau?}{Hình thoi}{Hình chữ nhật}{Hình thang}{Hình tam giác}
+\cauTN{6}{Số thích hợp điền vào chỗ chấm $8\,\text{tấn}\,450\,\text{kg} = \dots\,\text{kg}$ là:}{1250}{8\,450}{80\,450}{12\,500}
+\cauTN{7}{Số thích hợp điền vào chỗ chấm $9\,\text{m}^2\,25\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{925}{9\,025}{9\,250}{34}
+\cauTN{8}{Năm $1010$ thuộc thế kỉ nào?}{Thế kỉ IX}{Thế kỉ X}{Thế kỉ XI}{Thế kỉ XII}
+\cauTN{9}{Giá trị biểu thức $a + b - c$ với $a = 45\,000, b = 35\,000, c = 20\,000$ là:}{50\,000}{60\,000}{70\,000}{80\,000}
+\cauTN{10}{Làm tròn số $748\,620$ đến hàng trăm nghìn ta được số:}{700\,000}{800\,000}{650\,000}{600\,000}
+\cauTN{11}{Tổng của hai số là $160$, hiệu của hai số là $40$. Số lớn là:}{90}{100}{110}{120}
+\cauTN{12}{Một mảnh đất hình chữ nhật có chu vi $180\,\text{m}$, dài hơn rộng $20\,\text{m}$. Chiều rộng là:}{35\,\text{m}}{55\,\text{m}}{40\,\text{m}}{45\,\text{m}}
 
 \vspace{0.4mm}
 \noindent\textbf{\large PHẦN II. TỰ LUẬN (7,0 điểm)}
@@ -144,144 +258,120 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$458\,624 + 279\,538$} & 
-\oDatTinh[4]{b)}{$852\,410 - 478\,695$} & 
-\oDatTinh[4]{c)}{$15\,248 \times 6$} & 
-\oDatTinh[4]{d)}{$74\,656 : 8$} \tabularnewline
+\oDatTinh[5]{a)}{$458\,624 + 279\,538$} &
+\oDatTinh[5]{b)}{$852\,410 - 478\,695$} &
+\oDatTinh[5]{c)}{$15\,248 \times 6$} &
+\oDatTinh[5]{d)}{$74\,656 : 8$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$384\,915 + 267\,485$} &
+\oDatTinh[5]{f)}{$924\,310 - 386\,745$} &
+\oDatTinh[5]{g)}{$23\,415 \times 7$} &
+\oDatTinh[5]{h)}{$53\,424 : 6$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 16} & \textbf{MÃ ĐỀ: 401} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1601 - 2} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 38\,540 = 92\,160$} & \oDatTinh[4]{b)}{$x - 47\,380 = 76\,590$} & \oDatTinh[4]{c)}{$95\,300 - x = 48\,620$} \tabularnewline
+\hline
+\oDatTinh[5]{d)}{$x : 9 = 14\,235$} & \oDatTinh[5]{e)}{$x \times 6 = 48\,720$} & \oDatTinh[5]{f)}{$x \times 4 + 1\,800 = 11\,400$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.8mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 38\,540 = 92\,160$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $95\,300 - x = 48\,620$\par
-    \dongke{3}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 47\,380 = 76\,590$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 9 = 14\,235$\par
-    \dongke{3}
-  \end{minipage}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{4mm}}X@{\hspace{4mm}}X@{}}
+    \textbf{1)} $8\,\text{tấn}\,650\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $7\,\text{m}^2\,48\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $6\,\text{thế kỉ}\,20\,\text{năm} = \dotfill\,\text{năm}$ \\[1.6mm]
+    \textbf{4)} $4\,\text{phút}\,35\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $6\,\text{tạ}\,35\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{6)} $8\,\text{yến}\,7\,\text{kg} = \dotfill\,\text{kg}$ \\[1.6mm]
+    \textbf{7)} $5\,400\,\text{kg} = \dotfill\,\text{tạ}$ & \textbf{8)} $9\,\text{dm}^2\,24\,\text{cm}^2 = \dotfill\,\text{cm}^2$ & \textbf{9)} $5\,\text{m}^2\,8\,\text{dm}^2 = \dotfill\,\text{dm}^2$ \\[1.6mm]
+    \textbf{10)} $8\,000\,\text{cm}^2 = \dotfill\,\text{dm}^2$ & \textbf{11)} $3\,\text{giờ}\,40\,\text{phút} = \dotfill\,\text{phút}$ & \textbf{12)} $2\,\text{ngày}\,6\,\text{giờ} = \dotfill\,\text{giờ}$ \\
+  \end{tabularx}
 }
 
 \vspace{0.8mm}
 
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
+% BÀI 4: BÀI TOÁN GIẢI (10 DÒNG KẺ - CHUẨN LỚP 4)
 \khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $8\,\text{tấn}\,650\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $7\,\text{m}^2\,48\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $6\,\text{thế kỉ}\,20\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $4\,\text{phút}\,35\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một mảnh đất hình thang có đáy lớn $28$ m, đáy bé $20$ m, chiều cao $15$ m. Người ta dùng $35\%$ diện tích đất để làm nhà, phần còn lại trồng cây. Tính diện tích đất trồng cây và tỉ số phần trăm diện tích đất trồng cây so với diện tích mảnh đất.
+  \textbf{Bài 4 (1,5 điểm).} Một mảnh vườn hình chữ nhật có chu vi $120\,\text{m}$, chiều dài hơn chiều rộng $20\,\text{m}$. Trên mảnh vườn đó người ta trồng rau, trung bình cứ $1\,\text{m}^2$ thu hoạch được $5\,\text{kg}$ rau. Hỏi cả mảnh vườn thu hoạch được bao nhiêu tạ rau?
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{11}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
+% BÀI 5: HÌNH HỌC TƯ DUY (CÓ HÌNH VẼ TIKZ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính nhanh:\par\vspace{0.6mm}\centerline{$K = \dfrac{0{,}25 \times 8 + 3{,}6}{1{,}2 + 0{,}8 \times 2}$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
+  \noindent
+  \begin{minipage}[t]{0.58\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Một mảnh vườn hình chữ nhật dài $24\,\text{m}$, rộng $14\,\text{m}$. Người ta làm hai lối đi hình chữ nhật cắt nhau vuông góc: lối đi ngang rộng $2\,\text{m}$ (song song chiều dài), lối đi dọc rộng $4\,\text{m}$ (song song chiều rộng). Tính diện tích phần trồng hoa (phần tô đậm).
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{6}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.40\linewidth}
+    \vspace{2mm}\centering
+    \hinhTuanSauMot
+  \end{minipage}
 }
-
 \newpage
-
-
 % =============================================================================
-% ========================= MÃ ĐỀ: 402 ========================================
+% ========================= MÃ ĐỀ: 1602 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 16)} & \textbf{MÃ ĐỀ: 402} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1602 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{3.5cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Lớp:} \makebox[2cm]{\dotfill} \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
-\cauTN{1}{Hình nào dưới đây có hai đường chéo vuông góc với nhau?}{Hình thoi}{Hình chữ nhật}{Hình bình hành}{Hình thang cân}
-\cauTN{2}{Trong hình bình hành $ABCD$, đoạn thẳng nào bằng đoạn thẳng $AB$?}{Đoạn thẳng $BC$}{Đoạn thẳng $CD$}{Đoạn thẳng $AD$}{Đoạn thẳng $AC$}
-\cauTN{3}{Một hình thoi có chu vi bằng $60\,\text{cm}$. Độ dài một cạnh của hình thoi là:}{$12\,\text{cm}$}{$15\,\text{cm}$}{$20\,\text{cm}$}{$30\,\text{cm}$}
-\cauTN{4}{Hình thoi có bao nhiêu cặp cạnh đối diện song song?}{$1$ cặp}{$2$ cặp}{$3$ cặp}{$4$ cặp}
-\cauTN{5}{Tứ giác có 4 cạnh bằng nhau và 4 góc vuông là:}{Hình thoi}{Hình vuông}{Hình chữ nhật}{Hình bình hành}
-\cauTN{6}{Số thích hợp điền vào chỗ chấm $7\,\text{tấn}\,80\,\text{kg} = \dots\,\text{kg}$ là:}{$780$}{$7\,080$}{$7\,800$}{$78\,000$}
-\cauTN{7}{Số thích hợp điền vào chỗ chấm $6\,\text{m}^2\,35\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{$635$}{$6\,035$}{$6\,350$}{$68$}
-\cauTN{8}{Năm $1945$ Bác Hồ đọc Tuyên ngôn Độc lập thuộc thế kỉ nào?}{Thế kỉ XVIII}{Thế kỉ XIX}{Thế kỉ XX}{Thế kỉ XXI}
-\cauTN{9}{Giá trị của biểu thức $m \times n$ với $m = 250, n = 40$ là:}{$1\,000$}{$10\,000$}{$100\,000$}{$25\,000$}
-\cauTN{10}{Làm tròn số $856\,340$ đến hàng trăm nghìn ta được số:}{$800\,000$}{$900\,000$}{$850\,000$}{$860\,000$}
-\cauTNhaiDong{11}{Tổng của hai số là $210$, hiệu của hai số là $50$. Số bé là:}{$75$}{$80$}{$85$}{$90$}
-\cauTNhaiDong{12}{Một mảnh đất hình chữ nhật có chu vi $200\,\text{m}$, chiều dài hơn chiều rộng $24\,\text{m}$. Chiều dài là:}{$62\,\text{m}$}{$38\,\text{m}$}{$60\,\text{m}$}{$50\,\text{m}$}
+\cauTNhaiDong{1}{Hình bình hành là hình có:}{Bốn góc vuông}{Hai cặp cạnh đối diện song song và bằng nhau}{Bốn cạnh bằng nhau}{Chỉ có một cặp cạnh song song}
+\cauTNhaiDong{2}{Hình thoi có đặc điểm nào sau đây?}{Có 4 cạnh bằng nhau và 2 cặp cạnh đối song song}{Có 4 góc vuông}{Hai đường chéo luôn bằng nhau}{Không có cặp cạnh song song}
+\cauTNhaiDong{3}{Hai đường chéo của hình thoi có tính chất gì?}{Song song với nhau}{Luôn bằng nhau}{Trùng khít lên nhau}{Vuông góc tại trung điểm mỗi đường}
+\cauTN{4}{Một hình thoi có độ dài cạnh là $15\,\text{cm}$. Chu vi hình thoi đó là:}{30\,\text{cm}}{45\,\text{cm}}{60\,\text{cm}}{225\,\text{cm}^2}
+\cauTN{5}{Hình nào dưới đây là hình bình hành có $4$ cạnh bằng nhau?}{Hình chữ nhật}{Hình thoi}{Hình thang}{Hình tam giác}
+\cauTN{6}{Số thích hợp điền vào chỗ chấm $7\,\text{tấn}\,250\,\text{kg} = \dots\,\text{kg}$ là:}{950}{7\,250}{70\,250}{9\,500}
+\cauTN{7}{Số thích hợp điền vào chỗ chấm $8\,\text{m}^2\,36\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{836}{8\,036}{8\,360}{44}
+\cauTN{8}{Năm $1945$ thuộc thế kỉ nào?}{Thế kỉ XVIII}{Thế kỉ XIX}{Thế kỉ XX}{Thế kỉ XXI}
+\cauTN{9}{Giá trị biểu thức $a + b - c$ với $a = 52\,000, b = 28\,000, c = 15\,000$ là:}{55\,000}{65\,000}{75\,000}{85\,000}
+\cauTN{10}{Làm tròn số $682\,410$ đến hàng trăm nghìn ta được số:}{600\,000}{700\,000}{650\,000}{800\,000}
+\cauTN{11}{Tổng của hai số là $180$, hiệu của hai số là $50$. Số lớn là:}{105}{115}{125}{135}
+\cauTN{12}{Một mảnh đất hình chữ nhật có chu vi $200\,\text{m}$, dài hơn rộng $20\,\text{m}$. Chiều rộng là:}{40\,\text{m}}{60\,\text{m}}{45\,\text{m}}{50\,\text{m}}
 
 \vspace{0.4mm}
 \noindent\textbf{\large PHẦN II. TỰ LUẬN (7,0 điểm)}
@@ -292,144 +382,120 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$534\,720 + 286\,495$} & 
-\oDatTinh[4]{b)}{$915\,300 - 468\,725$} & 
-\oDatTinh[4]{c)}{$16\,425 \times 5$} & 
-\oDatTinh[4]{d)}{$68\,544 : 8$} \tabularnewline
+\oDatTinh[5]{a)}{$472\,536 + 289\,674$} &
+\oDatTinh[5]{b)}{$863\,520 - 485\,735$} &
+\oDatTinh[5]{c)}{$16\,345 \times 7$} &
+\oDatTinh[5]{d)}{$68\,544 : 8$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$395\,824 + 256\,486$} &
+\oDatTinh[5]{f)}{$935\,240 - 467\,855$} &
+\oDatTinh[5]{g)}{$21\,835 \times 6$} &
+\oDatTinh[5]{h)}{$59\,136 : 7$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 16} & \textbf{MÃ ĐỀ: 402} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1602 - 2} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 41\,250 = 96\,480$} & \oDatTinh[4]{b)}{$x - 39\,640 = 82\,570$} & \oDatTinh[4]{c)}{$92\,400 - x = 45\,760$} \tabularnewline
+\hline
+\oDatTinh[5]{d)}{$x : 8 = 13\,465$} & \oDatTinh[5]{e)}{$x \times 7 = 52\,080$} & \oDatTinh[5]{f)}{$x \times 5 + 2\,200 = 13\,700$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.8mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 46\,380 = 95\,210$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $96\,400 - x = 52\,730$\par
-    \dongke{3}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 58\,420 = 84\,690$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 8 = 16\,348$\par
-    \dongke{3}
-  \end{minipage}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{4mm}}X@{\hspace{4mm}}X@{}}
+    \textbf{1)} $6\,\text{tấn}\,480\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $9\,\text{m}^2\,35\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $5\,\text{thế kỉ}\,40\,\text{năm} = \dotfill\,\text{năm}$ \\[1.6mm]
+    \textbf{4)} $5\,\text{phút}\,15\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $7\,\text{tạ}\,42\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{6)} $6\,\text{yến}\,9\,\text{kg} = \dotfill\,\text{kg}$ \\[1.6mm]
+    \textbf{7)} $6\,300\,\text{kg} = \dotfill\,\text{tạ}$ & \textbf{8)} $8\,\text{dm}^2\,18\,\text{cm}^2 = \dotfill\,\text{cm}^2$ & \textbf{9)} $4\,\text{m}^2\,6\,\text{dm}^2 = \dotfill\,\text{dm}^2$ \\[1.6mm]
+    \textbf{10)} $9\,000\,\text{cm}^2 = \dotfill\,\text{dm}^2$ & \textbf{11)} $4\,\text{giờ}\,15\,\text{phút} = \dotfill\,\text{phút}$ & \textbf{12)} $3\,\text{ngày}\,4\,\text{giờ} = \dotfill\,\text{giờ}$ \\
+  \end{tabularx}
 }
 
 \vspace{0.8mm}
 
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
+% BÀI 4: BÀI TOÁN GIẢI (10 DÒNG KẺ - CHUẨN LỚP 4)
 \khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $9\,\text{tấn}\,250\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $8\,\text{m}^2\,64\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $7\,\text{thế kỉ}\,35\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $5\,\text{phút}\,15\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một khu vườn hình thang có đáy lớn $36$ m, đáy bé $24$ m, chiều cao $18$ m. Người ta dành $40\%$ diện tích để làm nhà, phần còn lại trồng rau. Tính diện tích trồng rau và tỉ số phần trăm diện tích trồng rau so với diện tích khu vườn.
+  \textbf{Bài 4 (1,5 điểm).} Một mảnh vườn hình chữ nhật có chu vi $140\,\text{m}$, chiều dài hơn chiều rộng $10\,\text{m}$. Trên mảnh vườn đó người ta trồng khoai tây, trung bình cứ $1\,\text{m}^2$ thu hoạch được $4\,\text{kg}$ khoai tây. Hỏi cả mảnh vườn thu hoạch được bao nhiêu tạ khoai tây?
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{11}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
+% BÀI 5: HÌNH HỌC TƯ DUY (CÓ HÌNH VẼ TIKZ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính nhanh:\par\vspace{0.6mm}\centerline{$K = \dfrac{1{,}25 \times 4 + 2{,}5}{0{,}5 \times 6 + 1{,}5}$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
+  \noindent
+  \begin{minipage}[t]{0.58\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Một tấm bìa hình chữ L được tạo ra từ hình chữ nhật dài $18\,\text{cm}$, rộng $12\,\text{cm}$ cắt bỏ góc trên bên phải là hình chữ nhật dài $8\,\text{cm}$, rộng $5\,\text{cm}$ (như hình vẽ). Tính chu vi và diện tích của tấm bìa đó.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{6}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.40\linewidth}
+    \vspace{2mm}\centering
+    \hinhTuanSauHai
+  \end{minipage}
 }
-
 \newpage
-
-
 % =============================================================================
-% ========================= MÃ ĐỀ: 403 ========================================
+% ========================= MÃ ĐỀ: 1603 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 16)} & \textbf{MÃ ĐỀ: 403} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1603 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{3.5cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Lớp:} \makebox[2cm]{\dotfill} \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
-\cauTN{1}{Đặc điểm nào sau đây là của hình bình hành?}{Có 4 góc vuông}{Có hai cặp cạnh đối diện song song và bằng nhau}{Bốn cạnh bằng nhau}{Hai đường chéo vuông góc}
-\cauTN{2}{Chu vi hình thoi cạnh $a$ được tính theo công thức:}{$a \times a$}{$a \times 4$}{$(a + b) \times 2$}{$a \times 2$}
-\cauTN{3}{Một hình thoi có cạnh $15\,\text{cm}$, chu vi của nó là:}{$30\,\text{cm}$}{$45\,\text{cm}$}{$60\,\text{cm}$}{$225\,\text{cm}^2$}
-\cauTN{4}{Trong hình bình hành $MNPQ$, cạnh đối diện với cạnh $NP$ là:}{Cạnh $MN$}{Cạnh $PQ$}{Cạnh $QM$}{Cạnh $MP$}
-\cauTN{5}{Hình nào có 2 đường chéo vuông góc với nhau và cắt nhau tại trung điểm của mỗi đường?}{Hình chữ nhật}{Hình thang}{Hình thoi}{Hình bình hành}
-\cauTN{6}{Số thích hợp điền vào chỗ chấm $6\,\text{tấn}\,95\,\text{kg} = \dots\,\text{kg}$ là:}{$695$}{$6\,095$}{$6\,950$}{$69\,500$}
-\cauTN{7}{Số thích hợp điền vào chỗ chấm $8\,\text{m}^2\,72\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{$872$}{$8\,072$}{$8\,720$}{$89$}
-\cauTN{8}{Năm $2026$ thuộc thế kỉ nào?}{Thế kỉ XIX}{Thế kỉ XX}{Thế kỉ XXI}{Thế kỉ XXII}
-\cauTN{9}{Tính thuận tiện: $125 \times 8 = \dots$}{$100$}{$1\,000$}{$10\,000$}{$1\,250$}
-\cauTN{10}{Làm tròn số $937\,450$ đến hàng trăm nghìn ta được số:}{$900\,000$}{$1\,000\,000$}{$940\,000$}{$930\,000$}
-\cauTNhaiDong{11}{Tổng của hai số là $250$, hiệu của hai số là $70$. Số lớn là:}{$150$}{$160$}{$170$}{$180$}
-\cauTNhaiDong{12}{Một mảnh đất hình chữ nhật có chu vi $220\,\text{m}$, chiều dài hơn chiều rộng $26\,\text{m}$. Chiều rộng là:}{$42\,\text{m}$}{$68\,\text{m}$}{$40\,\text{m}$}{$45\,\text{m}$}
+\cauTNhaiDong{1}{Hình bình hành là hình có:}{Bốn cạnh bằng nhau}{Chỉ có một cặp cạnh song song}{Hai cặp cạnh đối diện song song và bằng nhau}{Bốn góc vuông}
+\cauTNhaiDong{2}{Hình thoi có đặc điểm nào sau đây?}{Có 4 góc vuông}{Không có cặp cạnh song song}{Có 4 cạnh bằng nhau và 2 cặp cạnh đối song song}{Hai đường chéo luôn bằng nhau}
+\cauTNhaiDong{3}{Hai đường chéo của hình thoi có tính chất gì?}{Vuông góc tại trung điểm mỗi đường}{Song song với nhau}{Luôn bằng nhau}{Trùng khít lên nhau}
+\cauTN{4}{Một hình thoi có độ dài cạnh là $14\,\text{cm}$. Chu vi hình thoi đó là:}{28\,\text{cm}}{42\,\text{cm}}{56\,\text{cm}}{196\,\text{cm}^2}
+\cauTN{5}{Hình nào dưới đây là hình bình hành có $4$ cạnh bằng nhau?}{Hình thang}{Hình chữ nhật}{Hình thoi}{Hình tam giác}
+\cauTN{6}{Số thích hợp điền vào chỗ chấm $9\,\text{tấn}\,120\,\text{kg} = \dots\,\text{kg}$ là:}{1020}{9\,120}{90\,120}{10\,200}
+\cauTN{7}{Số thích hợp điền vào chỗ chấm $6\,\text{m}^2\,45\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{645}{6\,045}{6\,450}{51}
+\cauTN{8}{Năm $1288$ thuộc thế kỉ nào?}{Thế kỉ XI}{Thế kỉ XII}{Thế kỉ XIII}{Thế kỉ XIV}
+\cauTN{9}{Giá trị biểu thức $a + b - c$ với $a = 48\,000, b = 32\,000, c = 25\,000$ là:}{45\,000}{55\,000}{65\,000}{75\,000}
+\cauTN{10}{Làm tròn số $834\,900$ đến hàng trăm nghìn ta được số:}{800\,000}{900\,000}{750\,000}{700\,000}
+\cauTN{11}{Tổng của hai số là $150$, hiệu của hai số là $30$. Số lớn là:}{80}{90}{100}{110}
+\cauTN{12}{Một mảnh đất hình chữ nhật có chu vi $160\,\text{m}$, dài hơn rộng $20\,\text{m}$. Chiều rộng là:}{30\,\text{m}}{50\,\text{m}}{35\,\text{m}}{40\,\text{m}}
 
 \vspace{0.4mm}
 \noindent\textbf{\large PHẦN II. TỰ LUẬN (7,0 điểm)}
@@ -440,144 +506,120 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$625\,480 + 297\,635$} & 
-\oDatTinh[4]{b)}{$842\,150 - 467\,895$} & 
-\oDatTinh[4]{c)}{$17\,348 \times 5$} & 
-\oDatTinh[4]{d)}{$59\,643 : 7$} \tabularnewline
+\oDatTinh[5]{a)}{$486\,735 + 265\,485$} &
+\oDatTinh[5]{b)}{$874\,610 - 496\,825$} &
+\oDatTinh[5]{c)}{$14\,725 \times 8$} &
+\oDatTinh[5]{d)}{$65\,142 : 7$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$376\,492 + 284\,718$} &
+\oDatTinh[5]{f)}{$946\,130 - 478\,565$} &
+\oDatTinh[5]{g)}{$25\,418 \times 5$} &
+\oDatTinh[5]{h)}{$75\,402 : 9$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 16} & \textbf{MÃ ĐỀ: 403} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1603 - 2} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 36\,480 = 89\,720$} & \oDatTinh[4]{b)}{$x - 44\,290 = 78\,630$} & \oDatTinh[4]{c)}{$96\,500 - x = 49\,840$} \tabularnewline
+\hline
+\oDatTinh[5]{d)}{$x : 6 = 16\,425$} & \oDatTinh[5]{e)}{$x \times 8 = 59\,360$} & \oDatTinh[5]{f)}{$x \times 6 + 1\,500 = 15\,900$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.8mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 52\,470 = 98\,350$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $98\,200 - x = 54\,630$\par
-    \dongke{3}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 63\,280 = 79\,450$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 9 = 15\,248$\par
-    \dongke{3}
-  \end{minipage}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{4mm}}X@{\hspace{4mm}}X@{}}
+    \textbf{1)} $5\,\text{tấn}\,720\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $8\,\text{m}^2\,54\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $7\,\text{thế kỉ}\,15\,\text{năm} = \dotfill\,\text{năm}$ \\[1.6mm]
+    \textbf{4)} $3\,\text{phút}\,45\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $8\,\text{tạ}\,26\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{6)} $7\,\text{yến}\,4\,\text{kg} = \dotfill\,\text{kg}$ \\[1.6mm]
+    \textbf{7)} $7\,500\,\text{kg} = \dotfill\,\text{tạ}$ & \textbf{8)} $7\,\text{dm}^2\,32\,\text{cm}^2 = \dotfill\,\text{cm}^2$ & \textbf{9)} $6\,\text{m}^2\,5\,\text{dm}^2 = \dotfill\,\text{dm}^2$ \\[1.6mm]
+    \textbf{10)} $7\,000\,\text{cm}^2 = \dotfill\,\text{dm}^2$ & \textbf{11)} $2\,\text{giờ}\,50\,\text{phút} = \dotfill\,\text{phút}$ & \textbf{12)} $2\,\text{ngày}\,10\,\text{giờ} = \dotfill\,\text{giờ}$ \\
+  \end{tabularx}
 }
 
 \vspace{0.8mm}
 
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
+% BÀI 4: BÀI TOÁN GIẢI (10 DÒNG KẺ - CHUẨN LỚP 4)
 \khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $7\,\text{tấn}\,650\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $9\,\text{m}^2\,35\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $8\,\text{thế kỉ}\,45\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $3\,\text{phút}\,55\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một thửa ruộng hình thang có đáy lớn $42$ m, đáy bé $30$ m, chiều cao $20$ m. Người ta dùng $45\%$ diện tích để làm nhà, phần còn lại trồng lúa. Tính diện tích trồng lúa và tỉ số phần trăm diện tích trồng lúa so với diện tích thửa ruộng.
+  \textbf{Bài 4 (1,5 điểm).} Một mảnh vườn hình chữ nhật có chu vi $160\,\text{m}$, chiều dài hơn chiều rộng $20\,\text{m}$. Trên mảnh vườn đó người ta trồng cải bắp, trung bình cứ $1\,\text{m}^2$ thu hoạch được $4\,\text{kg}$ cải bắp. Hỏi cả mảnh vườn thu hoạch được bao nhiêu tạ cải bắp?
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{11}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
+% BÀI 5: HÌNH HỌC TƯ DUY (CÓ HÌNH VẼ TIKZ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính nhanh:\par\vspace{0.6mm}\centerline{$K = \dfrac{2{,}4 \times 5 - 4}{0{,}75 \times 8 + 0{,}5}$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
+  \noindent
+  \begin{minipage}[t]{0.58\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Hình chữ nhật lớn $ABCD$ được ghép từ $4$ hình chữ nhật nhỏ giống hệt nhau (1 hình đặt đứng bên trái và 3 hình đặt nằm ngang bên phải như hình vẽ). Biết chu vi hình chữ nhật $ABCD$ là $56\,\text{cm}$. Tính diện tích hình chữ nhật $ABCD$.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{6}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.40\linewidth}
+    \vspace{2mm}\centering
+    \hinhTuanSauBa
+  \end{minipage}
 }
-
 \newpage
-
-
 % =============================================================================
-% ========================= MÃ ĐỀ: 404 ========================================
+% ========================= MÃ ĐỀ: 1604 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 16)} & \textbf{MÃ ĐỀ: 404} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1604 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{3.5cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Lớp:} \makebox[2cm]{\dotfill} \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
-\cauTN{1}{Hình thoi có tất cả mấy cạnh?}{$3$ cạnh}{$4$ cạnh}{$5$ cạnh}{$6$ cạnh}
-\cauTN{2}{Hai cặp cạnh đối diện của hình bình hành có tính chất:}{Bằng nhau và song song}{Vuông góc}{Không bằng nhau}{Cắt nhau}
-\cauTN{3}{Một hình thoi có cạnh $18\,\text{cm}$. Chu vi hình thoi đó là:}{$36\,\text{cm}$}{$54\,\text{cm}$}{$72\,\text{cm}$}{$324\,\text{cm}^2$}
-\cauTN{4}{Độ dài hai đường chéo của hình thoi cắt nhau tại:}{Điểm bất kì}{Trung điểm của mỗi đường}{Một đỉnh}{Bên ngoài hình thoi}
-\cauTN{5}{Tứ giác có 2 cặp cạnh đối diện song song là:}{Hình thang}{Hình bình hành}{Hình tam giác}{Hình ngũ giác}
-\cauTN{6}{Số thích hợp điền vào chỗ chấm $8\,\text{tấn}\,60\,\text{kg} = \dots\,\text{kg}$ là:}{$860$}{$8\,060$}{$8\,600$}{$86\,000$}
-\cauTN{7}{Số thích hợp điền vào chỗ chấm $7\,\text{m}^2\,85\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{$785$}{$7\,085$}{$7\,850$}{$79$}
-\cauTN{8}{Chiến thắng Điện Biên Phủ năm $1954$ thuộc thế kỉ nào?}{Thế kỉ XVIII}{Thế kỉ XIX}{Thế kỉ XX}{Thế kỉ XXI}
-\cauTN{9}{Tính thuận tiện: $25 \times 4 \times 37 = \dots$}{$370$}{$3\,700$}{$37\,000$}{$7\,400$}
-\cauTN{10}{Làm tròn số $764\,890$ đến hàng trăm nghìn ta được số:}{$700\,000$}{$800\,000$}{$760\,000$}{$770\,000$}
-\cauTNhaiDong{11}{Tổng của hai số là $300$, hiệu của hai số là $80$. Số bé là:}{$100$}{$110$}{$120$}{$130$}
-\cauTNhaiDong{12}{Một mảnh đất hình chữ nhật có chu vi $240\,\text{m}$, chiều dài hơn chiều rộng $32\,\text{m}$. Chiều dài là:}{$76\,\text{m}$}{$44\,\text{m}$}{$80\,\text{m}$}{$50\,\text{m}$}
+\cauTNhaiDong{1}{Hình bình hành là hình có:}{Chỉ có một cặp cạnh song song}{Bốn góc vuông}{Bốn cạnh bằng nhau}{Hai cặp cạnh đối diện song song và bằng nhau}
+\cauTNhaiDong{2}{Hình thoi có đặc điểm nào sau đây?}{Hai đường chéo luôn bằng nhau}{Có 4 góc vuông}{Không có cặp cạnh song song}{Có 4 cạnh bằng nhau và 2 cặp cạnh đối song song}
+\cauTNhaiDong{3}{Hai đường chéo của hình thoi có tính chất gì?}{Song song với nhau}{Vuông góc tại trung điểm mỗi đường}{Luôn bằng nhau}{Trùng khít lên nhau}
+\cauTN{4}{Một hình thoi có độ dài cạnh là $16\,\text{cm}$. Chu vi hình thoi đó là:}{32\,\text{cm}}{48\,\text{cm}}{64\,\text{cm}}{256\,\text{cm}^2}
+\cauTN{5}{Hình nào dưới đây là hình bình hành có $4$ cạnh bằng nhau?}{Hình tam giác}{Hình chữ nhật}{Hình thang}{Hình thoi}
+\cauTN{6}{Số thích hợp điền vào chỗ chấm $4\,\text{tấn}\,850\,\text{kg} = \dots\,\text{kg}$ là:}{1250}{4\,850}{40\,850}{12\,500}
+\cauTN{7}{Số thích hợp điền vào chỗ chấm $5\,\text{m}^2\,64\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{564}{5\,064}{5\,640}{69}
+\cauTN{8}{Năm $1975$ thuộc thế kỉ nào?}{Thế kỉ XVIII}{Thế kỉ XIX}{Thế kỉ XX}{Thế kỉ XXI}
+\cauTN{9}{Giá trị biểu thức $a + b - c$ với $a = 55\,000, b = 25\,000, c = 30\,000$ là:}{40\,000}{50\,000}{60\,000}{70\,000}
+\cauTN{10}{Làm tròn số $567\,300$ đến hàng trăm nghìn ta được số:}{500\,000}{600\,000}{550\,000}{700\,000}
+\cauTN{11}{Tổng của hai số là $200$, hiệu của hai số là $40$. Số lớn là:}{110}{120}{130}{140}
+\cauTN{12}{Một mảnh đất hình chữ nhật có chu vi $220\,\text{m}$, dài hơn rộng $30\,\text{m}$. Chiều rộng là:}{40\,\text{m}}{70\,\text{m}}{45\,\text{m}}{50\,\text{m}}
 
 \vspace{0.4mm}
 \noindent\textbf{\large PHẦN II. TỰ LUẬN (7,0 điểm)}
@@ -588,144 +630,120 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$564\,720 + 387\,594$} & 
-\oDatTinh[4]{b)}{$924\,300 - 486\,725$} & 
-\oDatTinh[4]{c)}{$16\,548 \times 6$} & 
-\oDatTinh[4]{d)}{$75\,848 : 8$} \tabularnewline
+\oDatTinh[5]{a)}{$463\,829 + 287\,491$} &
+\oDatTinh[5]{b)}{$841\,520 - 467\,835$} &
+\oDatTinh[5]{c)}{$17\,425 \times 6$} &
+\oDatTinh[5]{d)}{$59\,724 : 6$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$358\,946 + 294\,674$} &
+\oDatTinh[5]{f)}{$918\,430 - 459\,685$} &
+\oDatTinh[5]{g)}{$22\,635 \times 7$} &
+\oDatTinh[5]{h)}{$73\,584 : 8$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 16} & \textbf{MÃ ĐỀ: 404} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1604 - 2} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 34\,760 = 88\,420$} & \oDatTinh[4]{b)}{$x - 42\,850 = 79\,460$} & \oDatTinh[4]{c)}{$93\,600 - x = 47\,950$} \tabularnewline
+\hline
+\oDatTinh[5]{d)}{$x : 7 = 15\,340$} & \oDatTinh[5]{e)}{$x \times 9 = 64\,080$} & \oDatTinh[5]{f)}{$x \times 3 + 2\,400 = 12\,900$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.8mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 53\,480 = 97\,250$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $97\,500 - x = 53\,480$\par
-    \dongke{3}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 58\,420 = 86\,390$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 7 = 19\,246$\par
-    \dongke{3}
-  \end{minipage}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{4mm}}X@{\hspace{4mm}}X@{}}
+    \textbf{1)} $9\,\text{tấn}\,150\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $6\,\text{m}^2\,72\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $8\,\text{thế kỉ}\,35\,\text{năm} = \dotfill\,\text{năm}$ \\[1.6mm]
+    \textbf{4)} $6\,\text{phút}\,10\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $9\,\text{tạ}\,18\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{6)} $5\,\text{yến}\,8\,\text{kg} = \dotfill\,\text{kg}$ \\[1.6mm]
+    \textbf{7)} $8\,200\,\text{kg} = \dotfill\,\text{tạ}$ & \textbf{8)} $6\,\text{dm}^2\,45\,\text{cm}^2 = \dotfill\,\text{cm}^2$ & \textbf{9)} $8\,\text{m}^2\,4\,\text{dm}^2 = \dotfill\,\text{dm}^2$ \\[1.6mm]
+    \textbf{10)} $5\,000\,\text{cm}^2 = \dotfill\,\text{dm}^2$ & \textbf{11)} $3\,\text{giờ}\,35\,\text{phút} = \dotfill\,\text{phút}$ & \textbf{12)} $3\,\text{ngày}\,8\,\text{giờ} = \dotfill\,\text{giờ}$ \\
+  \end{tabularx}
 }
 
 \vspace{0.8mm}
 
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
+% BÀI 4: BÀI TOÁN GIẢI (10 DÒNG KẺ - CHUẨN LỚP 4)
 \khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $8\,\text{tấn}\,450\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $6\,\text{m}^2\,94\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $5\,\text{thế kỉ}\,80\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $4\,\text{phút}\,40\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một mảnh đất hình thang có đáy lớn $32$ m, đáy bé $18$ m, chiều cao $20$ m. Người ta dùng $25\%$ diện tích để làm nhà, phần còn lại trồng cây ăn quả. Tính diện tích trồng cây ăn quả và tỉ số phần trăm diện tích trồng cây ăn quả so với diện tích mảnh đất.
+  \textbf{Bài 4 (1,5 điểm).} Một mảnh vườn hình chữ nhật có chu vi $180\,\text{m}$, chiều dài hơn chiều rộng $10\,\text{m}$. Trên mảnh vườn đó người ta trồng ngô, trung bình cứ $1\,\text{m}^2$ thu hoạch được $4\,\text{kg}$ ngô. Hỏi cả mảnh vườn thu hoạch được bao nhiêu tạ ngô?
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{11}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
+% BÀI 5: HÌNH HỌC TƯ DUY (CÓ HÌNH VẼ TIKZ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính nhanh:\par\vspace{0.6mm}\centerline{$K = \dfrac{1{,}5 \times 6 + 3}{0{,}4 \times 5 + 1}$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
+  \noindent
+  \begin{minipage}[t]{0.58\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Nếu mở rộng một hình vuông về bên phải thêm $4\,\text{cm}$ và lên trên thêm $4\,\text{cm}$ (như hình vẽ) thì diện tích hình vuông tăng thêm $72\,\text{cm}^2$ (phần tô đậm). Tính diện tích của hình vuông ban đầu.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{6}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.40\linewidth}
+    \vspace{2mm}\centering
+    \hinhTuanSauBon
+  \end{minipage}
 }
-
 \newpage
-
-
 % =============================================================================
-% ========================= MÃ ĐỀ: 405 ========================================
+% ========================= MÃ ĐỀ: 1605 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 16)} & \textbf{MÃ ĐỀ: 405} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1605 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{3.5cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Lớp:} \makebox[2cm]{\dotfill} \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
-\cauTN{1}{Hình thoi có hai đường chéo:}{Vuông góc với nhau}{Song song với nhau}{Bằng nhau}{Không cắt nhau}
-\cauTN{2}{Hình bình hành có diện tích liên quan đến chiều cao và:}{Cạnh đáy}{Chu vi}{Đường chéo}{Góc vuông}
-\cauTN{3}{Một hình thoi có cạnh $20\,\text{cm}$, chu vi hình thoi là:}{$40\,\text{cm}$}{$60\,\text{cm}$}{$80\,\text{cm}$}{$400\,\text{cm}^2$}
-\cauTN{4}{Hình nào dưới đây có các cạnh bằng nhau?}{Hình thoi}{Hình bình hành}{Hình chữ nhật}{Hình thang}
-\cauTN{5}{Trong hình thoi $ABCD$, đường chéo $AC$ vuông góc với:}{Cạnh $AB$}{Cạnh $BC$}{Đường chéo $BD$}{Cạnh $CD$}
-\cauTN{6}{Số thích hợp điền vào chỗ chấm $9\,\text{tấn}\,70\,\text{kg} = \dots\,\text{kg}$ là:}{$970$}{$9\,070$}{$9\,700$}{$97\,000$}
-\cauTN{7}{Số thích hợp điền vào chỗ chấm $8\,\text{m}^2\,46\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{$846$}{$8\,046$}{$8\,460$}{$89$}
-\cauTN{8}{Năm $938$ chiến thắng Bạch Đằng của Ngô Quyền thuộc thế kỉ nào?}{Thế kỉ IX}{Thế kỉ X}{Thế kỉ XI}{Thế kỉ VIII}
-\cauTN{9}{Tính thuận tiện: $50 \times 2 \times 48 = \dots$}{$480$}{$4\,800$}{$48\,000$}{$960$}
-\cauTN{10}{Làm tròn số $893\,200$ đến hàng trăm nghìn ta được số:}{$800\,000$}{$900\,000$}{$890\,000$}{$1\,000\,000$}
-\cauTNhaiDong{11}{Tổng của hai số là $320$, hiệu của hai số là $60$. Số lớn là:}{$180$}{$190$}{$200$}{$210$}
-\cauTNhaiDong{12}{Một mảnh đất hình chữ nhật có chu vi $260\,\text{m}$, chiều dài hơn chiều rộng $30\,\text{m}$. Chiều rộng là:}{$50\,\text{m}$}{$80\,\text{m}$}{$45\,\text{m}$}{$55\,\text{m}$}
+\cauTNhaiDong{1}{Hình bình hành là hình có:}{Hai cặp cạnh đối diện song song và bằng nhau}{Bốn cạnh bằng nhau}{Bốn góc vuông}{Chỉ có một cặp cạnh song song}
+\cauTNhaiDong{2}{Hình thoi có đặc điểm nào sau đây?}{Có 4 góc vuông}{Có 4 cạnh bằng nhau và 2 cặp cạnh đối song song}{Hai đường chéo luôn bằng nhau}{Không có cặp cạnh song song}
+\cauTNhaiDong{3}{Hai đường chéo của hình thoi có tính chất gì?}{Song song với nhau}{Luôn bằng nhau}{Vuông góc tại trung điểm mỗi đường}{Trùng khít lên nhau}
+\cauTN{4}{Một hình thoi có độ dài cạnh là $18\,\text{cm}$. Chu vi hình thoi đó là:}{36\,\text{cm}}{54\,\text{cm}}{72\,\text{cm}}{324\,\text{cm}^2}
+\cauTN{5}{Hình nào dưới đây là hình bình hành có $4$ cạnh bằng nhau?}{Hình thoi}{Hình chữ nhật}{Hình thang}{Hình tam giác}
+\cauTN{6}{Số thích hợp điền vào chỗ chấm $5\,\text{tấn}\,360\,\text{kg} = \dots\,\text{kg}$ là:}{860}{5\,360}{50\,360}{8\,600}
+\cauTN{7}{Số thích hợp điền vào chỗ chấm $7\,\text{m}^2\,19\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{719}{7\,019}{7\,190}{26}
+\cauTN{8}{Năm $1428$ thuộc thế kỉ nào?}{Thế kỉ XIII}{Thế kỉ XIV}{Thế kỉ XV}{Thế kỉ XVI}
+\cauTN{9}{Giá trị biểu thức $a + b - c$ với $a = 64\,000, b = 26\,000, c = 35\,000$ là:}{45\,000}{55\,000}{65\,000}{75\,000}
+\cauTN{10}{Làm tròn số $918\,450$ đến hàng trăm nghìn ta được số:}{900\,000}{1\,000\,000}{850\,000}{800\,000}
+\cauTN{11}{Tổng của hai số là $140$, hiệu của hai số là $20$. Số lớn là:}{70}{80}{90}{100}
+\cauTN{12}{Một mảnh đất hình chữ nhật có chu vi $140\,\text{m}$, dài hơn rộng $10\,\text{m}$. Chiều rộng là:}{30\,\text{m}}{40\,\text{m}}{35\,\text{m}}{40\,\text{m}}
 
 \vspace{0.4mm}
 \noindent\textbf{\large PHẦN II. TỰ LUẬN (7,0 điểm)}
@@ -736,144 +754,120 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$635\,820 + 286\,794$} & 
-\oDatTinh[4]{b)}{$934\,150 - 478\,625$} & 
-\oDatTinh[4]{c)}{$18\,246 \times 5$} & 
-\oDatTinh[4]{d)}{$84\,672 : 9$} \tabularnewline
+\oDatTinh[5]{a)}{$492\,618 + 258\,492$} &
+\oDatTinh[5]{b)}{$835\,420 - 458\,765$} &
+\oDatTinh[5]{c)}{$18\,325 \times 5$} &
+\oDatTinh[5]{d)}{$67\,416 : 8$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$369\,485 + 284\,735$} &
+\oDatTinh[5]{f)}{$952\,340 - 476\,895$} &
+\oDatTinh[5]{g)}{$24\,315 \times 6$} &
+\oDatTinh[5]{h)}{$65\,898 : 9$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 16} & \textbf{MÃ ĐỀ: 405} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1605 - 2} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 42\,650 = 95\,380$} & \oDatTinh[4]{b)}{$x - 46\,320 = 81\,490$} & \oDatTinh[4]{c)}{$91\,800 - x = 44\,960$} \tabularnewline
+\hline
+\oDatTinh[5]{d)}{$x : 8 = 12\,475$} & \oDatTinh[5]{e)}{$x \times 5 = 43\,750$} & \oDatTinh[5]{f)}{$x \times 4 + 2\,100 = 14\,500$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.8mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 56\,390 = 98\,140$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $98\,500 - x = 54\,720$\par
-    \dongke{3}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 64\,280 = 85\,690$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 8 = 17\,348$\par
-    \dongke{3}
-  \end{minipage}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{4mm}}X@{\hspace{4mm}}X@{}}
+    \textbf{1)} $4\,\text{tấn}\,920\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $5\,\text{m}^2\,83\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $9\,\text{thế kỉ}\,12\,\text{năm} = \dotfill\,\text{năm}$ \\[1.6mm]
+    \textbf{4)} $4\,\text{phút}\,50\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $4\,\text{tạ}\,65\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{6)} $9\,\text{yến}\,3\,\text{kg} = \dotfill\,\text{kg}$ \\[1.6mm]
+    \textbf{7)} $9\,600\,\text{kg} = \dotfill\,\text{tạ}$ & \textbf{8)} $5\,\text{dm}^2\,60\,\text{cm}^2 = \dotfill\,\text{cm}^2$ & \textbf{9)} $9\,\text{m}^2\,7\,\text{dm}^2 = \dotfill\,\text{dm}^2$ \\[1.6mm]
+    \textbf{10)} $4\,000\,\text{cm}^2 = \dotfill\,\text{dm}^2$ & \textbf{11)} $4\,\text{giờ}\,25\,\text{phút} = \dotfill\,\text{phút}$ & \textbf{12)} $2\,\text{ngày}\,12\,\text{giờ} = \dotfill\,\text{giờ}$ \\
+  \end{tabularx}
 }
 
 \vspace{0.8mm}
 
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
+% BÀI 4: BÀI TOÁN GIẢI (10 DÒNG KẺ - CHUẨN LỚP 4)
 \khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $9\,\text{tấn}\,350\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $7\,\text{m}^2\,86\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $6\,\text{thế kỉ}\,50\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $5\,\text{phút}\,25\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một khu đất hình thang có đáy lớn $50$ m, đáy bé $34$ m, chiều cao $24$ m. Người ta dành $30\%$ diện tích để làm nhà, phần còn lại trồng hoa. Tính diện tích trồng hoa và tỉ số phần trăm diện tích trồng hoa so với diện tích khu đất.
+  \textbf{Bài 4 (1,5 điểm).} Một mảnh vườn hình chữ nhật có chu vi $100\,\text{m}$, chiều dài hơn chiều rộng $10\,\text{m}$. Trên mảnh vườn đó người ta trồng rau, trung bình cứ $1\,\text{m}^2$ thu hoạch được $5\,\text{kg}$ rau. Hỏi cả mảnh vườn thu hoạch được bao nhiêu tạ rau?
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{11}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
+% BÀI 5: HÌNH HỌC TƯ DUY (CÓ HÌNH VẼ TIKZ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính nhanh:\par\vspace{0.6mm}\centerline{$K = \dfrac{0{,}5 \times 12 + 4}{2{,}5 \times 4 - 2}$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
+  \noindent
+  \begin{minipage}[t]{0.58\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Một khung tranh hình chữ nhật có kích thước bên ngoài dài $28\,\text{cm}$, rộng $20\,\text{cm}$. Phần viền khung xung quanh rộng đều $3\,\text{cm}$ (phần tô đậm như hình vẽ). Tính diện tích phần viền khung tranh đó.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{6}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.40\linewidth}
+    \vspace{2mm}\centering
+    \hinhTuanSauNam
+  \end{minipage}
 }
-
 \newpage
-
-
 % =============================================================================
-% ========================= MÃ ĐỀ: 406 ========================================
+% ========================= MÃ ĐỀ: 1606 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 16)} & \textbf{MÃ ĐỀ: 406} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1606 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{3.5cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Lớp:} \makebox[2cm]{\dotfill} \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
-\cauTN{1}{Hình bình hành có các góc đối:}{Bằng nhau}{Vuông góc}{Là góc bẹt}{Không bằng nhau}
-\cauTN{2}{Hình thoi có chu vi bằng $80\,\text{cm}$. Độ dài cạnh của nó là:}{$15\,\text{cm}$}{$20\,\text{cm}$}{$25\,\text{cm}$}{$40\,\text{cm}$}
-\cauTN{3}{Hình nào dưới đây có hai cặp cạnh đối diện song song và 4 góc vuông?}{Hình bình hành}{Hình chữ nhật}{Hình thoi}{Hình thang}
-\cauTN{4}{Trong hình thoi, hai đường chéo:}{Bằng nhau}{Không cắt nhau}{Cắt nhau tại trung điểm của mỗi đường và vuông góc với nhau}{Song song với nhau}
-\cauTN{5}{Hình vuông có phải là hình thoi không?}{Không phải}{Có, là hình thoi đặc biệt có 4 góc vuông}{Chỉ khi xoay nghiêng}{Không xác định}
-\cauTN{6}{Số thích hợp điền vào chỗ chấm $7\,\text{tấn}\,95\,\text{kg} = \dots\,\text{kg}$ là:}{$795$}{$7\,095$}{$7\,950$}{$79\,500$}
-\cauTN{7}{Số thích hợp điền vào chỗ chấm $9\,\text{m}^2\,54\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{$954$}{$9\,054$}{$9\,540$}{$98$}
-\cauTN{8}{Khoảng thời gian $5\,\text{phút}\,30\,\text{giây}$ bằng bao nhiêu giây?}{$300\,\text{giây}$}{$330\,\text{giây}$}{$350\,\text{giây}$}{$360\,\text{giây}$}
-\cauTN{9}{Tìm $x$: $x - 57\,420 = 86\,390$:}{$x = 143\,810$}{$x = 28\,970$}{$x = 143\,710$}{$x = 144\,810$}
-\cauTN{10}{Làm tròn số $948\,600$ đến hàng trăm nghìn ta được số:}{$900\,000$}{$1\,000\,000$}{$950\,000$}{$940\,000$}
-\cauTNhaiDong{11}{Tổng của hai số là $360$, hiệu của hai số là $80$. Số bé là:}{$130$}{$140$}{$150$}{$160$}
-\cauTNhaiDong{12}{Một mảnh vườn hình chữ nhật có chu vi $280\,\text{m}$, chiều dài hơn chiều rộng $36\,\text{m}$. Chiều dài là:}{$88\,\text{m}$}{$52\,\text{m}$}{$90\,\text{m}$}{$60\,\text{m}$}
+\cauTNhaiDong{1}{Hình bình hành là hình có:}{Bốn góc vuông}{Hai cặp cạnh đối diện song song và bằng nhau}{Bốn cạnh bằng nhau}{Chỉ có một cặp cạnh song song}
+\cauTNhaiDong{2}{Hình thoi có đặc điểm nào sau đây?}{Có 4 cạnh bằng nhau và 2 cặp cạnh đối song song}{Có 4 góc vuông}{Hai đường chéo luôn bằng nhau}{Không có cặp cạnh song song}
+\cauTNhaiDong{3}{Hai đường chéo của hình thoi có tính chất gì?}{Song song với nhau}{Luôn bằng nhau}{Trùng khít lên nhau}{Vuông góc tại trung điểm mỗi đường}
+\cauTN{4}{Một hình thoi có độ dài cạnh là $20\,\text{cm}$. Chu vi hình thoi đó là:}{40\,\text{cm}}{60\,\text{cm}}{80\,\text{cm}}{400\,\text{cm}^2}
+\cauTN{5}{Hình nào dưới đây là hình bình hành có $4$ cạnh bằng nhau?}{Hình chữ nhật}{Hình thoi}{Hình thang}{Hình tam giác}
+\cauTN{6}{Số thích hợp điền vào chỗ chấm $3\,\text{tấn}\,740\,\text{kg} = \dots\,\text{kg}$ là:}{1040}{3\,740}{30\,740}{10\,400}
+\cauTN{7}{Số thích hợp điền vào chỗ chấm $4\,\text{m}^2\,58\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{458}{4\,058}{4\,580}{62}
+\cauTN{8}{Năm $1789$ thuộc thế kỉ nào?}{Thế kỉ XVI}{Thế kỉ XVII}{Thế kỉ XVIII}{Thế kỉ XIX}
+\cauTN{9}{Giá trị biểu thức $a + b - c$ với $a = 58\,000, b = 22\,000, c = 25\,000$ là:}{45\,000}{55\,000}{65\,000}{75\,000}
+\cauTN{10}{Làm tròn số $472\,900$ đến hàng trăm nghìn ta được số:}{400\,000}{500\,000}{450\,000}{600\,000}
+\cauTN{11}{Tổng của hai số là $190$, hiệu của hai số là $30$. Số lớn là:}{100}{110}{120}{130}
+\cauTN{12}{Một mảnh đất hình chữ nhật có chu vi $240\,\text{m}$, dài hơn rộng $20\,\text{m}$. Chiều rộng là:}{50\,\text{m}}{70\,\text{m}}{55\,\text{m}}{60\,\text{m}}
 
 \vspace{0.4mm}
 \noindent\textbf{\large PHẦN II. TỰ LUẬN (7,0 điểm)}
@@ -884,144 +878,120 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$648\,520 + 286\,795$} & 
-\oDatTinh[4]{b)}{$925\,300 - 478\,642$} & 
-\oDatTinh[4]{c)}{$17\,456 \times 5$} & 
-\oDatTinh[4]{d)}{$76\,848 : 8$} \tabularnewline
+\oDatTinh[5]{a)}{$447\,836 + 295\,484$} &
+\oDatTinh[5]{b)}{$867\,210 - 489\,565$} &
+\oDatTinh[5]{c)}{$15\,645 \times 7$} &
+\oDatTinh[5]{d)}{$58\,968 : 6$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$382\,645 + 279\,585$} &
+\oDatTinh[5]{f)}{$928\,450 - 469\,785$} &
+\oDatTinh[5]{g)}{$21\,465 \times 8$} &
+\oDatTinh[5]{h)}{$64\,288 : 7$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 16} & \textbf{MÃ ĐỀ: 406} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1606 - 2} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 37\,820 = 91\,460$} & \oDatTinh[4]{b)}{$x - 48\,210 = 75\,940$} & \oDatTinh[4]{c)}{$97\,400 - x = 48\,750$} \tabularnewline
+\hline
+\oDatTinh[5]{d)}{$x : 9 = 13\,640$} & \oDatTinh[5]{e)}{$x \times 6 = 51\,840$} & \oDatTinh[5]{f)}{$x \times 5 + 1\,900 = 16\,400$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.8mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 48\,620 = 96\,350$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $97\,600 - x = 53\,480$\par
-    \dongke{3}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 59\,340 = 86\,280$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 9 = 16\,348$\par
-    \dongke{3}
-  \end{minipage}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{4mm}}X@{\hspace{4mm}}X@{}}
+    \textbf{1)} $7\,\text{tấn}\,240\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $4\,\text{m}^2\,95\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $4\,\text{thế kỉ}\,55\,\text{năm} = \dotfill\,\text{năm}$ \\[1.6mm]
+    \textbf{4)} $5\,\text{phút}\,40\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $5\,\text{tạ}\,84\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{6)} $8\,\text{yến}\,5\,\text{kg} = \dotfill\,\text{kg}$ \\[1.6mm]
+    \textbf{7)} $4\,800\,\text{kg} = \dotfill\,\text{tạ}$ & \textbf{8)} $4\,\text{dm}^2\,75\,\text{cm}^2 = \dotfill\,\text{cm}^2$ & \textbf{9)} $3\,\text{m}^2\,9\,\text{dm}^2 = \dotfill\,\text{dm}^2$ \\[1.6mm]
+    \textbf{10)} $6\,000\,\text{cm}^2 = \dotfill\,\text{dm}^2$ & \textbf{11)} $3\,\text{giờ}\,50\,\text{phút} = \dotfill\,\text{phút}$ & \textbf{12)} $3\,\text{ngày}\,2\,\text{giờ} = \dotfill\,\text{giờ}$ \\
+  \end{tabularx}
 }
 
 \vspace{0.8mm}
 
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
+% BÀI 4: BÀI TOÁN GIẢI (10 DÒNG KẺ - CHUẨN LỚP 4)
 \khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $8\,\text{tấn}\,750\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $9\,\text{m}^2\,62\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $7\,\text{thế kỉ}\,70\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $6\,\text{phút}\,15\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một thửa đất hình thang có đáy lớn $45$ m, đáy bé $27$ m, chiều cao $16$ m. Người ta dùng $50\%$ diện tích để làm nhà, phần còn lại trồng cây cảnh. Tính diện tích trồng cây cảnh và tỉ số phần trăm diện tích trồng cây cảnh so với diện tích thửa đất.
+  \textbf{Bài 4 (1,5 điểm).} Một mảnh vườn hình chữ nhật có chu vi $160\,\text{m}$, chiều dài hơn chiều rộng $40\,\text{m}$. Trên mảnh vườn đó người ta trồng khoai lang, trung bình cứ $1\,\text{m}^2$ thu hoạch được $5\,\text{kg}$ khoai lang. Hỏi cả mảnh vườn thu hoạch được bao nhiêu tạ khoai lang?
   \par\vspace{0.3mm}%
   \noindent\textit{Bài giải:}
-  \dongke{11}
+  \dongke{10}
 }
 
 \vspace{0.8mm}
 
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
+% BÀI 5: HÌNH HỌC TƯ DUY (CÓ HÌNH VẼ TIKZ)
 \khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính nhanh:\par\vspace{0.6mm}\centerline{$K = \dfrac{3{,}6 \times 5 + 2}{0{,}9 \times 4 + 1{,}4}$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
+  \noindent
+  \begin{minipage}[t]{0.58\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Cho hình bậc thang gồm $4$ bậc bằng nhau như hình vẽ. Mỗi bậc có chiều ngang $3\,\text{cm}$, chiều cao $2\,\text{cm}$ và các góc đều là góc vuông. Tính chu vi và diện tích của hình bậc thang đó.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{6}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.40\linewidth}
+    \vspace{2mm}\centering
+    \hinhTuanSauSau
+  \end{minipage}
 }
-
 \newpage
-
-
 % =============================================================================
-% ========================= MÃ ĐỀ: 407 ========================================
+% ========================= MÃ ĐỀ: 1607 ========================================
 % =============================================================================
 
 % -------------------- TRANG 1: MẶT TRƯỚC --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHIẾU BÀI TẬP CUỐI TUẦN -- TOÁN LỚP 4 (TUẦN 16)} & \textbf{MÃ ĐỀ: 407} \\
-\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Thời gian: 45 phút} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1607 - 1} \\
 \hline
 \end{tabularx}
 
-\vspace{1mm}
+\vspace{1.5mm}
 
 \noindent
-\begin{tabularx}{\linewidth}{|X|p{3.5cm}|}
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
 \hline
-\rule[-2mm]{0pt}{7.5mm}\textbf{Họ và tên:} \dotfill & \textbf{Lớp:} \makebox[2cm]{\dotfill} \\
-\hline
-\end{tabularx}
-
-\vspace{1mm}
-
-\noindent
-\begin{tabularx}{\linewidth}{|p{3cm}|X|}
-\hline
-\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
-\hline
-\rule{0pt}{1.1cm} & \tabularnewline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
 \hline
 \end{tabularx}
 
-\vspace{1mm}
-
-\noindent\textbf{BẢNG ĐIỀN ĐÁP ÁN TRẮC NGHIỆM (Mỗi câu đúng 0,25 điểm):}
-\vspace{0.6mm}
-
-\begin{tabularx}{\linewidth}{|c|*{12}{>{\centering\arraybackslash}X|}}
-\hline
-\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
-\hline
-\textbf{Đáp án} & & & & & & & & & & & & \\
-\hline
-\end{tabularx}
-
-\vspace{1.2mm}
+\vspace{1.5mm}
 
 \noindent\textbf{\large PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)}
 
-\cauTN{1}{Hình thoi có hai cặp cạnh đối diện:}{Song song và 4 cạnh bằng nhau}{Vuông góc và không bằng nhau}{Cắt nhau}{Trùng nhau}
-\cauTN{2}{Đặc điểm nào đúng với hình bình hành?}{Có 4 góc vuông}{Có hai cặp cạnh đối diện song song và bằng nhau}{Có hai đường chéo bằng nhau}{Có 4 cạnh bằng nhau}
-\cauTN{3}{Một hình thoi có cạnh dài $25\,\text{cm}$, chu vi hình thoi là:}{$50\,\text{cm}$}{$75\,\text{cm}$}{$100\,\text{cm}$}{$625\,\text{cm}^2$}
-\cauTN{4}{Một hình vuông có cạnh $10\,\text{cm}$, diện tích hình vuông đó là:}{$40\,\text{cm}$}{$100\,\text{cm}^2$}{$20\,\text{cm}^2$}{$80\,\text{cm}^2$}
-\cauTN{5}{Hình nào có 4 cạnh bằng nhau?}{Hình bình hành}{Hình chữ nhật}{Hình thoi}{Hình thang}
-\cauTN{6}{Số thích hợp điền vào chỗ chấm $9\,\text{tấn}\,85\,\text{kg} = \dots\,\text{kg}$ là:}{$985$}{$9\,085$}{$9\,850$}{$98\,500$}
-\cauTN{7}{Số thích hợp điền vào chỗ chấm $8\,\text{m}^2\,92\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{$892$}{$8\,092$}{$8\,920$}{$89$}
-\cauTN{8}{Năm $1789$ Quang Trung đại phá quân Thanh thuộc thế kỉ nào?}{Thế kỉ XVII}{Thế kỉ XVIII}{Thế kỉ XIX}{Thế kỉ XX}
-\cauTN{9}{Tính thuận tiện: $20 \times 5 \times 76 = \dots$}{$760$}{$7\,600$}{$76\,000$}{$1\,520$}
-\cauTN{10}{Làm tròn số $984\,300$ đến hàng trăm nghìn ta được số:}{$900\,000$}{$980\,000$}{$1\,000\,000$}{$990\,000$}
-\cauTNhaiDong{11}{Tổng của hai số là $400$, hiệu của hai số là $100$. Số lớn là:}{$240$}{$250$}{$260$}{$300$}
-\cauTNhaiDong{12}{Một mảnh đất hình chữ nhật có chu vi $300\,\text{m}$, chiều dài hơn chiều rộng $40\,\text{m}$. Chiều rộng là:}{$55\,\text{m}$}{$95\,\text{m}$}{$60\,\text{m}$}{$50\,\text{m}$}
+\cauTNhaiDong{1}{Hình bình hành là hình có:}{Bốn cạnh bằng nhau}{Chỉ có một cặp cạnh song song}{Hai cặp cạnh đối diện song song và bằng nhau}{Bốn góc vuông}
+\cauTNhaiDong{2}{Hình thoi có đặc điểm nào sau đây?}{Có 4 góc vuông}{Không có cặp cạnh song song}{Có 4 cạnh bằng nhau và 2 cặp cạnh đối song song}{Hai đường chéo luôn bằng nhau}
+\cauTNhaiDong{3}{Hai đường chéo của hình thoi có tính chất gì?}{Vuông góc tại trung điểm mỗi đường}{Song song với nhau}{Luôn bằng nhau}{Trùng khít lên nhau}
+\cauTN{4}{Một hình thoi có độ dài cạnh là $25\,\text{cm}$. Chu vi hình thoi đó là:}{50\,\text{cm}}{75\,\text{cm}}{100\,\text{cm}}{625\,\text{cm}^2}
+\cauTN{5}{Hình nào dưới đây là hình bình hành có $4$ cạnh bằng nhau?}{Hình thang}{Hình chữ nhật}{Hình thoi}{Hình tam giác}
+\cauTN{6}{Số thích hợp điền vào chỗ chấm $6\,\text{tấn}\,180\,\text{kg} = \dots\,\text{kg}$ là:}{780}{6\,180}{60\,180}{7\,800}
+\cauTN{7}{Số thích hợp điền vào chỗ chấm $9\,\text{m}^2\,42\,\text{dm}^2 = \dots\,\text{dm}^2$ là:}{942}{9\,042}{9\,420}{51}
+\cauTN{8}{Năm $2026$ thuộc thế kỉ nào?}{Thế kỉ XVIII}{Thế kỉ XIX}{Thế kỉ XX}{Thế kỉ XXI}
+\cauTN{9}{Giá trị biểu thức $a + b - c$ với $a = 62\,000, b = 28\,000, c = 40\,000$ là:}{40\,000}{50\,000}{60\,000}{70\,000}
+\cauTN{10}{Làm tròn số $638\,900$ đến hàng trăm nghìn ta được số:}{600\,000}{700\,000}{550\,000}{500\,000}
+\cauTN{11}{Tổng của hai số là $170$, hiệu của hai số là $30$. Số lớn là:}{90}{100}{110}{120}
+\cauTN{12}{Một mảnh đất hình chữ nhật có chu vi $180\,\text{m}$, dài hơn rộng $10\,\text{m}$. Chiều rộng là:}{40\,\text{m}}{50\,\text{m}}{45\,\text{m}}{50\,\text{m}}
 
 \vspace{0.4mm}
 \noindent\textbf{\large PHẦN II. TỰ LUẬN (7,0 điểm)}
@@ -1032,78 +1002,80 @@
 \noindent
 \begin{tabularx}{\linewidth}{|X|X|X|X|}
 \hline
-\oDatTinh[4]{a)}{$724\,830 + 198\,765$} & 
-\oDatTinh[4]{b)}{$943\,200 - 486\,754$} & 
-\oDatTinh[4]{c)}{$18\,435 \times 5$} & 
-\oDatTinh[4]{d)}{$85\,644 : 9$} \tabularnewline
+\oDatTinh[5]{a)}{$476\,925 + 268\,495$} &
+\oDatTinh[5]{b)}{$854\,320 - 476\,895$} &
+\oDatTinh[5]{c)}{$16\,825 \times 6$} &
+\oDatTinh[5]{d)}{$76\,544 : 8$} \tabularnewline
+\hline
+\oDatTinh[5]{e)}{$394\,715 + 258\,695$} &
+\oDatTinh[5]{f)}{$941\,260 - 485\,695$} &
+\oDatTinh[5]{g)}{$23\,545 \times 5$} &
+\oDatTinh[5]{h)}{$67\,122 : 9$} \tabularnewline
 \hline
 \end{tabularx}
 
 \newpage
 % -------------------- TRANG 2: MẶT SAU --------------------
 \noindent
-\begin{tabularx}{\linewidth}{|X|c|}
+\begin{tabularx}{\linewidth}{|X|c|c|}
 \hline
-\textbf{PHẦN TỰ LUẬN (TIẾP THEO) -- PHIẾU BÀI TẬP TUẦN 16} & \textbf{MÃ ĐỀ: 407} \\
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1607 - 2} \\
 \hline
 \end{tabularx}
 
 \vspace{0.8mm}
 
-% BÀI 2: TÌM X (4 Ý)
+% BÀI 2: TÌM X (6 Ý - CHIA 3 CỘT)
+\noindent\textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|}
+\hline
+\oDatTinh[4]{a)}{$x + 39\,460 = 94\,180$} & \oDatTinh[4]{b)}{$x - 45\,730 = 78\,490$} & \oDatTinh[4]{c)}{$98\,200 - x = 49\,650$} \tabularnewline
+\hline
+\oDatTinh[5]{d)}{$x : 6 = 14\,850$} & \oDatTinh[5]{e)}{$x \times 7 = 57\,680$} & \oDatTinh[5]{f)}{$x \times 4 + 2\,400 = 14\,800$} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{0.8mm}
+
+% BÀI 3: ĐỔI ĐƠN VỊ ĐO (12 Ý - CHIA 3 CỘT)
 \khungBaiTap{%
-  \textbf{Bài 2 (1,5 điểm). Tìm $x$:}\par\vspace{0.6mm}
+  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm (Đổi đơn vị đo):}\par\vspace{0.8mm}
   \noindent
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{a)} $x + 58\,490 = 98\,240$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{c)} $98\,600 - x = 55\,420$\par
-    \dongke{3}
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{4mm}}X@{\hspace{4mm}}X@{}}
+    \textbf{1)} $8\,\text{tấn}\,320\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{2)} $7\,\text{m}^2\,64\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{3)} $5\,\text{thế kỉ}\,75\,\text{năm} = \dotfill\,\text{năm}$ \\[1.6mm]
+    \textbf{4)} $6\,\text{phút}\,25\,\text{giây} = \dotfill\,\text{giây}$ & \textbf{5)} $6\,\text{tạ}\,54\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{6)} $7\,\text{yến}\,9\,\text{kg} = \dotfill\,\text{kg}$ \\[1.6mm]
+    \textbf{7)} $5\,900\,\text{kg} = \dotfill\,\text{tạ}$ & \textbf{8)} $8\,\text{dm}^2\,25\,\text{cm}^2 = \dotfill\,\text{cm}^2$ & \textbf{9)} $6\,\text{m}^2\,3\,\text{dm}^2 = \dotfill\,\text{dm}^2$ \\[1.6mm]
+    \textbf{10)} $8\,000\,\text{cm}^2 = \dotfill\,\text{dm}^2$ & \textbf{11)} $4\,\text{giờ}\,35\,\text{phút} = \dotfill\,\text{phút}$ & \textbf{12)} $2\,\text{ngày}\,14\,\text{giờ} = \dotfill\,\text{giờ}$ \\
+  \end{tabularx}
+}
+
+\vspace{0.8mm}
+
+% BÀI 4: BÀI TOÁN GIẢI (10 DÒNG KẺ - CHUẨN LỚP 4)
+\khungBaiTap{%
+  \textbf{Bài 4 (1,5 điểm).} Một mảnh vườn hình chữ nhật có chu vi $200\,\text{m}$, chiều dài hơn chiều rộng $20\,\text{m}$. Trên mảnh vườn đó người ta trồng cà rốt, trung bình cứ $1\,\text{m}^2$ thu hoạch được $5\,\text{kg}$ cà rốt. Hỏi cả mảnh vườn thu hoạch được bao nhiêu tạ cà rốt?
+  \par\vspace{0.3mm}%
+  \noindent\textit{Bài giải:}
+  \dongke{10}
+}
+
+\vspace{0.8mm}
+
+% BÀI 5: HÌNH HỌC TƯ DUY (CÓ HÌNH VẼ TIKZ)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.58\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (1,0 điểm).} Đặt hai tấm bìa hình vuông có cạnh lần lượt là $10\,\text{cm}$ và $8\,\text{cm}$ chồng lên nhau trên mặt bàn sao cho phần chồng nhau (tô đậm) là một hình vuông cạnh $4\,\text{cm}$. Tính diện tích phần mặt bàn bị hai tấm bìa che phủ.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài làm:}
+    \dongke{6}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.485\linewidth}
-    \textbf{b)} $x - 64\,380 = 87\,590$\par
-    \dongke{3}
-    \vspace{0.4mm}
-    \textbf{d)} $x : 8 = 18\,346$\par
-    \dongke{3}
+  \begin{minipage}[t]{0.40\linewidth}
+    \vspace{2mm}\centering
+    \hinhTuanSauBay
   \end{minipage}
 }
 
-\vspace{0.8mm}
-
-% BÀI 3: ĐỔI ĐƠN VỊ (4 Ý - 1 CỘT TỪ TRÊN XUỐNG)
-\khungBaiTap{%
-  \textbf{Bài 3 (1,0 điểm). Viết số thích hợp vào chỗ chấm:}\par\vspace{0.8mm}
-  \noindent
-  a) $9\,\text{tấn}\,450\,\text{kg} = \dotfill\,\text{kg}$\par\vspace{1.4mm}
-  \noindent
-  b) $7\,\text{m}^2\,84\,\text{dm}^2 = \dotfill\,\text{dm}^2$\par\vspace{1.4mm}
-  \noindent
-  c) $8\,\text{thế kỉ}\,60\,\text{năm} = \dotfill\,\text{năm}$\par\vspace{1.4mm}
-  \noindent
-  d) $6\,\text{phút}\,20\,\text{giây} = \dotfill\,\text{giây}$\par
-}
-
-\vspace{0.8mm}
-
-% BÀI 4: BÀI TOÁN GIẢI (11 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 4 (1,5 điểm).} Một mảnh vườn hình thang có đáy lớn $38$ m, đáy bé $26$ m, chiều cao $15$ m. Người ta dùng $20\%$ diện tích để làm nhà, phần còn lại trồng rau sạch. Tính diện tích trồng rau sạch và tỉ số phần trăm diện tích trồng rau sạch so với diện tích mảnh vườn.
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài giải:}
-  \dongke{11}
-}
-
-\vspace{0.8mm}
-
-% BÀI 5: TOÁN NÂNG CAO (8 DÒNG KẺ)
-\khungBaiTap{%
-  \textbf{Bài 5 (1,0 điểm).} Tính nhanh:\par\vspace{0.6mm}\centerline{$K = \dfrac{2{,}5 \times 8 - 5}{1{,}25 \times 4 + 1}$}
-  \par\vspace{0.3mm}%
-  \noindent\textit{Bài làm:}
-  \dongke{8}
-}
-
-\newpage
 \end{document}
