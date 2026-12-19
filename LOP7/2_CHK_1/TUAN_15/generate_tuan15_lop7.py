@@ -308,151 +308,155 @@ BUOI_1 = [
     },
 ]
 
-# ==================== DỮ LIỆU BUỔI 2 (HÌNH HỌC & TỔNG ÔN CHK1) ====================
+# ==================== DỮ LIỆU BUỔI 2 (TỈ LỆ THỨC, DTSBN & HÌNH HỌC TAM GIÁC) ====================
 BUOI_2 = [
     {
         "code": "101",
         "short": [
-            (r"Kết quả của phép tính $\sqrt{144} - \sqrt{25}$ là:", "7"),
-            (r"Giá trị của biểu thức $|-7{,}5| + 2{,}5$ là:", "10"),
-            (r"Tìm $x$ biết $\dfrac{x}{5} = \dfrac{-8}{10}$:", "-4"),
-            (r"Làm tròn số $3{,}14159$ đến hàng phần trăm ta được:", "3,14"),
-            (r"Giá trị của $\left(-\dfrac{2}{3}\right)^0 + 2^3$ là:", "9"),
+            (r"Từ đẳng thức $3x = 7y$ ($x, y \ne 0$), tỉ số $\dfrac{x}{y}$ bằng:", r"\dfrac{7}{3}"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{x}{10} = \dfrac{-3}{5}$ là:", "-6"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{15}{x} = \dfrac{-5}{4}$ là:", "-12"),
+            (r"Giá trị dương của $x$ thỏa mãn $\dfrac{x}{3} = \dfrac{12}{x}$ là:", "6"),
+            (r"Cho $\dfrac{x}{4} = \dfrac{y}{5}$ và $x + y = 36$. Giá trị của $x$ là:", "16"),
             (r"Cho $a \parallel b$, hai góc so le trong có một góc bằng $65^\circ$. Góc còn lại bằng:", r"65^\circ"),
             (r"Cho $a \parallel b$, một góc trong cùng phía bằng $110^\circ$. Góc kia bằng:", r"70^\circ"),
             (r"Tam giác $ABC$ cân tại $A$ có $\widehat{A} = 40^\circ$. Số đo góc $\widehat{B}$ là:", r"70^\circ"),
             (r"Tam giác $ABC$ cân tại $A$ có $\widehat{B} = 55^\circ$. Số đo góc $\widehat{A}$ là:", r"70^\circ"),
             (r"Biết $\triangle ABC = \triangle DEF$, $AB = 6\text{ cm}, BC = 8\text{ cm}$. Độ dài $EF$:", r"8\text{ cm}"),
         ],
+        "c11_title": r"Tìm $x$ trong các tỉ lệ thức sau:",
         "c11": [
-            (r"$\dfrac{7}{12} + \left(-\dfrac{4}{9}\right) + \dfrac{5}{12} - \dfrac{5}{9}$", "0"),
-            (r"$\dfrac{-5}{8} \cdot \dfrac{4}{11} + \dfrac{-5}{8} \cdot \dfrac{7}{11} + \dfrac{13}{8}$", "1"),
-            (r"$3^2 - \sqrt{16} + |-5| \cdot \dfrac{2}{5}$", "7"),
-            (r"$\left(\dfrac{1}{2} - \dfrac{3}{4}\right)^2 \cdot 16 + \sqrt{9}$", "4"),
-            (r"$\dfrac{5^3 \cdot 4^2}{10^2 \cdot 5}$", "4"),
-            (r"$2 \cdot \sqrt{0{,}36} - \left|-\dfrac{4}{5}\right| + \left(-\dfrac{1}{5}\right)^2 \cdot 25$", r"$\dfrac{7}{5}$"),
-        ],
-        "c12_title": r"Tìm $x$ (và $y, z$ nếu có), biết:",
-        "c12": [
+            (r"$\dfrac{x}{16} = \dfrac{-3}{4}$", r"$x = -12$"),
+            (r"$\dfrac{21}{x} = \dfrac{-7}{5}$", r"$x = -15$"),
+            (r"$\dfrac{x + 4}{6} = \dfrac{5}{3}$", r"$x = 6$"),
+            (r"$\dfrac{3x - 1}{5} = \dfrac{8}{2}$", r"$x = 7$"),
+            (r"$\dfrac{2x - 3}{3} = \dfrac{x + 5}{2}$", r"$x = 21$"),
             (r"$\dfrac{x - 1}{4} = \dfrac{9}{x - 1}$", r"$x \in \{7; -5\}$"),
-            (r"$(x - 2)^3 = 27$", r"$x = 5$"),
-            (r"$|x + 3| - \sqrt{16} = 5$", r"$x \in \{6; -12\}$"),
-            (r"$\dfrac{x}{2} = \dfrac{y}{3} = \dfrac{z}{5}$ và $x + y + z = 40$", r"$x=8, y=12, z=20$"),
+        ],
+        "c12_title": r"Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:",
+        "c12": [
+            (r"$5x = 3y$ và $y - x = 14$", r"$x = 21, y = 35$"),
+            (r"$\dfrac{x}{5} = \dfrac{y}{3}$ và $2x - y = 28$", r"$x = 20, y = 12$"),
+            (r"$\dfrac{x}{2} = \dfrac{y}{3};\; \dfrac{y}{4} = \dfrac{z}{5}$ và $x + y + z = 70$", r"$x = 16, y = 24, z = 30$"),
+            (r"$\dfrac{x}{3} = \dfrac{y}{4} = \dfrac{z}{5}$ và $2x + y - z = 25$", r"$x = 15, y = 20, z = 25$"),
         ],
         "c13_stem": r"Cho $\triangle ABC$ vuông tại $A$ ($AB < AC$), tia phân giác của $\widehat{B}$ cắt cạnh $AC$ tại $D$. Kẻ $DE \perp BC$ tại $E$ ($E \in BC$).",
         "c13_a": r"Chứng minh $\triangle ABD = \triangle EBD$ và suy ra $BA = BE$.",
         "c13_b": r"Chứng minh $BD$ là đường trung trực của đoạn thẳng $AE$. Gọi $K$ là giao điểm của hai đường thẳng $BA$ và $ED$, chứng minh $DK = DC$.",
         "c13_ans": r"a) $\triangle ABD = \triangle EBD$ (ch-gn) $\Rightarrow BA = BE, DA = DE$. b) $BA=BE, DA=DE \Rightarrow BD$ trung trực $AE$; $\triangle DAK = \triangle DEC$ (g.c.g) $\Rightarrow DK = DC$.",
-        "c14_stem": r"Tìm giá trị lớn nhất của biểu thức $P = \dfrac{12}{(x - 2)^2 + 3}$.",
-        "c14_ans": r"$(x-2)^2 \ge 0 \Rightarrow (x-2)^2 + 3 \ge 3 \Rightarrow P \le \frac{12}{3} = 4$. Vậy $\max P = 4$ khi $x = 2$.",
+        "c14_stem": r"Tìm ba số $x, y, z$ biết $\dfrac{x - 1}{2} = \dfrac{y - 2}{3} = \dfrac{z - 3}{4}$ và $2x + 3y - z = 50$.",
+        "c14_ans": r"Áp dụng tính chất DTSBN: $\frac{2x-2}{4}=\frac{3y-6}{9}=\frac{z-3}{4} = \frac{(2x+3y-z)-2-6+3}{4+9-4} = \frac{50-5}{9} = 5 \Rightarrow x=11, y=17, z=23$.",
     },
     {
         "code": "102",
         "short": [
-            (r"Kết quả của phép tính $\sqrt{169} - \sqrt{36}$ là:", "7"),
-            (r"Giá trị của biểu thức $|-6{,}5| + 3{,}5$ là:", "10"),
-            (r"Tìm $x$ biết $\dfrac{x}{6} = \dfrac{-10}{12}$:", "-5"),
-            (r"Làm tròn số $5{,}2684$ đến hàng phần trăm ta được:", "5,27"),
-            (r"Giá trị của $\left(-\dfrac{3}{4}\right)^0 + 3^2$ là:", "10"),
+            (r"Từ đẳng thức $4x = 9y$ ($x, y \ne 0$), tỉ số $\dfrac{x}{y}$ bằng:", r"\dfrac{9}{4}"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{x}{12} = \dfrac{-5}{6}$ là:", "-10"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{18}{x} = \dfrac{-6}{5}$ là:", "-15"),
+            (r"Giá trị dương của $x$ thỏa mãn $\dfrac{x}{2} = \dfrac{18}{x}$ là:", "6"),
+            (r"Cho $\dfrac{x}{3} = \dfrac{y}{7}$ và $x + y = 50$. Giá trị của $x$ là:", "15"),
             (r"Cho $a \parallel b$, hai góc so le trong có một góc bằng $72^\circ$. Góc còn lại bằng:", r"72^\circ"),
             (r"Cho $a \parallel b$, một góc trong cùng phía bằng $125^\circ$. Góc kia bằng:", r"55^\circ"),
             (r"Tam giác $MNP$ cân tại $M$ có $\widehat{M} = 50^\circ$. Số đo góc $\widehat{N}$ là:", r"65^\circ"),
             (r"Tam giác $MNP$ cân tại $M$ có $\widehat{N} = 65^\circ$. Số đo góc $\widehat{M}$ là:", r"50^\circ"),
             (r"Biết $\triangle MNP = \triangle HIK$, $MN = 5\text{ cm}, NP = 9\text{ cm}$. Độ dài $IK$:", r"9\text{ cm}"),
         ],
+        "c11_title": r"Tìm $x$ trong các tỉ lệ thức sau:",
         "c11": [
-            (r"$\dfrac{5}{11} + \left(-\dfrac{3}{8}\right) + \dfrac{6}{11} - \dfrac{5}{8}$", "0"),
-            (r"$\dfrac{-4}{9} \cdot \dfrac{5}{12} + \dfrac{-4}{9} \cdot \dfrac{7}{12} + \dfrac{13}{9}$", "1"),
-            (r"$4^2 - \sqrt{25} + |-6| \cdot \dfrac{1}{3}$", "13"),
-            (r"$\left(\dfrac{1}{3} - \dfrac{5}{6}\right)^2 \cdot 12 + \sqrt{16}$", "7"),
-            (r"$\dfrac{6^3 \cdot 5^2}{15^2 \cdot 6}$", "4"),
-            (r"$2 \cdot \sqrt{0{,}25} - \left|-\dfrac{3}{5}\right| + \left(-\dfrac{1}{5}\right)^2 \cdot 50$", r"$\dfrac{12}{5}$"),
-        ],
-        "c12_title": r"Tìm $x$ (và $y, z$ nếu có), biết:",
-        "c12": [
+            (r"$\dfrac{x}{18} = \dfrac{-4}{9}$", r"$x = -8$"),
+            (r"$\dfrac{24}{x} = \dfrac{-8}{3}$", r"$x = -9$"),
+            (r"$\dfrac{x - 5}{8} = \dfrac{3}{4}$", r"$x = 11$"),
+            (r"$\dfrac{2x + 3}{7} = \dfrac{9}{3}$", r"$x = 9$"),
+            (r"$\dfrac{3x - 1}{4} = \dfrac{2x + 5}{3}$", r"$x = 23$"),
             (r"$\dfrac{x + 2}{3} = \dfrac{12}{x + 2}$", r"$x \in \{4; -8\}$"),
-            (r"$(x + 1)^3 = 64$", r"$x = 3$"),
-            (r"$|x - 2| - \sqrt{9} = 4$", r"$x \in \{9; -5\}$"),
-            (r"$\dfrac{x}{3} = \dfrac{y}{4} = \dfrac{z}{5}$ và $x + y + z = 48$", r"$x=12, y=16, z=20$"),
+        ],
+        "c12_title": r"Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:",
+        "c12": [
+            (r"$7x = 4y$ và $y - x = 15$", r"$x = 20, y = 35$"),
+            (r"$\dfrac{x}{6} = \dfrac{y}{5}$ và $2x - y = 28$", r"$x = 24, y = 20$"),
+            (r"$\dfrac{x}{3} = \dfrac{y}{4};\; \dfrac{y}{2} = \dfrac{z}{3}$ và $x + y + z = 52$", r"$x = 12, y = 16, z = 24$"),
+            (r"$\dfrac{x}{2} = \dfrac{y}{5} = \dfrac{z}{3}$ và $2x + y - z = 30$", r"$x = 10, y = 25, z = 15$"),
         ],
         "c13_stem": r"Cho $\triangle MNP$ vuông tại $M$ ($MN < MP$), tia phân giác của $\widehat{N}$ cắt cạnh $MP$ tại $D$. Kẻ $DE \perp NP$ tại $E$ ($E \in NP$).",
         "c13_a": r"Chứng minh $\triangle MND = \triangle END$ và suy ra $NM = NE$.",
         "c13_b": r"Chứng minh $ND$ là đường trung trực của đoạn thẳng $ME$. Gọi $K$ là giao điểm của hai đường thẳng $NM$ và $ED$, chứng minh $DK = DP$.",
         "c13_ans": r"a) $\triangle MND = \triangle END$ (ch-gn) $\Rightarrow NM = NE, DM = DE$. b) $ND$ trung trực $ME$; $\triangle DMK = \triangle DEP$ (g.c.g) $\Rightarrow DK = DP$.",
-        "c14_stem": r"Tìm giá trị lớn nhất của biểu thức $P = \dfrac{15}{(x + 3)^2 + 5}$.",
-        "c14_ans": r"$(x+3)^2 \ge 0 \Rightarrow (x+3)^2 + 5 \ge 5 \Rightarrow P \le \frac{15}{5} = 3$. Vậy $\max P = 3$ khi $x = -3$.",
+        "c14_stem": r"Tìm ba số $x, y, z$ biết $\dfrac{x - 2}{3} = \dfrac{y - 3}{4} = \dfrac{z - 4}{5}$ và $2x + y - z = 23$.",
+        "c14_ans": r"Áp dụng tính chất DTSBN: $\frac{2x-4}{6}=\frac{y-3}{4}=\frac{z-4}{5} = \frac{(2x+y-z)-4-3+4}{6+4-5} = \frac{23-3}{5} = 4 \Rightarrow x=14, y=19, z=24$.",
     },
     {
         "code": "103",
         "short": [
-            (r"Kết quả của phép tính $\sqrt{121} - \sqrt{49}$ là:", "4"),
-            (r"Giá trị của biểu thức $|-8{,}4| + 1{,}6$ là:", "10"),
-            (r"Tìm $x$ biết $\dfrac{x}{4} = \dfrac{-9}{6}$:", "-6"),
-            (r"Làm tròn số $7{,}3841$ đến hàng phần trăm ta được:", "7,38"),
-            (r"Giá trị của $\left(-\dfrac{5}{7}\right)^0 + 2^4$ là:", "17"),
+            (r"Từ đẳng thức $5x = 8y$ ($x, y \ne 0$), tỉ số $\dfrac{x}{y}$ bằng:", r"\dfrac{8}{5}"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{x}{14} = \dfrac{-3}{7}$ là:", "-6"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{20}{x} = \dfrac{-4}{3}$ là:", "-15"),
+            (r"Giá trị dương của $x$ thỏa mãn $\dfrac{x}{4} = \dfrac{16}{x}$ là:", "8"),
+            (r"Cho $\dfrac{x}{5} = \dfrac{y}{4}$ và $x + y = 45$. Giá trị của $x$ là:", "25"),
             (r"Cho $a \parallel b$, hai góc so le trong có một góc bằng $58^\circ$. Góc còn lại bằng:", r"58^\circ"),
             (r"Cho $a \parallel b$, một góc trong cùng phía bằng $105^\circ$. Góc kia bằng:", r"75^\circ"),
             (r"Tam giác $DEF$ cân tại $D$ có $\widehat{D} = 60^\circ$. Số đo góc $\widehat{E}$ là:", r"60^\circ"),
             (r"Tam giác $DEF$ cân tại $D$ có $\widehat{E} = 70^\circ$. Số đo góc $\widehat{D}$ là:", r"40^\circ"),
             (r"Biết $\triangle DEF = \triangle ABC$, $DE = 7\text{ cm}, EF = 11\text{ cm}$. Độ dài $BC$:", r"11\text{ cm}"),
         ],
+        "c11_title": r"Tìm $x$ trong các tỉ lệ thức sau:",
         "c11": [
-            (r"$\dfrac{3}{13} + \left(-\dfrac{5}{7}\right) + \dfrac{10}{13} - \dfrac{2}{7}$", "0"),
-            (r"$\dfrac{-3}{7} \cdot \dfrac{4}{9} + \dfrac{-3}{7} \cdot \dfrac{5}{9} + \dfrac{10}{7}$", "1"),
-            (r"$5^2 - \sqrt{36} + |-8| \cdot \dfrac{1}{4}$", "21"),
-            (r"$\left(\dfrac{1}{2} - \dfrac{5}{6}\right)^2 \cdot 18 + \sqrt{25}$", "7"),
-            (r"$\dfrac{8^2 \cdot 5^3}{20^2 \cdot 5}$", "4"),
-            (r"$2 \cdot \sqrt{0{,}49} - \left|-\dfrac{2}{5}\right| + \left(-\dfrac{1}{2}\right)^2 \cdot 8$", "3"),
-        ],
-        "c12_title": r"Tìm $x$ (và $y, z$ nếu có), biết:",
-        "c12": [
+            (r"$\dfrac{x}{21} = \dfrac{-2}{7}$", r"$x = -6$"),
+            (r"$\dfrac{28}{x} = \dfrac{-7}{4}$", r"$x = -16$"),
+            (r"$\dfrac{x + 6}{9} = \dfrac{4}{3}$", r"$x = 6$"),
+            (r"$\dfrac{4x - 1}{5} = \dfrac{12}{4}$", r"$x = 4$"),
+            (r"$\dfrac{2x + 3}{5} = \dfrac{x + 7}{3}$", r"$x = 26$"),
             (r"$\dfrac{x - 3}{2} = \dfrac{8}{x - 3}$", r"$x \in \{7; -1\}$"),
-            (r"$(x - 1)^3 = 8$", r"$x = 3$"),
-            (r"$|x + 4| - \sqrt{25} = 3$", r"$x \in \{4; -12\}$"),
-            (r"$\dfrac{x}{2} = \dfrac{y}{5} = \dfrac{z}{3}$ và $x + y + z = 50$", r"$x=10, y=25, z=15$"),
+        ],
+        "c12_title": r"Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:",
+        "c12": [
+            (r"$6x = 5y$ và $y - x = 8$", r"$x = 40, y = 48$"),
+            (r"$\dfrac{x}{4} = \dfrac{y}{3}$ và $2x - y = 25$", r"$x = 20, y = 15$"),
+            (r"$\dfrac{x}{2} = \dfrac{y}{5};\; \dfrac{y}{3} = \dfrac{z}{2}$ và $x + y + z = 62$", r"$x = 12, y = 30, z = 20$"),
+            (r"$\dfrac{x}{4} = \dfrac{y}{3} = \dfrac{z}{5}$ và $2x + y - z = 24$", r"$x = 16, y = 12, z = 20$"),
         ],
         "c13_stem": r"Cho $\triangle DEF$ vuông tại $D$ ($DE < DF$), tia phân giác của $\widehat{E}$ cắt cạnh $DF$ tại $K$. Kẻ $KH \perp EF$ tại $H$ ($H \in EF$).",
         "c13_a": r"Chứng minh $\triangle DEK = \triangle HEK$ và suy ra $ED = EH$.",
         "c13_b": r"Chứng minh $EK$ là đường trung trực của đoạn thẳng $DH$. Gọi $I$ là giao điểm của hai đường thẳng $ED$ và $HK$, chứng minh $KI = KF$.",
         "c13_ans": r"a) $\triangle DEK = \triangle HEK$ (ch-gn) $\Rightarrow ED = EH, KD = KH$. b) $EK$ trung trực $DH$; $\triangle KDI = \triangle KHF$ (g.c.g) $\Rightarrow KI = KF$.",
-        "c14_stem": r"Tìm giá trị lớn nhất của biểu thức $P = \dfrac{18}{(x - 4)^2 + 6}$.",
-        "c14_ans": r"$(x-4)^2 \ge 0 \Rightarrow (x-4)^2 + 6 \ge 6 \Rightarrow P \le \frac{18}{6} = 3$. Vậy $\max P = 3$ khi $x = 4$.",
+        "c14_stem": r"Tìm ba số $x, y, z$ biết $\dfrac{x + 1}{2} = \dfrac{y + 2}{3} = \dfrac{z + 3}{4}$ và $3x - y + 2z = 59$.",
+        "c14_ans": r"Áp dụng tính chất DTSBN: $\frac{3x+3}{6}=\frac{y+2}{3}=\frac{2z+6}{8} = \frac{(3x-y+2z)+3-2+6}{6-3+8} = \frac{59+7}{11} = 6 \Rightarrow x=11, y=16, z=21$.",
     },
     {
         "code": "104",
         "short": [
-            (r"Kết quả của phép tính $\sqrt{196} - \sqrt{64}$ là:", "6"),
-            (r"Giá trị của biểu thức $|-4{,}8| + 5{,}2$ là:", "10"),
-            (r"Tìm $x$ biết $\dfrac{x}{9} = \dfrac{-6}{18}$:", "-3"),
-            (r"Làm tròn số $9{,}4562$ đến hàng phần trăm ta được:", "9,46"),
-            (r"Giá trị của $\left(-\dfrac{4}{9}\right)^0 + 3^3$ là:", "28"),
+            (r"Từ đẳng thức $6x = 5y$ ($x, y \ne 0$), tỉ số $\dfrac{x}{y}$ bằng:", r"\dfrac{5}{6}"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{x}{15} = \dfrac{-4}{5}$ là:", "-12"),
+            (r"Giá trị của $x$ thỏa mãn $\dfrac{27}{x} = \dfrac{-9}{4}$ là:", "-12"),
+            (r"Giá trị dương của $x$ thỏa mãn $\dfrac{x}{5} = \dfrac{20}{x}$ là:", "10"),
+            (r"Cho $\dfrac{x}{2} = \dfrac{y}{7}$ và $x + y = 54$. Giá trị của $x$ là:", "12"),
             (r"Cho $a \parallel b$, hai góc so le trong có một góc bằng $84^\circ$. Góc còn lại bằng:", r"84^\circ"),
             (r"Cho $a \parallel b$, một góc trong cùng phía bằng $135^\circ$. Góc kia bằng:", r"45^\circ"),
             (r"Tam giác $PQR$ cân tại $P$ có $\widehat{P} = 80^\circ$. Số đo góc $\widehat{Q}$ là:", r"50^\circ"),
             (r"Tam giác $PQR$ cân tại $P$ có $\widehat{Q} = 60^\circ$. Số đo góc $\widehat{P}$ là:", r"60^\circ"),
             (r"Biết $\triangle PQR = \triangle XYZ$, $PQ = 8\text{ cm}, QR = 12\text{ cm}$. Độ dài $YZ$:", r"12\text{ cm}"),
         ],
+        "c11_title": r"Tìm $x$ trong các tỉ lệ thức sau:",
         "c11": [
-            (r"$\dfrac{4}{15} + \left(-\dfrac{5}{9}\right) + \dfrac{11}{15} - \dfrac{4}{9}$", "0"),
-            (r"$\dfrac{-2}{5} \cdot \dfrac{3}{8} + \dfrac{-2}{5} \cdot \dfrac{5}{8} + \dfrac{7}{5}$", "1"),
-            (r"$6^2 - \sqrt{49} + |-9| \cdot \dfrac{1}{3}$", "32"),
-            (r"$\left(\dfrac{1}{4} - \dfrac{3}{4}\right)^2 \cdot 20 + \sqrt{36}$", "11"),
-            (r"$\dfrac{6^2 \cdot 4^3}{12^2 \cdot 4}$", "4"),
-            (r"$2 \cdot \sqrt{0{,}64} - \left|-\dfrac{3}{5}\right| + \left(-\dfrac{1}{2}\right)^2 \cdot 12$", "4"),
-        ],
-        "c12_title": r"Tìm $x$ (và $y, z$ nếu có), biết:",
-        "c12": [
+            (r"$\dfrac{x}{24} = \dfrac{-5}{8}$", r"$x = -15$"),
+            (r"$\dfrac{30}{x} = \dfrac{-6}{5}$", r"$x = -25$"),
+            (r"$\dfrac{x - 7}{6} = \dfrac{5}{2}$", r"$x = 22$"),
+            (r"$\dfrac{3x + 2}{7} = \dfrac{10}{5}$", r"$x = 4$"),
+            (r"$\dfrac{3x + 1}{5} = \dfrac{2x + 4}{4}$", r"$x = 8$"),
             (r"$\dfrac{x + 1}{5} = \dfrac{5}{x + 1}$", r"$x \in \{4; -6\}$"),
-            (r"$(x - 3)^3 = -8$", r"$x = 1$"),
-            (r"$|x - 5| - \sqrt{16} = 2$", r"$x \in \{11; -1\}$"),
-            (r"$\dfrac{x}{4} = \dfrac{y}{3} = \dfrac{z}{2}$ và $x + y + z = 54$", r"$x=24, y=18, z=12$"),
+        ],
+        "c12_title": r"Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:",
+        "c12": [
+            (r"$8x = 5y$ và $y - x = 12$", r"$x = 20, y = 32$"),
+            (r"$\dfrac{x}{5} = \dfrac{y}{4}$ và $2x - y = 36$", r"$x = 30, y = 24$"),
+            (r"$\dfrac{x}{4} = \dfrac{y}{3};\; \dfrac{y}{2} = \dfrac{z}{5}$ và $x + y + z = 58$", r"$x = 16, y = 12, z = 30$"),
+            (r"$\dfrac{x}{5} = \dfrac{y}{3} = \dfrac{z}{4}$ và $2x + y - z = 27$", r"$x = 15, y = 9, z = 12$"),
         ],
         "c13_stem": r"Cho $\triangle PQR$ vuông tại $P$ ($PQ < PR$), tia phân giác của $\widehat{Q}$ cắt cạnh $PR$ tại $M$. Kẻ $MN \perp QR$ tại $N$ ($N \in QR$).",
         "c13_a": r"Chứng minh $\triangle PQM = \triangle NQM$ và suy ra $QP = QN$.",
         "c13_b": r"Chứng minh $QM$ là đường trung trực của đoạn thẳng $PN$. Gọi $I$ là giao điểm của hai đường thẳng $QP$ và $NM$, chứng minh $MI = MR$.",
         "c13_ans": r"a) $\triangle PQM = \triangle NQM$ (ch-gn) $\Rightarrow QP = QN, MP = MN$. b) $QM$ trung trực $PN$; $\triangle MPI = \triangle MNR$ (g.c.g) $\Rightarrow MI = MR$.",
-        "c14_stem": r"Tìm giá trị lớn nhất của biểu thức $P = \dfrac{20}{(x + 1)^2 + 4}$.",
-        "c14_ans": r"$(x+1)^2 \ge 0 \Rightarrow (x+1)^2 + 4 \ge 4 \Rightarrow P \le \frac{20}{4} = 5$. Vậy $\max P = 5$ khi $x = -1$.",
+        "c14_stem": r"Tìm ba số $x, y, z$ biết $\dfrac{x - 1}{3} = \dfrac{y + 2}{4} = \dfrac{z - 3}{5}$ và $2x + y - z = 27$.",
+        "c14_ans": r"Áp dụng tính chất DTSBN: $\frac{2x-2}{6}=\frac{y+2}{4}=\frac{z-3}{5} = \frac{(2x+y-z)-2+2+3}{6+4-5} = \frac{27+3}{5} = 6 \Rightarrow x=19, y=22, z=33$.",
     },
 ]
 
@@ -511,5 +515,20 @@ if __name__ == "__main__":
     assert 16/4 == 36/9 and 36-16 == 20 and 5*12 == 2*30 and 12+30 == 42 and 30/5 == 24/4 == 36/6 and 30+24-36 == 18
     assert 15/3 == 40/8 and 40-15 == 25 and 7*15 == 3*35 and 15+35 == 50 and 30/6 == 25/5 == 35/7 and 30+25-35 == 20
     assert 18/6 == 33/11 and 33-18 == 15 and 5*20 == 4*25 and 20+25 == 45 and 35/7 == 20/4 == 30/6 and 35+20-30 == 25
-    print("ALL LOP7 BUOI 1 (TI LE THUC & DTSBN) CHECKS PASSED 100%!")
-    compile_session(1, BUOI_1)
+    # Verify exact solutions for Buoi 2 (Ti le thuc, DTSBN & Hinh hoc)
+    assert Fraction(-12, 16) == Fraction(-3, 4) and Fraction(21, -15) == Fraction(-7, 5) and Fraction(6+4, 6) == Fraction(5, 3) and Fraction(3*7-1, 5) == Fraction(8, 2) and Fraction(2*21-3, 3) == Fraction(21+5, 2)
+    assert Fraction(-8, 18) == Fraction(-4, 9) and Fraction(24, -9) == Fraction(-8, 3) and Fraction(11-5, 8) == Fraction(3, 4) and Fraction(2*9+3, 7) == Fraction(9, 3) and Fraction(3*23-1, 4) == Fraction(2*23+5, 3)
+    assert Fraction(-6, 21) == Fraction(-2, 7) and Fraction(28, -16) == Fraction(-7, 4) and Fraction(6+6, 9) == Fraction(4, 3) and Fraction(4*4-1, 5) == Fraction(12, 4) and Fraction(2*26+3, 5) == Fraction(26+7, 3)
+    assert Fraction(-15, 24) == Fraction(-5, 8) and Fraction(30, -25) == Fraction(-6, 5) and Fraction(22-7, 6) == Fraction(5, 2) and Fraction(3*4+2, 7) == Fraction(10, 5) and Fraction(3*8+1, 5) == Fraction(2*8+4, 4)
+    # Buoi 2 c12 & c14 checks
+    assert 5*21 == 3*35 and 35-21 == 14 and 2*20-12 == 28 and 16+24+30 == 70 and 2*15+20-25 == 25
+    assert 7*20 == 4*35 and 35-20 == 15 and 2*24-20 == 28 and 12+16+24 == 52 and 2*10+25-15 == 30
+    assert 6*40 == 5*48 and 48-40 == 8 and 2*20-15 == 25 and 12+30+20 == 62 and 2*16+12-20 == 24
+    assert 8*20 == 5*32 and 32-20 == 12 and 2*30-24 == 36 and 16+12+30 == 58 and 2*15+9-12 == 27
+    # Buoi 2 c14 DTSBN checks
+    assert (11-1)/2 == (17-2)/3 == (23-3)/4 == 5 and 2*11 + 3*17 - 23 == 50
+    assert (14-2)/3 == (19-3)/4 == (24-4)/5 == 4 and 2*14 + 19 - 24 == 23
+    assert (11+1)/2 == (16+2)/3 == (21+3)/4 == 6 and 3*11 - 16 + 2*21 == 59
+    assert (19-1)/3 == (22+2)/4 == (33-3)/5 == 6 and 2*19 + 22 - 33 == 27
+    print("ALL LOP7 BUOI 2 (TI LE THUC & DTSBN) CHECKS PASSED 100%!")
+    compile_session(2, BUOI_2)

@@ -1,27 +1,27 @@
-# ĐÁP ÁN PHIẾU BÀI GIẢNG — TOÁN 7 - TUẦN 15 - BUỔI 2 (ĐẠI SỐ & HÌNH HỌC TAM GIÁC)
+# ĐÁP ÁN PHIẾU BÀI GIẢNG — TOÁN 7 - TUẦN 15 - BUỔI 2 (TỈ LỆ THỨC, DTSBN & TAM GIÁC)
 
 ## Câu 11 (12 ý)
-- **a)** $0$
-- **b)** $1$
-- **c)** $20$
-- **d)** $12$
-- **e)** $4$
-- **f)** $5$
-- **g)** $0$
-- **h)** $2$
-- **i)** $44$
-- **j)** $9$
-- **k)** $9$
-- **l)** $3$
+- **a)** $x = -12$
+- **b)** $x = -30$
+- **c)** $x = 16$
+- **d)** $x = -23$
+- **e)** $x = 7$
+- **f)** $x = 11$
+- **g)** $x \in \{9; -9\}$
+- **h)** $x \in \{10; -10\}$
+- **i)** $x \in \{8; -4\}$
+- **j)** $x \in \{3; -9\}$
+- **k)** $x = 22$
+- **l)** $x = 21$
 
 ## Câu 12 (4 ý)
-- **a)** $x \in \{8; -4\}$
-- **b)** $x = 1$
-- **c)** $x \in \{13; -5\}$
-- **d)** $x=18, y=30, z=12$
+- **a)** $x = 15, y = 35$
+- **b)** $x = 21, y = 12$
+- **c)** $x = 12, y = 20, z = 30$
+- **d)** $x = 12, y = 20, z = 8$
 
 ## Câu 13
 a) $\triangle HIE = \triangle FIE$ (ch-gn) $\Rightarrow IH = IF, EH = EF$. b) $IH = IF, EH = EF \Rightarrow IE$ trung trực $HF$; $\triangle EHQ = \triangle EFK$ (g.c.g) $\Rightarrow EQ = EK$.
 
 ## Câu 14
-$(x-5)^2 \ge 0 \Rightarrow (x-5)^2 + 4 \ge 4 > 0 \Rightarrow P \le \frac{24}{4} = 6$. Vậy $\max P = 6$ khi $x = 5$.
+Áp dụng tính chất DTSBN: $\frac{3x-9}{6}=\frac{2y-2}{6}=\frac{z+2}{5} = \frac{(3x+2y-z)-9-2-2}{6+6-5} = \frac{41-13}{7} = 4 \Rightarrow x=11, y=13, z=18$.

@@ -171,36 +171,36 @@ SESSIONS = [
     },
     {
         "buoi": 2,
-        "topic": "ĐẠI SỐ \\& HÌNH HỌC TAM GIÁC",
-        "topic_md": "ĐẠI SỐ & HÌNH HỌC TAM GIÁC",
-        "c11_title": "Thực hiện phép tính (tính hợp lý nếu có thể):",
+        "topic": "TỈ LỆ THỨC \\& TAM GIÁC",
+        "topic_md": "TỈ LỆ THỨC, DTSBN & TAM GIÁC",
+        "c11_title": r"Tìm $x$ trong các tỉ lệ thức sau:",
         "c11": [
-            (r"$\dfrac{9}{14} + \left(-\dfrac{5}{12}\right) + \dfrac{5}{14} - \dfrac{7}{12}$", "0"),
-            (r"$\dfrac{-7}{10} \cdot \dfrac{4}{15} + \dfrac{-7}{10} \cdot \dfrac{11}{15} + \dfrac{17}{10}$", "1"),
-            (r"$5^2 - \sqrt{64} + |-12| \cdot \dfrac{1}{4}$", "20"),
-            (r"$\left(\dfrac{1}{3} - \dfrac{5}{6}\right)^2 \cdot 24 + \sqrt{36}$", "12"),
-            (r"$\dfrac{10^2 \cdot 3^3}{15^2 \cdot 3}$", "4"),
-            (r"$2 \cdot \sqrt{0{,}81} - \left|-\dfrac{4}{5}\right| + \left(-\dfrac{1}{2}\right)^2 \cdot 16$", "5"),
-            (r"$\dfrac{11}{16} + \left(-\dfrac{2}{9}\right) + \dfrac{5}{16} - \dfrac{7}{9}$", "0"),
-            (r"$\dfrac{-5}{12} \cdot \dfrac{7}{13} + \dfrac{-5}{12} \cdot \dfrac{6}{13} + \dfrac{29}{12}$", "2"),
-            (r"$7^2 - \sqrt{121} + |-15| \cdot \dfrac{2}{5}$", "44"),
-            (r"$\left(\dfrac{1}{2} - \dfrac{3}{4}\right)^2 \cdot 32 + \sqrt{49}$", "9"),
-            (r"$\dfrac{9^2 \cdot 4^3}{12^2 \cdot 4}$", "9"),
-            (r"$3 \cdot \sqrt{0{,}16} - \left|-\dfrac{1}{5}\right| + \left(-\dfrac{1}{3}\right)^2 \cdot 18$", "3"),
+            (r"$\dfrac{x}{20} = \dfrac{-3}{5}$", r"x = -12"),
+            (r"$\dfrac{24}{x} = \dfrac{-4}{5}$", r"x = -30"),
+            (r"$\dfrac{x - 6}{5} = \dfrac{8}{4}$", r"x = 16"),
+            (r"$\dfrac{x + 5}{9} = \dfrac{-6}{3}$", r"x = -23"),
+            (r"$\dfrac{3x - 1}{4} = \dfrac{10}{2}$", r"x = 7"),
+            (r"$\dfrac{2x + 5}{9} = \dfrac{15}{5}$", r"x = 11"),
+            (r"$\dfrac{x}{3} = \dfrac{27}{x}$", r"x \in \{9; -9\}"),
+            (r"$\dfrac{x}{4} = \dfrac{25}{x}$", r"x \in \{10; -10\}"),
+            (r"$\dfrac{x - 2}{3} = \dfrac{12}{x - 2}$", r"x \in \{8; -4\}"),
+            (r"$\dfrac{x + 3}{2} = \dfrac{18}{x + 3}$", r"x \in \{3; -9\}"),
+            (r"$\dfrac{2x - 5}{3} = \dfrac{x + 4}{2}$", r"x = 22"),
+            (r"$\dfrac{3x + 1}{4} = \dfrac{2x + 6}{3}$", r"x = 21"),
         ],
-        "c12_title": r"Tìm $x$ (và $y, z$ nếu có), biết:",
+        "c12_title": r"Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:",
         "c12": [
-            (r"$\dfrac{x - 2}{3} = \dfrac{12}{x - 2}$", r"$x \in \{8; -4\}$"),
-            (r"$(x + 2)^3 = 27$", "$x = 1$"),
-            (r"$|x - 4| - \sqrt{36} = 3$", r"$x \in \{13; -5\}$"),
-            (r"$\dfrac{x}{3} = \dfrac{y}{5} = \dfrac{z}{2}$ và $x + y + z = 60$", "$x=18, y=30, z=12$"),
+            (r"$7x = 3y$ và $y - x = 20$", "$x = 15, y = 35$"),
+            (r"$\dfrac{x}{7} = \dfrac{y}{4}$ và $2x - y = 30$", "$x = 21, y = 12$"),
+            (r"$\dfrac{x}{3} = \dfrac{y}{5};\; \dfrac{y}{2} = \dfrac{z}{3}$ và $x + y + z = 62$", "$x = 12, y = 20, z = 30$"),
+            (r"$\dfrac{x}{3} = \dfrac{y}{5} = \dfrac{z}{2}$ và $2x + y - z = 36$", "$x = 12, y = 20, z = 8$"),
         ],
         "c13_stem": r"Cho $\triangle HIK$ vuông tại $H$ ($HI < HK$), tia phân giác của $\widehat{I}$ cắt cạnh $HK$ tại $E$. Kẻ $EF \perp IK$ tại $F$ ($F \in IK$).",
         "c13_a": r"Chứng minh $\triangle HIE = \triangle FIE$ và suy ra $IH = IF$.",
         "c13_b": r"Chứng minh $IE$ là đường trung trực của đoạn thẳng $HF$. Gọi $Q$ là giao điểm của hai đường thẳng $IH$ và $FE$, chứng minh $EQ = EK$.",
         "c13_ans": r"a) $\triangle HIE = \triangle FIE$ (ch-gn) $\Rightarrow IH = IF, EH = EF$. b) $IH = IF, EH = EF \Rightarrow IE$ trung trực $HF$; $\triangle EHQ = \triangle EFK$ (g.c.g) $\Rightarrow EQ = EK$.",
-        "c14_stem": r"Tìm giá trị lớn nhất của biểu thức $P = \dfrac{24}{(x - 5)^2 + 4}$.",
-        "c14_ans": r"$(x-5)^2 \ge 0 \Rightarrow (x-5)^2 + 4 \ge 4 > 0 \Rightarrow P \le \frac{24}{4} = 6$. Vậy $\max P = 6$ khi $x = 5$.",
+        "c14_stem": r"Tìm ba số $x, y, z$ biết $\dfrac{x - 3}{2} = \dfrac{y - 1}{3} = \dfrac{z + 2}{5}$ và $3x + 2y - z = 41$.",
+        "c14_ans": r"Áp dụng tính chất DTSBN: $\frac{3x-9}{6}=\frac{2y-2}{6}=\frac{z+2}{5} = \frac{(3x+2y-z)-9-2-2}{6+6-5} = \frac{41-13}{7} = 4 \Rightarrow x=11, y=13, z=18$.",
     },
 ]
 
@@ -209,9 +209,15 @@ assert (-15)/18 == -5/6 and 25/(-15) == -5/3 and (14-4)/5 == 6/3 and (-17+3)/7 =
 assert (2*9-3)/5 == 9/3 and (4*11+1)/6 == 15/2 and (2*17-1)/3 == (17+5)/2 and (3*22+2)/4 == (2*22+7)/3
 assert 6*35 == 5*42 and 35-42 == -7 and 12/4 == 15/5 and 2*12+15 == 39
 assert 30/5 == 36/6 == 42/7 and 30+36-42 == 24 and 16/2 == 24/3 and 24/4 == 30/5 and 16+24+30 == 70
-print("ALL LOP7 BAI_GIANG BUOI 1 CHECKS PASSED 100%!")
+# Verify exact solutions for Buoi 2 (Ti le thuc & DTSBN)
+assert (-12)/20 == -3/5 and 24/(-30) == -4/5 and (16-6)/5 == 8/4 and (-23+5)/9 == -6/3
+assert (3*7-1)/4 == 10/2 and (2*11+5)/9 == 15/5 and (2*22-5)/3 == (22+4)/2 and (3*21+1)/4 == (2*21+6)/3
+assert 7*15 == 3*35 and 35-15 == 20 and 21/7 == 12/4 and 2*21-12 == 30
+assert 12/3 == 20/5 and 20/2 == 30/3 and 12+20+30 == 62 and 12/3 == 20/5 == 8/2 and 2*12+20-8 == 36
+assert (11-3)/2 == (13-1)/3 == (18+2)/5 == 4 and 3*11+2*13-18 == 41
+print("ALL LOP7 BAI_GIANG BUOI 2 CHECKS PASSED 100%!")
 
-for s in [SESSIONS[0]]:
+for s in [SESSIONS[1]]:
     sub = os.path.join(BASE_DIR, f"buoi_{s['buoi']}")
     tex_path = os.path.join(sub, "BAI_GIANG.tex")
     pdf_path = os.path.join(sub, "BAI_GIANG.pdf")
