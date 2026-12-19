@@ -1,0 +1,283 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=1.1cm, bottom=1.4cm, footskip=0.7cm, left=1.6cm, right=1.6cm]{geometry}
+\usepackage{fancyhdr}
+\usetikzlibrary{calc,arrows.meta}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+
+% Footer "Trang X/4" giống hệt đề chính thức Hà Nội
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\normalsize Trang \thepage/4}
+
+% Macro vẽ khung lưới ô li tiểu học (width = 17.6cm, mỗi ô 0.35cm hoặc 0.4cm)
+% #1 = số hàng ô li (mỗi hàng 0.4cm -> 10 hàng = 4cm)
+\newcommand{\khungOli}[1]{%
+  \begin{center}
+  \vspace{-1.5mm}
+  \begin{tikzpicture}
+    \pgfmathsetmacro{\W}{17.6}
+    \pgfmathsetmacro{\H}{#1 * 0.4}
+    \draw[step=0.4cm, line width=0.35pt, color=black!65] (0,0) grid (\W,\H);
+    \draw[line width=0.65pt, color=black] (0,0) rectangle (\W,\H);
+  \end{tikzpicture}
+  \vspace{-1.5mm}
+  \end{center}
+}
+
+% Tấm thẻ số Câu 4
+\newcommand{\theSo}[1]{%
+  \tikz[baseline=-0.32em]\node[draw, line width=0.65pt, minimum width=6.2mm, minimum height=7.0mm, inner sep=1pt]{\textbf{#1}};%
+}
+
+% Ô trống Đ/S Câu 7
+\newcommand{\oTrong}{%
+  \tikz[baseline=-0.30em]\draw[line width=0.65pt] (0,0) rectangle (0.68,0.62);%
+}
+
+\begin{document}
+\fontsize{12pt}{16.5pt}\selectfont
+
+% =============================================================================
+% ============================== TRANG 1 / 4 ==================================
+% =============================================================================
+\noindent
+\begin{tabularx}{\linewidth}{@{}p{6.8cm}@{}X@{}}
+  \centering
+  \textbf{SỞ GIÁO DỤC VÀ ĐÀO TẠO}\\[-1pt]
+  \underline{\textbf{HÀ NỘI}}\\[4pt]
+  \fbox{\parbox{4.4cm}{\centering\vspace{1pt}\textbf{ĐỀ CHÍNH THỨC}\vspace{1pt}}}
+  &
+  \centering
+  \textbf{KIỂM TRA ĐỊNH KỲ CUỐI HỌC KỲ I}\\[-1pt]
+  \underline{\textbf{NĂM HỌC 2026 -- 2027}}\\[2pt]
+  \textbf{Môn: TOÁN -- LỚP 5}\\[-1pt]
+  \textit{Ngày kiểm tra: 18 tháng 12 năm 2026}\\[-1pt]
+  \textbf{Thời gian làm bài: 40 phút}\\[-1pt]
+  \textit{(Không kể thời gian phát đề)}
+  \tabularnewline
+\end{tabularx}
+
+\vspace{3.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}p{2.0cm}|>{\centering\arraybackslash}p{2.0cm}|>{\centering\arraybackslash}X|>{\centering\arraybackslash}X|>{\centering\arraybackslash}p{3.9cm}|}
+\hline
+\multicolumn{2}{|c|}{\textbf{Điểm}} &
+\multirow{2}{*}{\parbox{3.8cm}{\centering\small\textbf{Chữ ký và họ tên}\\\textbf{người chấm 1}}} &
+\multirow{2}{*}{\parbox{3.8cm}{\centering\small\textbf{Chữ ký và họ tên}\\\textbf{người chấm 2}}} &
+\multirow{2}{*}{\parbox{3.7cm}{\centering\small\textbf{SỐ PHÁCH}\\\textit{(do Ban phách ghi)}}} \\
+\cline{1-2}
+\textit{Bằng số} & \textit{Bằng chữ} & & & \\
+\hline
+\rule{0pt}{2.1cm} & & & & \\
+\hline
+\end{tabularx}
+
+\vspace{3.5mm}
+\begin{center}
+  \textit{Bài kiểm tra gồm bốn trang. Học sinh làm bài vào đề.}
+\end{center}
+\vspace{1.5mm}
+
+\noindent\textbf{I. TRẮC NGHIỆM} \textit{(4,0 điểm)}\par
+\vspace{1.5mm}
+\hspace*{0.9cm}\textbf{\textit{Khoanh vào chữ cái trước đáp án đúng hoặc thực hiện theo yêu cầu.}}\par
+\vspace{2.5mm}
+
+\noindent\textbf{Câu 1.} Số thập phân gồm $56$ đơn vị, $8$ phần mười, $2$ phần trăm, $9$ phần nghìn viết là:\par
+\vspace{1.2mm}
+\noindent\hspace*{0.5cm}%
+\makebox[4.2cm][l]{A. $56{,}289$}%
+\makebox[4.2cm][l]{B. $56{,}829$}%
+\makebox[4.2cm][l]{C. $56{,}892$}%
+\makebox[4.0cm][l]{D. $56{,}298$}\par
+\vspace{2.5mm}
+
+\noindent\textbf{Câu 2.} Hỗn số $9\dfrac{7}{100}$ được viết dưới dạng số thập phân là:\par
+\vspace{1.5mm}
+\noindent\hspace*{0.5cm}%
+\makebox[4.2cm][l]{A. $9{,}7$}%
+\makebox[4.2cm][l]{B. $9{,}70$}%
+\makebox[4.2cm][l]{C. $9{,}007$}%
+\makebox[4.0cm][l]{D. $9{,}07$}\par
+\vspace{2.5mm}
+
+\noindent\textbf{Câu 3.} Diện tích của Thủ đô Hà Nội khoảng $3359{,}84\,\text{km}^2$. Bạn Rô-bốt làm tròn số đo diện tích của Thủ đô Hà Nội đến số tự nhiên gần nhất được số:\par
+\vspace{1.2mm}
+\noindent\hspace*{0.5cm}%
+\makebox[4.2cm][l]{A. $3360\,\text{km}^2$}%
+\makebox[4.2cm][l]{B. $3359{,}8\,\text{km}^2$}%
+\makebox[4.2cm][l]{C. $3359\,\text{km}^2$}%
+\makebox[4.0cm][l]{D. $3359{,}9\,\text{km}^2$}\par
+\vspace{3mm}
+
+\noindent\textbf{Câu 4.} Từ năm tấm thẻ\; \theSo{8}\; ;\; \theSo{2}\; ;\; \theSo{4}\; ;\; \theSo{5}\; ;\; \theSo{,}\; Việt lập các số thập phân nhỏ hơn $4$ có phần thập phân gồm ba chữ số. Việt lập được tất cả:\par
+\vspace{1.5mm}
+\noindent\hspace*{0.5cm}%
+\makebox[4.2cm][l]{A. $4$ số}%
+\makebox[4.2cm][l]{B. $6$ số}%
+\makebox[4.2cm][l]{C. $12$ số}%
+\makebox[4.0cm][l]{D. $24$ số}\par
+\vspace{3mm}
+
+\noindent\textbf{Câu 5.} Cho tam giác $ABC$ \textit{(như hình vẽ dưới đây)}, đường cao ứng với cạnh đáy $BC$ là:\par
+\vspace{1.5mm}
+\noindent
+\begin{minipage}[t]{0.34\linewidth}
+  \vspace{2mm}
+  \hspace*{0.5cm}A. $BK$\par\vspace{3.5mm}
+  \hspace*{0.5cm}B. $AB$\par\vspace{3.5mm}
+  \hspace*{0.5cm}C. $AC$\par\vspace{3.5mm}
+  \hspace*{0.5cm}D. $AH$
+\end{minipage}%
+\begin{minipage}[t]{0.64\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=1.05, every node/.style={font=\normalsize}]
+    \coordinate (H) at (0,0);
+    \coordinate (B) at (1.5,0);
+    \coordinate (C) at (6.2,0);
+    \coordinate (A) at (0,3.1);
+    % Chân đường cao K từ B lên AC: A=(0,3.1), C=(6.2,0) => vec AC = (6.2,-3.1) = 3.1*(2,-1)
+    % Hình chiếu của B(1.5,0) lên AC: t = ((1.5-0)*2 + (0-3.1)*(-1)) / 5 = (3 + 3.1)/5 = 1.22 -> K=(2.44, 1.88)
+    \coordinate (K) at (2.44,1.88);
+    \draw[line width=0.9pt] (A) -- (B) -- (C) -- cycle;
+    \draw[line width=0.8pt] (A) -- (H);
+    \draw[dashed, line width=0.8pt] (H) -- (B);
+    \draw[line width=0.8pt] (B) -- (K);
+    % Ký hiệu góc vuông tại H
+    \draw[line width=0.65pt] (0,0.24) -- (0.24,0.24) -- (0.24,0);
+    % Ký hiệu góc vuông tại K (theo hướng KC và KB)
+    \draw[line width=0.65pt] ($(K)!0.22cm!(C)$) -- ($($(K)!0.22cm!(C)$) + ($(K)!0.22cm!(B)$) - (K)$) -- ($(K)!0.22cm!(B)$);
+    \node[above] at (A) {$A$};
+    \node[below] at (H) {$H$};
+    \node[below] at (B) {$B$};
+    \node[below right] at (C) {$C$};
+    \node[above right] at (K) {$K$};
+  \end{tikzpicture}
+\end{minipage}
+
+\newpage
+% =============================================================================
+% ============================== TRANG 2 / 4 ==================================
+% =============================================================================
+\noindent\textbf{Câu 6.} Người ta mở vòi nước chảy vào một cái bể không có nước. Sau $1$ giờ, vòi nước đó đã chảy được $\dfrac{3}{5}$ bể nước. Phân số chỉ phần bể chưa có nước là:\par
+\vspace{1.8mm}
+\noindent\hspace*{0.5cm}%
+\makebox[4.2cm][l]{A. $\dfrac{4}{5}$}%
+\makebox[4.2cm][l]{B. $\dfrac{5}{5}$}%
+\makebox[4.2cm][l]{C. $\dfrac{2}{5}$}%
+\makebox[4.0cm][l]{D. $\dfrac{5}{3}$}\par
+\vspace{3.5mm}
+
+\noindent\textbf{Câu 7.} Đúng ghi Đ, sai ghi S vào ô trống:\par
+\vspace{2.5mm}
+\noindent\hspace*{0.2cm}%
+\makebox[8.4cm][l]{a) $256\,\text{dm}^2 = 25{,}6\,\text{m}^2$\;\; \oTrong}%
+b) $1\,\text{ha} = 0{,}01\,\text{km}^2$\;\; \oTrong\par
+\vspace{3.5mm}
+
+\noindent\textbf{Câu 8.} Điền vào chỗ chấm:\par
+\vspace{1.5mm}
+\noindent
+\begin{minipage}[t]{0.60\linewidth}
+  \vspace{0pt}
+  \hspace*{0.6cm}Trước nhà Nam có một vườn hoa dạng nửa hình tròn với kích thước như hình vẽ bên. Để rèn luyện sức khoẻ, mỗi buổi sáng, Nam chạy $10$ vòng xung quanh vườn hoa \textit{(Nam chạy sát mép vườn hoa)}. Mỗi sáng, bạn Nam chạy được số mét là: \dotfill
+\end{minipage}\hfill
+\begin{minipage}[t]{0.37\linewidth}
+  \vspace{0pt}\centering
+  \begin{tikzpicture}[scale=0.95, every node/.style={font=\normalsize}]
+    \draw[line width=1.0pt] (-2.3,0) -- (2.3,0) arc (0:180:2.3);
+    \fill (0,0) circle (1.6pt);
+    \draw[{Latex[length=2.2mm]}-{Latex[length=2.2mm]}, line width=0.75pt] (-2.3,-0.32) -- (2.3,-0.32) node[midway, below=2pt] {\textbf{38 m}};
+  \end{tikzpicture}
+\end{minipage}
+
+\vspace{4.5mm}
+\noindent\textbf{II. TỰ LUẬN} \textit{(6,0 điểm)}\par
+\vspace{1.5mm}
+\noindent\textbf{Bài 1.} Đặt tính rồi tính:\par
+\vspace{2mm}
+\noindent\hspace*{0.9cm}\makebox[8.5cm][l]{\textbf{a)} $48{,}34 + 76{,}25$}\textbf{b)} $385{,}4 - 68{,}7$\par
+\khungOli{12}
+
+\vspace{3.5mm}
+\noindent\hspace*{0.9cm}\makebox[8.5cm][l]{\textbf{c)} $57{,}6 \times 2{,}4$}\textbf{d)} $15{,}96 : 3{,}8$\par
+\khungOli{12}
+
+\newpage
+% =============================================================================
+% ============================== TRANG 3 / 4 ==================================
+% =============================================================================
+\noindent
+\begin{minipage}[t]{0.55\linewidth}
+  \vspace{0pt}
+  \textbf{Bài 2.} Mảnh đất nhà bác Hoà có dạng hình thang vuông. Bác chia mảnh đất thành hai phần như hình vẽ bên.\par\vspace{1.8mm}
+  \textbf{a)} Tính diện tích mảnh đất đó.\par\vspace{1.8mm}
+  \textbf{b)} Bác Hoà dự định trồng cỏ trên khu sân vườn hình tam giác. Giá tiền mua mỗi mét vuông cỏ là $90\,000$ đồng. Tính số tiền bác Hoà mua cỏ để vừa đủ trồng kín khu sân vườn.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}
+  \vspace{-1mm}\centering
+  \begin{tikzpicture}[scale=0.88, every node/.style={font=\small}]
+    % Hình thang vuông: đáy trên 9m -> 3.9cm, đáy dưới 12m -> 5.6cm, cao 14m -> 5.0cm
+    \draw[line width=0.95pt] (0,0) -- (5.6,0) -- (3.9,5.0) -- (0,5.0) -- cycle;
+    \draw[line width=0.85pt] (3.9,0) -- (3.9,5.0);
+    % Ký hiệu góc vuông tại chân đường cao (góc dưới phải của Khu nhà ở giống đề gốc)
+    \draw[line width=0.65pt] (3.9,0.28) -- (3.62,0.28) -- (3.62,0);
+    % Nhãn bên trong
+    \node[font=\bfseries\small] at (1.95,2.6) {Khu nhà ở};
+    \node[rotate=90, font=\bfseries\scriptsize] at (4.42,1.55) {Khu sân vườn};
+    % Mũi tên kích thước
+    \draw[{Latex[length=2mm]}-{Latex[length=2mm]}, line width=0.7pt] (0,5.38) -- (3.9,5.38) node[midway, above=1pt] {\textbf{9 m}};
+    \draw[{Latex[length=2mm]}-{Latex[length=2mm]}, line width=0.7pt] (-0.42,0) -- (-0.42,5.0) node[midway, rotate=-90, below=2pt] {\textbf{14 m}};
+    \draw[{Latex[length=2mm]}-{Latex[length=2mm]}, line width=0.7pt] (0,-0.38) -- (5.6,-0.38) node[midway, below=1pt] {\textbf{12 m}};
+  \end{tikzpicture}
+\end{minipage}
+
+\vspace{3.5mm}
+\begin{center}
+  \textbf{Bài giải}
+\end{center}
+\vspace{1mm}
+\khungOli{41}
+
+\newpage
+% =============================================================================
+% ============================== TRANG 4 / 4 ==================================
+% =============================================================================
+\noindent\textbf{Bài 3.} Bảng dưới đây cho biết chiều cao của bốn bạn:\par
+\vspace{2.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}p{4.0cm}|*{4}{>{\centering\arraybackslash}X|}}
+\hline
+\rule[-2.2mm]{0pt}{8.2mm}\textbf{Tên} & An & Bình & Chi & Dũng \\
+\hline
+\rule[-2.2mm]{0pt}{8.2mm}\textbf{Chiều cao} & $1{,}34\,\text{m}$ & $1{,}32\,\text{m}$ & $1{,}29\,\text{m}$ & $1{,}3\,\text{m}$ \\
+\hline
+\end{tabularx}
+
+\vspace{2.5mm}
+\noindent\textit{Viết tên các bạn theo thứ tự số đo chiều cao từ bé đến lớn và giải thích cách sắp xếp.}\par
+\vspace{2mm}
+\khungOli{10}
+
+\vspace{5mm}
+\noindent\textbf{Bài 4.} Tính bằng cách thuận tiện:\par
+\vspace{2.5mm}
+\begin{center}
+  $\mathbf{20{,}26 \times 36 - 20{,}26 : 0{,}1 + 20{,}26 \times 74}$
+\end{center}
+\vspace{2mm}
+\khungOli{36}
+
+\end{document}
