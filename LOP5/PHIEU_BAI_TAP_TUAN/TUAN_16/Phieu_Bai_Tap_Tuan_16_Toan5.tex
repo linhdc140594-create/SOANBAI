@@ -46,12 +46,12 @@
 }
 
 \newcommand{\cauTN}[6]{%
-  \noindent\textbf{Câu #1.} #2\par\vspace{0.2mm}%
+  \noindent\textbf{Câu #1.} #2\par\vspace{0.15mm}%
   \noindent\hspace*{0.3cm}%
   \makebox[0.24\linewidth][l]{\textbf{A.} #3}%
   \makebox[0.24\linewidth][l]{\textbf{B.} #4}%
   \makebox[0.24\linewidth][l]{\textbf{C.} #5}%
-  \makebox[0.24\linewidth][l]{\textbf{D.} #6}\par\vspace{1.2mm}%
+  \makebox[0.24\linewidth][l]{\textbf{D.} #6}\par\vspace{0.85mm}%
 }
 
 % Tấm thẻ số Câu 4
@@ -74,50 +74,321 @@
   \end{tikzpicture}%
 }
 
-% Macro vẽ Tam giác tù Câu 5: #1=A, #2=B, #3=C, #4=H, #5=K
-\newcommand{\hinhTamGiacTu}[5]{%
-\begin{tikzpicture}[scale=0.82, every node/.style={font=\footnotesize}]
+% ================= 7 HÌNH CÂU 5 (TRẮC NGHIỆM HÌNH HỌC) =================
+% 1601: Tam giác tù ABC, đường cao AH (ngoài) và BK (trong)
+\newcommand{\hinhQFiveOne}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
   \coordinate (H) at (0,0);
   \coordinate (B) at (1.4,0);
-  \coordinate (C) at (5.6,0);
-  \coordinate (A) at (0,2.8);
-  % K = chân đường cao từ B lên AC: A(0,2.8), C(5.6,0) => vec AC = 2.8*(2,-1)
-  % t = (1.4*2 + 2.8*1)/5 = 5.6/5 = 1.12 -> K = (2.24, 1.68)
-  \coordinate (K) at (2.24,1.68);
+  \coordinate (C) at (5.4,0);
+  \coordinate (A) at (0,2.7);
+  \coordinate (K) at (2.16,1.62);
   \draw[line width=0.85pt] (A) -- (B) -- (C) -- cycle;
   \draw[line width=0.75pt] (A) -- (H);
   \draw[dashed, line width=0.75pt] (H) -- (B);
   \draw[line width=0.75pt] (B) -- (K);
   \draw[line width=0.6pt] (0,0.22) -- (0.22,0.22) -- (0.22,0);
   \draw[line width=0.6pt] ($(K)!0.20cm!(C)$) -- ($($(K)!0.20cm!(C)$) + ($(K)!0.20cm!(B)$) - (K)$) -- ($(K)!0.20cm!(B)$);
-  \node[above] at (A) {$#1$};
-  \node[below] at (H) {$#4$};
-  \node[below] at (B) {$#2$};
-  \node[below right] at (C) {$#3$};
-  \node[above right] at (K) {$#5$};
+  \node[above] at (A) {$A$};
+  \node[below] at (H) {$H$};
+  \node[below] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[above right] at (K) {$K$};
 \end{tikzpicture}%
 }
 
-% Macro vẽ Nửa hình tròn Câu 8: #1 = đường kính (VD: 34)
-\newcommand{\hinhNuaTron}[1]{%
-\begin{tikzpicture}[scale=0.82, every node/.style={font=\footnotesize}]
-  \draw[line width=0.9pt] (-2.1,0) -- (2.1,0) arc (0:180:2.1);
+% 1602: Hình thang MNPQ, đường cao MH vuông góc PQ
+\newcommand{\hinhQFiveTwo}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \coordinate (Q) at (0,0);
+  \coordinate (H) at (1.1,0);
+  \coordinate (P) at (5.2,0);
+  \coordinate (M) at (1.1,2.5);
+  \coordinate (N) at (3.9,2.5);
+  \draw[line width=0.85pt] (Q) -- (P) -- (N) -- (M) -- cycle;
+  \draw[dashed, line width=0.75pt] (M) -- (H);
+  \draw[line width=0.6pt] (1.1,0.24) -- (1.34,0.24) -- (1.34,0);
+  \node[above left] at (M) {$M$};
+  \node[above right] at (N) {$N$};
+  \node[below right] at (P) {$P$};
+  \node[below left] at (Q) {$Q$};
+  \node[below] at (H) {$H$};
+\end{tikzpicture}%
+}
+
+% 1603: Tam giác vuông DEF vuông tại E, có thêm đường cao EK vuông góc DF
+\newcommand{\hinhQFiveThree}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \coordinate (E) at (0,0);
+  \coordinate (F) at (4.6,0);
+  \coordinate (D) at (0,2.7);
+  % K = foot of E on DF: D(0,2.7), F(4.6,0), t = 2.7^2 / (4.6^2 + 2.7^2) = 7.29 / 28.45 = 0.25624
+  \coordinate (K) at (1.18,2.01);
+  \draw[line width=0.85pt] (D) -- (E) -- (F) -- cycle;
+  \draw[line width=0.75pt] (E) -- (K);
+  \draw[line width=0.6pt] (0,0.24) -- (0.24,0.24) -- (0.24,0);
+  \draw[line width=0.6pt] ($(K)!0.20cm!(F)$) -- ($($(K)!0.20cm!(F)$) + ($(K)!0.20cm!(E)$) - (K)$) -- ($(K)!0.20cm!(E)$);
+  \node[above left] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+  \node[above right] at (K) {$K$};
+\end{tikzpicture}%
+}
+
+% 1604: Tính diện tích tam giác ABC (đáy 12 cm, cao 7 cm, cạnh bên nhiễu 9 cm)
+\newcommand{\hinhQFiveFour}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (5.0,0);
+  \coordinate (H) at (1.8,0);
+  \coordinate (A) at (1.8,2.5);
+  \draw[line width=0.85pt] (A) -- (B) -- (C) -- cycle;
+  \draw[dashed, line width=0.75pt] (A) -- (H);
+  \draw[line width=0.6pt] (1.8,0.22) -- (2.02,0.22) -- (2.02,0);
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (H) {$H$};
+  \node[right] at (1.82,1.25) {$7\,\text{cm}$};
+  \node[left] at (0.85,1.45) {$9\,\text{cm}$};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,-0.48) -- (5.0,-0.48) node[midway, below=0.5pt] {$12\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% 1605: Tam giác nhọn MNP có 2 đường cao PK (xuống MN) và MI (xuống NP)
+\newcommand{\hinhQFiveFive}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \coordinate (M) at (0,0);
+  \coordinate (N) at (4.8,0);
+  \coordinate (K) at (3.4,0);
+  \coordinate (P) at (3.4,2.7);
+  % I = foot of M on NP: N(4.8,0), P(3.4,2.7) => v=(-1.4,2.7), t = 6.72/9.25 = 0.7265 => I=(3.78,1.96)
+  \coordinate (I) at (3.78,1.96);
+  \draw[line width=0.85pt] (M) -- (N) -- (P) -- cycle;
+  \draw[line width=0.75pt] (P) -- (K);
+  \draw[line width=0.75pt] (M) -- (I);
+  \draw[line width=0.6pt] (3.4,0.22) -- (3.18,0.22) -- (3.18,0);
+  \draw[line width=0.6pt] ($(I)!0.20cm!(N)$) -- ($($(I)!0.20cm!(N)$) + ($(I)!0.20cm!(M)$) - (I)$) -- ($(I)!0.20cm!(M)$);
+  \node[below left] at (M) {$M$};
+  \node[below right] at (N) {$N$};
+  \node[above] at (P) {$P$};
+  \node[below] at (K) {$K$};
+  \node[above right] at (I) {$I$};
+\end{tikzpicture}%
+}
+
+% 1606: Hình tròn tâm O, bán kính r = 5 cm
+\newcommand{\hinhQFiveSix}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \draw[line width=0.85pt] (0,0) circle (1.32);
+  \fill (0,0) circle (1.6pt);
+  \draw[line width=0.75pt] (0,0) -- (1.32,0) node[midway, above=1pt] {$5\,\text{cm}$};
+  \node[left] at (-0.05,0) {$O$};
+\end{tikzpicture}%
+}
+
+% 1607: Hình thang vuông ABCD (đáy bé 6 cm, đáy lớn 10 cm, cao 5 cm, cạnh xiên nhiễu 6,4 cm)
+\newcommand{\hinhQFiveSeven}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \coordinate (D) at (0,0);
+  \coordinate (C) at (4.5,0);
+  \coordinate (B) at (2.7,2.3);
+  \coordinate (A) at (0,2.3);
+  \draw[line width=0.85pt] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[line width=0.6pt] (0,0.24) -- (0.24,0.24) -- (0.24,0);
+  \draw[line width=0.6pt] (0,2.06) -- (0.24,2.06) -- (0.24,2.3);
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+  \node[above] at (1.35,2.32) {$6\,\text{cm}$};
+  \node[below] at (2.25,-0.05) {$10\,\text{cm}$};
+  \node[left] at (-0.06,1.15) {$5\,\text{cm}$};
+  \node[right] at (3.72,1.25) {$6{,}4\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% ================= 7 HÌNH CÂU 8 (ĐIỀN CHỖ CHẤM THỰC TẾ) =================
+% 1601: Nửa hình tròn đường kính 34 m
+\newcommand{\hinhQEightOne}{%
+\begin{tikzpicture}[scale=0.72, every node/.style={font=\footnotesize}]
+  \draw[line width=0.9pt] (-2.0,0) -- (2.0,0) arc (0:180:2.0);
+  \fill (0,0) circle (1.4pt);
+  \draw[{Latex[length=1.7mm]}-{Latex[length=1.7mm]}, line width=0.65pt] (-2.0,-0.28) -- (2.0,-0.28) node[midway, below=1pt] {\textbf{34 m}};
+\end{tikzpicture}%
+}
+
+% 1602: Sân vận động = HCN 40m x 20m + 2 nửa hình tròn hai đầu
+\newcommand{\hinhQEightTwo}{%
+\begin{tikzpicture}[scale=0.70, every node/.style={font=\scriptsize}]
+  \draw[line width=0.9pt] (-1.5,-0.95) -- (1.5,-0.95) arc (-90:90:0.95) -- (-1.5,0.95) arc (90:270:0.95);
+  \draw[dashed, line width=0.65pt] (-1.5,-0.95) -- (-1.5,0.95);
+  \draw[dashed, line width=0.65pt] (1.5,-0.95) -- (1.5,0.95);
+  \draw[{Latex[length=1.5mm]}-{Latex[length=1.5mm]}, line width=0.6pt] (-1.5,1.22) -- (1.5,1.22) node[midway, above=0.5pt] {\textbf{40 m}};
+  \node[right] at (-1.45,0) {\textbf{20 m}};
+\end{tikzpicture}%
+}
+
+% 1603: 1/4 hình tròn bán kính 10 m
+\newcommand{\hinhQEightThree}{%
+\begin{tikzpicture}[scale=0.72, every node/.style={font=\footnotesize}]
+  \draw[line width=0.9pt] (0,0) -- (2.1,0) arc (0:90:2.1) -- cycle;
+  \draw[line width=0.6pt] (0,0.24) -- (0.24,0.24) -- (0.24,0);
+  \node[below] at (1.05,-0.05) {\textbf{10 m}};
+  \node[left] at (-0.05,1.05) {\textbf{10 m}};
+\end{tikzpicture}%
+}
+
+% 1604: HCN 24m x 14m ghép thêm 1 nửa hình tròn bên phải
+\newcommand{\hinhQEightFour}{%
+\begin{tikzpicture}[scale=0.70, every node/.style={font=\scriptsize}]
+  \draw[line width=0.9pt] (-1.8,-0.95) -- (1.1,-0.95) arc (-90:90:0.95) -- (-1.8,0.95) -- cycle;
+  \draw[dashed, line width=0.65pt] (1.1,-0.95) -- (1.1,0.95);
+  \draw[{Latex[length=1.5mm]}-{Latex[length=1.5mm]}, line width=0.6pt] (-1.8,1.22) -- (1.1,1.22) node[midway, above=0.5pt] {\textbf{24 m}};
+  \draw[{Latex[length=1.5mm]}-{Latex[length=1.5mm]}, line width=0.6pt] (-2.12,-0.95) -- (-2.12,0.95) node[midway, left=0.5pt] {\textbf{14 m}};
+\end{tikzpicture}%
+}
+
+% 1605: Vành khuyên 2 hình tròn đồng tâm R = 10 m, r = 6 m (lối đi tô xám nhạt)
+\newcommand{\hinhQEightFive}{%
+\begin{tikzpicture}[scale=0.70, every node/.style={font=\tiny}]
+  \fill[gray!18] (0,0) circle (1.50);
+  \fill[white] (0,0) circle (0.86);
+  \draw[line width=0.85pt] (0,0) circle (1.50);
+  \draw[line width=0.75pt] (0,0) circle (0.86);
+  \fill (0,0) circle (1.3pt);
+  \draw[line width=0.65pt] (0,0) -- (0.86,0) node[midway, above=0pt] {\textbf{6 m}};
+  \draw[line width=0.65pt] (0,0) -- (-1.06,-1.06);
+  \node[below right=-2pt] at (-0.80,-0.80) {\textbf{10 m}};
+\end{tikzpicture}%
+}
+
+% 1606: Nửa hình tròn cho BÁN KÍNH r = 15 m
+\newcommand{\hinhQEightSix}{%
+\begin{tikzpicture}[scale=0.72, every node/.style={font=\footnotesize}]
+  \draw[line width=0.9pt] (-1.95,0) -- (1.95,0) arc (0:180:1.95);
   \fill (0,0) circle (1.5pt);
-  \draw[{Latex[length=1.8mm]}-{Latex[length=1.8mm]}, line width=0.65pt] (-2.1,-0.28) -- (2.1,-0.28) node[midway, below=1pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.65pt] (0,-0.28) -- (1.95,-0.28) node[midway, below=1pt] {\textbf{15 m}};
+  \node[above] at (0,0.04) {$O$};
 \end{tikzpicture}%
 }
 
-% Macro vẽ Hình thang vuông Bài 2: #1=đáy trên, #2=cao, #3=đáy dưới
-\newcommand{\hinhThangVuong}[3]{%
-\begin{tikzpicture}[scale=0.68, every node/.style={font=\scriptsize}]
-  \draw[line width=0.9pt] (0,0) -- (5.5,0) -- (3.7,4.6) -- (0,4.6) -- cycle;
-  \draw[line width=0.8pt] (3.7,0) -- (3.7,4.6);
-  \draw[line width=0.6pt] (3.7,0.28) -- (3.42,0.28) -- (3.42,0);
-  \node[font=\bfseries\scriptsize] at (1.85,2.4) {Khu nhà ở};
-  \node[rotate=90, font=\bfseries\tiny] at (4.12,1.40) {Khu sân vườn};
-  \draw[{Latex[length=1.8mm]}-{Latex[length=1.8mm]}, line width=0.65pt] (0,4.98) -- (3.7,4.98) node[midway, above=1pt] {\textbf{#1 m}};
-  \draw[{Latex[length=1.8mm]}-{Latex[length=1.8mm]}, line width=0.65pt] (-0.42,0) -- (-0.42,4.6) node[midway, rotate=-90, below=1pt] {\textbf{#2 m}};
-  \draw[{Latex[length=1.8mm]}-{Latex[length=1.8mm]}, line width=0.65pt] (0,-0.38) -- (5.5,-0.38) node[midway, below=1pt] {\textbf{#3 m}};
+% 1607: Hình bông hoa 4 cánh = hình vuông cạnh 10 cm + 4 nửa hình tròn trên 4 cạnh
+\newcommand{\hinhQEightSeven}{%
+\begin{tikzpicture}[scale=0.62, every node/.style={font=\scriptsize}]
+  \draw[line width=0.85pt] (-0.85,0.85) arc (180:0:0.85)
+                           arc (90:-90:0.85)
+                           arc (0:-180:0.85)
+                           arc (-90:-270:0.85);
+  \draw[dashed, line width=0.65pt] (-0.85,-0.85) rectangle (0.85,0.85);
+  \node at (0,0) {\textbf{10 cm}};
+\end{tikzpicture}%
+}
+
+% ================= 7 HÌNH BÀI 2 (TỰ LUẬN THỰC TẾ — THAM SỐ HÓA ĐỂ DÙNG CHUNG CHO BÀI GIẢNG) =================
+% Dạng 1: Hình thang vuông = Khu nhà ở (HCN) + Khu sân vườn (tam giác vuông)
+% #1=đáy trên, #2=cao, #3=đáy dưới, #4=scale
+\newcommand{\hinhBaiHaiThangVuong}[4]{%
+\begin{tikzpicture}[scale=#4, every node/.style={font=\scriptsize}]
+  \draw[line width=0.85pt] (0,0) -- (5.5,0) -- (3.7,4.5) -- (0,4.5) -- cycle;
+  \draw[line width=0.75pt] (3.7,0) -- (3.7,4.5);
+  \draw[line width=0.55pt] (3.7,0.28) -- (3.42,0.28) -- (3.42,0);
+  \node[font=\bfseries\scriptsize] at (1.85,2.3) {Khu nhà ở};
+  \node[rotate=90, font=\bfseries\tiny] at (4.14,1.45) {Sân vườn};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,4.88) -- (3.7,4.88) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.42,0) -- (-0.42,4.5) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,-0.38) -- (5.5,-0.38) node[midway, below=0.5pt] {\textbf{#3 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 2: HCN dài #1, rộng #2; góc trồng hoa tam giác vuông cạnh #3 (ngang) x #4 (dọc), #5=scale
+\newcommand{\hinhBaiHaiHCNCatGoc}[5]{%
+\begin{tikzpicture}[scale=#5, every node/.style={font=\scriptsize}]
+  \fill[gray!18] (3.3,0) -- (5.4,0) -- (5.4,2.0) -- cycle;
+  \draw[line width=0.85pt] (0,0) rectangle (5.4,3.8);
+  \draw[line width=0.8pt] (3.3,0) -- (5.4,2.0);
+  \draw[line width=0.55pt] (5.4,0.28) -- (5.12,0.28) -- (5.12,0);
+  \node[font=\bfseries\scriptsize] at (2.2,2.2) {Sân lát gạch};
+  \node[font=\bfseries\tiny] at (4.68,0.58) {Hoa};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,4.16) -- (5.4,4.16) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.40,0) -- (-0.40,3.8) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, line width=0.6pt] (3.3,-0.35) -- (5.4,-0.35) node[midway, below=0.5pt] {\textbf{#3 m}};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, line width=0.6pt] (5.75,0) -- (5.75,2.0) node[midway, rotate=-90, above=0.5pt] {\textbf{#4 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 3: Mảnh đất ngôi nhà nằm ngang = HCN (#1 x #2) + tam giác cao #3 gắn bên phải, #4=scale
+\newcommand{\hinhBaiHaiHCNGhepTG}[4]{%
+\begin{tikzpicture}[scale=#4, every node/.style={font=\scriptsize}]
+  \fill[gray!16] (3.8,0) -- (5.7,1.9) -- (3.8,3.8) -- cycle;
+  \draw[line width=0.85pt] (0,0) -- (3.8,0) -- (5.7,1.9) -- (3.8,3.8) -- (0,3.8) -- cycle;
+  \draw[line width=0.75pt] (3.8,0) -- (3.8,3.8);
+  \draw[dashed, line width=0.7pt] (3.8,1.9) -- (5.7,1.9);
+  \draw[line width=0.55pt] (3.8,2.16) -- (4.06,2.16) -- (4.06,1.9);
+  \node[font=\bfseries\scriptsize] at (1.9,1.9) {Khu nhà};
+  \node[font=\bfseries\tiny] at (4.65,2.22) {#3 m};
+  \node[font=\bfseries\tiny] at (4.45,1.35) {Trồng rau};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,4.16) -- (3.8,4.16) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.40,0) -- (-0.40,3.8) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 4: Sân HCN (#1 x #2) giữa có bồn hoa hình tròn bán kính #3, #4=scale
+\newcommand{\hinhBaiHaiHCNBonTron}[4]{%
+\begin{tikzpicture}[scale=#4, every node/.style={font=\scriptsize}]
+  \draw[line width=0.85pt] (0,0) rectangle (5.4,3.8);
+  \fill[gray!18] (2.7,1.9) circle (1.32);
+  \draw[line width=0.8pt] (2.7,1.9) circle (1.32);
+  \fill (2.7,1.9) circle (1.5pt);
+  \draw[line width=0.65pt] (2.7,1.9) -- (4.02,1.9) node[midway, above=0pt] {\textbf{#3 m}};
+  \node[font=\bfseries\tiny] at (2.7,1.28) {Bồn hoa};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,4.16) -- (5.4,4.16) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.40,0) -- (-0.40,3.8) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 5: Mảnh đất hình chữ L: đáy dưới #1, cạnh trái #2, cạnh trên #3, cạnh phải dưới #4, #5=scale
+\newcommand{\hinhBaiHaiChuL}[5]{%
+\begin{tikzpicture}[scale=#5, every node/.style={font=\scriptsize}]
+  \fill[gray!14] (0,0) rectangle (5.4,2.3);
+  \draw[line width=0.85pt] (0,0) -- (5.4,0) -- (5.4,2.3) -- (3.3,2.3) -- (3.3,4.2) -- (0,4.2) -- cycle;
+  \draw[dashed, line width=0.75pt] (0,2.3) -- (3.3,2.3);
+  \node[font=\bfseries\scriptsize] at (1.65,3.25) {Nhà kho};
+  \node[font=\bfseries\scriptsize] at (2.7,1.15) {Sân lát gạch};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,4.56) -- (3.3,4.56) node[midway, above=0.5pt] {\textbf{#3 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.42,0) -- (-0.42,4.2) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,-0.38) -- (5.4,-0.38) node[midway, below=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.5mm]}-{Latex[length=1.5mm]}, line width=0.6pt] (5.78,0) -- (5.78,2.3) node[midway, rotate=-90, above=0.5pt] {\textbf{#4 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 6: Hình thang đáy bé #1, đáy lớn #2, cao #3 có lối đi rộng #4 ở giữa, #5=scale
+\newcommand{\hinhBaiHaiThangLoiDi}[5]{%
+\begin{tikzpicture}[scale=#5, every node/.style={font=\scriptsize}]
+  \fill[gray!22] (2.35,0) rectangle (3.15,3.8);
+  \draw[line width=0.85pt] (0,0) -- (5.5,0) -- (4.5,3.8) -- (1.0,3.8) -- cycle;
+  \draw[line width=0.75pt] (2.35,0) -- (2.35,3.8);
+  \draw[line width=0.75pt] (3.15,0) -- (3.15,3.8);
+  \draw[line width=0.55pt] (2.35,0.26) -- (2.09,0.26) -- (2.09,0);
+  \node[rotate=90, font=\bfseries\tiny] at (2.75,1.9) {Lối đi #4 m};
+  \node[font=\bfseries\tiny] at (1.3,1.7) {Vườn};
+  \node[font=\bfseries\tiny] at (4.15,1.7) {Vườn};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (1.0,4.16) -- (4.5,4.16) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,-0.38) -- (5.5,-0.38) node[midway, below=0.5pt] {\textbf{#2 m}};
+  \draw[{Latex[length=1.5mm]}-{Latex[length=1.5mm]}, line width=0.6pt] (-0.38,0) -- (-0.38,3.8) node[midway, rotate=-90, below=0.5pt] {\textbf{#3 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 7: HCN (#1 x #2) ghép thêm nửa hình tròn sân khấu bên phải, #3=scale
+\newcommand{\hinhBaiHaiHCNNuaTron}[3]{%
+\begin{tikzpicture}[scale=#3, every node/.style={font=\scriptsize}]
+  \fill[gray!18] (3.7,0) arc (-90:90:1.7) -- cycle;
+  \draw[line width=0.85pt] (0,0) -- (3.7,0) arc (-90:90:1.7) -- (0,3.4) -- cycle;
+  \draw[dashed, line width=0.75pt] (3.7,0) -- (3.7,3.4);
+  \node[font=\bfseries\scriptsize] at (1.85,1.7) {Khu sân};
+  \node[rotate=90, font=\bfseries\tiny] at (4.45,1.7) {Sân khấu};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,3.78) -- (3.7,3.78) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.42,0) -- (-0.42,3.4) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
 \end{tikzpicture}%
 }
 
@@ -164,48 +435,48 @@
 \cauTN{4}{Từ năm tấm thẻ\; \theSo{7}\; ;\; \theSo{3}\; ;\; \theSo{5}\; ;\; \theSo{9}\; ;\; \theSo{,}\; lập các số thập phân nhỏ hơn $5$ có phần thập phân gồm ba chữ số. Lập được tất cả:}{$4$ số}{$6$ số}{$12$ số}{$24$ số}
 
 \noindent\textbf{Câu 5.} Cho tam giác $ABC$ \textit{(như hình vẽ bên)}, đường cao ứng với cạnh đáy $BC$ là:\par
-\vspace{0.8mm}
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.35\linewidth}
-  \vspace{1.5mm}
-  \hspace*{0.4cm}\textbf{A.} $BK$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{B.} $AB$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{C.} $AC$\par\vspace{2.2mm}
+\begin{minipage}[t]{0.36\linewidth}
+  \vspace{0.8mm}
+  \hspace*{0.4cm}\textbf{A.} $BK$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{B.} $AB$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{C.} $AC$\par\vspace{1.5mm}
   \hspace*{0.4cm}\textbf{D.} $AH$
 \end{minipage}%
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.61\linewidth}
   \vspace{0pt}\centering
-  \hinhTamGiacTu{A}{B}{C}{H}{K}
+  \hinhQFiveOne
 \end{minipage}
 
-\vspace{2.2mm}
+\vspace{1.3mm}
 
 \cauTN{6}{Người ta mở vòi nước chảy vào một bể không có nước. Sau $1$ giờ, vòi đã chảy được $\dfrac{2}{5}$ bể nước. Phân số chỉ phần bể chưa có nước là:}{$\dfrac{2}{5}$}{$\dfrac{5}{5}$}{$\dfrac{3}{5}$}{$\dfrac{5}{2}$}
 
-\vspace{0.8mm}
+\vspace{0.4mm}
 \noindent\textbf{Câu 7.} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par
-\vspace{1.6mm}
+\vspace{1.2mm}
 \noindent\hspace*{0.4cm}%
 \makebox[9.2cm][l]{\textbf{a)} $345\,\text{dm}^2 = 34{,}5\,\text{m}^2$\;\; \oTrong}%
 \textbf{b)} $2\,\text{ha} = 0{,}02\,\text{km}^2$\;\; \oTrong\par
 
-\vspace{2.4mm}
+\vspace{1.6mm}
 \noindent\textbf{Câu 8.} Điền vào chỗ chấm:\par
-\vspace{0.8mm}
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.63\linewidth}
   \vspace{0pt}
-  Trước nhà Nam có một vườn hoa dạng nửa hình tròn với kích thước như hình vẽ bên. Để rèn luyện sức khoẻ, mỗi buổi sáng, Nam chạy $10$ vòng xung quanh vườn hoa \textit{(chạy sát mép vườn hoa)}. Mỗi sáng, bạn Nam chạy được số mét là:\par\vspace{1.2mm}
+  Trước nhà Nam có một vườn hoa dạng nửa hình tròn với kích thước như hình vẽ bên. Để rèn luyện sức khoẻ, mỗi buổi sáng, Nam chạy $10$ vòng xung quanh vườn hoa \textit{(chạy sát mép vườn hoa)}. Mỗi sáng, bạn Nam chạy được số mét là:\par\vspace{1.0mm}
   \noindent\makebox[4.8cm]{\dotfill}\,$\text{m}$.
 \end{minipage}\hfill
 \begin{minipage}[t]{0.35\linewidth}
   \vspace{-1mm}\centering
-  \hinhNuaTron{34}
+  \hinhQEightOne
 \end{minipage}
 
-\vspace{2.0mm}
+\vspace{1.4mm}
 \noindent\textbf{\large II. TỰ LUẬN (6,0 điểm)}\par
-\vspace{0.8mm}
+\vspace{0.6mm}
 
 \noindent\textbf{Bài 1 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{0.4mm}
 \noindent
@@ -229,10 +500,9 @@
 
 \vspace{1.2mm}
 
-% BÀI 2: HÌNH THANG VUÔNG CHIA KHU NHÀ Ở + SÂN VƯỜN TAM GIÁC
 \khungBaiTap{%
   \noindent
-  \begin{minipage}[t]{0.64\linewidth}
+  \begin{minipage}[t]{0.60\linewidth}
     \vspace{0pt}
     \textbf{Bài 2 (2,0 điểm).} Mảnh đất nhà bác Hoà có dạng hình thang vuông. Bác chia mảnh đất thành hai phần như hình vẽ bên.\par\vspace{0.4mm}
     \textbf{a)} Tính diện tích mảnh đất đó.\par\vspace{0.3mm}
@@ -240,9 +510,9 @@
     \vspace{0.5mm}
     \noindent\textit{Bài giải:}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.34\linewidth}
+  \begin{minipage}[t]{0.38\linewidth}
     \vspace{0pt}\centering
-    \hinhThangVuong{10}{12}{14}
+    \hinhBaiHaiThangVuong{10}{12}{14}{0.66}
   \end{minipage}
   \vspace{0.2mm}
   \dongke{13}
@@ -250,7 +520,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 3: BẢNG SO SÁNH CHIỀU CAO 4 BẠN
 \khungBaiTap{%
   \textbf{Bài 3 (1,0 điểm).} Bảng dưới đây cho biết chiều cao của bốn bạn:\par\vspace{0.8mm}
   \noindent
@@ -267,7 +536,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 4: TÍNH BẰNG CÁCH THUẬN TIỆN
 \khungBaiTap{%
   \textbf{Bài 4 (1,0 điểm). Tính bằng cách thuận tiện:}\quad $20{,}26 \times 42 - 20{,}26 : 0{,}1 + 20{,}26 \times 68$\par\vspace{0.3mm}
   \noindent\textit{Bài làm:}
@@ -309,49 +577,49 @@
 
 \cauTN{4}{Từ năm tấm thẻ\; \theSo{6}\; ;\; \theSo{1}\; ;\; \theSo{4}\; ;\; \theSo{8}\; ;\; \theSo{,}\; lập các số thập phân nhỏ hơn $6$ có phần thập phân gồm ba chữ số. Lập được tất cả:}{$4$ số}{$6$ số}{$12$ số}{$24$ số}
 
-\noindent\textbf{Câu 5.} Cho tam giác $MNP$ \textit{(như hình vẽ bên)}, đường cao ứng với cạnh đáy $NP$ là:\par
-\vspace{0.8mm}
+\noindent\textbf{Câu 5.} Cho hình thang $MNPQ$ \textit{(như hình vẽ bên)}, đoạn thẳng nào là đường cao của hình thang $MNPQ$?\par
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.35\linewidth}
-  \vspace{1.5mm}
-  \hspace*{0.4cm}\textbf{A.} $MH$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{B.} $NK$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{C.} $MN$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{D.} $MP$
+\begin{minipage}[t]{0.36\linewidth}
+  \vspace{0.8mm}
+  \hspace*{0.4cm}\textbf{A.} $MH$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{B.} $MN$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{C.} $MQ$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{D.} $NP$
 \end{minipage}%
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.61\linewidth}
   \vspace{0pt}\centering
-  \hinhTamGiacTu{M}{N}{P}{H}{K}
+  \hinhQFiveTwo
 \end{minipage}
 
-\vspace{2.2mm}
+\vspace{1.3mm}
 
 \cauTN{6}{Người ta mở vòi nước chảy vào một bể không có nước. Sau $1$ giờ, vòi đã chảy được $\dfrac{4}{7}$ bể nước. Phân số chỉ phần bể chưa có nước là:}{$\dfrac{4}{7}$}{$\dfrac{3}{7}$}{$\dfrac{7}{7}$}{$\dfrac{7}{4}$}
 
-\vspace{0.8mm}
+\vspace{0.4mm}
 \noindent\textbf{Câu 7.} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par
-\vspace{1.6mm}
+\vspace{1.2mm}
 \noindent\hspace*{0.4cm}%
 \makebox[9.2cm][l]{\textbf{a)} $420\,\text{dm}^2 = 4{,}2\,\text{m}^2$\;\; \oTrong}%
 \textbf{b)} $5\,\text{ha} = 0{,}5\,\text{km}^2$\;\; \oTrong\par
 
-\vspace{2.4mm}
+\vspace{1.6mm}
 \noindent\textbf{Câu 8.} Điền vào chỗ chấm:\par
-\vspace{0.8mm}
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.63\linewidth}
   \vspace{0pt}
-  Trước nhà Nam có một vườn hoa dạng nửa hình tròn với kích thước như hình vẽ bên. Để rèn luyện sức khoẻ, mỗi buổi sáng, Nam chạy $10$ vòng xung quanh vườn hoa \textit{(chạy sát mép vườn hoa)}. Mỗi sáng, bạn Nam chạy được số mét là:\par\vspace{1.2mm}
+  Một sân thể thao gồm phần hình chữ nhật và hai nửa hình tròn gắn ở hai đầu \textit{(như hình vẽ bên)}. Mỗi buổi chiều, Minh chạy $5$ vòng xung quanh mép sân. Mỗi chiều, Minh chạy được số mét là:\par\vspace{1.0mm}
   \noindent\makebox[4.8cm]{\dotfill}\,$\text{m}$.
 \end{minipage}\hfill
 \begin{minipage}[t]{0.35\linewidth}
   \vspace{-1mm}\centering
-  \hinhNuaTron{42}
+  \hinhQEightTwo
 \end{minipage}
 
-\vspace{2.0mm}
+\vspace{1.4mm}
 \noindent\textbf{\large II. TỰ LUẬN (6,0 điểm)}\par
-\vspace{0.8mm}
+\vspace{0.6mm}
 
 \noindent\textbf{Bài 1 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{0.4mm}
 \noindent
@@ -375,20 +643,19 @@
 
 \vspace{1.2mm}
 
-% BÀI 2: HÌNH THANG VUÔNG CHIA KHU NHÀ Ở + SÂN VƯỜN TAM GIÁC
 \khungBaiTap{%
   \noindent
-  \begin{minipage}[t]{0.64\linewidth}
+  \begin{minipage}[t]{0.60\linewidth}
     \vspace{0pt}
-    \textbf{Bài 2 (2,0 điểm).} Mảnh đất nhà bác Hoà có dạng hình thang vuông. Bác chia mảnh đất thành hai phần như hình vẽ bên.\par\vspace{0.4mm}
-    \textbf{a)} Tính diện tích mảnh đất đó.\par\vspace{0.3mm}
-    \textbf{b)} Bác Hoà dự định trồng cỏ trên khu sân vườn hình tam giác. Giá tiền mua mỗi mét vuông cỏ là $85\,000$ đồng. Tính số tiền bác Hoà mua cỏ để vừa đủ trồng kín khu sân vườn.\par
+    \textbf{Bài 2 (2,0 điểm).} Một khu sân hình chữ nhật có kích thước như hình vẽ bên. Ở một góc, người ta dành một phần hình tam giác vuông để trồng hoa, phần còn lại lát gạch.\par\vspace{0.4mm}
+    \textbf{a)} Tính diện tích phần trồng hoa và diện tích phần sân lát gạch.\par\vspace{0.3mm}
+    \textbf{b)} Biết giá tiền lát gạch là $120\,000$ đồng mỗi mét vuông. Tính tổng số tiền lát gạch phần sân còn lại.\par
     \vspace{0.5mm}
     \noindent\textit{Bài giải:}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.34\linewidth}
+  \begin{minipage}[t]{0.38\linewidth}
     \vspace{0pt}\centering
-    \hinhThangVuong{8}{16}{12}
+    \hinhBaiHaiHCNCatGoc{20}{12}{8}{6}{0.68}
   \end{minipage}
   \vspace{0.2mm}
   \dongke{13}
@@ -396,7 +663,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 3: BẢNG SO SÁNH CHIỀU CAO 4 BẠN
 \khungBaiTap{%
   \textbf{Bài 3 (1,0 điểm).} Bảng dưới đây cho biết chiều cao của bốn bạn:\par\vspace{0.8mm}
   \noindent
@@ -413,7 +679,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 4: TÍNH BẰNG CÁCH THUẬN TIỆN
 \khungBaiTap{%
   \textbf{Bài 4 (1,0 điểm). Tính bằng cách thuận tiện:}\quad $20{,}27 \times 38 - 20{,}27 : 0{,}1 + 20{,}27 \times 72$\par\vspace{0.3mm}
   \noindent\textit{Bài làm:}
@@ -455,49 +720,49 @@
 
 \cauTN{4}{Từ năm tấm thẻ\; \theSo{9}\; ;\; \theSo{2}\; ;\; \theSo{6}\; ;\; \theSo{7}\; ;\; \theSo{,}\; lập các số thập phân nhỏ hơn $5$ có phần thập phân gồm ba chữ số. Lập được tất cả:}{$4$ số}{$6$ số}{$12$ số}{$24$ số}
 
-\noindent\textbf{Câu 5.} Cho tam giác $DEF$ \textit{(như hình vẽ bên)}, đường cao ứng với cạnh đáy $EF$ là:\par
-\vspace{0.8mm}
+\noindent\textbf{Câu 5.} Cho tam giác $DEF$ vuông tại $E$ \textit{(như hình vẽ bên)}, đường cao ứng với cạnh đáy $EF$ là:\par
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.35\linewidth}
-  \vspace{1.5mm}
-  \hspace*{0.4cm}\textbf{A.} $EK$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{B.} $DE$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{C.} $DI$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{D.} $DF$
+\begin{minipage}[t]{0.36\linewidth}
+  \vspace{0.8mm}
+  \hspace*{0.4cm}\textbf{A.} $EK$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{B.} $DF$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{C.} $DE$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{D.} $KF$
 \end{minipage}%
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.61\linewidth}
   \vspace{0pt}\centering
-  \hinhTamGiacTu{D}{E}{F}{I}{K}
+  \hinhQFiveThree
 \end{minipage}
 
-\vspace{2.2mm}
+\vspace{1.3mm}
 
 \cauTN{6}{Người ta mở vòi nước chảy vào một bể không có nước. Sau $1$ giờ, vòi đã chảy được $\dfrac{5}{8}$ bể nước. Phân số chỉ phần bể chưa có nước là:}{$\dfrac{3}{8}$}{$\dfrac{5}{8}$}{$\dfrac{8}{8}$}{$\dfrac{8}{5}$}
 
-\vspace{0.8mm}
+\vspace{0.4mm}
 \noindent\textbf{Câu 7.} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par
-\vspace{1.6mm}
+\vspace{1.2mm}
 \noindent\hspace*{0.4cm}%
 \makebox[9.2cm][l]{\textbf{a)} $185\,\text{dm}^2 = 18{,}5\,\text{m}^2$\;\; \oTrong}%
 \textbf{b)} $3\,\text{ha} = 0{,}03\,\text{km}^2$\;\; \oTrong\par
 
-\vspace{2.4mm}
+\vspace{1.6mm}
 \noindent\textbf{Câu 8.} Điền vào chỗ chấm:\par
-\vspace{0.8mm}
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.63\linewidth}
   \vspace{0pt}
-  Trước nhà Nam có một vườn hoa dạng nửa hình tròn với kích thước như hình vẽ bên. Để rèn luyện sức khoẻ, mỗi buổi sáng, Nam chạy $10$ vòng xung quanh vườn hoa \textit{(chạy sát mép vườn hoa)}. Mỗi sáng, bạn Nam chạy được số mét là:\par\vspace{1.2mm}
+  Trong góc sân trường có một bồn hoa dạng $\dfrac{1}{4}$ hình tròn bán kính $10\,\text{m}$ \textit{(như hình vẽ bên)}. Người ta muốn làm hàng rào bao kín xung quanh bồn hoa đó. Độ dài hàng rào cần làm là:\par\vspace{1.0mm}
   \noindent\makebox[4.8cm]{\dotfill}\,$\text{m}$.
 \end{minipage}\hfill
 \begin{minipage}[t]{0.35\linewidth}
   \vspace{-1mm}\centering
-  \hinhNuaTron{28}
+  \hinhQEightThree
 \end{minipage}
 
-\vspace{2.0mm}
+\vspace{1.4mm}
 \noindent\textbf{\large II. TỰ LUẬN (6,0 điểm)}\par
-\vspace{0.8mm}
+\vspace{0.6mm}
 
 \noindent\textbf{Bài 1 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{0.4mm}
 \noindent
@@ -521,20 +786,19 @@
 
 \vspace{1.2mm}
 
-% BÀI 2: HÌNH THANG VUÔNG CHIA KHU NHÀ Ở + SÂN VƯỜN TAM GIÁC
 \khungBaiTap{%
   \noindent
-  \begin{minipage}[t]{0.64\linewidth}
+  \begin{minipage}[t]{0.60\linewidth}
     \vspace{0pt}
-    \textbf{Bài 2 (2,0 điểm).} Mảnh đất nhà bác Hoà có dạng hình thang vuông. Bác chia mảnh đất thành hai phần như hình vẽ bên.\par\vspace{0.4mm}
-    \textbf{a)} Tính diện tích mảnh đất đó.\par\vspace{0.3mm}
-    \textbf{b)} Bác Hoà dự định trồng cỏ trên khu sân vườn hình tam giác. Giá tiền mua mỗi mét vuông cỏ là $75\,000$ đồng. Tính số tiền bác Hoà mua cỏ để vừa đủ trồng kín khu sân vườn.\par
+    \textbf{Bài 2 (2,0 điểm).} Mảnh đất nhà bác Bình gồm một phần hình chữ nhật làm nhà và một phần hình tam giác để trồng rau \textit{(như hình vẽ bên)}.\par\vspace{0.4mm}
+    \textbf{a)} Tính diện tích toàn bộ mảnh đất nhà bác Bình.\par\vspace{0.3mm}
+    \textbf{b)} Bác Bình trồng rau sạch trên phần đất hình tam giác, mỗi mét vuông hết $75\,000$ đồng tiền giống và chăm sóc. Tính tổng số tiền bác Bình cần dùng.\par
     \vspace{0.5mm}
     \noindent\textit{Bài giải:}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.34\linewidth}
+  \begin{minipage}[t]{0.38\linewidth}
     \vspace{0pt}\centering
-    \hinhThangVuong{11}{14}{15}
+    \hinhBaiHaiHCNGhepTG{18}{12}{6}{0.68}
   \end{minipage}
   \vspace{0.2mm}
   \dongke{13}
@@ -542,7 +806,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 3: BẢNG SO SÁNH CHIỀU CAO 4 BẠN
 \khungBaiTap{%
   \textbf{Bài 3 (1,0 điểm).} Bảng dưới đây cho biết chiều cao của bốn bạn:\par\vspace{0.8mm}
   \noindent
@@ -559,7 +822,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 4: TÍNH BẰNG CÁCH THUẬN TIỆN
 \khungBaiTap{%
   \textbf{Bài 4 (1,0 điểm). Tính bằng cách thuận tiện:}\quad $15{,}8 \times 45 + 15{,}8 : 0{,}1 + 15{,}8 \times 45$\par\vspace{0.3mm}
   \noindent\textit{Bài làm:}
@@ -601,49 +863,49 @@
 
 \cauTN{4}{Từ năm tấm thẻ\; \theSo{8}\; ;\; \theSo{2}\; ;\; \theSo{3}\; ;\; \theSo{7}\; ;\; \theSo{,}\; lập các số thập phân nhỏ hơn $5$ có phần thập phân gồm ba chữ số. Lập được tất cả:}{$4$ số}{$6$ số}{$12$ số}{$24$ số}
 
-\noindent\textbf{Câu 5.} Cho tam giác $PQR$ \textit{(như hình vẽ bên)}, đường cao ứng với cạnh đáy $QR$ là:\par
-\vspace{0.8mm}
+\noindent\textbf{Câu 5.} Cho tam giác $ABC$ có kích thước như hình vẽ bên. Diện tích của tam giác $ABC$ là:\par
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.35\linewidth}
-  \vspace{1.5mm}
-  \hspace*{0.4cm}\textbf{A.} $QN$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{B.} $PM$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{C.} $PQ$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{D.} $PR$
+\begin{minipage}[t]{0.36\linewidth}
+  \vspace{0.8mm}
+  \hspace*{0.4cm}\textbf{A.} $84\,\text{cm}^2$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{B.} $42\,\text{cm}^2$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{C.} $54\,\text{cm}^2$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{D.} $31{,}5\,\text{cm}^2$
 \end{minipage}%
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.61\linewidth}
   \vspace{0pt}\centering
-  \hinhTamGiacTu{P}{Q}{R}{M}{N}
+  \hinhQFiveFour
 \end{minipage}
 
-\vspace{2.2mm}
+\vspace{1.3mm}
 
 \cauTN{6}{Người ta mở vòi nước chảy vào một bể không có nước. Sau $1$ giờ, vòi đã chảy được $\dfrac{3}{7}$ bể nước. Phân số chỉ phần bể chưa có nước là:}{$\dfrac{3}{7}$}{$\dfrac{7}{7}$}{$\dfrac{7}{3}$}{$\dfrac{4}{7}$}
 
-\vspace{0.8mm}
+\vspace{0.4mm}
 \noindent\textbf{Câu 7.} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par
-\vspace{1.6mm}
+\vspace{1.2mm}
 \noindent\hspace*{0.4cm}%
 \makebox[9.2cm][l]{\textbf{a)} $560\,\text{dm}^2 = 5{,}6\,\text{m}^2$\;\; \oTrong}%
 \textbf{b)} $4\,\text{ha} = 0{,}4\,\text{km}^2$\;\; \oTrong\par
 
-\vspace{2.4mm}
+\vspace{1.6mm}
 \noindent\textbf{Câu 8.} Điền vào chỗ chấm:\par
-\vspace{0.8mm}
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.63\linewidth}
   \vspace{0pt}
-  Trước nhà Nam có một vườn hoa dạng nửa hình tròn với kích thước như hình vẽ bên. Để rèn luyện sức khoẻ, mỗi buổi sáng, Nam chạy $10$ vòng xung quanh vườn hoa \textit{(chạy sát mép vườn hoa)}. Mỗi sáng, bạn Nam chạy được số mét là:\par\vspace{1.2mm}
+  Một khu vườn gồm phần hình chữ nhật và một nửa hình tròn gắn vào một cạnh chiều rộng \textit{(như hình vẽ bên)}. Mỗi sáng, Lan chạy $10$ vòng sát mép khu vườn. Số mét Lan chạy được mỗi sáng là:\par\vspace{1.0mm}
   \noindent\makebox[4.8cm]{\dotfill}\,$\text{m}$.
 \end{minipage}\hfill
 \begin{minipage}[t]{0.35\linewidth}
   \vspace{-1mm}\centering
-  \hinhNuaTron{36}
+  \hinhQEightFour
 \end{minipage}
 
-\vspace{2.0mm}
+\vspace{1.4mm}
 \noindent\textbf{\large II. TỰ LUẬN (6,0 điểm)}\par
-\vspace{0.8mm}
+\vspace{0.6mm}
 
 \noindent\textbf{Bài 1 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{0.4mm}
 \noindent
@@ -667,20 +929,19 @@
 
 \vspace{1.2mm}
 
-% BÀI 2: HÌNH THANG VUÔNG CHIA KHU NHÀ Ở + SÂN VƯỜN TAM GIÁC
 \khungBaiTap{%
   \noindent
-  \begin{minipage}[t]{0.64\linewidth}
+  \begin{minipage}[t]{0.60\linewidth}
     \vspace{0pt}
-    \textbf{Bài 2 (2,0 điểm).} Mảnh đất nhà bác Hoà có dạng hình thang vuông. Bác chia mảnh đất thành hai phần như hình vẽ bên.\par\vspace{0.4mm}
-    \textbf{a)} Tính diện tích mảnh đất đó.\par\vspace{0.3mm}
-    \textbf{b)} Bác Hoà dự định trồng cỏ trên khu sân vườn hình tam giác. Giá tiền mua mỗi mét vuông cỏ là $95\,000$ đồng. Tính số tiền bác Hoà mua cỏ để vừa đủ trồng kín khu sân vườn.\par
+    \textbf{Bài 2 (2,0 điểm).} Một sân trường hình chữ nhật dài $25\,\text{m}$, rộng $16\,\text{m}$. Ở chính giữa sân có một bồn hoa hình tròn bán kính $4\,\text{m}$ \textit{(như hình vẽ bên)}.\par\vspace{0.4mm}
+    \textbf{a)} Tính diện tích bồn hoa hình tròn và diện tích phần sân còn lại.\par\vspace{0.3mm}
+    \textbf{b)} Nhà trường mua hoa trồng kín bồn hoa với giá $100\,000$ đồng mỗi mét vuông. Tính số tiền nhà trường cần chi để trồng hoa.\par
     \vspace{0.5mm}
     \noindent\textit{Bài giải:}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.34\linewidth}
+  \begin{minipage}[t]{0.38\linewidth}
     \vspace{0pt}\centering
-    \hinhThangVuong{9}{16}{13}
+    \hinhBaiHaiHCNBonTron{25}{16}{4}{0.68}
   \end{minipage}
   \vspace{0.2mm}
   \dongke{13}
@@ -688,7 +949,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 3: BẢNG SO SÁNH CHIỀU CAO 4 BẠN
 \khungBaiTap{%
   \textbf{Bài 3 (1,0 điểm).} Bảng dưới đây cho biết chiều cao của bốn bạn:\par\vspace{0.8mm}
   \noindent
@@ -705,7 +965,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 4: TÍNH BẰNG CÁCH THUẬN TIỆN
 \khungBaiTap{%
   \textbf{Bài 4 (1,0 điểm). Tính bằng cách thuận tiện:}\quad $25{,}4 \times 64 - 25{,}4 : 0{,}25 + 25{,}4 \times 40$\par\vspace{0.3mm}
   \noindent\textit{Bài làm:}
@@ -747,49 +1006,49 @@
 
 \cauTN{4}{Từ năm tấm thẻ\; \theSo{9}\; ;\; \theSo{1}\; ;\; \theSo{5}\; ;\; \theSo{8}\; ;\; \theSo{,}\; lập các số thập phân nhỏ hơn $4$ có phần thập phân gồm ba chữ số. Lập được tất cả:}{$4$ số}{$6$ số}{$12$ số}{$24$ số}
 
-\noindent\textbf{Câu 5.} Cho tam giác $ABC$ \textit{(như hình vẽ bên)}, đường cao ứng với cạnh đáy $BC$ là:\par
-\vspace{0.8mm}
+\noindent\textbf{Câu 5.} Cho tam giác $MNP$ \textit{(như hình vẽ bên)}, đường cao ứng với cạnh đáy $MN$ là:\par
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.35\linewidth}
-  \vspace{1.5mm}
-  \hspace*{0.4cm}\textbf{A.} $BF$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{B.} $AB$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{C.} $AC$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{D.} $AE$
+\begin{minipage}[t]{0.36\linewidth}
+  \vspace{0.8mm}
+  \hspace*{0.4cm}\textbf{A.} $MI$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{B.} $MP$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{C.} $NP$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{D.} $PK$
 \end{minipage}%
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.61\linewidth}
   \vspace{0pt}\centering
-  \hinhTamGiacTu{A}{B}{C}{E}{F}
+  \hinhQFiveFive
 \end{minipage}
 
-\vspace{2.2mm}
+\vspace{1.3mm}
 
 \cauTN{6}{Người ta mở vòi nước chảy vào một bể không có nước. Sau $1$ giờ, vòi đã chảy được $\dfrac{4}{9}$ bể nước. Phân số chỉ phần bể chưa có nước là:}{$\dfrac{4}{9}$}{$\dfrac{9}{9}$}{$\dfrac{5}{9}$}{$\dfrac{9}{4}$}
 
-\vspace{0.8mm}
+\vspace{0.4mm}
 \noindent\textbf{Câu 7.} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par
-\vspace{1.6mm}
+\vspace{1.2mm}
 \noindent\hspace*{0.4cm}%
 \makebox[9.2cm][l]{\textbf{a)} $675\,\text{dm}^2 = 67{,}5\,\text{m}^2$\;\; \oTrong}%
 \textbf{b)} $7\,\text{ha} = 0{,}07\,\text{km}^2$\;\; \oTrong\par
 
-\vspace{2.4mm}
+\vspace{1.6mm}
 \noindent\textbf{Câu 8.} Điền vào chỗ chấm:\par
-\vspace{0.8mm}
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.63\linewidth}
   \vspace{0pt}
-  Trước nhà Nam có một vườn hoa dạng nửa hình tròn với kích thước như hình vẽ bên. Để rèn luyện sức khoẻ, mỗi buổi sáng, Nam chạy $10$ vòng xung quanh vườn hoa \textit{(chạy sát mép vườn hoa)}. Mỗi sáng, bạn Nam chạy được số mét là:\par\vspace{1.2mm}
-  \noindent\makebox[4.8cm]{\dotfill}\,$\text{m}$.
+  Một bồn hoa hình tròn bán kính $6\,\text{m}$ được bao quanh bởi một lối đi hình vành khuyên tạo thành hình tròn lớn bán kính $10\,\text{m}$ \textit{(phần tô đậm như hình bên)}. Diện tích lối đi là:\par\vspace{1.0mm}
+  \noindent\makebox[4.8cm]{\dotfill}\,$\text{m}^2$.
 \end{minipage}\hfill
 \begin{minipage}[t]{0.35\linewidth}
   \vspace{-1mm}\centering
-  \hinhNuaTron{44}
+  \hinhQEightFive
 \end{minipage}
 
-\vspace{2.0mm}
+\vspace{1.4mm}
 \noindent\textbf{\large II. TỰ LUẬN (6,0 điểm)}\par
-\vspace{0.8mm}
+\vspace{0.6mm}
 
 \noindent\textbf{Bài 1 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{0.4mm}
 \noindent
@@ -813,20 +1072,19 @@
 
 \vspace{1.2mm}
 
-% BÀI 2: HÌNH THANG VUÔNG CHIA KHU NHÀ Ở + SÂN VƯỜN TAM GIÁC
 \khungBaiTap{%
   \noindent
-  \begin{minipage}[t]{0.64\linewidth}
+  \begin{minipage}[t]{0.60\linewidth}
     \vspace{0pt}
-    \textbf{Bài 2 (2,0 điểm).} Mảnh đất nhà bác Hoà có dạng hình thang vuông. Bác chia mảnh đất thành hai phần như hình vẽ bên.\par\vspace{0.4mm}
-    \textbf{a)} Tính diện tích mảnh đất đó.\par\vspace{0.3mm}
-    \textbf{b)} Bác Hoà dự định trồng cỏ trên khu sân vườn hình tam giác. Giá tiền mua mỗi mét vuông cỏ là $80\,000$ đồng. Tính số tiền bác Hoà mua cỏ để vừa đủ trồng kín khu sân vườn.\par
+    \textbf{Bài 2 (2,0 điểm).} Mảnh đất nhà chú Hùng có dạng hình chữ L với các kích thước như hình vẽ bên. Chú chia mảnh đất theo nét đứt thành nhà kho (phần trên) và sân lát gạch (phần dưới).\par\vspace{0.4mm}
+    \textbf{a)} Tính diện tích toàn bộ mảnh đất nhà chú Hùng.\par\vspace{0.3mm}
+    \textbf{b)} Tính số tiền chú Hùng cần trả để lát gạch kín phần sân bên dưới, biết mỗi mét vuông gạch hết $125\,000$ đồng.\par
     \vspace{0.5mm}
     \noindent\textit{Bài giải:}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.34\linewidth}
+  \begin{minipage}[t]{0.38\linewidth}
     \vspace{0pt}\centering
-    \hinhThangVuong{12}{14}{16}
+    \hinhBaiHaiChuL{16}{14}{10}{8}{0.66}
   \end{minipage}
   \vspace{0.2mm}
   \dongke{13}
@@ -834,7 +1092,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 3: BẢNG SO SÁNH CHIỀU CAO 4 BẠN
 \khungBaiTap{%
   \textbf{Bài 3 (1,0 điểm).} Bảng dưới đây cho biết chiều cao của bốn bạn:\par\vspace{0.8mm}
   \noindent
@@ -851,7 +1108,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 4: TÍNH BẰNG CÁCH THUẬN TIỆN
 \khungBaiTap{%
   \textbf{Bài 4 (1,0 điểm). Tính bằng cách thuận tiện:}\quad $18{,}5 \times 57 - 18{,}5 : 0{,}1 + 18{,}5 \times 53$\par\vspace{0.3mm}
   \noindent\textit{Bài làm:}
@@ -893,49 +1149,49 @@
 
 \cauTN{4}{Từ năm tấm thẻ\; \theSo{7}\; ;\; \theSo{2}\; ;\; \theSo{4}\; ;\; \theSo{9}\; ;\; \theSo{,}\; lập các số thập phân nhỏ hơn $6$ có phần thập phân gồm ba chữ số. Lập được tất cả:}{$4$ số}{$6$ số}{$12$ số}{$24$ số}
 
-\noindent\textbf{Câu 5.} Cho tam giác $HIK$ \textit{(như hình vẽ bên)}, đường cao ứng với cạnh đáy $IK$ là:\par
-\vspace{0.8mm}
+\noindent\textbf{Câu 5.} Cho hình tròn tâm $O$ có bán kính $5\,\text{cm}$ \textit{(như hình vẽ bên)}. Diện tích hình tròn đó là:\par
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.35\linewidth}
-  \vspace{1.5mm}
-  \hspace*{0.4cm}\textbf{A.} $HM$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{B.} $IN$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{C.} $HI$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{D.} $HK$
+\begin{minipage}[t]{0.36\linewidth}
+  \vspace{0.8mm}
+  \hspace*{0.4cm}\textbf{A.} $78{,}5\,\text{cm}^2$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{B.} $31{,}4\,\text{cm}^2$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{C.} $15{,}7\,\text{cm}^2$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{D.} $314\,\text{cm}^2$
 \end{minipage}%
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.61\linewidth}
   \vspace{0pt}\centering
-  \hinhTamGiacTu{H}{I}{K}{M}{N}
+  \hinhQFiveSix
 \end{minipage}
 
-\vspace{2.2mm}
+\vspace{1.3mm}
 
 \cauTN{6}{Người ta mở vòi nước chảy vào một bể không có nước. Sau $1$ giờ, vòi đã chảy được $\dfrac{5}{9}$ bể nước. Phân số chỉ phần bể chưa có nước là:}{$\dfrac{5}{9}$}{$\dfrac{4}{9}$}{$\dfrac{9}{9}$}{$\dfrac{9}{5}$}
 
-\vspace{0.8mm}
+\vspace{0.4mm}
 \noindent\textbf{Câu 7.} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par
-\vspace{1.6mm}
+\vspace{1.2mm}
 \noindent\hspace*{0.4cm}%
 \makebox[9.2cm][l]{\textbf{a)} $810\,\text{dm}^2 = 8{,}1\,\text{m}^2$\;\; \oTrong}%
 \textbf{b)} $9\,\text{ha} = 0{,}9\,\text{km}^2$\;\; \oTrong\par
 
-\vspace{2.4mm}
+\vspace{1.6mm}
 \noindent\textbf{Câu 8.} Điền vào chỗ chấm:\par
-\vspace{0.8mm}
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.63\linewidth}
   \vspace{0pt}
-  Trước nhà Nam có một vườn hoa dạng nửa hình tròn với kích thước như hình vẽ bên. Để rèn luyện sức khoẻ, mỗi buổi sáng, Nam chạy $10$ vòng xung quanh vườn hoa \textit{(chạy sát mép vườn hoa)}. Mỗi sáng, bạn Nam chạy được số mét là:\par\vspace{1.2mm}
+  Một vườn hoa dạng nửa hình tròn tâm $O$ có bán kính $15\,\text{m}$ \textit{(như hình vẽ bên)}. Mỗi buổi sáng, Huy chạy $10$ vòng sát mép vườn hoa. Mỗi sáng, Huy chạy được số mét là:\par\vspace{1.0mm}
   \noindent\makebox[4.8cm]{\dotfill}\,$\text{m}$.
 \end{minipage}\hfill
 \begin{minipage}[t]{0.35\linewidth}
   \vspace{-1mm}\centering
-  \hinhNuaTron{32}
+  \hinhQEightSix
 \end{minipage}
 
-\vspace{2.0mm}
+\vspace{1.4mm}
 \noindent\textbf{\large II. TỰ LUẬN (6,0 điểm)}\par
-\vspace{0.8mm}
+\vspace{0.6mm}
 
 \noindent\textbf{Bài 1 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{0.4mm}
 \noindent
@@ -959,20 +1215,19 @@
 
 \vspace{1.2mm}
 
-% BÀI 2: HÌNH THANG VUÔNG CHIA KHU NHÀ Ở + SÂN VƯỜN TAM GIÁC
 \khungBaiTap{%
   \noindent
-  \begin{minipage}[t]{0.64\linewidth}
+  \begin{minipage}[t]{0.60\linewidth}
     \vspace{0pt}
-    \textbf{Bài 2 (2,0 điểm).} Mảnh đất nhà bác Hoà có dạng hình thang vuông. Bác chia mảnh đất thành hai phần như hình vẽ bên.\par\vspace{0.4mm}
-    \textbf{a)} Tính diện tích mảnh đất đó.\par\vspace{0.3mm}
-    \textbf{b)} Bác Hoà dự định trồng cỏ trên khu sân vườn hình tam giác. Giá tiền mua mỗi mét vuông cỏ là $90\,000$ đồng. Tính số tiền bác Hoà mua cỏ để vừa đủ trồng kín khu sân vườn.\par
+    \textbf{Bài 2 (2,0 điểm).} Một khu vườn hình thang có đáy bé $14\,\text{m}$, đáy lớn $22\,\text{m}$, chiều cao $15\,\text{m}$. Ở giữa vườn người ta làm một lối đi hình chữ nhật rộng $2\,\text{m}$ \textit{(như hình vẽ bên)}.\par\vspace{0.4mm}
+    \textbf{a)} Tính diện tích khu vườn hình thang đó.\par\vspace{0.3mm}
+    \textbf{b)} Phần đất còn lại (không tính lối đi) được dùng để trồng cây ăn quả. Biết tiền cây giống mỗi mét vuông là $45\,000$ đồng, tính tổng số tiền mua cây giống.\par
     \vspace{0.5mm}
     \noindent\textit{Bài giải:}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.34\linewidth}
+  \begin{minipage}[t]{0.38\linewidth}
     \vspace{0pt}\centering
-    \hinhThangVuong{10}{16}{15}
+    \hinhBaiHaiThangLoiDi{14}{22}{15}{2}{0.68}
   \end{minipage}
   \vspace{0.2mm}
   \dongke{13}
@@ -980,7 +1235,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 3: BẢNG SO SÁNH CHIỀU CAO 4 BẠN
 \khungBaiTap{%
   \textbf{Bài 3 (1,0 điểm).} Bảng dưới đây cho biết chiều cao của bốn bạn:\par\vspace{0.8mm}
   \noindent
@@ -997,7 +1251,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 4: TÍNH BẰNG CÁCH THUẬN TIỆN
 \khungBaiTap{%
   \textbf{Bài 4 (1,0 điểm). Tính bằng cách thuận tiện:}\quad $32{,}5 \times 48 - 32{,}5 : 0{,}5 + 32{,}5 \times 54$\par\vspace{0.3mm}
   \noindent\textit{Bài làm:}
@@ -1039,49 +1292,49 @@
 
 \cauTN{4}{Từ năm tấm thẻ\; \theSo{8}\; ;\; \theSo{3}\; ;\; \theSo{6}\; ;\; \theSo{9}\; ;\; \theSo{,}\; lập các số thập phân nhỏ hơn $5$ có phần thập phân gồm ba chữ số. Lập được tất cả:}{$4$ số}{$6$ số}{$12$ số}{$24$ số}
 
-\noindent\textbf{Câu 5.} Cho tam giác $EFG$ \textit{(như hình vẽ bên)}, đường cao ứng với cạnh đáy $FG$ là:\par
-\vspace{0.8mm}
+\noindent\textbf{Câu 5.} Cho hình thang vuông $ABCD$ có kích thước như hình vẽ bên. Diện tích hình thang $ABCD$ là:\par
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.35\linewidth}
-  \vspace{1.5mm}
-  \hspace*{0.4cm}\textbf{A.} $FI$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{B.} $EF$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{C.} $EH$\par\vspace{2.2mm}
-  \hspace*{0.4cm}\textbf{D.} $EG$
+\begin{minipage}[t]{0.36\linewidth}
+  \vspace{0.8mm}
+  \hspace*{0.4cm}\textbf{A.} $80\,\text{cm}^2$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{B.} $51{,}2\,\text{cm}^2$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{C.} $40\,\text{cm}^2$\par\vspace{1.5mm}
+  \hspace*{0.4cm}\textbf{D.} $32\,\text{cm}^2$
 \end{minipage}%
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.61\linewidth}
   \vspace{0pt}\centering
-  \hinhTamGiacTu{E}{F}{G}{H}{I}
+  \hinhQFiveSeven
 \end{minipage}
 
-\vspace{2.2mm}
+\vspace{1.3mm}
 
 \cauTN{6}{Người ta mở vòi nước chảy vào một bể không có nước. Sau $1$ giờ, vòi đã chảy được $\dfrac{3}{8}$ bể nước. Phân số chỉ phần bể chưa có nước là:}{$\dfrac{5}{8}$}{$\dfrac{3}{8}$}{$\dfrac{8}{8}$}{$\dfrac{8}{3}$}
 
-\vspace{0.8mm}
+\vspace{0.4mm}
 \noindent\textbf{Câu 7.} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par
-\vspace{1.6mm}
+\vspace{1.2mm}
 \noindent\hspace*{0.4cm}%
 \makebox[9.2cm][l]{\textbf{a)} $492\,\text{dm}^2 = 49{,}2\,\text{m}^2$\;\; \oTrong}%
 \textbf{b)} $6\,\text{ha} = 0{,}06\,\text{km}^2$\;\; \oTrong\par
 
-\vspace{2.4mm}
+\vspace{1.6mm}
 \noindent\textbf{Câu 8.} Điền vào chỗ chấm:\par
-\vspace{0.8mm}
+\vspace{0.5mm}
 \noindent
-\begin{minipage}[t]{0.62\linewidth}
+\begin{minipage}[t]{0.63\linewidth}
   \vspace{0pt}
-  Trước nhà Nam có một vườn hoa dạng nửa hình tròn với kích thước như hình vẽ bên. Để rèn luyện sức khoẻ, mỗi buổi sáng, Nam chạy $10$ vòng xung quanh vườn hoa \textit{(chạy sát mép vườn hoa)}. Mỗi sáng, bạn Nam chạy được số mét là:\par\vspace{1.2mm}
-  \noindent\makebox[4.8cm]{\dotfill}\,$\text{m}$.
+  Một tấm bìa hình bông hoa bốn cánh được ghép bởi bốn nửa hình tròn gắn trên bốn cạnh của một hình vuông cạnh $10\,\text{cm}$ \textit{(như hình vẽ bên)}. Chu vi của tấm bìa hình bông hoa đó là:\par\vspace{1.0mm}
+  \noindent\makebox[4.8cm]{\dotfill}\,$\text{cm}$.
 \end{minipage}\hfill
 \begin{minipage}[t]{0.35\linewidth}
   \vspace{-1mm}\centering
-  \hinhNuaTron{46}
+  \hinhQEightSeven
 \end{minipage}
 
-\vspace{2.0mm}
+\vspace{1.4mm}
 \noindent\textbf{\large II. TỰ LUẬN (6,0 điểm)}\par
-\vspace{0.8mm}
+\vspace{0.6mm}
 
 \noindent\textbf{Bài 1 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{0.4mm}
 \noindent
@@ -1105,20 +1358,19 @@
 
 \vspace{1.2mm}
 
-% BÀI 2: HÌNH THANG VUÔNG CHIA KHU NHÀ Ở + SÂN VƯỜN TAM GIÁC
 \khungBaiTap{%
   \noindent
-  \begin{minipage}[t]{0.64\linewidth}
+  \begin{minipage}[t]{0.60\linewidth}
     \vspace{0pt}
-    \textbf{Bài 2 (2,0 điểm).} Mảnh đất nhà bác Hoà có dạng hình thang vuông. Bác chia mảnh đất thành hai phần như hình vẽ bên.\par\vspace{0.4mm}
-    \textbf{a)} Tính diện tích mảnh đất đó.\par\vspace{0.3mm}
-    \textbf{b)} Bác Hoà dự định trồng cỏ trên khu sân vườn hình tam giác. Giá tiền mua mỗi mét vuông cỏ là $85\,000$ đồng. Tính số tiền bác Hoà mua cỏ để vừa đủ trồng kín khu sân vườn.\par
+    \textbf{Bài 2 (2,0 điểm).} Một khu vui chơi gồm phần sân hình chữ nhật dài $20\,\text{m}$, rộng $10\,\text{m}$ ghép liền với phần sân khấu dạng nửa hình tròn \textit{(như hình vẽ bên)}.\par\vspace{0.4mm}
+    \textbf{a)} Tính diện tích toàn bộ khu vui chơi đó.\par\vspace{0.3mm}
+    \textbf{b)} Người ta trải thảm nhân tạo kín phần sân khấu nửa hình tròn với giá $200\,000$ đồng mỗi mét vuông. Tính số tiền mua thảm để trải kín phần sân khấu.\par
     \vspace{0.5mm}
     \noindent\textit{Bài giải:}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.34\linewidth}
+  \begin{minipage}[t]{0.38\linewidth}
     \vspace{0pt}\centering
-    \hinhThangVuong{11}{18}{15}
+    \hinhBaiHaiHCNNuaTron{20}{10}{0.68}
   \end{minipage}
   \vspace{0.2mm}
   \dongke{13}
@@ -1126,7 +1378,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 3: BẢNG SO SÁNH CHIỀU CAO 4 BẠN
 \khungBaiTap{%
   \textbf{Bài 3 (1,0 điểm).} Bảng dưới đây cho biết chiều cao của bốn bạn:\par\vspace{0.8mm}
   \noindent
@@ -1143,7 +1394,6 @@
 
 \vspace{1.2mm}
 
-% BÀI 4: TÍNH BẰNG CÁCH THUẬN TIỆN
 \khungBaiTap{%
   \textbf{Bài 4 (1,0 điểm). Tính bằng cách thuận tiện:}\quad $20{,}26 \times 65 - 20{,}26 : 0{,}2 + 20{,}26 \times 40$\par\vspace{0.3mm}
   \noindent\textit{Bài làm:}

@@ -1,0 +1,489 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.50cm, bottom=0.95cm, footskip=0.45cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usetikzlibrary{calc,arrows.meta}
+\DeclareUnicodeCharacter{00B2}{\ensuremath{^2}}
+\DeclareUnicodeCharacter{00B3}{\ensuremath{^3}}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{3.5pt}
+\setlength{\fboxrule}{0.55pt}
+\renewcommand{\arraystretch}{1.05}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=17.2pt%
+  \vspace{0.3mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!55}\dotfill}\par%
+  }%
+  \vspace{0.2mm}%
+  \endgroup%
+}
+
+% Tấm thẻ số Câu 4
+\newcommand{\theSo}[1]{%
+  \tikz[baseline=-0.30em]\node[draw, line width=0.6pt, minimum width=5.4mm, minimum height=5.8mm, inner sep=1pt]{\textbf{#1}};%
+}
+
+% Ô trống Đ/S Câu 7
+\newcommand{\oTrong}{%
+  \tikz[baseline=-0.28em]\draw[line width=0.6pt] (0,0) rectangle (0.62,0.56);%
+}
+
+% 4 ô Mã HS chuẩn (TLTT | 14 | 05 | 2013)
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+% ================= 7 HÌNH CÂU 5 (TRẮC NGHIỆM HÌNH HỌC) =================
+% 1601: Tam giác tù ABC, đường cao AH (ngoài) và BK (trong)
+\newcommand{\hinhQFiveOne}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \coordinate (H) at (0,0);
+  \coordinate (B) at (1.4,0);
+  \coordinate (C) at (5.4,0);
+  \coordinate (A) at (0,2.7);
+  \coordinate (K) at (2.16,1.62);
+  \draw[line width=0.85pt] (A) -- (B) -- (C) -- cycle;
+  \draw[line width=0.75pt] (A) -- (H);
+  \draw[dashed, line width=0.75pt] (H) -- (B);
+  \draw[line width=0.75pt] (B) -- (K);
+  \draw[line width=0.6pt] (0,0.22) -- (0.22,0.22) -- (0.22,0);
+  \draw[line width=0.6pt] ($(K)!0.20cm!(C)$) -- ($($(K)!0.20cm!(C)$) + ($(K)!0.20cm!(B)$) - (K)$) -- ($(K)!0.20cm!(B)$);
+  \node[above] at (A) {$A$};
+  \node[below] at (H) {$H$};
+  \node[below] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[above right] at (K) {$K$};
+\end{tikzpicture}%
+}
+
+% 1602: Hình thang MNPQ, đường cao MH vuông góc PQ
+\newcommand{\hinhQFiveTwo}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \coordinate (Q) at (0,0);
+  \coordinate (H) at (1.1,0);
+  \coordinate (P) at (5.2,0);
+  \coordinate (M) at (1.1,2.5);
+  \coordinate (N) at (3.9,2.5);
+  \draw[line width=0.85pt] (Q) -- (P) -- (N) -- (M) -- cycle;
+  \draw[dashed, line width=0.75pt] (M) -- (H);
+  \draw[line width=0.6pt] (1.1,0.24) -- (1.34,0.24) -- (1.34,0);
+  \node[above left] at (M) {$M$};
+  \node[above right] at (N) {$N$};
+  \node[below right] at (P) {$P$};
+  \node[below left] at (Q) {$Q$};
+  \node[below] at (H) {$H$};
+\end{tikzpicture}%
+}
+
+% 1603: Tam giác vuông DEF vuông tại E, có thêm đường cao EK vuông góc DF
+\newcommand{\hinhQFiveThree}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \coordinate (E) at (0,0);
+  \coordinate (F) at (4.6,0);
+  \coordinate (D) at (0,2.7);
+  % K = foot of E on DF: D(0,2.7), F(4.6,0), t = 2.7^2 / (4.6^2 + 2.7^2) = 7.29 / 28.45 = 0.25624
+  \coordinate (K) at (1.18,2.01);
+  \draw[line width=0.85pt] (D) -- (E) -- (F) -- cycle;
+  \draw[line width=0.75pt] (E) -- (K);
+  \draw[line width=0.6pt] (0,0.24) -- (0.24,0.24) -- (0.24,0);
+  \draw[line width=0.6pt] ($(K)!0.20cm!(F)$) -- ($($(K)!0.20cm!(F)$) + ($(K)!0.20cm!(E)$) - (K)$) -- ($(K)!0.20cm!(E)$);
+  \node[above left] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+  \node[above right] at (K) {$K$};
+\end{tikzpicture}%
+}
+
+% 1604: Tính diện tích tam giác ABC (đáy 12 cm, cao 7 cm, cạnh bên nhiễu 9 cm)
+\newcommand{\hinhQFiveFour}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (5.0,0);
+  \coordinate (H) at (1.8,0);
+  \coordinate (A) at (1.8,2.5);
+  \draw[line width=0.85pt] (A) -- (B) -- (C) -- cycle;
+  \draw[dashed, line width=0.75pt] (A) -- (H);
+  \draw[line width=0.6pt] (1.8,0.22) -- (2.02,0.22) -- (2.02,0);
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (H) {$H$};
+  \node[right] at (1.82,1.25) {$7\,\text{cm}$};
+  \node[left] at (0.85,1.45) {$9\,\text{cm}$};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,-0.48) -- (5.0,-0.48) node[midway, below=0.5pt] {$12\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% 1605: Tam giác nhọn MNP có 2 đường cao PK (xuống MN) và MI (xuống NP)
+\newcommand{\hinhQFiveFive}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \coordinate (M) at (0,0);
+  \coordinate (N) at (4.8,0);
+  \coordinate (K) at (3.4,0);
+  \coordinate (P) at (3.4,2.7);
+  % I = foot of M on NP: N(4.8,0), P(3.4,2.7) => v=(-1.4,2.7), t = 6.72/9.25 = 0.7265 => I=(3.78,1.96)
+  \coordinate (I) at (3.78,1.96);
+  \draw[line width=0.85pt] (M) -- (N) -- (P) -- cycle;
+  \draw[line width=0.75pt] (P) -- (K);
+  \draw[line width=0.75pt] (M) -- (I);
+  \draw[line width=0.6pt] (3.4,0.22) -- (3.18,0.22) -- (3.18,0);
+  \draw[line width=0.6pt] ($(I)!0.20cm!(N)$) -- ($($(I)!0.20cm!(N)$) + ($(I)!0.20cm!(M)$) - (I)$) -- ($(I)!0.20cm!(M)$);
+  \node[below left] at (M) {$M$};
+  \node[below right] at (N) {$N$};
+  \node[above] at (P) {$P$};
+  \node[below] at (K) {$K$};
+  \node[above right] at (I) {$I$};
+\end{tikzpicture}%
+}
+
+% 1606: Hình tròn tâm O, bán kính r = 5 cm
+\newcommand{\hinhQFiveSix}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \draw[line width=0.85pt] (0,0) circle (1.32);
+  \fill (0,0) circle (1.6pt);
+  \draw[line width=0.75pt] (0,0) -- (1.32,0) node[midway, above=1pt] {$5\,\text{cm}$};
+  \node[left] at (-0.05,0) {$O$};
+\end{tikzpicture}%
+}
+
+% 1607: Hình thang vuông ABCD (đáy bé 6 cm, đáy lớn 10 cm, cao 5 cm, cạnh xiên nhiễu 6,4 cm)
+\newcommand{\hinhQFiveSeven}{%
+\begin{tikzpicture}[scale=0.73, every node/.style={font=\footnotesize}]
+  \coordinate (D) at (0,0);
+  \coordinate (C) at (4.5,0);
+  \coordinate (B) at (2.7,2.3);
+  \coordinate (A) at (0,2.3);
+  \draw[line width=0.85pt] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[line width=0.6pt] (0,0.24) -- (0.24,0.24) -- (0.24,0);
+  \draw[line width=0.6pt] (0,2.06) -- (0.24,2.06) -- (0.24,2.3);
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+  \node[above] at (1.35,2.32) {$6\,\text{cm}$};
+  \node[below] at (2.25,-0.05) {$10\,\text{cm}$};
+  \node[left] at (-0.06,1.15) {$5\,\text{cm}$};
+  \node[right] at (3.72,1.25) {$6{,}4\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% ================= 7 HÌNH CÂU 8 (ĐIỀN CHỖ CHẤM THỰC TẾ) =================
+% 1601: Nửa hình tròn đường kính 34 m
+\newcommand{\hinhQEightOne}{%
+\begin{tikzpicture}[scale=0.72, every node/.style={font=\footnotesize}]
+  \draw[line width=0.9pt] (-2.0,0) -- (2.0,0) arc (0:180:2.0);
+  \fill (0,0) circle (1.4pt);
+  \draw[{Latex[length=1.7mm]}-{Latex[length=1.7mm]}, line width=0.65pt] (-2.0,-0.28) -- (2.0,-0.28) node[midway, below=1pt] {\textbf{34 m}};
+\end{tikzpicture}%
+}
+
+% 1602: Sân vận động = HCN 40m x 20m + 2 nửa hình tròn hai đầu
+\newcommand{\hinhQEightTwo}{%
+\begin{tikzpicture}[scale=0.70, every node/.style={font=\scriptsize}]
+  \draw[line width=0.9pt] (-1.5,-0.95) -- (1.5,-0.95) arc (-90:90:0.95) -- (-1.5,0.95) arc (90:270:0.95);
+  \draw[dashed, line width=0.65pt] (-1.5,-0.95) -- (-1.5,0.95);
+  \draw[dashed, line width=0.65pt] (1.5,-0.95) -- (1.5,0.95);
+  \draw[{Latex[length=1.5mm]}-{Latex[length=1.5mm]}, line width=0.6pt] (-1.5,1.22) -- (1.5,1.22) node[midway, above=0.5pt] {\textbf{40 m}};
+  \node[right] at (-1.45,0) {\textbf{20 m}};
+\end{tikzpicture}%
+}
+
+% 1603: 1/4 hình tròn bán kính 10 m
+\newcommand{\hinhQEightThree}{%
+\begin{tikzpicture}[scale=0.72, every node/.style={font=\footnotesize}]
+  \draw[line width=0.9pt] (0,0) -- (2.1,0) arc (0:90:2.1) -- cycle;
+  \draw[line width=0.6pt] (0,0.24) -- (0.24,0.24) -- (0.24,0);
+  \node[below] at (1.05,-0.05) {\textbf{10 m}};
+  \node[left] at (-0.05,1.05) {\textbf{10 m}};
+\end{tikzpicture}%
+}
+
+% 1604: HCN 24m x 14m ghép thêm 1 nửa hình tròn bên phải
+\newcommand{\hinhQEightFour}{%
+\begin{tikzpicture}[scale=0.70, every node/.style={font=\scriptsize}]
+  \draw[line width=0.9pt] (-1.8,-0.95) -- (1.1,-0.95) arc (-90:90:0.95) -- (-1.8,0.95) -- cycle;
+  \draw[dashed, line width=0.65pt] (1.1,-0.95) -- (1.1,0.95);
+  \draw[{Latex[length=1.5mm]}-{Latex[length=1.5mm]}, line width=0.6pt] (-1.8,1.22) -- (1.1,1.22) node[midway, above=0.5pt] {\textbf{24 m}};
+  \draw[{Latex[length=1.5mm]}-{Latex[length=1.5mm]}, line width=0.6pt] (-2.12,-0.95) -- (-2.12,0.95) node[midway, left=0.5pt] {\textbf{14 m}};
+\end{tikzpicture}%
+}
+
+% 1605: Vành khuyên 2 hình tròn đồng tâm R = 10 m, r = 6 m (lối đi tô xám nhạt)
+\newcommand{\hinhQEightFive}{%
+\begin{tikzpicture}[scale=0.70, every node/.style={font=\tiny}]
+  \fill[gray!18] (0,0) circle (1.50);
+  \fill[white] (0,0) circle (0.86);
+  \draw[line width=0.85pt] (0,0) circle (1.50);
+  \draw[line width=0.75pt] (0,0) circle (0.86);
+  \fill (0,0) circle (1.3pt);
+  \draw[line width=0.65pt] (0,0) -- (0.86,0) node[midway, above=0pt] {\textbf{6 m}};
+  \draw[line width=0.65pt] (0,0) -- (-1.06,-1.06);
+  \node[below right=-2pt] at (-0.80,-0.80) {\textbf{10 m}};
+\end{tikzpicture}%
+}
+
+% 1606: Nửa hình tròn cho BÁN KÍNH r = 15 m
+\newcommand{\hinhQEightSix}{%
+\begin{tikzpicture}[scale=0.72, every node/.style={font=\footnotesize}]
+  \draw[line width=0.9pt] (-1.95,0) -- (1.95,0) arc (0:180:1.95);
+  \fill (0,0) circle (1.5pt);
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.65pt] (0,-0.28) -- (1.95,-0.28) node[midway, below=1pt] {\textbf{15 m}};
+  \node[above] at (0,0.04) {$O$};
+\end{tikzpicture}%
+}
+
+% 1607: Hình bông hoa 4 cánh = hình vuông cạnh 10 cm + 4 nửa hình tròn trên 4 cạnh
+\newcommand{\hinhQEightSeven}{%
+\begin{tikzpicture}[scale=0.62, every node/.style={font=\scriptsize}]
+  \draw[line width=0.85pt] (-0.85,0.85) arc (180:0:0.85)
+                           arc (90:-90:0.85)
+                           arc (0:-180:0.85)
+                           arc (-90:-270:0.85);
+  \draw[dashed, line width=0.65pt] (-0.85,-0.85) rectangle (0.85,0.85);
+  \node at (0,0) {\textbf{10 cm}};
+\end{tikzpicture}%
+}
+
+% ================= 7 HÌNH BÀI 2 (TỰ LUẬN THỰC TẾ — THAM SỐ HÓA ĐỂ DÙNG CHUNG CHO BÀI GIẢNG) =================
+% Dạng 1: Hình thang vuông = Khu nhà ở (HCN) + Khu sân vườn (tam giác vuông)
+% #1=đáy trên, #2=cao, #3=đáy dưới, #4=scale
+\newcommand{\hinhBaiHaiThangVuong}[4]{%
+\begin{tikzpicture}[scale=#4, every node/.style={font=\scriptsize}]
+  \draw[line width=0.85pt] (0,0) -- (5.5,0) -- (3.7,4.5) -- (0,4.5) -- cycle;
+  \draw[line width=0.75pt] (3.7,0) -- (3.7,4.5);
+  \draw[line width=0.55pt] (3.7,0.28) -- (3.42,0.28) -- (3.42,0);
+  \node[font=\bfseries\scriptsize] at (1.85,2.3) {Khu nhà ở};
+  \node[rotate=90, font=\bfseries\tiny] at (4.14,1.45) {Sân vườn};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,4.88) -- (3.7,4.88) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.42,0) -- (-0.42,4.5) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,-0.38) -- (5.5,-0.38) node[midway, below=0.5pt] {\textbf{#3 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 2: HCN dài #1, rộng #2; góc trồng hoa tam giác vuông cạnh #3 (ngang) x #4 (dọc), #5=scale
+\newcommand{\hinhBaiHaiHCNCatGoc}[5]{%
+\begin{tikzpicture}[scale=#5, every node/.style={font=\scriptsize}]
+  \fill[gray!18] (3.3,0) -- (5.4,0) -- (5.4,2.0) -- cycle;
+  \draw[line width=0.85pt] (0,0) rectangle (5.4,3.8);
+  \draw[line width=0.8pt] (3.3,0) -- (5.4,2.0);
+  \draw[line width=0.55pt] (5.4,0.28) -- (5.12,0.28) -- (5.12,0);
+  \node[font=\bfseries\scriptsize] at (2.2,2.2) {Sân lát gạch};
+  \node[font=\bfseries\tiny] at (4.68,0.58) {Hoa};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,4.16) -- (5.4,4.16) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.40,0) -- (-0.40,3.8) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, line width=0.6pt] (3.3,-0.35) -- (5.4,-0.35) node[midway, below=0.5pt] {\textbf{#3 m}};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, line width=0.6pt] (5.75,0) -- (5.75,2.0) node[midway, rotate=-90, above=0.5pt] {\textbf{#4 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 3: Mảnh đất ngôi nhà nằm ngang = HCN (#1 x #2) + tam giác cao #3 gắn bên phải, #4=scale
+\newcommand{\hinhBaiHaiHCNGhepTG}[4]{%
+\begin{tikzpicture}[scale=#4, every node/.style={font=\scriptsize}]
+  \fill[gray!16] (3.8,0) -- (5.7,1.9) -- (3.8,3.8) -- cycle;
+  \draw[line width=0.85pt] (0,0) -- (3.8,0) -- (5.7,1.9) -- (3.8,3.8) -- (0,3.8) -- cycle;
+  \draw[line width=0.75pt] (3.8,0) -- (3.8,3.8);
+  \draw[dashed, line width=0.7pt] (3.8,1.9) -- (5.7,1.9);
+  \draw[line width=0.55pt] (3.8,2.16) -- (4.06,2.16) -- (4.06,1.9);
+  \node[font=\bfseries\scriptsize] at (1.9,1.9) {Khu nhà};
+  \node[font=\bfseries\tiny] at (4.65,2.22) {#3 m};
+  \node[font=\bfseries\tiny] at (4.45,1.35) {Trồng rau};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,4.16) -- (3.8,4.16) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.40,0) -- (-0.40,3.8) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 4: Sân HCN (#1 x #2) giữa có bồn hoa hình tròn bán kính #3, #4=scale
+\newcommand{\hinhBaiHaiHCNBonTron}[4]{%
+\begin{tikzpicture}[scale=#4, every node/.style={font=\scriptsize}]
+  \draw[line width=0.85pt] (0,0) rectangle (5.4,3.8);
+  \fill[gray!18] (2.7,1.9) circle (1.32);
+  \draw[line width=0.8pt] (2.7,1.9) circle (1.32);
+  \fill (2.7,1.9) circle (1.5pt);
+  \draw[line width=0.65pt] (2.7,1.9) -- (4.02,1.9) node[midway, above=0pt] {\textbf{#3 m}};
+  \node[font=\bfseries\tiny] at (2.7,1.28) {Bồn hoa};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,4.16) -- (5.4,4.16) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.40,0) -- (-0.40,3.8) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 5: Mảnh đất hình chữ L: đáy dưới #1, cạnh trái #2, cạnh trên #3, cạnh phải dưới #4, #5=scale
+\newcommand{\hinhBaiHaiChuL}[5]{%
+\begin{tikzpicture}[scale=#5, every node/.style={font=\scriptsize}]
+  \fill[gray!14] (0,0) rectangle (5.4,2.3);
+  \draw[line width=0.85pt] (0,0) -- (5.4,0) -- (5.4,2.3) -- (3.3,2.3) -- (3.3,4.2) -- (0,4.2) -- cycle;
+  \draw[dashed, line width=0.75pt] (0,2.3) -- (3.3,2.3);
+  \node[font=\bfseries\scriptsize] at (1.65,3.25) {Nhà kho};
+  \node[font=\bfseries\scriptsize] at (2.7,1.15) {Sân lát gạch};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,4.56) -- (3.3,4.56) node[midway, above=0.5pt] {\textbf{#3 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.42,0) -- (-0.42,4.2) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,-0.38) -- (5.4,-0.38) node[midway, below=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.5mm]}-{Latex[length=1.5mm]}, line width=0.6pt] (5.78,0) -- (5.78,2.3) node[midway, rotate=-90, above=0.5pt] {\textbf{#4 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 6: Hình thang đáy bé #1, đáy lớn #2, cao #3 có lối đi rộng #4 ở giữa, #5=scale
+\newcommand{\hinhBaiHaiThangLoiDi}[5]{%
+\begin{tikzpicture}[scale=#5, every node/.style={font=\scriptsize}]
+  \fill[gray!22] (2.35,0) rectangle (3.15,3.8);
+  \draw[line width=0.85pt] (0,0) -- (5.5,0) -- (4.5,3.8) -- (1.0,3.8) -- cycle;
+  \draw[line width=0.75pt] (2.35,0) -- (2.35,3.8);
+  \draw[line width=0.75pt] (3.15,0) -- (3.15,3.8);
+  \draw[line width=0.55pt] (2.35,0.26) -- (2.09,0.26) -- (2.09,0);
+  \node[rotate=90, font=\bfseries\tiny] at (2.75,1.9) {Lối đi #4 m};
+  \node[font=\bfseries\tiny] at (1.3,1.7) {Vườn};
+  \node[font=\bfseries\tiny] at (4.15,1.7) {Vườn};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (1.0,4.16) -- (4.5,4.16) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,-0.38) -- (5.5,-0.38) node[midway, below=0.5pt] {\textbf{#2 m}};
+  \draw[{Latex[length=1.5mm]}-{Latex[length=1.5mm]}, line width=0.6pt] (-0.38,0) -- (-0.38,3.8) node[midway, rotate=-90, below=0.5pt] {\textbf{#3 m}};
+\end{tikzpicture}%
+}
+
+% Dạng 7: HCN (#1 x #2) ghép thêm nửa hình tròn sân khấu bên phải, #3=scale
+\newcommand{\hinhBaiHaiHCNNuaTron}[3]{%
+\begin{tikzpicture}[scale=#3, every node/.style={font=\scriptsize}]
+  \fill[gray!18] (3.7,0) arc (-90:90:1.7) -- cycle;
+  \draw[line width=0.85pt] (0,0) -- (3.7,0) arc (-90:90:1.7) -- (0,3.4) -- cycle;
+  \draw[dashed, line width=0.75pt] (3.7,0) -- (3.7,3.4);
+  \node[font=\bfseries\scriptsize] at (1.85,1.7) {Khu sân};
+  \node[rotate=90, font=\bfseries\tiny] at (4.45,1.7) {Sân khấu};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (0,3.78) -- (3.7,3.78) node[midway, above=0.5pt] {\textbf{#1 m}};
+  \draw[{Latex[length=1.6mm]}-{Latex[length=1.6mm]}, line width=0.6pt] (-0.42,0) -- (-0.42,3.4) node[midway, rotate=-90, below=0.5pt] {\textbf{#2 m}};
+\end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 5 - TUẦN 16 (BÀI 2 \& BÀI 4)}}
+\fontsize{9.8pt}{12.8pt}\selectfont
+
+% ==================== TRANG 1: 4 DẠNG BÀI 2 (HÌNH HỌC THỰC TẾ) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\rule[-2.2mm]{0pt}{7.2mm}\textbf{PHIẾU BÀI GIẢNG -- TỔNG HỢP BÀI 2 (HÌNH HỌC) \& BÀI 4 (TÍNH THUẬN TIỆN)} & \textbf{Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent\fbox{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \textbf{Công thức trọng tâm:}\;
+    $S_{\text{HCN}} = a \times b$;\;
+    $S_{\text{tam giác}} = \dfrac{a \times h}{2}$;\;
+    $S_{\text{hình thang}} = \dfrac{(a+b)\times h}{2}$;\;
+    $S_{\text{tròn}} = r \times r \times 3{,}14$.
+  }%
+}
+
+\vspace{1.2mm}
+
+% HÀNG 1: BÀI 1 & BÀI 2
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.3mm}
+\textbf{Bài 1 (Hình thang vuông chia hai khu).} Mảnh đất hình thang vuông chia thành khu nhà ở và khu sân vườn tam giác \textit{(hình vẽ)}. \textbf{a)} Tính diện tích mảnh đất. \textbf{b)} Trồng cỏ khu sân vườn giá $75\,000$ đ/$\text{m}^2$. Tính số tiền mua cỏ.\par\vspace{0.8mm}
+\centering \hinhBaiHaiThangVuong{12}{10}{18}{0.48}\par\vspace{0.3mm}
+\raggedright\textit{Bài giải:}\dongke{9} &
+\vspace{0.3mm}
+\textbf{Bài 2 (Hình chữ nhật cắt góc tam giác).} Khu sân hình chữ nhật có góc tam giác vuông trồng hoa \textit{(hình vẽ)}, phần còn lại lát gạch. \textbf{a)} Tính diện tích phần trồng hoa và phần lát gạch. \textbf{b)} Giá lát gạch $100\,000$ đ/$\text{m}^2$. Tính tiền lát gạch.\par\vspace{0.8mm}
+\centering \hinhBaiHaiHCNCatGoc{24}{15}{10}{8}{0.48}\par\vspace{0.3mm}
+\raggedright\textit{Bài giải:}\dongke{9} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+% HÀNG 2: BÀI 3 & BÀI 4
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.3mm}
+\textbf{Bài 3 (Sân hình chữ nhật có bồn hoa tròn).} Sân hình chữ nhật dài $30\,\text{m}$, rộng $20\,\text{m}$, giữa sân có bồn hoa hình tròn bán kính $5\,\text{m}$ \textit{(hình vẽ)}. \textbf{a)} Tính diện tích bồn hoa và phần sân còn lại. \textbf{b)} Trồng hoa kín bồn giá $120\,000$ đ/$\text{m}^2$. Tính tiền trồng hoa.\par\vspace{0.8mm}
+\centering \hinhBaiHaiHCNBonTron{30}{20}{5}{0.48}\par\vspace{0.3mm}
+\raggedright\textit{Bài giải:}\dongke{10} &
+\vspace{0.3mm}
+\textbf{Bài 4 (Mảnh đất hình chữ L cắt ghép).} Mảnh đất hình chữ L chia theo nét đứt thành nhà kho và sân lát gạch \textit{(hình vẽ)}. \textbf{a)} Tính diện tích toàn bộ mảnh đất. \textbf{b)} Tính tiền lát gạch phần sân bên dưới với giá $150\,000$ đ/$\text{m}^2$.\par\vspace{0.8mm}
+\centering \hinhBaiHaiChuL{18}{15}{10}{9}{0.48}\par\vspace{0.3mm}
+\raggedright\textit{Bài giải:}\dongke{10} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+
+% ==================== TRANG 2: TIẾP 2 DẠNG BÀI 2 + 6 CÂU BÀI 4 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\rule[-2.2mm]{0pt}{7.2mm}\textbf{PHIẾU BÀI GIẢNG -- TỔNG HỢP BÀI 2 (HÌNH HỌC) \& BÀI 4 (TÍNH THUẬN TIỆN)} & \textbf{Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+% HÀNG 3: BÀI 5 & BÀI 6 (HÌNH HỌC)
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.3mm}
+\textbf{Bài 5 (Vườn hình thang có lối đi ở giữa).} Khu vườn hình thang đáy bé $16\,\text{m}$, đáy lớn $24\,\text{m}$, cao $12\,\text{m}$, giữa vườn có lối đi rộng $2\,\text{m}$ \textit{(hình vẽ)}. \textbf{a)} Tính diện tích khu vườn. \textbf{b)} Phần còn lại trồng cây giá $50\,000$ đ/$\text{m}^2$. Tính tiền cây.\par\vspace{0.8mm}
+\centering \hinhBaiHaiThangLoiDi{16}{24}{12}{2}{0.46}\par\vspace{0.3mm}
+\raggedright\textit{Bài giải:}\dongke{9} &
+\vspace{0.3mm}
+\textbf{Bài 6 (Sân hình chữ nhật ghép nửa hình tròn).} Khu vui chơi gồm sân hình chữ nhật dài $25\,\text{m}$, rộng $12\,\text{m}$ ghép liền sân khấu nửa hình tròn \textit{(hình vẽ)}. \textbf{a)} Tính diện tích khu vui chơi. \textbf{b)} Trải thảm phần sân khấu giá $200\,000$ đ/$\text{m}^2$. Tính tiền thảm.\par\vspace{0.8mm}
+\centering \hinhBaiHaiHCNNuaTron{25}{12}{0.46}\par\vspace{0.3mm}
+\raggedright\textit{Bài giải:}\dongke{9} \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+\noindent\fbox{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \textbf{Mẹo tính nhanh Bài 4:}\;
+    $a : 0{,}5 = a \times 2$;\;
+    $a : 0{,}25 = a \times 4$;\;
+    $a : 0{,}2 = a \times 5$;\;
+    $a : 0{,}1 = a \times 10$;\;
+    $a : 0{,}125 = a \times 8$.
+  }%
+}
+
+\vspace{1.2mm}
+
+\noindent\textbf{\normalsize TỔNG HỢP BÀI 4: TÍNH BẰNG CÁCH THUẬN TIỆN (6 DẠNG TRỌNG TÂM)}\par\vspace{0.8mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\vspace{0.3mm}\textbf{a)} $20{,}25 \times 36 - 20{,}25 : 0{,}1 + 20{,}25 \times 74$\par\dongke{5} &
+\vspace{0.3mm}\textbf{b)} $14{,}8 \times 52 + 14{,}8 : 0{,}25 + 14{,}8 \times 44$\par\dongke{5} \tabularnewline
+\hline
+\vspace{0.3mm}\textbf{c)} $36{,}5 \times 68 - 36{,}5 : 0{,}2 + 36{,}5 \times 37$\par\dongke{5} &
+\vspace{0.3mm}\textbf{d)} $12{,}4 \times 43 + 12{,}4 : 0{,}5 + 12{,}4 \times 55$\par\dongke{5} \tabularnewline
+\hline
+\vspace{0.3mm}\textbf{e)} $45{,}6 \times 78 - 45{,}6 : 0{,}125 + 45{,}6 \times 30$\par\dongke{5} &
+\vspace{0.3mm}\textbf{f)} $17{,}5 \times 89 + 17{,}5 : 0{,}1 + 17{,}5$\par\dongke{5} \tabularnewline
+\hline
+\end{tabularx}
+
+\end{document}
