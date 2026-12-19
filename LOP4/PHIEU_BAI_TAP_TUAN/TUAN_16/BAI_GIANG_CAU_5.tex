@@ -1,0 +1,304 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.85cm, footskip=0.45cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+\usetikzlibrary{calc,arrows.meta}
+\DeclareUnicodeCharacter{00B2}{\ensuremath{^2}}
+\DeclareUnicodeCharacter{00B3}{\ensuremath{^3}}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4pt}
+\setlength{\fboxrule}{0.55pt}
+
+% Dòng kẻ chấm mờ chuẩn viết tay tiểu học
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=17.8pt%
+  \vspace{0.4mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!55}\dotfill}\par%
+  }%
+  \vspace{0.2mm}%
+  \endgroup%
+}
+
+% Khung bài tập
+\newcommand{\khungBaiTap}[1]{%
+  \vspace{0.9mm}%
+  \noindent\fbox{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+      \vspace{0.35mm}%
+      #1%
+      \vspace{0.35mm}%
+    }%
+  }%
+  \vspace{0.5mm}%
+}
+
+% ==================== 7 HÌNH VẼ TIKZ (ĐỔI SỐ 100% ĐỂ GIẢNG TUẦN 16) ====================
+
+% Bài 1 (Dạng 1601): HCN 26m x 15m, lối ngang 3m, lối dọc 4m
+\newcommand{\hinhGiangMot}{%
+\begin{tikzpicture}[scale=0.86, every node/.style={font=\footnotesize}]
+  \fill[gray!28] (0,0) rectangle (4.8,2.8);
+  \fill[white] (1.85,0) rectangle (2.60,2.8);
+  \fill[white] (0,1.12) rectangle (4.8,1.68);
+  \draw[line width=0.8pt] (0,0) rectangle (4.8,2.8);
+  \draw[line width=0.55pt] (1.85,0) -- (1.85,1.12) (1.85,1.68) -- (1.85,2.8);
+  \draw[line width=0.55pt] (2.60,0) -- (2.60,1.12) (2.60,1.68) -- (2.60,2.8);
+  \draw[line width=0.55pt] (0,1.12) -- (1.85,1.12) (2.60,1.12) -- (4.8,1.12);
+  \draw[line width=0.55pt] (0,1.68) -- (1.85,1.68) (2.60,1.68) -- (4.8,1.68);
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,3.15) -- (4.8,3.15) node[midway, above] {$26\,\text{m}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (5.12,0) -- (5.12,2.8) node[midway, right] {$15\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (1.85,-0.28) -- (2.60,-0.28) node[midway, below] {$4\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.28,1.12) -- (-0.28,1.68) node[midway, left] {$3\,\text{m}$};
+\end{tikzpicture}%
+}
+
+% Bài 2 (Dạng 1602): Hình chữ L từ HCN 22cm x 14cm cắt góc 9cm x 6cm
+\newcommand{\hinhGiangHai}{%
+\begin{tikzpicture}[scale=0.88, every node/.style={font=\footnotesize}]
+  \fill[gray!28] (0,0) -- (4.6,0) -- (4.6,1.65) -- (2.7,1.65) -- (2.7,3.0) -- (0,3.0) -- cycle;
+  \draw[dashed, black!60, line width=0.55pt] (2.7,3.0) -- (4.6,3.0) -- (4.6,1.65);
+  \draw[line width=0.8pt] (0,0) -- (4.6,0) -- (4.6,1.65) -- (2.7,1.65) -- (2.7,3.0) -- (0,3.0) -- cycle;
+  \draw[thin] (0,0.2) -- (0.2,0.2) -- (0.2,0);
+  \draw[thin] (4.4,0) -- (4.4,0.2) -- (4.6,0.2);
+  \draw[thin] (2.7,1.85) -- (2.9,1.85) -- (2.9,1.65);
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,-0.32) -- (4.6,-0.32) node[midway, below] {$22\,\text{cm}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (-0.32,0) -- (-0.32,3.0) node[midway, left] {$14\,\text{cm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (2.7,3.30) -- (4.6,3.30) node[midway, above] {$9\,\text{cm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.92,1.65) -- (4.92,3.0) node[midway, right] {$6\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% Bài 3 (Dạng 1603): HCN ABCD ghép từ 4 HCN nhỏ giống nhau (1 đứng trái, 3 ngang phải), Chu vi = 70cm
+\newcommand{\hinhGiangBa}{%
+\begin{tikzpicture}[scale=0.92, every node/.style={font=\footnotesize}]
+  \fill[gray!18] (0,0) rectangle (0.95,2.85);
+  \fill[gray!34] (0.95,1.90) rectangle (3.80,2.85);
+  \fill[gray!18] (0.95,0.95) rectangle (3.80,1.90);
+  \fill[gray!34] (0.95,0) rectangle (3.80,0.95);
+  \draw[line width=0.8pt] (0,0) rectangle (3.80,2.85);
+  \draw[line width=0.65pt] (0.95,0) -- (0.95,2.85);
+  \draw[line width=0.65pt] (0.95,0.95) -- (3.80,0.95) (0.95,1.90) -- (3.80,1.90);
+  \node[above left] at (0,2.85) {$A$};
+  \node[above right] at (3.80,2.85) {$B$};
+  \node[below right] at (3.80,0) {$C$};
+  \node[below left] at (0,0) {$D$};
+  \node[below=4pt, font=\scriptsize\itshape] at (1.90,0) {Chu vi $ABCD = 70\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% Bài 4 (Dạng 1604): Mở rộng hình vuông mỗi cạnh thêm 5cm, phần tăng thêm 105cm^2
+\newcommand{\hinhGiangBon}{%
+\begin{tikzpicture}[scale=0.84, every node/.style={font=\footnotesize}]
+  \fill[gray!28] (0,0) rectangle (3.1,3.1);
+  \fill[white] (0,0) rectangle (2.05,2.05);
+  \draw[line width=0.8pt] (0,0) rectangle (3.1,3.1);
+  \draw[line width=0.7pt] (0,2.05) -- (2.05,2.05) -- (2.05,0);
+  \draw[dashed, black!70, line width=0.55pt] (2.05,2.05) -- (3.1,2.05) (2.05,2.05) -- (2.05,3.1);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.28) -- (2.05,-0.28) node[midway, below] {$?$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (2.05,-0.28) -- (3.1,-0.28) node[midway, below] {$5\,\text{cm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (3.42,2.05) -- (3.42,3.1) node[midway, right] {$5\,\text{cm}$};
+  \node[font=\scriptsize] at (1.02,1.12) {Hình vuông};
+  \node[font=\scriptsize] at (1.02,0.78) {ban đầu};
+  \node[above=3pt, font=\scriptsize\itshape] at (1.55,3.1) {Phần tô đậm: $105\,\text{cm}^2$};
+\end{tikzpicture}%
+}
+
+% Bài 5 (Dạng 1605): Khung tranh HCN 32cm x 22cm, viền rộng đều 4cm
+\newcommand{\hinhGiangNam}{%
+\begin{tikzpicture}[scale=0.82, every node/.style={font=\footnotesize}]
+  \fill[gray!28] (0,0) rectangle (4.8,3.2);
+  \fill[white] (0.60,0.58) rectangle (4.20,2.62);
+  \draw[line width=0.8pt] (0,0) rectangle (4.8,3.2);
+  \draw[line width=0.65pt] (0.60,0.58) rectangle (4.20,2.62);
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (0,3.52) -- (4.8,3.52) node[midway, above] {$32\,\text{cm}$};
+  \draw[{Latex[length=1.4mm]}-{Latex[length=1.4mm]}, thin] (5.12,0) -- (5.12,3.2) node[midway, right] {$22\,\text{cm}$};
+  \draw[{Latex[length=1.0mm]}-{Latex[length=1.0mm]}, thin] (0,1.6) -- (0.60,1.6);
+  \node[left=1pt, font=\scriptsize] at (0,1.6) {$4\,\text{cm}$};
+  \draw[{Latex[length=1.0mm]}-{Latex[length=1.0mm]}, thin] (2.4,0) -- (2.4,0.58);
+  \node[below=1pt, font=\scriptsize] at (2.4,0) {$4\,\text{cm}$};
+  \node[font=\scriptsize] at (2.4,1.6) {Bức tranh bên trong};
+\end{tikzpicture}%
+}
+
+% Bài 6 (Dạng 1606): Hình bậc thang 4 bậc bằng nhau (ngang 4cm, cao 3cm)
+\newcommand{\hinhGiangSau}{%
+\begin{tikzpicture}[scale=0.84, every node/.style={font=\footnotesize}]
+  \fill[gray!28] (0,0) -- (4.4,0) -- (4.4,0.72) -- (3.3,0.72) -- (3.3,1.44) -- (2.2,1.44) -- (2.2,2.16) -- (1.1,2.16) -- (1.1,2.88) -- (0,2.88) -- cycle;
+  \draw[dashed, black!55, line width=0.55pt] (1.1,2.88) -- (4.4,2.88) -- (4.4,0.72);
+  \draw[line width=0.8pt] (0,0) -- (4.4,0) -- (4.4,0.72) -- (3.3,0.72) -- (3.3,1.44) -- (2.2,1.44) -- (2.2,2.16) -- (1.1,2.16) -- (1.1,2.88) -- (0,2.88) -- cycle;
+  \draw[thin] (0,0.18) -- (0.18,0.18) -- (0.18,0);
+  \draw[thin] (4.22,0) -- (4.22,0.18) -- (4.4,0.18);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,3.20) -- (1.1,3.20) node[midway, above] {$4\,\text{cm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.72,0) -- (4.72,0.72) node[midway, right] {$3\,\text{cm}$};
+\end{tikzpicture}%
+}
+
+% Bài 7 (Dạng 1607): Hai hình vuông cạnh 12cm và 9cm chồng nhau, phần chung HV 5cm
+\newcommand{\hinhGiangBay}{%
+\begin{tikzpicture}[scale=0.78, every node/.style={font=\footnotesize}]
+  \fill[gray!22] (0,0) rectangle (2.8,2.8);
+  \fill[gray!22] (1.63,1.63) rectangle (3.73,3.73);
+  \fill[gray!50] (1.63,1.63) rectangle (2.8,2.8);
+  \draw[line width=0.8pt] (0,0) rectangle (2.8,2.8);
+  \draw[line width=0.8pt] (1.63,1.63) rectangle (3.73,3.73);
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (0,-0.30) -- (2.8,-0.30) node[midway, below] {$12\,\text{cm}$};
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (-0.30,0) -- (-0.30,2.8) node[midway, left] {$12\,\text{cm}$};
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (1.63,4.05) -- (3.73,4.05) node[midway, above] {$9\,\text{cm}$};
+  \draw[{Latex[length=1.3mm]}-{Latex[length=1.3mm]}, thin] (4.05,1.63) -- (4.05,3.73) node[midway, right] {$9\,\text{cm}$};
+  \node[font=\scriptsize\bfseries] at (2.22,2.22) {$5\times 5$};
+\end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 4 -- TUẦN 16 (CHUYÊN ĐỀ CÂU 5)}}
+\fontsize{10.1pt}{13.1pt}\selectfont
+
+% ==================== TRANG 1: MẶT TRƯỚC (BÀI 1 - BÀI 3) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- HÌNH HỌC TƯ DUY (CHUYÊN ĐỀ BÀI 5)} & \textbf{TOÁN LỚP 4 -- TUẦN 16} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Tờ bài giảng -- Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+% BÀI 1 (DẠNG 1601)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.59\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 1 (Dạng Mã 1601 -- Lối đi chữ thập).} Một mảnh vườn hình chữ nhật dài $26\,\text{m}$, rộng $15\,\text{m}$. Người ta làm hai lối đi hình chữ nhật cắt nhau vuông góc: lối đi ngang rộng $3\,\text{m}$ (song song chiều dài), lối đi dọc rộng $4\,\text{m}$ (song song chiều rộng). Tính diện tích phần trồng hoa (phần tô đậm).
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{10}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.39\linewidth}
+    \vspace{7mm}\centering
+    \hinhGiangMot
+  \end{minipage}
+}
+
+% BÀI 2 (DẠNG 1602)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.59\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 2 (Dạng Mã 1602 -- Tấm bìa hình chữ L).} Một tấm bìa hình chữ L được tạo ra từ hình chữ nhật dài $22\,\text{cm}$, rộng $14\,\text{cm}$ cắt bỏ góc trên bên phải là hình chữ nhật dài $9\,\text{cm}$, rộng $6\,\text{cm}$ (như hình vẽ). Tính chu vi và diện tích của tấm bìa đó.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{11}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.39\linewidth}
+    \vspace{8mm}\centering
+    \hinhGiangHai
+  \end{minipage}
+}
+
+% BÀI 3 (DẠNG 1603)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.59\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 3 (Dạng Mã 1603 -- Ghép 4 hình chữ nhật nhỏ).} Hình chữ nhật lớn $ABCD$ được ghép từ $4$ hình chữ nhật nhỏ giống hệt nhau ($1$ hình đặt đứng bên trái và $3$ hình đặt nằm ngang bên phải như hình vẽ). Biết chu vi hình chữ nhật $ABCD$ là $70\,\text{cm}$. Tính diện tích hình chữ nhật $ABCD$.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{10}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.39\linewidth}
+    \vspace{7mm}\centering
+    \hinhGiangBa
+  \end{minipage}
+}
+
+\newpage
+
+% ==================== TRANG 2: MẶT SAU (BÀI 4 - BÀI 7) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- HÌNH HỌC TƯ DUY (CHUYÊN ĐỀ BÀI 5)} & \textbf{TOÁN 4 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+% BÀI 4 (DẠNG 1604)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 4 (Dạng Mã 1604 -- Mở rộng hình vuông).} Nếu mở rộng một hình vuông về bên phải thêm $5\,\text{cm}$ và lên trên thêm $5\,\text{cm}$ (như hình vẽ) thì diện tích hình vuông tăng thêm $105\,\text{cm}^2$ (phần tô đậm). Tính diện tích của hình vuông ban đầu.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{7}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{2mm}\centering
+    \hinhGiangBon
+  \end{minipage}
+}
+
+% BÀI 5 (DẠNG 1605)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.59\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (Dạng Mã 1605 -- Viền khung tranh).} Một khung tranh hình chữ nhật có kích thước bên ngoài dài $32\,\text{cm}$, rộng $22\,\text{cm}$. Phần viền khung xung quanh rộng đều $4\,\text{cm}$ (phần tô đậm như hình vẽ). Tính diện tích phần viền khung tranh đó.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{7}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.39\linewidth}
+    \vspace{3mm}\centering
+    \hinhGiangNam
+  \end{minipage}
+}
+
+% BÀI 6 (DẠNG 1606)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.59\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 6 (Dạng Mã 1606 -- Hình bậc thang 4 bậc).} Cho hình bậc thang gồm $4$ bậc bằng nhau như hình vẽ. Mỗi bậc có chiều ngang $4\,\text{cm}$, chiều cao $3\,\text{cm}$ và các góc đều là góc vuông. Tính chu vi và diện tích của hình bậc thang đó.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{7}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.39\linewidth}
+    \vspace{3mm}\centering
+    \hinhGiangSau
+  \end{minipage}
+}
+
+% BÀI 7 (DẠNG 1607)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 7 (Dạng Mã 1607 -- Hai hình vuông chồng nhau).} Đặt hai tấm bìa hình vuông có cạnh lần lượt là $12\,\text{cm}$ và $9\,\text{cm}$ chồng lên nhau trên mặt bàn sao cho phần chồng nhau (tô đậm) là một hình vuông cạnh $5\,\text{cm}$. Tính diện tích phần mặt bàn bị hai tấm bìa che phủ.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{6}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{2mm}\centering
+    \hinhGiangBay
+  \end{minipage}
+}
+
+\end{document}
