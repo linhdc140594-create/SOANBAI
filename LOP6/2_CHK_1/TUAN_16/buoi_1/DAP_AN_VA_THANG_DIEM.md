@@ -41,3 +41,17 @@
 - **Câu 13 (2,0đ — mỗi ý 1,0đ, chia nhỏ đến 0,25đ):** $\text{BCNN}(10,15,20)=60 \Rightarrow x-6 = 300 \Rightarrow x = 306$ HS. b) $306 : 9 = 34$ nhóm.
 - **Câu 14 (0,5đ — chia bước 0,25đ + 0,25đ):** Nhóm $2$ số hạng liên tiếp ($20$ nhóm): $A = 5(1+5) + 5^3(1+5) + \dots + 5^{39}(1+5) = 6(5 + 5^3 + \dots + 5^{39}) \ \vdots \ 6$.
 
+
+## III. ĐÁP ÁN PHIẾU BÀI GIẢNG (`BAI_GIANG.pdf` — ĐỔI SỐ HOÀN TOÀN)
+
+- **Câu 11 (12 ý):**
+  - a) `$-100$`; b) `$70$`; c) `$-3600$`; d) `$-1600$`; e) `$52$`; f) `$-131$`
+  - g) `$-100$`; h) `$-50$`; i) `$-4500$`; j) `$-500$`; k) `$39$`; l) `$-343$`
+- **Câu 12 (4 ý):**
+  - a) `$x = -12$`; b) `$x = 8$`; c) `$x = 1$`; d) `$\text{ƯCLN}(48, 72) = 24 \Rightarrow x \in \{8; 12; 24\}$`
+- **Câu 13:**
+  - a) Gọi số HS là $x$ ($x \in \mathbb{N}^*,\; 300 \le x \le 400$). Vì xếp hàng $12, 15, 18$ đều thừa $5$ nên $(x - 5) \in \text{BC}(12, 15, 18)$. $\text{BCNN}(12, 15, 18) = 180 \Rightarrow x - 5 \in \{180; 360; 540; \dots\}$. Do $295 \le x - 5 \le 395 \Rightarrow x - 5 = 360 \Rightarrow x = 365$ học sinh.
+  - b) Số nhóm chia được: $365 : 5 = 73$ nhóm.
+- **Câu 14:** Tổng $A$ có $40$ số hạng, chia thành $10$ nhóm (mỗi nhóm $4$ số hạng liên tiếp):
+  $$A = (3 + 3^2 + 3^3 + 3^4) + (3^5 + 3^6 + 3^7 + 3^8) + \dots + (3^{37} + 3^{38} + 3^{39} + 3^{40})$$
+  $$= 3(1 + 3 + 9 + 27) + 3^5(1 + 3 + 9 + 27) + \dots + 3^{37}(1 + 3 + 9 + 27) = 40 \cdot (3 + 3^5 + \dots + 3^{37}) \ \vdots \ 40.$$
