@@ -1,0 +1,2786 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "Kiểm tra định kỳ - Tuần 12 - Buổi 01",
+    "period": "Tuần 12 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_12_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 18.44,
+        "y0": 5.26,
+        "x1": 21.24,
+        "y1": 5.88
+      },
+      "3": {
+        "x0": 18.08,
+        "y0": 6.09,
+        "x1": 20.88,
+        "y1": 6.71
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 7.05,
+        "x1": 20.86,
+        "y1": 7.67
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 8.12,
+        "x1": 20.86,
+        "y1": 8.74
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 9.25,
+        "x1": 20.86,
+        "y1": 9.87
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 10.36,
+        "x1": 20.86,
+        "y1": 10.98
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 11.43,
+        "x1": 20.86,
+        "y1": 12.05
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 12.36,
+        "x1": 20.86,
+        "y1": 12.98
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 13.39,
+        "x1": 20.86,
+        "y1": 14.01
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "5 cm",
+            "5cm",
+            "5"
+          ],
+          "2": [
+            "3"
+          ],
+          "3": [
+            "6"
+          ],
+          "4": [
+            "x != 3",
+            "x \\ne 3",
+            "x khác 3",
+            "x ≠ 3"
+          ],
+          "5": [
+            "5/2",
+            "2.5",
+            "2,5"
+          ],
+          "6": [
+            "(2x)/(3y)",
+            "2x/(3y)",
+            "\\frac{2x}{3y}",
+            "2x/3y"
+          ],
+          "7": [
+            "x = 3",
+            "3",
+            "x=3"
+          ],
+          "8": [
+            "(x - 1)(x - 2)",
+            "(x-1)(x-2)",
+            "(x - 2)(x - 1)",
+            "(x-2)(x-1)",
+            "x^2 - 3x + 2",
+            "x^2-3x+2"
+          ],
+          "9": [
+            "6 m",
+            "6m",
+            "6"
+          ],
+          "10": [
+            "x + 5",
+            "x+5"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "3/(x - 3)",
+            "\\frac{3}{x - 3}",
+            "3/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử: 3(x + 3) / [(x - 3)(x + 3)]. Ý 2 (0.25đ): Rút gọn nhân tử chung (x + 3), kết quả 3/(x - 3). b) CÁCH GIẢI: Làm từng bước hoặc rút gọn nhanh trực tiếp đều đạt điểm tối đa. c) LƯU Ý TRỪ ĐIỂM: Phân tích đúng tử hoặc mẫu được 0.125đ; sai dấu ở mẫu không cho điểm bước sau."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 4)/(x + 4)",
+            "\\frac{x - 4}{x + 4}",
+            "(x-4)/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Khai triển tử số x^2 - 16 = (x - 4)(x + 4). Ý 2 (0.25đ): Rút gọn với mẫu (x + 4)^2, được (x - 4)/(x + 4). b) CÁCH GIẢI: Áp dụng hằng đẳng thức hiệu hai bình phương. c) LƯU Ý: Viết nhầm tử số thành (x - 16)(x + 16) trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 3)/2",
+            "\\frac{x - 3}{2}",
+            "(x-3)/2",
+            "1/2*(x-3)",
+            "0.5(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử thành (x - 3)^2, mẫu đặt nhân tử chung 2(x - 3). Ý 2 (0.25đ): Triệt tiêu (x - 3), ra (x - 3)/2. b) CÁCH GIẢI: Nhận diện hằng đẳng thức bình phương một hiệu. c) LƯU Ý: Rút gọn sót hệ số 2 ở mẫu trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "(y + 3)/(x + 2)",
+            "\\frac{y + 3}{x + 2}",
+            "(y+3)/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhóm hạng tử ở tử: y(x - 2) + 3(x - 2) = (x - 2)(y + 3); mẫu x^2 - 4 = (x - 2)(x + 2). Ý 2 (0.25đ): Rút gọn tử và mẫu cho (x - 2), thu được (y + 3)/(x + 2). b) CÁCH GIẢI: Nhóm hạng tử (1 với 2, 3 với 4 hoặc 1 với 3, 2 với 4). c) LƯU Ý: Nhóm sai nhân tử chung ở tử trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x/(x + 3)",
+            "\\frac{x}{x + 3}",
+            "x/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử x(x - 3), mẫu (x - 3)(x + 3). Ý 2 (0.25đ): Chia cả tử và mẫu cho (x - 3), kết quả x/(x + 3). b) CÁCH GIẢI: Đặt x làm nhân tử chung ở tử và dùng hằng đẳng thức ở mẫu. c) LƯU Ý: Nhầm dấu ở mẫu ra x/(x - 3) trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 2)/(x + 2)",
+            "\\frac{x - 2}{x + 2}",
+            "(x-2)/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Biến đổi tử (x - 2)^2, mẫu (x - 2)(x + 2). Ý 2 (0.25đ): Rút gọn thừa số (x - 2), được (x - 2)/(x + 2). b) CÁCH GIẢI: Dùng hằng đẳng thức đáng nhớ số 2 và số 3. c) LƯU Ý: Viết sai thành (x + 2)/(x - 2) trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 8",
+            "8",
+            "x=8",
+            "S = {8}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo quy đồng: 2(2x - 1) = 3(x + 2) <=> 4x - 2 = 3x + 6. Ý 2 (0.25đ): Chuyển vế giải ra x = 8 và kết luận. b) CÁCH GIẢI: Quy đồng mẫu số chung là 6 rồi khử mẫu hoặc dùng tỉ lệ thức nhân chéo. c) LƯU Ý: Nhân sai dấu khi phá ngoặc trừ 0.25đ; thiếu kết luận không trừ điểm nếu đã ghi rõ x = 8."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3; x = -5",
+            "x = 3 hoặc x = -5",
+            "x = 3, x = -5",
+            "3; -5",
+            "-5; 3",
+            "x in {3; -5}",
+            "x \\in \\{3; -5\\}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Cho từng nhân tử bằng 0: 2x - 6 = 0 hoặc x + 5 = 0. Ý 2 (0.25đ): Tìm được đúng cả 2 nghiệm x = 3 và x = -5. b) CÁCH GIẢI: Giải phương trình tích A.B = 0. c) LƯU Ý: Chỉ tìm được 1 nghiệm cho 0.25đ; sai dấu 1 nghiệm trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = -3",
+            "-3",
+            "x=-3",
+            "S = {-3}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu điều kiện xác định x != 3. Biến đổi (x - 3)(x + 3)/(x - 3) = 0 <=> x + 3 = 0. Ý 2 (0.25đ): Giải ra x = -3, đối chiếu điều kiện TMĐK và kết luận. b) CÁCH GIẢI: Cách 1: ĐKXĐ x != 3, rút gọn thành x + 3 = 0 => x = -3. Cách 2: ĐKXĐ x != 3, phương trình suy ra x^2 - 9 = 0 => x = 3 (loại) hoặc x = -3 (thỏa mãn). c) LƯU Ý: Quên không đặt ĐKXĐ nhưng không lấy nghiệm vi phạm x = 3 thì trừ 0.125đ; nếu nhận cả x = 3 chỉ cho tối đa 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3",
+            "3",
+            "x=3",
+            "S = {3}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đưa về dạng bình phương: (x - 3)^2 = 0. Ý 2 (0.25đ): x - 3 = 0 <=> x = 3 và kết luận. b) CÁCH GIẢI: Cách 1: Hằng đẳng thức (x - 3)^2 = 0. Cách 2: Tách hạng tử x^2 - 3x - 3x + 9 = 0 <=> (x - 3)(x - 3) = 0. c) LƯU Ý: Tính nhầm dấu thành x = -3 trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "BC = 10 cm",
+            "10 cm",
+            "BC = 10",
+            "10",
+            "10cm"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Nêu và áp dụng đúng định lí Pythagore vào tam giác ABC vuông tại A: BC^2 = AB^2 + AC^2 = 6^2 + 8^2 = 36 + 64 = 100. Ý 2 (0.5đ): Tính ra BC = căn(100) = 10 cm (kèm đơn vị cm). b) CÁCH GIẢI: Áp dụng trực tiếp định lí Pythagore. c) LƯU Ý: Không ghi tên định lí Pythagore trừ 0.125đ; thiếu đơn vị đo ở đáp số cuối trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "AE = 4 cm; DE = 5 cm",
+            "AE = 4 cm, DE = 5 cm",
+            "AE = 4, DE = 5",
+            "AE = 4; DE = 5",
+            "4 cm và 5 cm",
+            "4; 5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Khẳng định DE // BC và viết đúng hệ thức hệ quả Thalès: AD/AB = AE/AC = DE/BC. Ý 2 (0.25đ): Thay số: 3/6 = AE/8 = DE/10 = 1/2. Ý 3 (0.25đ): Tính đúng AE = 4 cm. Ý 4 (0.25đ): Tính đúng DE = 5 cm. b) CÁCH GIẢI: Có thể dùng tam giác đồng dạng ADE đồng dạng ABC hoặc tỉ số Thalès đều cho điểm tối đa. c) LƯU Ý: Tính đúng 1 đoạn được 0.25đ; thiếu đơn vị cả 2 đoạn trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTLN là 4 khi x = 2",
+            "GTLN = 4 khi x = 2",
+            "max A = 4 tại x = 2",
+            "A_max = 4 khi x = 2",
+            "4",
+            "max = 4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Biến đổi mẫu số: x^2 - 4x + 7 = (x - 2)^2 + 3. Lập luận (x - 2)^2 >= 0 => mẫu >= 3 > 0. Ý 2 (0.25đ): Suy ra A = 12/[(x - 2)^2 + 3] <= 12/3 = 4. Chỉ ra dấu bằng xảy ra khi x = 2 và kết luận GTLN là 4 khi x = 2. b) CÁCH GIẢI: Đánh giá mẫu số lớn hơn hoặc bằng hằng số dương rồi lấy nghịch đảo. c) LƯU Ý: Tìm được giá trị 4 nhưng không tìm x hoặc không chỉ ra dấu bằng xảy ra trừ 0.125đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "8 cm",
+            "8cm",
+            "8"
+          ],
+          "2": [
+            "4"
+          ],
+          "3": [
+            "4"
+          ],
+          "4": [
+            "x != 5",
+            "x \\ne 5",
+            "x khác 5",
+            "x ≠ 5"
+          ],
+          "5": [
+            "7/2",
+            "3.5",
+            "3,5"
+          ],
+          "6": [
+            "(2x)/(3y)",
+            "2x/(3y)",
+            "\\frac{2x}{3y}",
+            "2x/3y"
+          ],
+          "7": [
+            "x = 4",
+            "4",
+            "x=4"
+          ],
+          "8": [
+            "(x + 1)(x + 3)",
+            "(x+1)(x+3)",
+            "(x + 3)(x + 1)",
+            "(x+3)(x+1)",
+            "x^2 + 4x + 3",
+            "x^2+4x+3"
+          ],
+          "9": [
+            "5 m",
+            "5m",
+            "5"
+          ],
+          "10": [
+            "x + 6",
+            "x+6"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "4/(x - 3)",
+            "\\frac{4}{x - 3}",
+            "4/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử 4(x + 3) và mẫu (x - 3)(x + 3). Ý 2 (0.25đ): Rút gọn (x + 3), còn lại 4/(x - 3). b) CÁCH GIẢI: Đặt nhân tử chung và dùng hằng đẳng thức A^2 - B^2. c) LƯU Ý: Rút gọn sai dấu ở mẫu trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 5)/(x + 5)",
+            "\\frac{x - 5}{x + 5}",
+            "(x-5)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Khai triển tử số x^2 - 25 = (x - 5)(x + 5). Ý 2 (0.25đ): Triệt tiêu (x + 5) với mẫu (x + 5)^2, thu được (x - 5)/(x + 5). b) CÁCH GIẢI: Hằng đẳng thức số 3. c) LƯU Ý: Phân tích tử sai dấu trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 4)/3",
+            "\\frac{x - 4}{3}",
+            "(x-4)/3",
+            "1/3*(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Biến đổi tử (x - 4)^2, mẫu 3(x - 4). Ý 2 (0.25đ): Rút gọn (x - 4), kết quả (x - 4)/3. b) CÁCH GIẢI: Hằng đẳng thức bình phương một hiệu. c) LƯU Ý: Sót số 3 ở mẫu trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "(y + 2)/(x + 3)",
+            "\\frac{y + 2}{x + 3}",
+            "(y+2)/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhóm tử: y(x - 3) + 2(x - 3) = (x - 3)(y + 2); mẫu (x - 3)(x + 3). Ý 2 (0.25đ): Rút gọn cho (x - 3), kết quả (y + 2)/(x + 3). b) CÁCH GIẢI: Phương pháp nhóm hạng tử để phân tích đa thức thành nhân tử. c) LƯU Ý: Nhóm sai dấu ở tử trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x/(x + 4)",
+            "\\frac{x}{x + 4}",
+            "x/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử x(x - 4), mẫu (x - 4)(x + 4). Ý 2 (0.25đ): Rút gọn (x - 4), kết quả x/(x + 4). b) CÁCH GIẢI: Đặt nhân tử chung ở tử, hằng đẳng thức ở mẫu. c) LƯU Ý: Rút gọn sai dấu mẫu trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 3)/(x + 3)",
+            "\\frac{x - 3}{x + 3}",
+            "(x-3)/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử (x - 3)^2, mẫu (x - 3)(x + 3). Ý 2 (0.25đ): Rút gọn nhân tử (x - 3), kết quả (x - 3)/(x + 3). b) CÁCH GIẢI: Phân tích thành nhân tử bằng hằng đẳng thức. c) LƯU Ý: Đảo ngược tử và mẫu trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7",
+            "7",
+            "x=7",
+            "S = {7}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng hoặc nhân chéo: 3x - 1 = 2(x + 3) <=> 3x - 1 = 2x + 6. Ý 2 (0.25đ): Chuyển vế tính được x = 7 và kết luận. b) CÁCH GIẢI: Nhân cả 2 vế với mẫu chung 4 hoặc dùng tỉ lệ thức. c) LƯU Ý: Chuyển vế không đổi dấu trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3; x = -4",
+            "x = 3 hoặc x = -4",
+            "x = 3, x = -4",
+            "3; -4",
+            "-4; 3",
+            "x in {3; -4}",
+            "x \\in \\{3; -4\\}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tách 3x - 9 = 0 hoặc x + 4 = 0. Ý 2 (0.25đ): Giải ra 2 nghiệm x = 3 và x = -4. b) CÁCH GIẢI: Phương trình tích. c) LƯU Ý: Tìm thiếu 1 nghiệm trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = -4",
+            "-4",
+            "x=-4",
+            "S = {-4}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): ĐKXĐ x != 4. Biến đổi rút gọn: (x - 4)(x + 4)/(x - 4) = 0 <=> x + 4 = 0. Ý 2 (0.25đ): Giải x = -4, thỏa mãn ĐKXĐ và kết luận. b) CÁCH GIẢI: Phân tích và rút gọn phân thức. c) LƯU Ý: Không ghi ĐKXĐ trừ 0.125đ; nhận thêm nghiệm x = 4 trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4",
+            "4",
+            "x=4",
+            "S = {4}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đưa về (x - 4)^2 = 0. Ý 2 (0.25đ): x - 4 = 0 <=> x = 4 và kết luận. b) CÁCH GIẢI: Hằng đẳng thức (a - b)^2. c) LƯU Ý: Sai dấu ra x = -4 trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "BC = 15 cm",
+            "15 cm",
+            "BC = 15",
+            "15",
+            "15cm"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Áp dụng định lí Pythagore trong tam giác ABC vuông tại A: BC^2 = AB^2 + AC^2 = 9^2 + 12^2 = 81 + 144 = 225. Ý 2 (0.5đ): Suy ra BC = căn(225) = 15 cm. b) CÁCH GIẢI: Định lí Pythagore tính cạnh huyền. c) LƯU Ý: Thiếu đơn vị trừ 0.25đ; không trích dẫn định lí trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "AE = 8 cm; DE = 10 cm",
+            "AE = 8 cm, DE = 10 cm",
+            "AE = 8, DE = 10",
+            "AE = 8; DE = 10",
+            "8 cm và 10 cm",
+            "8; 10"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): DE // BC => AD/AB = AE/AC = DE/BC theo hệ quả định lí Thalès. Ý 2 (0.25đ): Thay số: 6/9 = AE/12 = DE/15 = 2/3. Ý 3 (0.25đ): AE = 2/3 * 12 = 8 cm. Ý 4 (0.25đ): DE = 2/3 * 15 = 10 cm. b) CÁCH GIẢI: Hệ quả định lí Thalès hoặc tam giác đồng dạng. c) LƯU Ý: Đúng mỗi đoạn tính được 0.25đ; thiếu đơn vị đo trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTLN là 3 khi x = 3",
+            "GTLN = 3 khi x = 3",
+            "max B = 3 tại x = 3",
+            "B_max = 3 khi x = 3",
+            "3",
+            "max = 3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Mẫu số x^2 - 6x + 14 = (x - 3)^2 + 5 >= 5 > 0 với mọi x. Ý 2 (0.25đ): B = 15/[(x - 3)^2 + 5] <= 15/5 = 3. Dấu '=' khi x = 3. Kết luận GTLN là 3 khi x = 3. b) CÁCH GIẢI: Tách bình phương mẫu số rồi đánh giá phân thức. c) LƯU Ý: Thiếu điều kiện dấu bằng trừ 0.125đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "13 cm",
+            "13cm",
+            "13"
+          ],
+          "2": [
+            "4"
+          ],
+          "3": [
+            "9"
+          ],
+          "4": [
+            "x != 2",
+            "x \\ne 2",
+            "x khác 2",
+            "x ≠ 2"
+          ],
+          "5": [
+            "3"
+          ],
+          "6": [
+            "(2y)/(3x)",
+            "2y/(3x)",
+            "\\frac{2y}{3x}",
+            "2y/3x"
+          ],
+          "7": [
+            "x = 2",
+            "2",
+            "x=2"
+          ],
+          "8": [
+            "(x - 2)(x - 1)",
+            "(x-2)(x-1)",
+            "(x - 1)(x - 2)",
+            "(x-1)(x-2)",
+            "x^2 - 3x + 2",
+            "x^2-3x+2"
+          ],
+          "9": [
+            "8 m",
+            "8m",
+            "8"
+          ],
+          "10": [
+            "x + 7",
+            "x+7"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "5/(x - 2)",
+            "\\frac{5}{x - 2}",
+            "5/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử 5(x + 2), mẫu (x - 2)(x + 2). Ý 2 (0.25đ): Rút gọn (x + 2), còn lại 5/(x - 2). b) CÁCH GIẢI: Phân tích thành nhân tử rồi triệt tiêu nhân tử chung. c) LƯU Ý: Phân tích sai mẫu trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 6)/(x + 6)",
+            "\\frac{x - 6}{x + 6}",
+            "(x-6)/(x+6)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử (x - 6)(x + 6), giữ mẫu (x + 6)^2. Ý 2 (0.25đ): Rút gọn (x + 6), được (x - 6)/(x + 6). b) CÁCH GIẢI: Áp dụng hiệu hai bình phương. c) LƯU Ý: Sai dấu tử trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 2)/3",
+            "\\frac{x - 2}{3}",
+            "(x-2)/3",
+            "1/3*(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử (x - 2)^2, mẫu 3(x - 2). Ý 2 (0.25đ): Rút gọn (x - 2), thu được (x - 2)/3. b) CÁCH GIẢI: Hằng đẳng thức (x - 2)^2 và đặt nhân tử chung ở mẫu. c) LƯU Ý: Sót 3 ở mẫu trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "(y + 3)/(x + 4)",
+            "\\frac{y + 3}{x + 4}",
+            "(y+3)/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử: y(x - 4) + 3(x - 4) = (x - 4)(y + 3); mẫu (x - 4)(x + 4). Ý 2 (0.25đ): Rút gọn cho (x - 4), kết quả (y + 3)/(x + 4). b) CÁCH GIẢI: Nhóm hạng tử để tìm nhân tử chung. c) LƯU Ý: Nhóm sai hạng tử ở tử trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x/(x + 5)",
+            "\\frac{x}{x + 5}",
+            "x/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử x(x - 5), mẫu (x - 5)(x + 5). Ý 2 (0.25đ): Rút gọn cho (x - 5), được x/(x + 5). b) CÁCH GIẢI: Đặt nhân tử chung và khai triển hằng đẳng thức. c) LƯU Ý: Sai dấu mẫu trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 4)/(x + 4)",
+            "\\frac{x - 4}{x + 4}",
+            "(x-4)/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử (x - 4)^2, mẫu (x - 4)(x + 4). Ý 2 (0.25đ): Rút gọn cho (x - 4), kết quả (x - 4)/(x + 4). b) CÁCH GIẢI: Hằng đẳng thức số 2 và số 3. c) LƯU Ý: Đảo ngược phân thức trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7",
+            "7",
+            "x=7",
+            "S = {7}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng nhân chéo: 2(2x + 1) = 5(x - 1) <=> 4x + 2 = 5x - 5. Ý 2 (0.25đ): Chuyển vế giải ra x = 7 và kết luận. b) CÁCH GIẢI: Dùng tính chất tỉ lệ thức hoặc quy đồng mẫu 10. c) LƯU Ý: Nhân phá ngoặc sai dấu trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4; x = -3",
+            "x = 4 hoặc x = -3",
+            "x = 4, x = -3",
+            "4; -3",
+            "-3; 4",
+            "x in {4; -3}",
+            "x \\in \\{4; -3\\}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): 2x - 8 = 0 hoặc x + 3 = 0. Ý 2 (0.25đ): x = 4 hoặc x = -3. Kết luận nghiệm. b) CÁCH GIẢI: Giải 2 phương trình bậc nhất thành phần. c) LƯU Ý: Thiếu 1 nghiệm được 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = -5",
+            "-5",
+            "x=-5",
+            "S = {-5}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): ĐKXĐ x != 5. Rút gọn phân thức: (x - 5)(x + 5)/(x - 5) = 0 <=> x + 5 = 0. Ý 2 (0.25đ): Tính ra x = -5, đối chiếu TMĐK và kết luận. b) CÁCH GIẢI: Rút gọn rồi giải phương trình bậc nhất. c) LƯU Ý: Quên ĐKXĐ trừ 0.125đ; lấy cả nghiệm x = 5 trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2",
+            "2",
+            "x=2",
+            "S = {2}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Biến đổi (x - 2)^2 = 0. Ý 2 (0.25đ): x - 2 = 0 <=> x = 2 và kết luận. b) CÁCH GIẢI: Đưa về dạng bình phương một hiệu bằng 0. c) LƯU Ý: Sai dấu ra x = -2 trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "BC = 10 cm",
+            "10 cm",
+            "BC = 10",
+            "10",
+            "10cm"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Tam giác ABC vuông tại A, theo định lí Pythagore: BC^2 = AB^2 + AC^2 = 8^2 + 6^2 = 64 + 36 = 100. Ý 2 (0.5đ): BC = căn(100) = 10 cm. b) CÁCH GIẢI: Áp dụng định lí Pythagore tính cạnh huyền. c) LƯU Ý: Thiếu đơn vị trừ 0.25đ; không trích dẫn định lí trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "AE = 3 cm; DE = 5 cm",
+            "AE = 3 cm, DE = 5 cm",
+            "AE = 3, DE = 5",
+            "AE = 3; DE = 5",
+            "3 cm và 5 cm",
+            "3; 5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Vì DE // BC, áp dụng hệ quả định lí Thalès: AD/AB = AE/AC = DE/BC. Ý 2 (0.25đ): Thay số: 4/8 = AE/6 = DE/10 = 1/2. Ý 3 (0.25đ): AE = 1/2 * 6 = 3 cm. Ý 4 (0.25đ): DE = 1/2 * 10 = 5 cm. b) CÁCH GIẢI: Hệ quả Thalès hoặc tam giác đồng dạng. c) LƯU Ý: Thiếu đơn vị trừ 0.25đ; làm đúng 1 đoạn được 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTLN là 3 khi x = 1",
+            "GTLN = 3 khi x = 1",
+            "max C = 3 tại x = 1",
+            "C_max = 3 khi x = 1",
+            "3",
+            "max = 3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Mẫu số x^2 - 2x + 7 = (x - 1)^2 + 6 >= 6 > 0 với mọi x. Ý 2 (0.25đ): C = 18/[(x - 1)^2 + 6] <= 18/6 = 3. Dấu '=' khi x = 1. Kết luận GTLN là 3 khi x = 1. b) CÁCH GIẢI: Tách hằng đẳng thức ở mẫu rồi đánh giá. c) LƯU Ý: Không chỉ ra x = 1 trừ 0.125đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "9 cm",
+            "9cm",
+            "9"
+          ],
+          "2": [
+            "5"
+          ],
+          "3": [
+            "6"
+          ],
+          "4": [
+            "x != 4",
+            "x \\ne 4",
+            "x khác 4",
+            "x ≠ 4"
+          ],
+          "5": [
+            "6"
+          ],
+          "6": [
+            "(2x)/(3y)",
+            "2x/(3y)",
+            "\\frac{2x}{3y}",
+            "2x/3y"
+          ],
+          "7": [
+            "x = 3",
+            "3",
+            "x=3"
+          ],
+          "8": [
+            "(x + 2)(x + 4)",
+            "(x+2)(x+4)",
+            "(x + 4)(x + 2)",
+            "(x+4)(x+2)",
+            "x^2 + 6x + 8",
+            "x^2+6x+8"
+          ],
+          "9": [
+            "8 m",
+            "8m",
+            "8"
+          ],
+          "10": [
+            "x + 8",
+            "x+8"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "2/(x - 4)",
+            "\\frac{2}{x - 4}",
+            "2/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử 2(x + 4), mẫu (x - 4)(x + 4). Ý 2 (0.25đ): Rút gọn (x + 4), còn lại 2/(x - 4). b) CÁCH GIẢI: Đặt 2 làm nhân tử chung và khai triển hằng đẳng thức. c) LƯU Ý: Phân tích sai mẫu trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 7)/(x + 7)",
+            "\\frac{x - 7}{x + 7}",
+            "(x-7)/(x+7)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử (x - 7)(x + 7), mẫu (x + 7)^2. Ý 2 (0.25đ): Rút gọn cho (x + 7), kết quả (x - 7)/(x + 7). b) CÁCH GIẢI: Dùng hằng đẳng thức A^2 - B^2. c) LƯU Ý: Nhầm dấu tử trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 5)/2",
+            "\\frac{x - 5}{2}",
+            "(x-5)/2",
+            "1/2*(x-5)",
+            "0.5(x-5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử (x - 5)^2, mẫu 2(x - 5). Ý 2 (0.25đ): Rút gọn cho (x - 5), thu được (x - 5)/2. b) CÁCH GIẢI: Nhận diện bình phương của một hiệu. c) LƯU Ý: Quên chia cho 2 trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "(y + 2)/(x + 5)",
+            "\\frac{y + 2}{x + 5}",
+            "(y+2)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử y(x - 5) + 2(x - 5) = (x - 5)(y + 2); mẫu (x - 5)(x + 5). Ý 2 (0.25đ): Rút gọn cho (x - 5), được (y + 2)/(x + 5). b) CÁCH GIẢI: Nhóm hạng tử để tìm nhân tử chung. c) LƯU Ý: Nhóm sai dấu trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x/(x + 6)",
+            "\\frac{x}{x + 6}",
+            "x/(x+6)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử x(x - 6), mẫu (x - 6)(x + 6). Ý 2 (0.25đ): Rút gọn cho (x - 6), thu được x/(x + 6). b) CÁCH GIẢI: Đặt nhân tử chung x ở tử. c) LƯU Ý: Nhầm dấu mẫu trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 5)/(x + 5)",
+            "\\frac{x - 5}{x + 5}",
+            "(x-5)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tử (x - 5)^2, mẫu (x - 5)(x + 5). Ý 2 (0.25đ): Rút gọn cho (x - 5), kết quả (x - 5)/(x + 5). b) CÁCH GIẢI: Áp dụng các hằng đẳng thức đáng nhớ. c) LƯU Ý: Viết nhầm thành (x + 5)/(x - 5) trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 6",
+            "6",
+            "x=6",
+            "S = {6}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo: 2(3x + 2) = 5(x + 2) <=> 6x + 4 = 5x + 10. Ý 2 (0.25đ): Chuyển vế tìm được x = 6 và kết luận. b) CÁCH GIẢI: Tỉ lệ thức hoặc quy đồng mẫu số chung 10. c) LƯU Ý: Nhân nhầm hệ số trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4; x = -2",
+            "x = 4 hoặc x = -2",
+            "x = 4, x = -2",
+            "4; -2",
+            "-2; 4",
+            "x in {4; -2}",
+            "x \\in \\{4; -2\\}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): 3x - 12 = 0 hoặc x + 2 = 0. Ý 2 (0.25đ): x = 4 hoặc x = -2. Kết luận nghiệm. b) CÁCH GIẢI: Phương trình tích. c) LƯU Ý: Thiếu 1 nghiệm cho 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = -6",
+            "-6",
+            "x=-6",
+            "S = {-6}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): ĐKXĐ x != 6. Rút gọn phân thức: (x - 6)(x + 6)/(x - 6) = 0 <=> x + 6 = 0. Ý 2 (0.25đ): x = -6, thỏa mãn ĐKXĐ và kết luận. b) CÁCH GIẢI: ĐKXĐ và rút gọn phân thức. c) LƯU Ý: Quên ĐKXĐ trừ 0.125đ; nhận cả x = 6 trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5",
+            "5",
+            "x=5",
+            "S = {5}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Biến đổi thành (x - 5)^2 = 0. Ý 2 (0.25đ): x - 5 = 0 <=> x = 5 và kết luận. b) CÁCH GIẢI: Đưa về dạng bình phương một hiệu. c) LƯU Ý: Sai dấu ra x = -5 trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "BC = 15 cm",
+            "15 cm",
+            "BC = 15",
+            "15",
+            "15cm"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Tam giác ABC vuông tại A, theo định lí Pythagore: BC^2 = AB^2 + AC^2 = 12^2 + 9^2 = 144 + 81 = 225. Ý 2 (0.5đ): BC = căn(225) = 15 cm. b) CÁCH GIẢI: Áp dụng trực tiếp định lí Pythagore. c) LƯU Ý: Thiếu đơn vị trừ 0.25đ; không trích dẫn định lí trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "AE = 3 cm; DE = 5 cm",
+            "AE = 3 cm, DE = 5 cm",
+            "AE = 3, DE = 5",
+            "AE = 3; DE = 5",
+            "3 cm và 5 cm",
+            "3; 5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Vì DE // BC, áp dụng hệ quả định lí Thalès: AD/AB = AE/AC = DE/BC. Ý 2 (0.25đ): Thay số: 4/12 = AE/9 = DE/15 = 1/3. Ý 3 (0.25đ): AE = 1/3 * 9 = 3 cm. Ý 4 (0.25đ): DE = 1/3 * 15 = 5 cm. b) CÁCH GIẢI: Hệ quả định lí Thalès hoặc tam giác đồng dạng. c) LƯU Ý: Thiếu đơn vị cả 2 đoạn trừ 0.25đ; tính đúng 1 đoạn được 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTLN là 5 khi x = 4",
+            "GTLN = 5 khi x = 4",
+            "max D = 5 tại x = 4",
+            "D_max = 5 khi x = 4",
+            "5",
+            "max = 5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Mẫu số x^2 - 8x + 20 = (x - 4)^2 + 4 >= 4 > 0 với mọi x. Ý 2 (0.25đ): D = 20/[(x - 4)^2 + 4] <= 20/4 = 5. Dấu '=' khi x = 4. Kết luận GTLN là 5 khi x = 4. b) CÁCH GIẢI: Tách hằng đẳng thức ở mẫu rồi đánh giá. c) LƯU Ý: Không chỉ ra giá trị của x khi đạt cực trị trừ 0.125đ."
+        }
+      }
+    },
+    "RL_101": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3}{x - 3}",
+            "3/(x - 3)",
+            "3/x - 3",
+            "\\frac{3}{x - 3}",
+            "3/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{3}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4}{x - 4}",
+            "4/(x - 4)",
+            "4/x - 4",
+            "\\frac{4}{x - 4}",
+            "4/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{4}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 4}{x + 4}",
+            "(x - 4)/(x + 4)",
+            "x - 4/(x + 4)",
+            "(x - 4)/x + 4",
+            "\\frac{x - 4}{x + 4}",
+            "(x-4)/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 4}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 5}{x + 5}",
+            "(x - 5)/(x + 5)",
+            "x - 5/(x + 5)",
+            "(x - 5)/x + 5",
+            "\\frac{x - 5}{x + 5}",
+            "(x-5)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 5}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 3}{2}",
+            "(x - 3)/2",
+            "x - 3/2",
+            "\\frac{x - 3}{2}",
+            "(x-3)/2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 3}{2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 4}{3}",
+            "(x - 4)/3",
+            "x - 4/3",
+            "\\frac{x - 4}{3}",
+            "(x-4)/3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 4}{3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x + 3}",
+            "x/(x + 3)",
+            "x/x + 3",
+            "\\frac{x}{x + 3}",
+            "x/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 4}",
+            "x/(x - 4)",
+            "x/x - 4",
+            "\\frac{x}{x - 4}",
+            "x/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 2}{x + 2}",
+            "(x - 2)/(x + 2)",
+            "x - 2/(x + 2)",
+            "(x - 2)/x + 2",
+            "\\frac{x - 2}{x + 2}",
+            "(x-2)/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 2}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 3}{x - 3}",
+            "(x + 3)/(x - 3)",
+            "x + 3/(x - 3)",
+            "(x + 3)/x - 3",
+            "\\frac{x + 3}{x - 3}",
+            "(x+3)/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 3}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5}{x - 2}",
+            "5/(x - 2)",
+            "5/x - 2",
+            "\\frac{5}{x - 2}",
+            "5/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{5}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{2}{x + 4}",
+            "2/(x + 4)",
+            "2/x + 4",
+            "\\frac{2}{x + 4}",
+            "2/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{2}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 6}{x - 6}",
+            "(x + 6)/(x - 6)",
+            "x + 6/(x - 6)",
+            "(x + 6)/x - 6",
+            "\\frac{x + 6}{x - 6}",
+            "(x+6)/(x-6)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 6}{x - 6}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 7}{x - 7}",
+            "(x + 7)/(x - 7)",
+            "x + 7/(x - 7)",
+            "(x + 7)/x - 7",
+            "\\frac{x + 7}{x - 7}",
+            "(x+7)/(x-7)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 7}{x - 7}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 3}",
+            "-(1)/(x + 3)",
+            "-1/(x + 3)",
+            "-1/x + 3",
+            "-\\frac{1}{x + 3}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 5}",
+            "-(1)/(x + 5)",
+            "-1/(x + 5)",
+            "-1/x + 5",
+            "-\\frac{1}{x + 5}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 3}{x + 2}",
+            "(y + 3)/(x + 2)",
+            "y + 3/(x + 2)",
+            "(y + 3)/x + 2",
+            "\\frac{y + 3}{x + 2}",
+            "(y+3)/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 3}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 2}{x - 3}",
+            "(y + 2)/(x - 3)",
+            "y + 2/(x - 3)",
+            "(y + 2)/x - 3",
+            "\\frac{y + 2}{x - 3}",
+            "(y+2)/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 2}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 3}{x + 4}",
+            "(y + 3)/(x + 4)",
+            "y + 3/(x + 4)",
+            "(y + 3)/x + 4",
+            "\\frac{y + 3}{x + 4}",
+            "(y+3)/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 3}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y - 2}{x - 5}",
+            "(y - 2)/(x - 5)",
+            "y - 2/(x - 5)",
+            "(y - 2)/x - 5",
+            "\\frac{y - 2}{x - 5}",
+            "(y-2)/(x-5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y - 2}{x - 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        }
+      }
+    },
+    "CB_101": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3}{x - 3}",
+            "3/(x - 3)",
+            "3/x - 3",
+            "\\frac{3}{x - 3}",
+            "3/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{3}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4}{x - 4}",
+            "4/(x - 4)",
+            "4/x - 4",
+            "\\frac{4}{x - 4}",
+            "4/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{4}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 4}{x + 4}",
+            "(x - 4)/(x + 4)",
+            "x - 4/(x + 4)",
+            "(x - 4)/x + 4",
+            "\\frac{x - 4}{x + 4}",
+            "(x-4)/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 4}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 5}{x + 5}",
+            "(x - 5)/(x + 5)",
+            "x - 5/(x + 5)",
+            "(x - 5)/x + 5",
+            "\\frac{x - 5}{x + 5}",
+            "(x-5)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 5}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 3}{2}",
+            "(x - 3)/2",
+            "x - 3/2",
+            "\\frac{x - 3}{2}",
+            "(x-3)/2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 3}{2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 4}{3}",
+            "(x - 4)/3",
+            "x - 4/3",
+            "\\frac{x - 4}{3}",
+            "(x-4)/3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 4}{3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x + 3}",
+            "x/(x + 3)",
+            "x/x + 3",
+            "\\frac{x}{x + 3}",
+            "x/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 4}",
+            "x/(x - 4)",
+            "x/x - 4",
+            "\\frac{x}{x - 4}",
+            "x/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 2}{x + 2}",
+            "(x - 2)/(x + 2)",
+            "x - 2/(x + 2)",
+            "(x - 2)/x + 2",
+            "\\frac{x - 2}{x + 2}",
+            "(x-2)/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 2}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 3}{x - 3}",
+            "(x + 3)/(x - 3)",
+            "x + 3/(x - 3)",
+            "(x + 3)/x - 3",
+            "\\frac{x + 3}{x - 3}",
+            "(x+3)/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 3}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5}{x - 2}",
+            "5/(x - 2)",
+            "5/x - 2",
+            "\\frac{5}{x - 2}",
+            "5/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{5}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{2}{x + 4}",
+            "2/(x + 4)",
+            "2/x + 4",
+            "\\frac{2}{x + 4}",
+            "2/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{2}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 6}{x - 6}",
+            "(x + 6)/(x - 6)",
+            "x + 6/(x - 6)",
+            "(x + 6)/x - 6",
+            "\\frac{x + 6}{x - 6}",
+            "(x+6)/(x-6)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 6}{x - 6}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 7}{x - 7}",
+            "(x + 7)/(x - 7)",
+            "x + 7/(x - 7)",
+            "(x + 7)/x - 7",
+            "\\frac{x + 7}{x - 7}",
+            "(x+7)/(x-7)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 7}{x - 7}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 3}",
+            "-(1)/(x + 3)",
+            "-1/(x + 3)",
+            "-1/x + 3",
+            "-\\frac{1}{x + 3}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 5}",
+            "-(1)/(x + 5)",
+            "-1/(x + 5)",
+            "-1/x + 5",
+            "-\\frac{1}{x + 5}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 3}{x + 2}",
+            "(y + 3)/(x + 2)",
+            "y + 3/(x + 2)",
+            "(y + 3)/x + 2",
+            "\\frac{y + 3}{x + 2}",
+            "(y+3)/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 3}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 2}{x - 3}",
+            "(y + 2)/(x - 3)",
+            "y + 2/(x - 3)",
+            "(y + 2)/x - 3",
+            "\\frac{y + 2}{x - 3}",
+            "(y+2)/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 2}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 3}{x + 4}",
+            "(y + 3)/(x + 4)",
+            "y + 3/(x + 4)",
+            "(y + 3)/x + 4",
+            "\\frac{y + 3}{x + 4}",
+            "(y+3)/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 3}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y - 2}{x - 5}",
+            "(y - 2)/(x - 5)",
+            "y - 2/(x - 5)",
+            "(y - 2)/x - 5",
+            "\\frac{y - 2}{x - 5}",
+            "(y-2)/(x-5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y - 2}{x - 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        }
+      }
+    },
+    "RL_102": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{2}{x - 3}",
+            "2/(x - 3)",
+            "2/x - 3",
+            "\\frac{2}{x - 3}",
+            "2/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{2}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5}{x - 4}",
+            "5/(x - 4)",
+            "5/x - 4",
+            "\\frac{5}{x - 4}",
+            "5/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{5}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 5}{x + 5}",
+            "(x - 5)/(x + 5)",
+            "x - 5/(x + 5)",
+            "(x - 5)/x + 5",
+            "\\frac{x - 5}{x + 5}",
+            "(x-5)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 5}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 6}{x + 6}",
+            "(x - 6)/(x + 6)",
+            "x - 6/(x + 6)",
+            "(x - 6)/x + 6",
+            "\\frac{x - 6}{x + 6}",
+            "(x-6)/(x+6)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 6}{x + 6}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 2}{3}",
+            "(x - 2)/3",
+            "x - 2/3",
+            "\\frac{x - 2}{3}",
+            "(x-2)/3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 2}{3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 5}{2}",
+            "(x - 5)/2",
+            "x - 5/2",
+            "\\frac{x - 5}{2}",
+            "(x-5)/2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 5}{2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x + 4}",
+            "x/(x + 4)",
+            "x/x + 4",
+            "\\frac{x}{x + 4}",
+            "x/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 3}",
+            "x/(x - 3)",
+            "x/x - 3",
+            "\\frac{x}{x - 3}",
+            "x/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 3}{x + 3}",
+            "(x - 3)/(x + 3)",
+            "x - 3/(x + 3)",
+            "(x - 3)/x + 3",
+            "\\frac{x - 3}{x + 3}",
+            "(x-3)/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 3}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 4}{x - 4}",
+            "(x + 4)/(x - 4)",
+            "x + 4/(x - 4)",
+            "(x + 4)/x - 4",
+            "\\frac{x + 4}{x - 4}",
+            "(x+4)/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 4}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4}{x - 2}",
+            "4/(x - 2)",
+            "4/x - 2",
+            "\\frac{4}{x - 2}",
+            "4/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{4}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3}{x + 4}",
+            "3/(x + 4)",
+            "3/x + 4",
+            "\\frac{3}{x + 4}",
+            "3/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{3}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 7}{x - 7}",
+            "(x + 7)/(x - 7)",
+            "x + 7/(x - 7)",
+            "(x + 7)/x - 7",
+            "\\frac{x + 7}{x - 7}",
+            "(x+7)/(x-7)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 7}{x - 7}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 8}{x - 8}",
+            "(x + 8)/(x - 8)",
+            "x + 8/(x - 8)",
+            "(x + 8)/x - 8",
+            "\\frac{x + 8}{x - 8}",
+            "(x+8)/(x-8)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 8}{x - 8}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 4}",
+            "-(1)/(x + 4)",
+            "-1/(x + 4)",
+            "-1/x + 4",
+            "-\\frac{1}{x + 4}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 2}",
+            "-(1)/(x + 2)",
+            "-1/(x + 2)",
+            "-1/x + 2",
+            "-\\frac{1}{x + 2}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 2}{x + 3}",
+            "(y + 2)/(x + 3)",
+            "y + 2/(x + 3)",
+            "(y + 2)/x + 3",
+            "\\frac{y + 2}{x + 3}",
+            "(y+2)/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 2}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 3}{x - 4}",
+            "(y + 3)/(x - 4)",
+            "y + 3/(x - 4)",
+            "(y + 3)/x - 4",
+            "\\frac{y + 3}{x - 4}",
+            "(y+3)/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 3}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 2}{x + 5}",
+            "(y + 2)/(x + 5)",
+            "y + 2/(x + 5)",
+            "(y + 2)/x + 5",
+            "\\frac{y + 2}{x + 5}",
+            "(y+2)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 2}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y - 3}{x - 2}",
+            "(y - 3)/(x - 2)",
+            "y - 3/(x - 2)",
+            "(y - 3)/x - 2",
+            "\\frac{y - 3}{x - 2}",
+            "(y-3)/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y - 3}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        }
+      }
+    },
+    "CB_102": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{2}{x - 3}",
+            "2/(x - 3)",
+            "2/x - 3",
+            "\\frac{2}{x - 3}",
+            "2/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{2}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5}{x - 4}",
+            "5/(x - 4)",
+            "5/x - 4",
+            "\\frac{5}{x - 4}",
+            "5/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{5}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 5}{x + 5}",
+            "(x - 5)/(x + 5)",
+            "x - 5/(x + 5)",
+            "(x - 5)/x + 5",
+            "\\frac{x - 5}{x + 5}",
+            "(x-5)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 5}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 6}{x + 6}",
+            "(x - 6)/(x + 6)",
+            "x - 6/(x + 6)",
+            "(x - 6)/x + 6",
+            "\\frac{x - 6}{x + 6}",
+            "(x-6)/(x+6)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 6}{x + 6}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 2}{3}",
+            "(x - 2)/3",
+            "x - 2/3",
+            "\\frac{x - 2}{3}",
+            "(x-2)/3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 2}{3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 5}{2}",
+            "(x - 5)/2",
+            "x - 5/2",
+            "\\frac{x - 5}{2}",
+            "(x-5)/2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 5}{2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x + 4}",
+            "x/(x + 4)",
+            "x/x + 4",
+            "\\frac{x}{x + 4}",
+            "x/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 3}",
+            "x/(x - 3)",
+            "x/x - 3",
+            "\\frac{x}{x - 3}",
+            "x/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 3}{x + 3}",
+            "(x - 3)/(x + 3)",
+            "x - 3/(x + 3)",
+            "(x - 3)/x + 3",
+            "\\frac{x - 3}{x + 3}",
+            "(x-3)/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 3}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 4}{x - 4}",
+            "(x + 4)/(x - 4)",
+            "x + 4/(x - 4)",
+            "(x + 4)/x - 4",
+            "\\frac{x + 4}{x - 4}",
+            "(x+4)/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 4}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4}{x - 2}",
+            "4/(x - 2)",
+            "4/x - 2",
+            "\\frac{4}{x - 2}",
+            "4/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{4}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3}{x + 4}",
+            "3/(x + 4)",
+            "3/x + 4",
+            "\\frac{3}{x + 4}",
+            "3/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{3}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 7}{x - 7}",
+            "(x + 7)/(x - 7)",
+            "x + 7/(x - 7)",
+            "(x + 7)/x - 7",
+            "\\frac{x + 7}{x - 7}",
+            "(x+7)/(x-7)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 7}{x - 7}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 8}{x - 8}",
+            "(x + 8)/(x - 8)",
+            "x + 8/(x - 8)",
+            "(x + 8)/x - 8",
+            "\\frac{x + 8}{x - 8}",
+            "(x+8)/(x-8)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 8}{x - 8}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 4}",
+            "-(1)/(x + 4)",
+            "-1/(x + 4)",
+            "-1/x + 4",
+            "-\\frac{1}{x + 4}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 2}",
+            "-(1)/(x + 2)",
+            "-1/(x + 2)",
+            "-1/x + 2",
+            "-\\frac{1}{x + 2}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 2}{x + 3}",
+            "(y + 2)/(x + 3)",
+            "y + 2/(x + 3)",
+            "(y + 2)/x + 3",
+            "\\frac{y + 2}{x + 3}",
+            "(y+2)/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 2}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 3}{x - 4}",
+            "(y + 3)/(x - 4)",
+            "y + 3/(x - 4)",
+            "(y + 3)/x - 4",
+            "\\frac{y + 3}{x - 4}",
+            "(y+3)/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 3}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 2}{x + 5}",
+            "(y + 2)/(x + 5)",
+            "y + 2/(x + 5)",
+            "(y + 2)/x + 5",
+            "\\frac{y + 2}{x + 5}",
+            "(y+2)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 2}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y - 3}{x - 2}",
+            "(y - 3)/(x - 2)",
+            "y - 3/(x - 2)",
+            "(y - 3)/x - 2",
+            "\\frac{y - 3}{x - 2}",
+            "(y-3)/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y - 3}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        }
+      }
+    },
+    "RL_103": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4}{x - 3}",
+            "4/(x - 3)",
+            "4/x - 3",
+            "\\frac{4}{x - 3}",
+            "4/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{4}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3}{x - 4}",
+            "3/(x - 4)",
+            "3/x - 4",
+            "\\frac{3}{x - 4}",
+            "3/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{3}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 3}{x + 3}",
+            "(x - 3)/(x + 3)",
+            "x - 3/(x + 3)",
+            "(x - 3)/x + 3",
+            "\\frac{x - 3}{x + 3}",
+            "(x-3)/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 3}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 7}{x + 7}",
+            "(x - 7)/(x + 7)",
+            "x - 7/(x + 7)",
+            "(x - 7)/x + 7",
+            "\\frac{x - 7}{x + 7}",
+            "(x-7)/(x+7)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 7}{x + 7}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 4}{2}",
+            "(x - 4)/2",
+            "x - 4/2",
+            "\\frac{x - 4}{2}",
+            "(x-4)/2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 4}{2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 3}{4}",
+            "(x - 3)/4",
+            "x - 3/4",
+            "\\frac{x - 3}{4}",
+            "(x-3)/4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 3}{4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x + 5}",
+            "x/(x + 5)",
+            "x/x + 5",
+            "\\frac{x}{x + 5}",
+            "x/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 2}",
+            "x/(x - 2)",
+            "x/x - 2",
+            "\\frac{x}{x - 2}",
+            "x/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 4}{x + 4}",
+            "(x - 4)/(x + 4)",
+            "x - 4/(x + 4)",
+            "(x - 4)/x + 4",
+            "\\frac{x - 4}{x + 4}",
+            "(x-4)/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 4}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 2}{x - 2}",
+            "(x + 2)/(x - 2)",
+            "x + 2/(x - 2)",
+            "(x + 2)/x - 2",
+            "\\frac{x + 2}{x - 2}",
+            "(x+2)/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 2}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3}{x - 2}",
+            "3/(x - 2)",
+            "3/x - 2",
+            "\\frac{3}{x - 2}",
+            "3/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{3}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4}{x + 4}",
+            "4/(x + 4)",
+            "4/x + 4",
+            "\\frac{4}{x + 4}",
+            "4/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{4}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 4}{x - 4}",
+            "(x + 4)/(x - 4)",
+            "x + 4/(x - 4)",
+            "(x + 4)/x - 4",
+            "\\frac{x + 4}{x - 4}",
+            "(x+4)/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 4}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 5}{x - 5}",
+            "(x + 5)/(x - 5)",
+            "x + 5/(x - 5)",
+            "(x + 5)/x - 5",
+            "\\frac{x + 5}{x - 5}",
+            "(x+5)/(x-5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 5}{x - 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 6}",
+            "-(1)/(x + 6)",
+            "-1/(x + 6)",
+            "-1/x + 6",
+            "-\\frac{1}{x + 6}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 6}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 3}",
+            "-(1)/(x + 3)",
+            "-1/(x + 3)",
+            "-1/x + 3",
+            "-\\frac{1}{x + 3}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 2}{x + 4}",
+            "(y + 2)/(x + 4)",
+            "y + 2/(x + 4)",
+            "(y + 2)/x + 4",
+            "\\frac{y + 2}{x + 4}",
+            "(y+2)/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 2}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 5}{x - 2}",
+            "(y + 5)/(x - 2)",
+            "y + 5/(x - 2)",
+            "(y + 5)/x - 2",
+            "\\frac{y + 5}{x - 2}",
+            "(y+5)/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 5}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 4}{x + 2}",
+            "(y + 4)/(x + 2)",
+            "y + 4/(x + 2)",
+            "(y + 4)/x + 2",
+            "\\frac{y + 4}{x + 2}",
+            "(y+4)/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 4}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y - 4}{x - 3}",
+            "(y - 4)/(x - 3)",
+            "y - 4/(x - 3)",
+            "(y - 4)/x - 3",
+            "\\frac{y - 4}{x - 3}",
+            "(y-4)/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y - 4}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        }
+      }
+    },
+    "CB_103": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4}{x - 3}",
+            "4/(x - 3)",
+            "4/x - 3",
+            "\\frac{4}{x - 3}",
+            "4/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{4}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3}{x - 4}",
+            "3/(x - 4)",
+            "3/x - 4",
+            "\\frac{3}{x - 4}",
+            "3/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{3}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 3}{x + 3}",
+            "(x - 3)/(x + 3)",
+            "x - 3/(x + 3)",
+            "(x - 3)/x + 3",
+            "\\frac{x - 3}{x + 3}",
+            "(x-3)/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 3}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 7}{x + 7}",
+            "(x - 7)/(x + 7)",
+            "x - 7/(x + 7)",
+            "(x - 7)/x + 7",
+            "\\frac{x - 7}{x + 7}",
+            "(x-7)/(x+7)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 7}{x + 7}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 4}{2}",
+            "(x - 4)/2",
+            "x - 4/2",
+            "\\frac{x - 4}{2}",
+            "(x-4)/2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 4}{2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 3}{4}",
+            "(x - 3)/4",
+            "x - 3/4",
+            "\\frac{x - 3}{4}",
+            "(x-3)/4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 3}{4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x + 5}",
+            "x/(x + 5)",
+            "x/x + 5",
+            "\\frac{x}{x + 5}",
+            "x/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 2}",
+            "x/(x - 2)",
+            "x/x - 2",
+            "\\frac{x}{x - 2}",
+            "x/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 4}{x + 4}",
+            "(x - 4)/(x + 4)",
+            "x - 4/(x + 4)",
+            "(x - 4)/x + 4",
+            "\\frac{x - 4}{x + 4}",
+            "(x-4)/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 4}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 2}{x - 2}",
+            "(x + 2)/(x - 2)",
+            "x + 2/(x - 2)",
+            "(x + 2)/x - 2",
+            "\\frac{x + 2}{x - 2}",
+            "(x+2)/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 2}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3}{x - 2}",
+            "3/(x - 2)",
+            "3/x - 2",
+            "\\frac{3}{x - 2}",
+            "3/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{3}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4}{x + 4}",
+            "4/(x + 4)",
+            "4/x + 4",
+            "\\frac{4}{x + 4}",
+            "4/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{4}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 4}{x - 4}",
+            "(x + 4)/(x - 4)",
+            "x + 4/(x - 4)",
+            "(x + 4)/x - 4",
+            "\\frac{x + 4}{x - 4}",
+            "(x+4)/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 4}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 5}{x - 5}",
+            "(x + 5)/(x - 5)",
+            "x + 5/(x - 5)",
+            "(x + 5)/x - 5",
+            "\\frac{x + 5}{x - 5}",
+            "(x+5)/(x-5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 5}{x - 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 6}",
+            "-(1)/(x + 6)",
+            "-1/(x + 6)",
+            "-1/x + 6",
+            "-\\frac{1}{x + 6}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 6}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 3}",
+            "-(1)/(x + 3)",
+            "-1/(x + 3)",
+            "-1/x + 3",
+            "-\\frac{1}{x + 3}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 2}{x + 4}",
+            "(y + 2)/(x + 4)",
+            "y + 2/(x + 4)",
+            "(y + 2)/x + 4",
+            "\\frac{y + 2}{x + 4}",
+            "(y+2)/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 2}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 5}{x - 2}",
+            "(y + 5)/(x - 2)",
+            "y + 5/(x - 2)",
+            "(y + 5)/x - 2",
+            "\\frac{y + 5}{x - 2}",
+            "(y+5)/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 5}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 4}{x + 2}",
+            "(y + 4)/(x + 2)",
+            "y + 4/(x + 2)",
+            "(y + 4)/x + 2",
+            "\\frac{y + 4}{x + 2}",
+            "(y+4)/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 4}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y - 4}{x - 3}",
+            "(y - 4)/(x - 3)",
+            "y - 4/(x - 3)",
+            "(y - 4)/x - 3",
+            "\\frac{y - 4}{x - 3}",
+            "(y-4)/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y - 4}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        }
+      }
+    },
+    "RL_104": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5}{x - 3}",
+            "5/(x - 3)",
+            "5/x - 3",
+            "\\frac{5}{x - 3}",
+            "5/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{5}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{2}{x - 4}",
+            "2/(x - 4)",
+            "2/x - 4",
+            "\\frac{2}{x - 4}",
+            "2/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{2}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 6}{x + 6}",
+            "(x - 6)/(x + 6)",
+            "x - 6/(x + 6)",
+            "(x - 6)/x + 6",
+            "\\frac{x - 6}{x + 6}",
+            "(x-6)/(x+6)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 6}{x + 6}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 2}{x + 2}",
+            "(x - 2)/(x + 2)",
+            "x - 2/(x + 2)",
+            "(x - 2)/x + 2",
+            "\\frac{x - 2}{x + 2}",
+            "(x-2)/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 2}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 5}{3}",
+            "(x - 5)/3",
+            "x - 5/3",
+            "\\frac{x - 5}{3}",
+            "(x-5)/3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 5}{3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 2}{5}",
+            "(x - 2)/5",
+            "x - 2/5",
+            "\\frac{x - 2}{5}",
+            "(x-2)/5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 2}{5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x + 2}",
+            "x/(x + 2)",
+            "x/x + 2",
+            "\\frac{x}{x + 2}",
+            "x/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 5}",
+            "x/(x - 5)",
+            "x/x - 5",
+            "\\frac{x}{x - 5}",
+            "x/(x-5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x - 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 5}{x + 5}",
+            "(x - 5)/(x + 5)",
+            "x - 5/(x + 5)",
+            "(x - 5)/x + 5",
+            "\\frac{x - 5}{x + 5}",
+            "(x-5)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 5}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 5}{x - 5}",
+            "(x + 5)/(x - 5)",
+            "x + 5/(x - 5)",
+            "(x + 5)/x - 5",
+            "\\frac{x + 5}{x - 5}",
+            "(x+5)/(x-5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 5}{x - 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{6}{x - 2}",
+            "6/(x - 2)",
+            "6/x - 2",
+            "\\frac{6}{x - 2}",
+            "6/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{6}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5}{x + 4}",
+            "5/(x + 4)",
+            "5/x + 4",
+            "\\frac{5}{x + 4}",
+            "5/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{5}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 3}{x - 3}",
+            "(x + 3)/(x - 3)",
+            "x + 3/(x - 3)",
+            "(x + 3)/x - 3",
+            "\\frac{x + 3}{x - 3}",
+            "(x+3)/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 3}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 6}{x - 6}",
+            "(x + 6)/(x - 6)",
+            "x + 6/(x - 6)",
+            "(x + 6)/x - 6",
+            "\\frac{x + 6}{x - 6}",
+            "(x+6)/(x-6)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 6}{x - 6}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 7}",
+            "-(1)/(x + 7)",
+            "-1/(x + 7)",
+            "-1/x + 7",
+            "-\\frac{1}{x + 7}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 7}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 4}",
+            "-(1)/(x + 4)",
+            "-1/(x + 4)",
+            "-1/x + 4",
+            "-\\frac{1}{x + 4}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 3}{x + 5}",
+            "(y + 3)/(x + 5)",
+            "y + 3/(x + 5)",
+            "(y + 3)/x + 5",
+            "\\frac{y + 3}{x + 5}",
+            "(y+3)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 3}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 3}{x - 5}",
+            "(y + 3)/(x - 5)",
+            "y + 3/(x - 5)",
+            "(y + 3)/x - 5",
+            "\\frac{y + 3}{x - 5}",
+            "(y+3)/(x-5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 3}{x - 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 4}{x + 3}",
+            "(y + 4)/(x + 3)",
+            "y + 4/(x + 3)",
+            "(y + 4)/x + 3",
+            "\\frac{y + 4}{x + 3}",
+            "(y+4)/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 4}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y - 2}{x - 4}",
+            "(y - 2)/(x - 4)",
+            "y - 2/(x - 4)",
+            "(y - 2)/x - 4",
+            "\\frac{y - 2}{x - 4}",
+            "(y-2)/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y - 2}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        }
+      }
+    },
+    "CB_104": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5}{x - 3}",
+            "5/(x - 3)",
+            "5/x - 3",
+            "\\frac{5}{x - 3}",
+            "5/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{5}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{2}{x - 4}",
+            "2/(x - 4)",
+            "2/x - 4",
+            "\\frac{2}{x - 4}",
+            "2/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{2}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 6}{x + 6}",
+            "(x - 6)/(x + 6)",
+            "x - 6/(x + 6)",
+            "(x - 6)/x + 6",
+            "\\frac{x - 6}{x + 6}",
+            "(x-6)/(x+6)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 6}{x + 6}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 2}{x + 2}",
+            "(x - 2)/(x + 2)",
+            "x - 2/(x + 2)",
+            "(x - 2)/x + 2",
+            "\\frac{x - 2}{x + 2}",
+            "(x-2)/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 2}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 5}{3}",
+            "(x - 5)/3",
+            "x - 5/3",
+            "\\frac{x - 5}{3}",
+            "(x-5)/3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 5}{3}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 2}{5}",
+            "(x - 2)/5",
+            "x - 2/5",
+            "\\frac{x - 2}{5}",
+            "(x-2)/5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 2}{5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x + 2}",
+            "x/(x + 2)",
+            "x/x + 2",
+            "\\frac{x}{x + 2}",
+            "x/(x+2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x + 2}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 5}",
+            "x/(x - 5)",
+            "x/x - 5",
+            "\\frac{x}{x - 5}",
+            "x/(x-5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x}{x - 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x - 5}{x + 5}",
+            "(x - 5)/(x + 5)",
+            "x - 5/(x + 5)",
+            "(x - 5)/x + 5",
+            "\\frac{x - 5}{x + 5}",
+            "(x-5)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x - 5}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 5}{x - 5}",
+            "(x + 5)/(x - 5)",
+            "x + 5/(x - 5)",
+            "(x + 5)/x - 5",
+            "\\frac{x + 5}{x - 5}",
+            "(x+5)/(x-5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử bằng cách đặt nhân tử chung hoặc dùng hằng đẳng thức. Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 5}{x - 5}. b) LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước phân tích trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{6}{x - 2}",
+            "6/(x - 2)",
+            "6/x - 2",
+            "\\frac{6}{x - 2}",
+            "6/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{6}{x - 2}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5}{x + 4}",
+            "5/(x + 4)",
+            "5/x + 4",
+            "\\frac{5}{x + 4}",
+            "5/(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{5}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 3}{x - 3}",
+            "(x + 3)/(x - 3)",
+            "x + 3/(x - 3)",
+            "(x + 3)/x - 3",
+            "\\frac{x + 3}{x - 3}",
+            "(x+3)/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 3}{x - 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 6}{x - 6}",
+            "(x + 6)/(x - 6)",
+            "x + 6/(x - 6)",
+            "(x + 6)/x - 6",
+            "\\frac{x + 6}{x - 6}",
+            "(x+6)/(x-6)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{x + 6}{x - 6}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 7}",
+            "-(1)/(x + 7)",
+            "-1/(x + 7)",
+            "-1/x + 7",
+            "-\\frac{1}{x + 7}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 7}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{1}{x + 4}",
+            "-(1)/(x + 4)",
+            "-1/(x + 4)",
+            "-1/x + 4",
+            "-\\frac{1}{x + 4}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: -\\dfrac{1}{x + 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 3}{x + 5}",
+            "(y + 3)/(x + 5)",
+            "y + 3/(x + 5)",
+            "(y + 3)/x + 5",
+            "\\frac{y + 3}{x + 5}",
+            "(y+3)/(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 3}{x + 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 3}{x - 5}",
+            "(y + 3)/(x - 5)",
+            "y + 3/(x - 5)",
+            "(y + 3)/x - 5",
+            "\\frac{y + 3}{x - 5}",
+            "(y+3)/(x-5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 3}{x - 5}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y + 4}{x + 3}",
+            "(y + 4)/(x + 3)",
+            "y + 4/(x + 3)",
+            "(y + 4)/x + 3",
+            "\\frac{y + 4}{x + 3}",
+            "(y+4)/(x+3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y + 4}{x + 3}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{y - 2}{x - 4}",
+            "(y - 2)/(x - 4)",
+            "y - 2/(x - 4)",
+            "(y - 2)/x - 4",
+            "\\frac{y - 2}{x - 4}",
+            "(y-2)/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích tử và mẫu thành nhân tử (đặt nhân tử chung, hằng đẳng thức, hoặc đổi dấu mẫu số khi cần). Ý 2 (0.25đ): Chia cả tử và mẫu cho nhân tử chung khác không, rút gọn về phân thức tối giản: \\dfrac{y - 2}{x - 4}. b) LƯU Ý TRỪ ĐIỂM: Quên đổi dấu mẫu ở các ý có dấu trừ trước phân thức trừ 0.25đ; Chưa rút gọn triệt để trừ 0.125đ."
+        }
+      }
+    }
+  }
+}

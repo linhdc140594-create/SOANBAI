@@ -1,0 +1,668 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "Kiểm tra định kỳ",
+    "period": "Tuần 08 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_08_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.26,
+        "y0": 4.33,
+        "x1": 20.86,
+        "y1": 4.95
+      },
+      "2": {
+        "x0": 18.26,
+        "y0": 5.04,
+        "x1": 20.86,
+        "y1": 5.66
+      },
+      "3": {
+        "x0": 18.26,
+        "y0": 5.75,
+        "x1": 20.86,
+        "y1": 6.37
+      },
+      "4": {
+        "x0": 18.26,
+        "y0": 6.47,
+        "x1": 20.86,
+        "y1": 7.09
+      },
+      "5": {
+        "x0": 18.26,
+        "y0": 7.18,
+        "x1": 20.86,
+        "y1": 7.8
+      },
+      "6": {
+        "x0": 18.58,
+        "y0": 7.89,
+        "x1": 21.18,
+        "y1": 8.51
+      },
+      "7": {
+        "x0": 18.26,
+        "y0": 8.61,
+        "x1": 20.86,
+        "y1": 9.23
+      },
+      "8": {
+        "x0": 18.26,
+        "y0": 9.32,
+        "x1": 20.86,
+        "y1": 9.94
+      },
+      "9": {
+        "x0": 18.26,
+        "y0": 10.03,
+        "x1": 20.86,
+        "y1": 10.65
+      },
+      "10": {
+        "x0": 19.27,
+        "y0": 10.74,
+        "x1": 21.87,
+        "y1": 11.36
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "6"
+          ],
+          "2": [
+            "3"
+          ],
+          "3": [
+            "2"
+          ],
+          "4": [
+            "8"
+          ],
+          "5": [
+            "3000"
+          ],
+          "6": [
+            "3y"
+          ],
+          "7": [
+            "5x^2 y^2",
+            "5x^2y^2"
+          ],
+          "8": [
+            "100^\\circ",
+            "100"
+          ],
+          "9": [
+            "65^\\circ",
+            "65"
+          ],
+          "10": [
+            "140000",
+            "140000 đ",
+            "140.000",
+            "140 000"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-x^2 + 3x",
+            "3x - x^2"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng $3x^3 - 6x^2 + 3x - 3x^3 + 5x^2$. Ý 2 (0.25đ): Thu gọn đúng $-x^2 + 3x$. LƯU Ý: Sai dấu ở bước khai triển trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "6x + 18",
+            "18 + 6x",
+            "6(x+3)"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng $(x^2 + 6x + 9) - (x^2 - 9)$. Ý 2 (0.25đ): Thu gọn đúng $6x + 18$. LƯU Ý: Sai hằng đẳng thức trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2 y^2 - 2xy + 1",
+            "3x^2y^2 - 2xy + 1"
+          ],
+          "description": "Ý 1 (0.25đ): Thực hiện chia từng hạng tử. Ý 2 (0.25đ): Kết quả đúng $3x^2 y^2 - 2xy + 1$. LƯU Ý: Thiếu hạng tử +1 ở cuối trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-10"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng $(x^2 + 5x - 2x - 10) - (x^2 + 3x)$. Ý 2 (0.25đ): Thu gọn đúng $-10$. LƯU Ý: Sai dấu khi bỏ ngoặc trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -2",
+            "-2"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển và thu gọn vế trái thành $-8x = 16$. Ý 2 (0.25đ): Tìm được $x = -2$. LƯU Ý: Sai dấu khi chuyển vế trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5 hoặc x = -2/3",
+            "x=5, x=-2/3",
+            "5; -2/3",
+            "x \\in \\{5; -2/3\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt nhân tử chung $(x - 5)(3x + 2) = 0$. Ý 2 (0.25đ): Tìm được $x = 5$ hoặc $x = -2/3$. LƯU Ý: Thiếu 1 nghiệm trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3 hoặc x = -7",
+            "x=3, x=-7",
+            "3; -7",
+            "x \\in \\{3; -7\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Phân tích thành $(x - 3)(x + 7) = 0$. Ý 2 (0.25đ): Tìm được $x = 3$ hoặc $x = -7$. LƯU Ý: Thiếu 1 nghiệm trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5 hoặc x = -2",
+            "x=5, x=-2",
+            "5; -2",
+            "x \\in \\{5; -2\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp $2x - 3 = 7$ hoặc $2x - 3 = -7$. Ý 2 (0.25đ): Tìm được $x = 5$ hoặc $x = -2$. LƯU Ý: Chỉ xét 1 trường hợp trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "ABDC là hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.25đ): Nêu được M là trung điểm AD. Ý 2 (0.25đ): Nêu được M là trung điểm BC. Ý 3 (0.5đ): Kết luận ABDC là hình bình hành. Ý 4 (0.25đ): Có góc A vuông nên là hình chữ nhật. LƯU Ý: Thiếu lý do góc vuông trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "AMCE là hình thoi"
+          ],
+          "description": "Ý 1 (0.5đ): Nêu được AC vuông góc ME tại H và H là trung điểm ME. Ý 2 (0.25đ): Chứng minh H là trung điểm AC. Ý 3 (0.25đ): Kết luận AMCE là hình bình hành. Ý 4 (0.25đ): Có 2 đường chéo vuông góc nên là hình thoi. LƯU Ý: Thiếu chứng minh H là trung điểm AC trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "min A = 2021 khi x = 3",
+            "2021",
+            "GTNN là 2021 tại x = 3"
+          ],
+          "description": "Ý 1 (0.5đ): Biến đổi $A = (x - 3)^2 + 2021$. Ý 2 (0.25đ): Lập luận $A \\ge 2021$. Ý 3 (0.25đ): Kết luận min A = 2021 khi x = 3. LƯU Ý: Thiếu điều kiện dấu bằng xảy ra trừ 0.25đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "7"
+          ],
+          "2": [
+            "4"
+          ],
+          "3": [
+            "10"
+          ],
+          "4": [
+            "10"
+          ],
+          "5": [
+            "5000"
+          ],
+          "6": [
+            "3y"
+          ],
+          "7": [
+            "3x^2 y^2",
+            "3x^2y^2"
+          ],
+          "8": [
+            "105^\\circ",
+            "105"
+          ],
+          "9": [
+            "70^\\circ",
+            "70"
+          ],
+          "10": [
+            "126000",
+            "126000 đ",
+            "126.000",
+            "126 000"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-2x^2 + 4x",
+            "4x - 2x^2"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng. Ý 2 (0.25đ): Thu gọn đúng $-2x^2 + 4x$."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "8x + 32",
+            "32 + 8x",
+            "8(x+4)"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng. Ý 2 (0.25đ): Thu gọn đúng $8x + 32$."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2 y^2 - 2xy + 1",
+            "3x^2y^2 - 2xy + 1"
+          ],
+          "description": "Ý 1 (0.25đ): Thực hiện chia. Ý 2 (0.25đ): Kết quả đúng $3x^2 y^2 - 2xy + 1$."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-21"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng. Ý 2 (0.25đ): Thu gọn đúng $-21$."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -2",
+            "-2"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển và thu gọn vế trái thành $-9x = 18$. Ý 2 (0.25đ): Tìm được $x = -2$."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4 hoặc x = -3/2",
+            "x=4, x=-1.5",
+            "4; -3/2",
+            "x \\in \\{4; -3/2\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt nhân tử chung $(x - 4)(2x + 3) = 0$. Ý 2 (0.25đ): Tìm được $x = 4$ hoặc $x = -3/2$."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1 hoặc x = -7",
+            "x=1, x=-7",
+            "1; -7",
+            "x \\in \\{1; -7\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Phân tích thành $(x - 1)(x + 7) = 0$. Ý 2 (0.25đ): Tìm được $x = 1$ hoặc $x = -7$."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7 hoặc x = -2",
+            "x=7, x=-2",
+            "7; -2",
+            "x \\in \\{7; -2\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp $2x - 5 = \\pm 9$. Ý 2 (0.25đ): Tìm được $x = 7$ hoặc $x = -2$."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "ABKC là hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.25đ): Nêu được M là trung điểm AK. Ý 2 (0.25đ): Nêu được M là trung điểm BC. Ý 3 (0.5đ): Kết luận ABKC là hình bình hành. Ý 4 (0.25đ): Có góc A vuông nên là hình chữ nhật."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "AMBF là hình thoi"
+          ],
+          "description": "Ý 1 (0.5đ): Nêu được AB vuông góc MF tại I và I là trung điểm MF. Ý 2 (0.25đ): Chứng minh I là trung điểm AB. Ý 3 (0.25đ): Kết luận AMBF là hình bình hành. Ý 4 (0.25đ): Có 2 đường chéo vuông góc nên là hình thoi."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "min B = 2024 khi x = 4",
+            "2024",
+            "GTNN là 2024 tại x = 4"
+          ],
+          "description": "Ý 1 (0.5đ): Biến đổi $B = (x - 4)^2 + 2024$. Ý 2 (0.25đ): Lập luận $B \\ge 2024$. Ý 3 (0.25đ): Kết luận min B = 2024 khi x = 4."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "8"
+          ],
+          "2": [
+            "4"
+          ],
+          "3": [
+            "12"
+          ],
+          "4": [
+            "12"
+          ],
+          "5": [
+            "7000"
+          ],
+          "6": [
+            "3y"
+          ],
+          "7": [
+            "6x^2 y^2",
+            "6x^2y^2"
+          ],
+          "8": [
+            "110^\\circ",
+            "110"
+          ],
+          "9": [
+            "75^\\circ",
+            "75"
+          ],
+          "10": [
+            "169000",
+            "169000 đ",
+            "169.000",
+            "169 000"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-2x^2 + 4x",
+            "4x - 2x^2"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng. Ý 2 (0.25đ): Thu gọn đúng $-2x^2 + 4x$."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "10x + 50",
+            "50 + 10x",
+            "10(x+5)"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng. Ý 2 (0.25đ): Thu gọn đúng $10x + 50$."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2 y^2 - 2xy + 1",
+            "3x^2y^2 - 2xy + 1"
+          ],
+          "description": "Ý 1 (0.25đ): Thực hiện chia. Ý 2 (0.25đ): Kết quả đúng $3x^2 y^2 - 2xy + 1$."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-24"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng. Ý 2 (0.25đ): Thu gọn đúng $-24$."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -2",
+            "-2"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển và thu gọn vế trái thành $-8x = 16$. Ý 2 (0.25đ): Tìm được $x = -2$."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3 hoặc x = -3/4",
+            "x=3, x=-0.75",
+            "3; -3/4",
+            "x \\in \\{3; -3/4\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt nhân tử chung $(x - 3)(4x + 3) = 0$. Ý 2 (0.25đ): Tìm được $x = 3$ hoặc $x = -3/4$."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2 hoặc x = -10",
+            "x=2, x=-10",
+            "2; -10",
+            "x \\in \\{2; -10\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Phân tích thành $(x - 2)(x + 10) = 0$. Ý 2 (0.25đ): Tìm được $x = 2$ hoặc $x = -10$."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3 hoặc x = -2",
+            "x=3, x=-2",
+            "3; -2",
+            "x \\in \\{3; -2\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp $2x - 1 = \\pm 5$. Ý 2 (0.25đ): Tìm được $x = 3$ hoặc $x = -2$."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "MNQP là hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.25đ): Nêu được I là trung điểm MQ. Ý 2 (0.25đ): Nêu được I là trung điểm NP. Ý 3 (0.5đ): Kết luận MNQP là hình bình hành. Ý 4 (0.25đ): Có góc M vuông nên là hình chữ nhật."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "MIPK là hình thoi"
+          ],
+          "description": "Ý 1 (0.5đ): Nêu được MP vuông góc IK tại H và H là trung điểm IK. Ý 2 (0.25đ): Chứng minh H là trung điểm MP. Ý 3 (0.25đ): Kết luận MIPK là hình bình hành. Ý 4 (0.25đ): Có 2 đường chéo vuông góc nên là hình thoi."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "min C = 2025 khi x = 5",
+            "2025",
+            "GTNN là 2025 tại x = 5"
+          ],
+          "description": "Ý 1 (0.5đ): Biến đổi $C = (x - 5)^2 + 2025$. Ý 2 (0.25đ): Lập luận $C \\ge 2025$. Ý 3 (0.25đ): Kết luận min C = 2025 khi x = 5."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "5"
+          ],
+          "2": [
+            "3"
+          ],
+          "3": [
+            "14"
+          ],
+          "4": [
+            "14"
+          ],
+          "5": [
+            "1000"
+          ],
+          "6": [
+            "3y"
+          ],
+          "7": [
+            "4x^2 y^2",
+            "4x^2y^2"
+          ],
+          "8": [
+            "95^\\circ",
+            "95"
+          ],
+          "9": [
+            "80^\\circ",
+            "80"
+          ],
+          "10": [
+            "148000",
+            "148000 đ",
+            "148.000",
+            "148 000"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-2x^2 + 6x",
+            "6x - 2x^2"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng. Ý 2 (0.25đ): Thu gọn đúng $-2x^2 + 6x$."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "4x + 8",
+            "8 + 4x",
+            "4(x+2)"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng. Ý 2 (0.25đ): Thu gọn đúng $4x + 8$."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2 y^2 - 2xy + 1",
+            "3x^2y^2 - 2xy + 1"
+          ],
+          "description": "Ý 1 (0.25đ): Thực hiện chia. Ý 2 (0.25đ): Kết quả đúng $3x^2 y^2 - 2xy + 1$."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-40"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển đúng. Ý 2 (0.25đ): Thu gọn đúng $-40$."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -2",
+            "-2"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển và thu gọn vế trái thành $-10x = 20$. Ý 2 (0.25đ): Tìm được $x = -2$."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2 hoặc x = -2/5",
+            "x=2, x=-0.4",
+            "2; -2/5",
+            "x \\in \\{2; -2/5\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt nhân tử chung $(x - 2)(5x + 2) = 0$. Ý 2 (0.25đ): Tìm được $x = 2$ hoặc $x = -2/5$."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 6 hoặc x = -8",
+            "x=6, x=-8",
+            "6; -8",
+            "x \\in \\{6; -8\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Phân tích thành $(x - 6)(x + 8) = 0$. Ý 2 (0.25đ): Tìm được $x = 6$ hoặc $x = -8$."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5 hoặc x = 2",
+            "x=5, x=2",
+            "5; 2",
+            "x \\in \\{5; 2\\}"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp $2x - 7 = \\pm 3$. Ý 2 (0.25đ): Tìm được $x = 5$ hoặc $x = 2$."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "DEKF là hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.25đ): Nêu được M là trung điểm DK. Ý 2 (0.25đ): Nêu được M là trung điểm EF. Ý 3 (0.5đ): Kết luận DEKF là hình bình hành. Ý 4 (0.25đ): Có góc D vuông nên là hình chữ nhật."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DMEP là hình thoi"
+          ],
+          "description": "Ý 1 (0.5đ): Nêu được DE vuông góc MP tại I và I là trung điểm MP. Ý 2 (0.25đ): Chứng minh I là trung điểm DE. Ý 3 (0.25đ): Kết luận DMEP là hình bình hành. Ý 4 (0.25đ): Có 2 đường chéo vuông góc nên là hình thoi."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "min D = 2026 khi x = 2",
+            "2026",
+            "GTNN là 2026 tại x = 2"
+          ],
+          "description": "Ý 1 (0.5đ): Biến đổi $D = (x - 2)^2 + 2026$. Ý 2 (0.25đ): Lập luận $D \\ge 2026$. Ý 3 (0.25đ): Kết luận min D = 2026 khi x = 2."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "exam_info": {
+    "subject": "Toán 6",
+    "topic": "Thứ tự thực hiện các phép tính",
+    "period": "Tuần 04 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_04_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.8,
+    "table_right_border": 578.8,
+    "score_box": {
+      "rect": [
+        18.0,
+        106.0,
+        120.0,
+        148.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.0,
+        106.0,
+        578.0,
+        148.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "D",
+          "3": "A",
+          "4": "C",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "42"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện: Lũy thừa -> Nhân, chia -> Cộng, trừ.\n- Ý 1 (0.3đ): Tính đúng lũy thừa 2^3 = 8 và phép chia 15 : 3 = 5, được: 45 + 5 - 8.\n- Ý 2 (0.325đ): Thực hiện phép cộng trừ từ trái sang phải: 50 - 8 = 42."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "3000",
+            "3.000",
+            "3 000"
+          ],
+          "description": "Hướng dẫn giải: Tính hợp lý áp dụng tính chất phân phối: a.b + a.c = a.(b + c).\n- Ý 1 (0.3đ): Đặt thừa số chung 36: 36 . (45 + 55) - 600 = 36 . 100 - 600. (Chấp nhận tính trực tiếp: 1620 + 1980 - 600).\n- Ý 2 (0.325đ): Tính ra kết quả: 3600 - 600 = 3000."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "6"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện trong ngoặc tròn trước, rồi đến ngoặc vuông.\n- Ý 1 (0.3đ): Trong ngoặc tròn: tính lũy thừa 2^3 = 8, nhân 8 . 2 = 16, trừ 50 - 16 = 34.\n- Ý 2 (0.325đ): Trong ngoặc vuông: 54 - 34 = 20. Thực hiện phép chia: 120 : 20 = 6."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "2"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện từ ngoặc tròn () -> ngoặc vuông [] -> ngoặc nhọn {}.\n- Ý 1 (0.3đ): Trong ngoặc tròn (8 - 3)^2 = 5^2 = 25. Trong ngoặc vuông: 65 + 25 = 90.\n- Ý 2 (0.325đ): Trong ngoặc nhọn: 170 - 90 = 80. Thực hiện phép chia: 160 : 80 = 2."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "7",
+            "x = 7",
+            "x=7"
+          ],
+          "description": "Hướng dẫn giải: Tìm số tự nhiên x dạng a + b(x - c) = d.\n- Ý 1 (0.3đ): Coi 3(x - 2) là số hạng: 3(x - 2) = 40 - 25 = 15. Tìm x - 2 = 15 : 3 = 5.\n- Ý 2 (0.325đ): Tìm x = 5 + 2 = 7 và kết luận."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "15",
+            "x = 15",
+            "x=15"
+          ],
+          "description": "Hướng dẫn giải: Tìm x có dấu ngoặc vuông và tròn.\n- Ý 1 (0.3đ): Coi [45 - (x - 5)] là số trừ: 45 - (x - 5) = 120 - 85 = 35. Coi x - 5 là số trừ: x - 5 = 45 - 35 = 10.\n- Ý 2 (0.325đ): Tìm x = 10 + 5 = 15 và kết luận."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "3",
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Hướng dẫn giải: Tìm x ở số mũ: a . b^x - c = d.\n- Ý 1 (0.3đ): Chuyển vế: 3 . 2^x = 19 + 5 = 24 => 2^x = 24 : 3 = 8.\n- Ý 2 (0.325đ): Đưa về cùng cơ số: 2^x = 2^3 => x = 3 và kết luận."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "12",
+            "x = 12",
+            "x=12"
+          ],
+          "description": "Hướng dẫn giải: Tìm x có lũy thừa: a(x + b) - c^d = e.\n- Ý 1 (0.3đ): Tính lũy thừa 3^3 = 27, chuyển vế: 2(x + 7) = 11 + 27 = 38 => x + 7 = 38 : 2 = 19.\n- Ý 2 (0.325đ): Tìm x = 19 - 7 = 12 và kết luận."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "(5 . 12000 + 3 . 6000 + 35000) - 15000",
+            "(5*12000 + 3*6000 + 35000) - 15000",
+            "5*12000 + 3*6000 + 35000 - 15000",
+            "5 . 12000 + 3 . 6000 + 35000 - 15000",
+            "98000",
+            "98.000"
+          ],
+          "description": "Hướng dẫn giải: Viết biểu thức tính số tiền bạn An phải trả.\n- Ý 1 (0.75đ): Viết đúng tổng giá trị hàng mua trước giảm: 5 . 12000 + 3 . 6000 + 35000.\n- Ý 2 (0.5đ): Trừ đi 15000 đồng giảm giá: (5 . 12000 + 3 . 6000 + 35000) - 15000. (Chấp nhận không đóng ngoặc: 5 . 12000 + 3 . 6000 + 35000 - 15000)."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "98000",
+            "98.000",
+            "98 000",
+            "98k",
+            "98000 đồng",
+            "98.000 đồng",
+            "98 000 đồng"
+          ],
+          "description": "Hướng dẫn giải: Tính số tiền thực tế bạn An phải trả.\n- Ý 1 (0.5đ): Tính tổng tiền mua: 5 . 12000 + 3 . 6000 + 35000 = 60000 + 18000 + 35000 = 113000 (đồng).\n- Ý 2 (0.25đ): Lập luận điều kiện: Vì 113000 >= 100000 nên An được giảm 15000 đồng.\n- Ý 3 (0.5đ): Tính số tiền thực tế phải trả: 113000 - 15000 = 98000 (đồng) và ghi rõ đáp số."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "A",
+          "3": "D",
+          "4": "B",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "52"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện: Lũy thừa -> Nhân, chia -> Cộng, trừ.\n- Ý 1 (0.3đ): Tính đúng lũy thừa 3^2 = 9 và phép chia 24 : 4 = 6, được: 55 + 6 - 9.\n- Ý 2 (0.325đ): Thực hiện phép cộng trừ từ trái sang phải: 61 - 9 = 52."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "4000",
+            "4.000",
+            "4 000"
+          ],
+          "description": "Hướng dẫn giải: Tính hợp lý áp dụng tính chất phân phối: a.b + a.c = a.(b + c).\n- Ý 1 (0.3đ): Đặt thừa số chung 45: 45 . (37 + 63) - 500 = 45 . 100 - 500. (Chấp nhận tính trực tiếp: 1665 + 2835 - 500).\n- Ý 2 (0.325đ): Tính ra kết quả: 4500 - 500 = 4000."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "5"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện trong ngoặc tròn trước, rồi đến ngoặc vuông.\n- Ý 1 (0.3đ): Trong ngoặc tròn: tính lũy thừa 3^2 = 9, nhân 9 . 2 = 18, trừ 40 - 18 = 22.\n- Ý 2 (0.325đ): Trong ngoặc vuông: 50 - 22 = 28. Thực hiện phép chia: 140 : 28 = 5."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "3"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện từ ngoặc tròn () -> ngoặc vuông [] -> ngoặc nhọn {}.\n- Ý 1 (0.3đ): Trong ngoặc tròn (8 - 3)^2 = 5^2 = 25. Trong ngoặc vuông: 95 + 25 = 120.\n- Ý 2 (0.325đ): Trong ngoặc nhọn: 200 - 120 = 80. Thực hiện phép chia: 240 : 80 = 3."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "8",
+            "x = 8",
+            "x=8"
+          ],
+          "description": "Hướng dẫn giải: Tìm số tự nhiên x dạng a + b(x - c) = d.\n- Ý 1 (0.3đ): Tìm 4(x - 3) = 55 - 35 = 20 => x - 3 = 20 : 4 = 5.\n- Ý 2 (0.325đ): Tìm x = 5 + 3 = 8 và kết luận."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "23",
+            "x = 23",
+            "x=23"
+          ],
+          "description": "Hướng dẫn giải: Tìm x có dấu ngoặc vuông và tròn.\n- Ý 1 (0.3đ): 55 - (x - 8) = 130 - 90 = 40 => x - 8 = 55 - 40 = 15.\n- Ý 2 (0.325đ): Tìm x = 15 + 8 = 23 và kết luận."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "3",
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Hướng dẫn giải: Tìm x ở số mũ: 2 . 3^x - 5 = 49.\n- Ý 1 (0.3đ): 2 . 3^x = 49 + 5 = 54 => 3^x = 54 : 2 = 27.\n- Ý 2 (0.325đ): Đưa về cùng cơ số: 3^x = 3^3 => x = 3 và kết luận."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "8",
+            "x = 8",
+            "x=8"
+          ],
+          "description": "Hướng dẫn giải: Tìm x có lũy thừa: 3(x + 5) - 2^4 = 23.\n- Ý 1 (0.3đ): Tính 2^4 = 16. Chuyển vế: 3(x + 5) = 23 + 16 = 39 => x + 5 = 39 : 3 = 13.\n- Ý 2 (0.325đ): Tìm x = 13 - 5 = 8 và kết luận."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "(4 . 18000 + 2 . 15000 + 8000) - 10000",
+            "(4*18000 + 2*15000 + 8000) - 10000",
+            "4*18000 + 2*15000 + 8000 - 10000",
+            "4 . 18000 + 2 . 15000 + 8000 - 10000",
+            "100000",
+            "100.000"
+          ],
+          "description": "Hướng dẫn giải: Viết biểu thức tính số tiền bạn Bình phải trả.\n- Ý 1 (0.75đ): Viết đúng tổng giá trị hàng mua trước giảm: 4 . 18000 + 2 . 15000 + 8000.\n- Ý 2 (0.5đ): Trừ đi 10000 đồng giảm giá: (4 . 18000 + 2 . 15000 + 8000) - 10000. (Chấp nhận không đóng ngoặc: 4 . 18000 + 2 . 15000 + 8000 - 10000)."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "100000",
+            "100.000",
+            "100 000",
+            "100k",
+            "100000 đồng",
+            "100.000 đồng",
+            "100 000 đồng"
+          ],
+          "description": "Hướng dẫn giải: Tính số tiền thực tế bạn Bình phải trả.\n- Ý 1 (0.5đ): Tính tổng tiền mua: 4 . 18000 + 2 . 15000 + 8000 = 72000 + 30000 + 8000 = 110000 (đồng).\n- Ý 2 (0.25đ): Lập luận điều kiện: Vì 110000 >= 100000 nên Bình được giảm 10000 đồng.\n- Ý 3 (0.5đ): Tính số tiền thực tế phải trả: 110000 - 10000 = 100000 (đồng) và kết luận/đáp số."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "D",
+          "2": "A",
+          "3": "B",
+          "4": "C",
+          "5": "D"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "58"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện: Lũy thừa -> Nhân, chia -> Cộng, trừ.\n- Ý 1 (0.3đ): Tính đúng lũy thừa 2^4 = 16 và phép chia 18 : 2 = 9, được: 65 + 9 - 16.\n- Ý 2 (0.325đ): Thực hiện phép cộng trừ từ trái sang phải: 74 - 16 = 58."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "5000",
+            "5.000",
+            "5 000"
+          ],
+          "description": "Hướng dẫn giải: Tính hợp lý áp dụng tính chất phân phối: a.b + a.c = a.(b + c).\n- Ý 1 (0.3đ): Đặt thừa số chung 54: 54 . (38 + 62) - 400 = 54 . 100 - 400. (Chấp nhận tính trực tiếp: 2052 + 3348 - 400).\n- Ý 2 (0.325đ): Tính ra kết quả: 5400 - 400 = 5000."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "5"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện trong ngoặc tròn trước, rồi đến ngoặc vuông.\n- Ý 1 (0.3đ): Trong ngoặc tròn: tính lũy thừa 2^3 = 8, nhân 8 . 2 = 16, trừ 42 - 16 = 26.\n- Ý 2 (0.325đ): Trong ngoặc vuông: 58 - 26 = 32. Thực hiện phép chia: 160 : 32 = 5."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "4"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện từ ngoặc tròn () -> ngoặc vuông [] -> ngoặc nhọn {}.\n- Ý 1 (0.3đ): Trong ngoặc tròn (11 - 6)^2 = 5^2 = 25. Trong ngoặc vuông: 75 + 25 = 100.\n- Ý 2 (0.325đ): Trong ngoặc nhọn: 180 - 100 = 80. Thực hiện phép chia: 320 : 80 = 4."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "11",
+            "x = 11",
+            "x=11"
+          ],
+          "description": "Hướng dẫn giải: Tìm số tự nhiên x dạng a + b(x - c) = d.\n- Ý 1 (0.3đ): Tìm 3(x - 4) = 66 - 45 = 21 => x - 4 = 21 : 3 = 7.\n- Ý 2 (0.325đ): Tìm x = 7 + 4 = 11 và kết luận."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "26",
+            "x = 26",
+            "x=26"
+          ],
+          "description": "Hướng dẫn giải: Tìm x có dấu ngoặc vuông và tròn.\n- Ý 1 (0.3đ): 60 - (x - 6) = 150 - 110 = 40 => x - 6 = 60 - 40 = 20.\n- Ý 2 (0.325đ): Tìm x = 20 + 6 = 26 và kết luận."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "3",
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Hướng dẫn giải: Tìm x ở số mũ: 4 . 3^x - 7 = 101.\n- Ý 1 (0.3đ): 4 . 3^x = 101 + 7 = 108 => 3^x = 108 : 4 = 27.\n- Ý 2 (0.325đ): Đưa về cùng cơ số: 3^x = 3^3 => x = 3 và kết luận."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "10",
+            "x = 10",
+            "x=10"
+          ],
+          "description": "Hướng dẫn giải: Tìm x có lũy thừa: 5(x + 4) - 2^5 = 38.\n- Ý 1 (0.3đ): Tính 2^5 = 32. Chuyển vế: 5(x + 4) = 38 + 32 = 70 => x + 4 = 70 : 5 = 14.\n- Ý 2 (0.325đ): Tìm x = 14 - 4 = 10 và kết luận."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "(6 . 10000 + 4 . 5000 + 25000) - 15000",
+            "(6*10000 + 4*5000 + 25000) - 15000",
+            "6*10000 + 4*5000 + 25000 - 15000",
+            "6 . 10000 + 4 . 5000 + 25000 - 15000",
+            "90000",
+            "90.000"
+          ],
+          "description": "Hướng dẫn giải: Viết biểu thức tính số tiền bạn Cúc phải trả.\n- Ý 1 (0.75đ): Viết đúng tổng giá trị hàng mua trước giảm: 6 . 10000 + 4 . 5000 + 25000.\n- Ý 2 (0.5đ): Trừ đi 15000 đồng giảm giá: (6 . 10000 + 4 . 5000 + 25000) - 15000. (Chấp nhận không đóng ngoặc: 6 . 10000 + 4 . 5000 + 25000 - 15000)."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "90000",
+            "90.000",
+            "90 000",
+            "90k",
+            "90000 đồng",
+            "90.000 đồng",
+            "90 000 đồng"
+          ],
+          "description": "Hướng dẫn giải: Tính số tiền thực tế bạn Cúc phải trả.\n- Ý 1 (0.5đ): Tính tổng tiền mua: 6 . 10000 + 4 . 5000 + 25000 = 60000 + 20000 + 25000 = 105000 (đồng).\n- Ý 2 (0.25đ): Lập luận điều kiện: Vì 105000 >= 100000 nên Cúc được giảm 15000 đồng.\n- Ý 3 (0.5đ): Tính số tiền thực tế phải trả: 105000 - 15000 = 90000 (đồng) và kết luận/đáp số."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "B",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "71"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện: Lũy thừa -> Nhân, chia -> Cộng, trừ.\n- Ý 1 (0.3đ): Tính đúng lũy thừa 2^3 = 8 và phép chia 32 : 8 = 4, được: 75 + 4 - 8.\n- Ý 2 (0.325đ): Thực hiện phép cộng trừ từ trái sang phải: 79 - 8 = 71."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "2000",
+            "2.000",
+            "2 000"
+          ],
+          "description": "Hướng dẫn giải: Tính hợp lý áp dụng tính chất phân phối: a.b + a.c = a.(b + c).\n- Ý 1 (0.3đ): Đặt thừa số chung 28: 28 . (64 + 36) - 800 = 28 . 100 - 800. (Chấp nhận tính trực tiếp: 1792 + 1008 - 800).\n- Ý 2 (0.325đ): Tính ra kết quả: 2800 - 800 = 2000."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "7"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện trong ngoặc tròn trước, rồi đến ngoặc vuông.\n- Ý 1 (0.3đ): Trong ngoặc tròn: tính lũy thừa 2^4 = 16, nhân 16 . 2 = 32, trừ 50 - 32 = 18.\n- Ý 2 (0.325đ): Trong ngoặc vuông: 48 - 18 = 30. Thực hiện phép chia: 210 : 30 = 7."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "3"
+          ],
+          "description": "Hướng dẫn giải: Thứ tự thực hiện từ ngoặc tròn () -> ngoặc vuông [] -> ngoặc nhọn {}.\n- Ý 1 (0.3đ): Trong ngoặc tròn (7 - 2)^2 = 5^2 = 25. Trong ngoặc vuông: 95 + 25 = 120.\n- Ý 2 (0.325đ): Trong ngoặc nhọn: 220 - 120 = 100. Thực hiện phép chia: 300 : 100 = 3."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "11",
+            "x = 11",
+            "x=11"
+          ],
+          "description": "Hướng dẫn giải: Tìm số tự nhiên x dạng a + b(x - c) = d.\n- Ý 1 (0.3đ): Tìm 4(x - 5) = 74 - 50 = 24 => x - 5 = 24 : 4 = 6.\n- Ý 2 (0.325đ): Tìm x = 6 + 5 = 11 và kết luận."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "40",
+            "x = 40",
+            "x=40"
+          ],
+          "description": "Hướng dẫn giải: Tìm x có dấu ngoặc vuông và tròn.\n- Ý 1 (0.3đ): 70 - (x - 10) = 160 - 120 = 40 => x - 10 = 70 - 40 = 30.\n- Ý 2 (0.325đ): Tìm x = 30 + 10 = 40 và kết luận."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "3",
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Hướng dẫn giải: Tìm x ở số mũ: 5 . 2^x - 12 = 28.\n- Ý 1 (0.3đ): 5 . 2^x = 28 + 12 = 40 => 2^x = 40 : 5 = 8.\n- Ý 2 (0.325đ): Đưa về cùng cơ số: 2^x = 2^3 => x = 3 và kết luận."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "7",
+            "x = 7",
+            "x=7"
+          ],
+          "description": "Hướng dẫn giải: Tìm x có lũy thừa: 4(x + 6) - 5^2 = 27.\n- Ý 1 (0.3đ): Tính 5^2 = 25. Chuyển vế: 4(x + 6) = 27 + 25 = 52 => x + 6 = 52 : 4 = 13.\n- Ý 2 (0.325đ): Tìm x = 13 - 6 = 7 và kết luận."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "(3 . 25000 + 5 . 6000 + 15000) - 20000",
+            "(3*25000 + 5*6000 + 15000) - 20000",
+            "3*25000 + 5*6000 + 15000 - 20000",
+            "3 . 25000 + 5 . 6000 + 15000 - 20000",
+            "100000",
+            "100.000"
+          ],
+          "description": "Hướng dẫn giải: Viết biểu thức tính số tiền bạn Dũng phải trả.\n- Ý 1 (0.75đ): Viết đúng tổng giá trị hàng mua trước giảm: 3 . 25000 + 5 . 6000 + 15000.\n- Ý 2 (0.5đ): Trừ đi 20000 đồng giảm giá: (3 . 25000 + 5 . 6000 + 15000) - 20000. (Chấp nhận không đóng ngoặc: 3 . 25000 + 5 . 6000 + 15000 - 20000)."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "100000",
+            "100.000",
+            "100 000",
+            "100k",
+            "100000 đồng",
+            "100.000 đồng",
+            "100 000 đồng"
+          ],
+          "description": "Hướng dẫn giải: Tính số tiền thực tế bạn Dũng phải trả.\n- Ý 1 (0.5đ): Tính tổng tiền mua: 3 . 25000 + 5 . 6000 + 15000 = 75000 + 30000 + 15000 = 120000 (đồng).\n- Ý 2 (0.25đ): Lập luận điều kiện: Vì 120000 >= 100000 nên Dũng được giảm 20000 đồng.\n- Ý 3 (0.5đ): Tính số tiền thực tế phải trả: 120000 - 20000 = 100000 (đồng) và kết luận/đáp số."
+        }
+      }
+    }
+  }
+}

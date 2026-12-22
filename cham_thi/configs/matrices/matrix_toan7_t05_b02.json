@@ -1,0 +1,668 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "TỔNG ÔN TẬP SỐ HỮU TỈ (CÁC PHÉP TÍNH, TÌM X) & HÌNH HỌC TÍNH GÓC GÃY KHÚC",
+    "period": "Tuần 05 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_05_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "1": {
+        "A": [
+          1.23,
+          7.48
+        ],
+        "B": [
+          6.17,
+          7.48
+        ],
+        "C": [
+          11.12,
+          7.48
+        ],
+        "D": [
+          16.08,
+          7.48
+        ]
+      },
+      "2": {
+        "A": [
+          1.23,
+          9.41
+        ],
+        "B": [
+          6.17,
+          9.41
+        ],
+        "C": [
+          11.12,
+          9.41
+        ],
+        "D": [
+          16.08,
+          9.41
+        ]
+      },
+      "3": {
+        "A": [
+          1.23,
+          11.31
+        ],
+        "B": [
+          6.17,
+          11.31
+        ],
+        "C": [
+          11.12,
+          11.31
+        ],
+        "D": [
+          16.08,
+          11.31
+        ]
+      },
+      "4": {
+        "A": [
+          1.23,
+          12.67
+        ],
+        "B": [
+          6.17,
+          12.67
+        ],
+        "C": [
+          11.13,
+          12.67
+        ],
+        "D": [
+          16.08,
+          12.67
+        ]
+      },
+      "5": {
+        "A": [
+          1.23,
+          13.83
+        ],
+        "B": [
+          6.17,
+          13.83
+        ],
+        "C": [
+          11.12,
+          13.83
+        ],
+        "D": [
+          16.08,
+          13.83
+        ]
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "A",
+          "3": "B",
+          "4": "C",
+          "5": "D"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "7/15",
+            "7 / 15",
+            "0.4667",
+            "0.467"
+          ],
+          "description": "Ý 1 (0.375đ): Xác định mẫu số chung 30 và quy đồng mẫu số đúng: \\frac{18}{30} - \\frac{25}{30} + \\frac{21}{30}. Ý 2 (0.25đ): Cộng trừ tử số và rút gọn chính xác kết quả \\frac{7}{15}."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "-7/15",
+            "-7 / 15",
+            "-0.4667",
+            "-0.467"
+          ],
+          "description": "Ý 1 (0.375đ): Áp dụng tính chất phân phối, đặt thừa số chung \\frac{7}{15} và tính tổng trong ngoặc vuông: \\frac{7}{15} \\cdot \\left[ \\left(-\\frac{3}{8}\\right) + \\left(-\\frac{5}{8}\\right) \\right]. Ý 2 (0.25đ): Tính toán chính xác ra kết quả -\\frac{7}{15}."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "-5/4",
+            "-1.25",
+            "-5 / 4"
+          ],
+          "description": "Ý 1 (0.375đ): Tính đúng lũy thừa, phép nhân và số mũ 0: \\frac{1}{4} + \\left(-\\frac{1}{2}\\right) - 1. Ý 2 (0.25đ): Quy đồng, cộng trừ phân số và đưa ra kết quả -\\frac{5}{4} (hoặc -1.25)."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "23/60",
+            "23 / 60",
+            "0.3833",
+            "0.383"
+          ],
+          "description": "Ý 1 (0.25đ): Tính chính xác giá trị trong ngoặc tròn: \\frac{3}{4} - \\frac{5}{6} = -\\frac{1}{12}. Ý 2 (0.25đ): Tính chính xác giá trị trong ngoặc vuông: \\frac{1}{2} + \\left(-\\frac{1}{12}\\right) = \\frac{5}{12}. Ý 3 (0.125đ): Trừ đi và rút gọn ra kết quả chuẩn \\frac{23}{60}."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "-7/12",
+            "-7 / 12",
+            "-0.5833",
+            "-0.583"
+          ],
+          "description": "Ý 1 (0.3125đ): Áp dụng quy tắc chuyển vế đúng: x = \\frac{1}{6} - \\frac{3}{4}. Ý 2 (0.3125đ): Quy đồng, trừ phân số và kết luận x = -\\frac{7}{12}."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "16/9",
+            "16 / 9",
+            "1.778",
+            "1.78"
+          ],
+          "description": "Ý 1 (0.3125đ): Chuyển vế và quy đồng: \\frac{3}{4}x = \\frac{5}{6} + \\frac{1}{2} = \\frac{4}{3}. Ý 2 (0.3125đ): Thực hiện phép chia tìm x và kết luận x = \\frac{16}{9}."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "7/6; -1/6",
+            "7/6, -1/6",
+            "1.167; -0.167",
+            "{7/6; -1/6}",
+            "-1/6; 7/6",
+            "{-1/6; 7/6}",
+            "-1/6, 7/6",
+            "x = 7/6; x = -1/6",
+            "x = -1/6; x = 7/6",
+            "-0.167; 1.167",
+            "{-0.167; 1.167}",
+            "-0.167, 1.167",
+            "x = 1.167; x = -0.167",
+            "x = -0.167; x = 1.167"
+          ],
+          "description": "Ý 1 (0.3125đ): Phủ nhận bình phương suy ra 2 trường hợp x - \\frac{1}{2} = \\frac{2}{3} hoặc x - \\frac{1}{2} = -\\frac{2}{3}. Ý 2 (0.3125đ): Giải từng trường hợp tính được x = \\frac{7}{6} và x = -\\frac{1}{6}."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "-2/3; 3/8",
+            "-2/3, 3/8",
+            "-0.667; 0.375",
+            "{-2/3; 3/8}",
+            "3/8; -2/3",
+            "{3/8; -2/3}",
+            "3/8, -2/3",
+            "x = -2/3; x = 3/8",
+            "x = 3/8; x = -2/3",
+            "0.375; -0.667",
+            "{0.375; -0.667}",
+            "0.375, -0.667",
+            "x = -0.667; x = 0.375",
+            "x = 0.375; x = -0.667"
+          ],
+          "description": "Ý 1 (0.3125đ): Phá tích bằng 0 thành hai trường hợp x + \\frac{2}{3} = 0 hoặc 2x - \\frac{3}{4} = 0. Ý 2 (0.3125đ): Giải từng phương trình tìm được x = -\\frac{2}{3} và x = \\frac{3}{8}."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "Oz // By",
+            "Oz song song By",
+            "oz song song by"
+          ],
+          "description": "Ý 1 (0.25đ): Vẽ tia Oz \\parallel Ax đúng theo yêu cầu giả thiết. Ý 2 (0.5đ): Nêu lập luận Ax \\parallel By và Oz \\parallel Ax. Ý 3 (0.5đ): Áp dụng tính chất từ vuông góc đến song song hoặc hai đường thẳng cùng song song đường thứ ba suy ra Oz \\parallel By."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "90",
+            "90 độ",
+            "90°",
+            "90^o",
+            "90 deg",
+            "AOB = 90°",
+            "AOB = 90"
+          ],
+          "description": "Ý 1 (0.5đ): Chỉ ra \\widehat{AOz} = \\widehat{xAO} = 40^\\circ (so le trong). Ý 2 (0.375đ): Chỉ ra \\widehat{BOz} = \\widehat{yBO} = 50^\\circ (so le trong). Ý 3 (0.25đ): Lập luận tia Oz nằm trong góc AOB suy ra \\widehat{AOB} = \\widehat{AOz} + \\widehat{BOz}. Ý 4 (0.125đ): Thay số tính chính xác số đo góc \\widehat{AOB} = 90^\\circ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "C",
+          "3": "A",
+          "4": "C",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "1/3",
+            "0.333",
+            "1 / 3"
+          ],
+          "description": "Ý 1 (0.375đ): Quy đồng mẫu chung 12: \\frac{8 - 9 + 5}{12}. Ý 2 (0.25đ): Rút gọn ra kết quả \\frac{1}{3}."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "-9/17",
+            "-9 / 17",
+            "-0.529"
+          ],
+          "description": "Ý 1 (0.375đ): Đặt nhân tử chung \\frac{9}{17} \\cdot \\left(-\\frac{4}{9} - \\frac{5}{9}\\right). Ý 2 (0.25đ): Tính toán ra kết quả -\\frac{9}{17}."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "-11/9",
+            "-1.222",
+            "-11 / 9"
+          ],
+          "description": "Ý 1 (0.375đ): Tính lũy thừa, nhân và số mũ 0: \\frac{1}{9} - \\frac{1}{3} - 1. Ý 2 (0.25đ): Quy đồng và tính ra kết quả -\\frac{11}{9}."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "4/5",
+            "0.8",
+            "4 / 5"
+          ],
+          "description": "Ý 1 (0.25đ): Ngoặc tròn bằng -\\frac{3}{10}. Ý 2 (0.25đ): Ngoặc vuông bằng \\frac{1}{30}. Ý 3 (0.125đ): Kết quả cuối cùng \\frac{4}{5} (hoặc 0.8)."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "3/2",
+            "1.5",
+            "3 / 2"
+          ],
+          "description": "Ý 1 (0.3125đ): Chuyển vế đúng: x = \\frac{5}{6} + \\frac{2}{3}. Ý 2 (0.3125đ): Kết quả x = \\frac{3}{2} (hoặc 1.5)."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "-1",
+            "-1.0"
+          ],
+          "description": "Ý 1 (0.3125đ): Chuyển vế tính được \\frac{2}{3}x = -\\frac{2}{3}. Ý 2 (0.3125đ): Giải ra x = -1."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "1/2; -7/6",
+            "1/2, -7/6",
+            "0.5; -1.167",
+            "{1/2; -7/6}",
+            "-7/6; 1/2",
+            "{-7/6; 1/2}",
+            "-7/6, 1/2",
+            "x = 1/2; x = -7/6",
+            "x = -7/6; x = 1/2",
+            "-1.167; 0.5",
+            "{-1.167; 0.5}",
+            "-1.167, 0.5",
+            "x = 0.5; x = -1.167",
+            "x = -1.167; x = 0.5"
+          ],
+          "description": "Ý 1 (0.3125đ): Lập 2 trường hợp x + \\frac{1}{3} = \\frac{5}{6} hoặc x + \\frac{1}{3} = -\\frac{5}{6}. Ý 2 (0.3125đ): Tìm được x = \\frac{1}{2} và x = -\\frac{7}{6}."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "3/5; -1/6",
+            "3/5, -1/6",
+            "0.6; -0.167",
+            "{3/5; -1/6}",
+            "-1/6; 3/5",
+            "{-1/6; 3/5}",
+            "-1/6, 3/5",
+            "x = 3/5; x = -1/6",
+            "x = -1/6; x = 3/5",
+            "-0.167; 0.6",
+            "{-0.167; 0.6}",
+            "-0.167, 0.6",
+            "x = 0.6; x = -0.167",
+            "x = -0.167; x = 0.6"
+          ],
+          "description": "Ý 1 (0.3125đ): Tách 2 phương trình x - \\frac{3}{5} = 0 hoặc 3x + \\frac{1}{2} = 0. Ý 2 (0.3125đ): Tính được x = \\frac{3}{5} và x = -\\frac{1}{6}."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "Oz // By",
+            "Oz song song By",
+            "oz song song by"
+          ],
+          "description": "Ý 1 (0.25đ): Vẽ tia phụ Oz. Ý 2 (0.5đ): Lập luận giả thiết Ax \\parallel By và cách vẽ Oz \\parallel Ax. Ý 3 (0.5đ): Suy ra Oz \\parallel By theo tính chất bắc cầu."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "90",
+            "90 độ",
+            "90°",
+            "90^o",
+            "90 deg",
+            "AOB = 90°",
+            "AOB = 90"
+          ],
+          "description": "Ý 1 (0.5đ): Tính góc so le trong \\widehat{AOz} = 35^\\circ. Ý 2 (0.375đ): Tính góc so le trong \\widehat{BOz} = 55^\\circ. Ý 3 (0.25đ): Cộng góc \\widehat{AOB} = \\widehat{AOz} + \\widehat{BOz}. Ý 4 (0.125đ): Kết quả \\widehat{AOB} = 90^\\circ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "B",
+          "3": "C",
+          "4": "C",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "3/7",
+            "0.4286",
+            "3 / 7"
+          ],
+          "description": "Ý 1 (0.375đ): Quy đồng mẫu chung 14: \\frac{8 - 7 + 5}{14}. Ý 2 (0.25đ): Rút gọn ra kết quả \\frac{3}{7}."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "-8/13",
+            "-0.615",
+            "-8 / 13"
+          ],
+          "description": "Ý 1 (0.375đ): Đặt nhân tử chung \\frac{8}{13} \\cdot \\left(-\\frac{2}{7} - \\frac{5}{7}\\right). Ý 2 (0.25đ): Tính toán ra kết quả -\\frac{8}{13}."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "3/8",
+            "0.375",
+            "3 / 8"
+          ],
+          "description": "Ý 1 (0.375đ): Tính lũy thừa, nhân và số mũ 0: -\\frac{1}{8} - \\frac{1}{2} + 1. Ý 2 (0.25đ): Quy đồng và tính ra kết quả \\frac{3}{8}."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "53/60",
+            "0.883",
+            "53 / 60"
+          ],
+          "description": "Ý 1 (0.25đ): Ngoặc tròn bằng -\\frac{3}{10}. Ý 2 (0.25đ): Ngoặc vuông bằng -\\frac{2}{15}. Ý 3 (0.125đ): Kết quả cuối cùng \\frac{53}{60}."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "1/2",
+            "0.5",
+            "1 / 2"
+          ],
+          "description": "Ý 1 (0.3125đ): Chuyển vế x = \\frac{3}{5} - \\frac{1}{10}. Ý 2 (0.3125đ): Kết quả x = \\frac{1}{2} (hoặc 0.5)."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "5/4",
+            "1.25",
+            "5 / 4"
+          ],
+          "description": "Ý 1 (0.3125đ): Chuyển vế \\frac{4}{5}x = 1. Ý 2 (0.3125đ): Giải ra x = \\frac{5}{4} (hoặc 1.25)."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "11/12; 5/12",
+            "11/12, 5/12",
+            "0.917; 0.417",
+            "{11/12; 5/12}",
+            "5/12; 11/12",
+            "{5/12; 11/12}",
+            "5/12, 11/12",
+            "x = 11/12; x = 5/12",
+            "x = 5/12; x = 11/12",
+            "0.417; 0.917",
+            "{0.417; 0.917}",
+            "0.417, 0.917",
+            "x = 0.917; x = 0.417",
+            "x = 0.417; x = 0.917"
+          ],
+          "description": "Ý 1 (0.3125đ): Lập 2 trường hợp x - \\frac{2}{3} = \\frac{1}{4} hoặc x - \\frac{2}{3} = -\\frac{1}{4}. Ý 2 (0.3125đ): Tìm được x = \\frac{11}{12} và x = \\frac{5}{12}."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "-4/7; 5/6",
+            "-4/7, 5/6",
+            "-0.571; 0.833",
+            "{-4/7; 5/6}",
+            "5/6; -4/7",
+            "{5/6; -4/7}",
+            "5/6, -4/7",
+            "x = -4/7; x = 5/6",
+            "x = 5/6; x = -4/7",
+            "0.833; -0.571",
+            "{0.833; -0.571}",
+            "0.833, -0.571",
+            "x = -0.571; x = 0.833",
+            "x = 0.833; x = -0.571"
+          ],
+          "description": "Ý 1 (0.3125đ): Tách 2 phương trình x + \\frac{4}{7} = 0 hoặc 2x - \\frac{5}{3} = 0. Ý 2 (0.3125đ): Tính được x = -\\frac{4}{7} và x = \\frac{5}{6}."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "Oz // By",
+            "Oz song song By",
+            "oz song song by"
+          ],
+          "description": "Ý 1 (0.25đ): Kẻ tia phụ Oz. Ý 2 (0.5đ): Lập luận Ax \\parallel By và Oz \\parallel Ax. Ý 3 (0.5đ): Suy ra Oz \\parallel By."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "110",
+            "110 độ",
+            "110°",
+            "110^o",
+            "110 deg",
+            "AOB = 110°",
+            "AOB = 110"
+          ],
+          "description": "Ý 1 (0.5đ): Tính \\widehat{AOz} = 45^\\circ. Ý 2 (0.375đ): Tính \\widehat{BOz} = 65^\\circ. Ý 3 (0.25đ): Cộng góc \\widehat{AOB} = \\widehat{AOz} + \\widehat{BOz}. Ý 4 (0.125đ): Kết quả \\widehat{AOB} = 110^\\circ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "C",
+          "3": "A",
+          "4": "B",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "5/16",
+            "0.3125",
+            "5 / 16"
+          ],
+          "description": "Ý 1 (0.375đ): Quy đồng mẫu chung 16: \\frac{10 - 12 + 7}{16}. Ý 2 (0.25đ): Rút gọn ra kết quả \\frac{5}{16}."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "-6/19",
+            "-0.3158",
+            "-6 / 19"
+          ],
+          "description": "Ý 1 (0.375đ): Đặt nhân tử chung \\frac{6}{19} \\cdot \\left(-\\frac{5}{11} - \\frac{6}{11}\\right). Ý 2 (0.25đ): Tính toán ra kết quả -\\frac{6}{19}."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "-11/9",
+            "-1.222",
+            "-11 / 9"
+          ],
+          "description": "Ý 1 (0.375đ): Tính lũy thừa, nhân và số mũ 0: \\frac{4}{9} - \\frac{2}{3} - 1. Ý 2 (0.25đ): Quy đồng và tính ra kết quả -\\frac{11}{9}."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "8/15",
+            "0.533",
+            "8 / 15"
+          ],
+          "description": "Ý 1 (0.25đ): Ngoặc tròn bằng -\\frac{1}{12}. Ý 2 (0.25đ): Ngoặc vuông bằng \\frac{1}{6}. Ý 3 (0.125đ): Kết quả cuối cùng \\frac{8}{15}."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "7/12",
+            "0.5833",
+            "7 / 12"
+          ],
+          "description": "Ý 1 (0.3125đ): Chuyển vế x = \\frac{5}{6} - \\frac{1}{4}. Ý 2 (0.3125đ): Kết quả x = \\frac{7}{12}."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "-1",
+            "-1.0"
+          ],
+          "description": "Ý 1 (0.3125đ): Chuyển vế \\frac{5}{6}x = -\\frac{5}{6}. Ý 2 (0.3125đ): Giải ra x = -1."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "7/20; -17/20",
+            "7/20, -17/20",
+            "0.35; -0.85",
+            "{7/20; -17/20}",
+            "-17/20; 7/20",
+            "{-17/20; 7/20}",
+            "-17/20, 7/20",
+            "x = 7/20; x = -17/20",
+            "x = -17/20; x = 7/20",
+            "-0.85; 0.35",
+            "{-0.85; 0.35}",
+            "-0.85, 0.35",
+            "x = 0.35; x = -0.85",
+            "x = -0.85; x = 0.35"
+          ],
+          "description": "Ý 1 (0.3125đ): Lập 2 trường hợp x + \\frac{1}{4} = \\frac{3}{5} hoặc x + \\frac{1}{4} = -\\frac{3}{5}. Ý 2 (0.3125đ): Tìm được x = \\frac{7}{20} và x = -\\frac{17}{20}."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "5/6; -1/6",
+            "5/6, -1/6",
+            "0.833; -0.167",
+            "{5/6; -1/6}",
+            "-1/6; 5/6",
+            "{-1/6; 5/6}",
+            "-1/6, 5/6",
+            "x = 5/6; x = -1/6",
+            "x = -1/6; x = 5/6",
+            "-0.167; 0.833",
+            "{-0.167; 0.833}",
+            "-0.167, 0.833",
+            "x = 0.833; x = -0.167",
+            "x = -0.167; x = 0.833"
+          ],
+          "description": "Ý 1 (0.3125đ): Tách 2 phương trình x - \\frac{5}{6} = 0 hoặc 4x + \\frac{2}{3} = 0. Ý 2 (0.3125đ): Tính được x = \\frac{5}{6} và x = -\\frac{1}{6}."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "Oz // By",
+            "Oz song song By",
+            "oz song song by"
+          ],
+          "description": "Ý 1 (0.25đ): Kẻ tia phụ Oz. Ý 2 (0.5đ): Lập luận Ax \\parallel By và Oz \\parallel Ax. Ý 3 (0.5đ): Suy ra Oz \\parallel By."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "110",
+            "110 độ",
+            "110°",
+            "110^o",
+            "110 deg",
+            "AOB = 110°",
+            "AOB = 110"
+          ],
+          "description": "Ý 1 (0.5đ): Tính \\widehat{AOz} = 50^\\circ. Ý 2 (0.375đ): Tính \\widehat{BOz} = 60^\\circ. Ý 3 (0.25đ): Cộng góc \\widehat{AOB} = \\widehat{AOz} + \\widehat{BOz}. Ý 4 (0.125đ): Kết quả \\widehat{AOB} = 110^\\circ."
+        }
+      }
+    }
+  }
+}

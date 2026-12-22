@@ -1,0 +1,484 @@
+{
+  "exam_info": {
+    "subject": "Toán 6",
+    "topic": "TỔNG ÔN TẬP CHƯƠNG I (SỐ TỰ NHIÊN)",
+    "period": "Tuần 04 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_04_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "A",
+          "3": "D",
+          "4": "B",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            2550,
+            "2550",
+            "2.550",
+            "2 550"
+          ],
+          "description": "Phương pháp: Sử dụng tính chất phân phối của phép nhân đối với phép cộng để tính hợp lý.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Nhóm đúng các số hạng: 27.(75 + 25) - 150.\n+ Ý 2 (0.25đ): Tính đúng trong ngoặc và thực hiện phép nhân: 27.100 - 150 = 2700 - 150.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 2550.\n- Lưu ý: Nếu học sinh tính trực tiếp (không hợp lý) nhưng kết quả đúng, trừ 0.25đ điểm phương pháp."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            40,
+            "40"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính theo thứ tự: Lũy thừa -> Trong ngoặc tròn -> Ngoặc vuông -> Nhân chia -> Cộng trừ.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng lũy thừa và ngoặc tròn: 5.8 + [100 - 10^2].\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông và phép nhân: 40 + [100 - 100] = 40 + 0.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 40.\n- Lưu ý: Bắt lỗi sai thứ tự thực hiện phép tính (ví dụ lấy 100 - 15 trước)."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            2,
+            "2"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính theo thứ tự ngoặc tròn trước, ngoặc vuông sau.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng ngoặc tròn: 200 : [117 - 17].\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông: 200 : 100.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 2."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            2,
+            "2"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính theo thứ tự: Ngoặc tròn -> Ngoặc vuông -> Ngoặc nhọn.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng ngoặc tròn và lũy thừa: 200 : {150 - [25 + 5^2]} = 200 : {150 - [25 + 25]}.\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông và ngoặc nhọn: 200 : {150 - 50} = 200 : 100.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 2."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            8,
+            "8",
+            "x = 8"
+          ],
+          "description": "Phương pháp: Tìm thành phần chưa biết của phép tính (tìm số hạng, tìm thừa số).\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Chuyển vế tìm 2(x - 3) = 25 - 15 = 10.\n+ Ý 2 (0.25đ): Tìm x - 3 = 10 : 2 = 5.\n+ Ý 3 (0.125đ): Tìm được x = 8.\n- Lưu ý: Học sinh có thể nhân phá ngoặc 15 + 2x - 6 = 25, nếu làm đúng vẫn cho điểm tối đa."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            15,
+            "15",
+            "x = 15"
+          ],
+          "description": "Phương pháp: Tìm số trừ, số bị trừ trong biểu thức có chứa ngoặc.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tìm cụm ngoặc vuông: 50 - (x - 5) = 100 - 60 = 40.\n+ Ý 2 (0.25đ): Tìm cụm ngoặc tròn: x - 5 = 50 - 40 = 10.\n+ Ý 3 (0.125đ): Tìm được x = 15.\n- Lưu ý: Bắt chặt lỗi sai dấu khi phá ngoặc nếu học sinh dùng cách bỏ dấu ngoặc."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            3,
+            "3",
+            "x = 3"
+          ],
+          "description": "Phương pháp: Tìm x ở số mũ, đưa về cùng cơ số.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tìm cụm chứa lũy thừa: 2.3^x = 55 - 1 = 54.\n+ Ý 2 (0.25đ): Rút gọn và đưa về cùng cơ số: 3^x = 27 => 3^x = 3^3.\n+ Ý 3 (0.125đ): Kết luận x = 3.\n- Lưu ý: Nếu học sinh ghi thẳng 3^x = 27 => x = 3 (bỏ qua bước 3^3) vẫn cho đủ điểm."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            8,
+            "8",
+            "x = 8"
+          ],
+          "description": "Phương pháp: Tính lũy thừa trước, sau đó tìm thành phần chưa biết.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính lũy thừa và chuyển vế: 5(x + 12) - 16 = 84 => 5(x + 12) = 100.\n+ Ý 2 (0.25đ): Tìm cụm trong ngoặc: x + 12 = 20.\n+ Ý 3 (0.125đ): Tìm được x = 8."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "100000 - (5.8000 + 3.5000)",
+            "100000 - (5*8000 + 3*5000)",
+            "100000 - 5.8000 - 3.5000",
+            "100.000 - (5 x 8.000 + 3 x 5.000)"
+          ],
+          "description": "Phương pháp: Lập biểu thức toán học từ bài toán lời văn.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.75đ): Viết đúng cụm tính tổng số tiền mua đồ: (5.8000 + 3.5000).\n+ Ý 2 (0.5đ): Viết đúng toàn bộ biểu thức: 100000 - (5.8000 + 3.5000).\n- Lưu ý: Chấp nhận các ký hiệu nhân (., x, *) và các cách viết số có dấu chấm phân cách hàng nghìn. Nếu viết thiếu ngoặc làm sai bản chất biểu thức, cho 0 điểm câu này."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            45000,
+            "45000",
+            "45.000",
+            "45 000",
+            "45000 đồng",
+            "45.000 đồng",
+            "45.000 đ",
+            "45000đ"
+          ],
+          "description": "Phương pháp: Tính giá trị biểu thức đã lập ở câu a.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.5đ): Tính đúng số tiền mua vở và bút: 5.8000 + 3.5000 = 40000 + 15000 = 55000 (đồng).\n+ Ý 2 (0.5đ): Tính đúng số tiền trả lại: 100000 - 55000 = 45000 (đồng).\n+ Ý 3 (0.25đ): Ghi rõ đáp số kèm đơn vị (đồng).\n- Lưu ý: Nếu học sinh gộp chung 1 phép tính ra luôn 45000 đồng, cho tối đa 1.0đ (trừ 0.25đ thiếu bước giải thích). Thiếu đơn vị ở đáp số trừ 0.25đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "D",
+          "3": "A",
+          "4": "C",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            2400,
+            "2400",
+            "2.400",
+            "2 400"
+          ],
+          "description": "Phương pháp: Sử dụng tính chất phân phối của phép nhân đối với phép cộng.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Nhóm đúng các số hạng: 48.(65 + 35) - 2400.\n+ Ý 2 (0.25đ): Tính đúng trong ngoặc và thực hiện phép nhân: 48.100 - 2400 = 4800 - 2400.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 2400.\n- Lưu ý: Nếu tính trực tiếp không qua bước nhóm hợp lý, trừ 0.25đ."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            24,
+            "24"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính theo thứ tự ưu tiên.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng lũy thừa và ngoặc tròn: 9.10 - [130 - 8^2].\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông: 90 - [130 - 64] = 90 - 66.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 24."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            3,
+            "3"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính trong ngoặc tròn trước, ngoặc vuông sau.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng ngoặc tròn: 420 : [160 - 20].\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông: 420 : 140.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 3."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            5,
+            "5"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính theo thứ tự: Ngoặc tròn -> Ngoặc vuông -> Ngoặc nhọn.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng ngoặc tròn và lũy thừa: 500 : {360 - [160 + (25 - 15)^2]} = 500 : {360 - [160 + 10^2]}.\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông và ngoặc nhọn: 500 : {360 - [160 + 100]} = 500 : {360 - 260} = 500 : 100.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 5."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            7,
+            "7",
+            "x = 7"
+          ],
+          "description": "Phương pháp: Tìm thành phần chưa biết của phép tính.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Chuyển vế tìm 3(x + 1) = 44 - 20 = 24.\n+ Ý 2 (0.25đ): Tìm x + 1 = 24 : 3 = 8.\n+ Ý 3 (0.125đ): Tìm được x = 7."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            8,
+            "8",
+            "x = 8"
+          ],
+          "description": "Phương pháp: Tìm số trừ, số bị trừ trong biểu thức có chứa ngoặc.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tìm cụm ngoặc vuông: 80 - (x + 2) = 200 - 130 = 70.\n+ Ý 2 (0.25đ): Tìm cụm ngoặc tròn: x + 2 = 80 - 70 = 10.\n+ Ý 3 (0.125đ): Tìm được x = 8."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            3,
+            "3",
+            "x = 3"
+          ],
+          "description": "Phương pháp: Tìm x ở số mũ, đưa về cùng cơ số.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tìm cụm chứa lũy thừa: 5.2^x = 30 + 10 = 40.\n+ Ý 2 (0.25đ): Rút gọn và đưa về cùng cơ số: 2^x = 8 => 2^x = 2^3.\n+ Ý 3 (0.125đ): Kết luận x = 3."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            13,
+            "13",
+            "x = 13"
+          ],
+          "description": "Phương pháp: Tính lũy thừa trước, sau đó tìm thành phần chưa biết.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính lũy thừa và chuyển vế: 7(x - 9) - 8 = 20 => 7(x - 9) = 28.\n+ Ý 2 (0.25đ): Tìm cụm trong ngoặc: x - 9 = 4.\n+ Ý 3 (0.125đ): Tìm được x = 13."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "10.7000 + 2.5000 + 15000",
+            "10*7000 + 2*5000 + 15000",
+            "10 x 7.000 + 2 x 5.000 + 15.000"
+          ],
+          "description": "Phương pháp: Lập biểu thức toán học từ bài toán lời văn.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.75đ): Viết đúng các cụm phép nhân: 10.7000 và 2.5000.\n+ Ý 2 (0.5đ): Viết đúng toàn bộ biểu thức tổng: 10.7000 + 2.5000 + 15000.\n- Lưu ý: Chấp nhận các ký hiệu nhân (., x, *) và các cách viết số có dấu chấm phân cách hàng nghìn."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            105000,
+            "105000",
+            "105.000",
+            "105 000",
+            "105000 đồng",
+            "105.000 đồng",
+            "105.000 đ",
+            "105000đ"
+          ],
+          "description": "Phương pháp: Tính giá trị biểu thức đã lập ở câu a và thực hiện phép trừ để tìm số tiền còn lại.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.5đ): Tính đúng tổng số tiền đã chi: 70000 + 10000 + 15000 = 95000 (đồng).\n+ Ý 2 (0.5đ): Tính đúng số tiền còn lại: 200000 - 95000 = 105000 (đồng).\n+ Ý 3 (0.25đ): Ghi rõ đáp số kèm đơn vị (đồng).\n- Lưu ý: Thiếu đơn vị ở đáp số trừ 0.25đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "D",
+          "2": "B",
+          "3": "C",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            3000,
+            "3000",
+            "3.000",
+            "3 000"
+          ],
+          "description": "Phương pháp: Sử dụng tính chất phân phối của phép nhân đối với phép cộng.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Nhóm đúng các số hạng: 36.(48 + 52) - 600.\n+ Ý 2 (0.25đ): Tính đúng trong ngoặc và thực hiện phép nhân: 36.100 - 600 = 3600 - 600.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 3000.\n- Lưu ý: Nếu tính trực tiếp không qua bước nhóm hợp lý, trừ 0.25đ."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            140,
+            "140"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính theo thứ tự ưu tiên.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng lũy thừa và ngoặc tròn: 10.9 + [150 - 10^2].\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông: 90 + [150 - 100] = 90 + 50.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 140."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            3,
+            "3"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính trong ngoặc tròn trước, ngoặc vuông sau.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng ngoặc tròn: 420 : [180 - 40].\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông: 420 : 140.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 3."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            4,
+            "4"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính theo thứ tự: Ngoặc tròn -> Ngoặc vuông -> Ngoặc nhọn.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng ngoặc tròn và lũy thừa: 480 : {300 - [80 + 10^2]}.\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông và ngoặc nhọn: 480 : {300 - [80 + 100]} = 480 : {300 - 180} = 480 : 120.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 4."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            16,
+            "16",
+            "x = 16"
+          ],
+          "description": "Phương pháp: Tìm thành phần chưa biết của phép tính.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Chuyển vế tìm 3(x - 8) = 49 - 25 = 24.\n+ Ý 2 (0.25đ): Tìm x - 8 = 24 : 3 = 8.\n+ Ý 3 (0.125đ): Tìm được x = 16."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            10,
+            "10",
+            "x = 10"
+          ],
+          "description": "Phương pháp: Tìm số trừ, số bị trừ trong biểu thức có chứa ngoặc.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tìm cụm ngoặc vuông: 70 - (x + 10) = 200 - 150 = 50.\n+ Ý 2 (0.25đ): Tìm cụm ngoặc tròn: x + 10 = 70 - 50 = 20.\n+ Ý 3 (0.125đ): Tìm được x = 10."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            4,
+            "4",
+            "x = 4"
+          ],
+          "description": "Phương pháp: Tìm x ở số mũ, đưa về cùng cơ số.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tìm cụm chứa lũy thừa: 3.2^x = 47 + 1 = 48.\n+ Ý 2 (0.25đ): Rút gọn và đưa về cùng cơ số: 2^x = 16 => 2^x = 2^4.\n+ Ý 3 (0.125đ): Kết luận x = 4."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            10,
+            "10",
+            "x = 10"
+          ],
+          "description": "Phương pháp: Tính lũy thừa trước, sau đó tìm thành phần chưa biết.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính lũy thừa và chuyển vế: 7(x + 10) - 25 = 115 => 7(x + 10) = 140.\n+ Ý 2 (0.25đ): Tìm cụm trong ngoặc: x + 10 = 20.\n+ Ý 3 (0.125đ): Tìm được x = 10."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "(2.100000 + 50000) - (5.8000 + 10.12000 + 35000)",
+            "(2*100000 + 50000) - (5*8000 + 10*12000 + 35000)",
+            "250000 - (5.8000 + 10.12000 + 35000)"
+          ],
+          "description": "Phương pháp: Lập biểu thức toán học từ bài toán lời văn.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.5đ): Viết đúng cụm tính tổng số tiền đưa: (2.100000 + 50000).\n+ Ý 2 (0.5đ): Viết đúng cụm tính tổng số tiền mua đồ: (5.8000 + 10.12000 + 35000).\n+ Ý 3 (0.25đ): Viết đúng toàn bộ biểu thức phép trừ.\n- Lưu ý: Chấp nhận học sinh tính nhẩm luôn số tiền đưa là 250000. Thiếu ngoặc ở cụm tiền mua đồ cho 0 điểm phần biểu thức."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            55000,
+            "55000",
+            "55.000",
+            "55 000",
+            "55000 đồng",
+            "55.000 đồng",
+            "55.000 đ",
+            "55000đ"
+          ],
+          "description": "Phương pháp: Tính giá trị biểu thức đã lập ở câu a.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.5đ): Tính đúng tổng số tiền phải trả: 40000 + 120000 + 35000 = 195000 (đồng).\n+ Ý 2 (0.5đ): Tính đúng số tiền trả lại: 250000 - 195000 = 55000 (đồng).\n+ Ý 3 (0.25đ): Ghi rõ đáp số kèm đơn vị (đồng).\n- Lưu ý: Thiếu đơn vị ở đáp số trừ 0.25đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "C",
+          "3": "B",
+          "4": "D",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            5000,
+            "5000",
+            "5.000",
+            "5 000"
+          ],
+          "description": "Phương pháp: Sử dụng tính chất phân phối của phép nhân đối với phép cộng.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Nhóm đúng các số hạng: 58.(64 + 36) - 800.\n+ Ý 2 (0.25đ): Tính đúng trong ngoặc và thực hiện phép nhân: 58.100 - 800 = 5800 - 800.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 5000.\n- Lưu ý: Nếu tính trực tiếp không qua bước nhóm hợp lý, trừ 0.25đ."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            275,
+            "275"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính theo thứ tự ưu tiên.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng lũy thừa và ngoặc tròn: 7.25 + [200 - 10^2].\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông: 175 + [200 - 100] = 175 + 100.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 275."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            2,
+            "2"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính trong ngoặc tròn trước, ngoặc vuông sau.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng ngoặc tròn: 540 : [320 - 50].\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông: 540 : 270.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 2."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            4,
+            "4"
+          ],
+          "description": "Phương pháp: Thực hiện phép tính theo thứ tự: Ngoặc tròn -> Ngoặc vuông -> Ngoặc nhọn.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính đúng ngoặc tròn và lũy thừa: 920 : {450 - [120 + 10^2]}.\n+ Ý 2 (0.25đ): Tính đúng ngoặc vuông và ngoặc nhọn: 920 : {450 - [120 + 100]} = 920 : {450 - 220} = 920 : 230.\n+ Ý 3 (0.125đ): Ra kết quả cuối cùng là 4."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            8,
+            "8",
+            "x = 8"
+          ],
+          "description": "Phương pháp: Tìm thành phần chưa biết của phép tính.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Chuyển vế tìm 5(x - 2) = 60 - 30 = 30.\n+ Ý 2 (0.25đ): Tìm x - 2 = 30 : 5 = 6.\n+ Ý 3 (0.125đ): Tìm được x = 8."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            70,
+            "70",
+            "x = 70"
+          ],
+          "description": "Phương pháp: Tìm số trừ, số bị trừ trong biểu thức có chứa ngoặc.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tìm cụm ngoặc vuông: 150 - (x - 20) = 300 - 200 = 100.\n+ Ý 2 (0.25đ): Tìm cụm ngoặc tròn: x - 20 = 150 - 100 = 50.\n+ Ý 3 (0.125đ): Tìm được x = 70."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            3,
+            "3",
+            "x = 3"
+          ],
+          "description": "Phương pháp: Tìm x ở số mũ, đưa về cùng cơ số.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tìm cụm chứa lũy thừa: 5.3^x = 137 - 2 = 135.\n+ Ý 2 (0.25đ): Rút gọn và đưa về cùng cơ số: 3^x = 27 => 3^x = 3^3.\n+ Ý 3 (0.125đ): Kết luận x = 3."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            10,
+            "10",
+            "x = 10"
+          ],
+          "description": "Phương pháp: Tính lũy thừa trước, sau đó tìm thành phần chưa biết.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.25đ): Tính lũy thừa và chuyển vế: 9(x + 5) - 36 = 99 => 9(x + 5) = 135.\n+ Ý 2 (0.25đ): Tìm cụm trong ngoặc: x + 5 = 15.\n+ Ý 3 (0.125đ): Tìm được x = 10."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "15.(25000 + 95000)",
+            "15*(25000 + 95000)",
+            "15.25000 + 15.95000",
+            "15*25000 + 15*95000",
+            "15 x (25.000 + 95.000)"
+          ],
+          "description": "Phương pháp: Lập biểu thức toán học từ bài toán lời văn, áp dụng tính chất phân phối.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.75đ): Viết đúng biểu thức dạng tổng: 15.25000 + 15.95000.\n+ Ý 2 (0.5đ): Viết đúng biểu thức dạng phân phối: 15.(25000 + 95000).\n- Lưu ý: Học sinh viết 1 trong 2 dạng đều được điểm tối đa."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            1800000,
+            "1800000",
+            "1.800.000",
+            "1 800 000",
+            "1800000 đồng",
+            "1.800.000 đồng",
+            "1.800.000 đ",
+            "1800000đ"
+          ],
+          "description": "Phương pháp: Tính giá trị biểu thức đã lập ở câu a.\n- Biểu điểm chi tiết:\n+ Ý 1 (0.5đ): Tính đúng tổng tiền 1 bộ quà: 25000 + 95000 = 120000 (đồng).\n+ Ý 2 (0.5đ): Tính đúng tổng số tiền đã chi: 15.120000 = 1800000 (đồng).\n+ Ý 3 (0.25đ): Ghi rõ đáp số kèm đơn vị (đồng).\n- Lưu ý: Thiếu đơn vị ở đáp số trừ 0.25đ."
+        }
+      }
+    }
+  }
+}

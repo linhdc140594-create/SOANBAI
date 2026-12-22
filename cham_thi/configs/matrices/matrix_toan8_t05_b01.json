@@ -1,0 +1,543 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "TỔNG VÀ HIỆU CỦA HAI LẬP PHƯƠNG",
+    "period": "Tuần 05 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_05_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "1": {
+        "A": [
+          1.2,
+          7.46
+        ],
+        "B": [
+          10.7,
+          7.46
+        ],
+        "C": [
+          1.2,
+          8.01
+        ],
+        "D": [
+          10.7,
+          8.01
+        ]
+      },
+      "2": {
+        "A": [
+          1.2,
+          9.17
+        ],
+        "B": [
+          6.14,
+          9.17
+        ],
+        "C": [
+          10.7,
+          9.17
+        ],
+        "D": [
+          15.45,
+          9.17
+        ]
+      },
+      "3": {
+        "A": [
+          1.2,
+          10.33
+        ],
+        "B": [
+          6.14,
+          10.33
+        ],
+        "C": [
+          10.7,
+          10.33
+        ],
+        "D": [
+          15.45,
+          10.33
+        ]
+      },
+      "4": {
+        "A": [
+          1.2,
+          11.49
+        ],
+        "B": [
+          6.14,
+          11.49
+        ],
+        "C": [
+          10.7,
+          11.49
+        ],
+        "D": [
+          15.45,
+          11.49
+        ]
+      },
+      "5": {
+        "A": [
+          1.2,
+          12.56
+        ],
+        "B": [
+          6.14,
+          12.56
+        ],
+        "C": [
+          10.7,
+          12.56
+        ],
+        "D": [
+          15.45,
+          12.56
+        ]
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "B",
+          "3": "C",
+          "4": "C",
+          "5": "D"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "16",
+            16,
+            "A = 16",
+            "A=16"
+          ],
+          "description": "Ý 1: Khai triển đúng (x + 2)(x^2 - 2x + 4) = x^3 + 8 (0,25 đ). Ý 2: Khai triển đúng (x - 2)(x^2 + 2x + 4) = x^3 - 8 (0,2 đ). Ý 3: Thu gọn A = (x^3 + 8) - (x^3 - 8) = 16 (0,175 đ). LƯU Ý: Học sinh nhân đa thức với đa thức bình thường nhưng ra đúng kết quả vẫn cho điểm tối đa. Chú ý lỗi sai dấu khi bỏ ngoặc có dấu trừ phía trước."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "4x - 1",
+            "4x-1",
+            "-1 + 4x",
+            "B = 4x - 1"
+          ],
+          "description": "Ý 1: Khai triển hằng đẳng thức (2x - 1)(4x^2 + 2x + 1) = 8x^3 - 1 (0,25 đ). Ý 2: Nhân phân phối 4x(2x^2 - 1) = 8x^3 - 4x (0,2 đ). Ý 3: Thu gọn B = (8x^3 - 1) - (8x^3 - 4x) = 4x - 1 (0,175 đ). LƯU Ý: Bắt chặt lỗi sai dấu khi trừ hai đa thức."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            2,
+            "C = 2",
+            "C=2"
+          ],
+          "description": "Ý 1: Khai triển (x + 1)^3 = x^3 + 3x^2 + 3x + 1 (0,25 đ). Ý 2: Khai triển (x - 1)(x^2 + x + 1) = x^3 - 1 và 3x(x + 1) = 3x^2 + 3x (0,2 đ). Ý 3: Thu gọn C = x^3 + 3x^2 + 3x + 1 - (x^3 - 1) - (3x^2 + 3x) = 2 (0,175 đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "0",
+            0,
+            "D = 0",
+            "D=0"
+          ],
+          "description": "Ý 1: Khai triển (x - 3)(x^2 + 3x + 9) = x^3 - 27 và (x + 1)(x^2 - x + 1) = x^3 + 1 (0,3 đ). Ý 2: Rút gọn D = (x^3 - 27) - (x^3 + 1) + 28 = 0 (0,2 đ). Ý 3: Kết luận giá trị biểu thức không phụ thuộc vào x (0,125 đ). LƯU Ý: Thiếu câu kết luận trừ 0,125đ."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "4",
+            4,
+            "x = 4",
+            "x=4",
+            "S = {4}"
+          ],
+          "description": "Ý 1: Khai triển vế trái thành (x^3 - 1) - x(x^2 - 4) = 15 <=> x^3 - 1 - x^3 + 4x = 15 (0,5 đ). Ý 2: Thu gọn được 4x - 1 = 15 <=> 4x = 16 (0,5 đ). Ý 3: Tìm được x = 4 và kết luận (0,25 đ). LƯU Ý: Học sinh có thể làm gộp bước khai triển và thu gọn, nếu ra đúng 4x = 16 vẫn cho đủ 1,0đ của 2 ý đầu."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "8",
+            8,
+            "P = 8",
+            "P=8"
+          ],
+          "description": "Ý 1: Rút gọn biểu thức P = (x^3 + 27) - (x^3 - 1) - 2x = 28 - 2x (0,75 đ). Ý 2: Thay x = 10 vào biểu thức đã rút gọn tính được P = 28 - 2.10 = 8 (0,5 đ). LƯU Ý: Nếu học sinh không rút gọn mà thay số trực tiếp vào biểu thức ban đầu tính ra đúng 8 thì chỉ cho 0,5đ toàn bài (mất điểm phần rút gọn)."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "12x^2 + 16",
+            "12x^2+16",
+            "4(3x^2+4)",
+            "448",
+            448,
+            "448 cm^3",
+            "448cm3",
+            "V = 448"
+          ],
+          "description": "Ý 1 (1,0 đ): Viết đúng biểu thức V = (x + 2)^3 - (x - 2)^3 và khai triển, rút gọn đúng ra 12x^2 + 16. Ý 2 (0,5 đ): Thay x = 6 vào tính được V = 448 cm^3. LƯU Ý: Nếu ý 1 làm sai nhưng ý 2 thay số vào biểu thức ban đầu tính đúng thì vẫn cho 0,5đ của ý 2. Quên đơn vị cm^3 ở kết quả cuối cùng trừ 0,25đ."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "35",
+            35,
+            "M = 35",
+            "M=35"
+          ],
+          "description": "Ý 1: Biến đổi đúng hằng đẳng thức M = a^3 + b^3 = (a + b)[(a + b)^2 - 3ab] hoặc M = (a + b)^3 - 3ab(a + b) (0,5 đ). Ý 2: Thay số a + b = 5 và ab = 6 vào tính được M = 5.(5^2 - 3.6) = 35 (0,5 đ). LƯU Ý: Nếu học sinh giải hệ tìm a, b rồi thay vào tính đúng vẫn cho trọn điểm."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "A",
+          "3": "D",
+          "4": "B",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "54",
+            54,
+            "A = 54",
+            "A=54"
+          ],
+          "description": "Ý 1: Khai triển đúng (x^3 + 27) - (x^3 - 27) (0,4 đ). Ý 2: Thu gọn A = x^3 + 27 - x^3 + 27 = 54 (0,225 đ). LƯU Ý: Chú ý lỗi sai dấu khi bỏ ngoặc."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "1 - 4x",
+            "1-4x",
+            "-4x + 1",
+            "-4x+1",
+            "B = 1 - 4x"
+          ],
+          "description": "Ý 1: Khai triển đúng (8x^3 + 1) - (8x^3 + 4x) (0,4 đ). Ý 2: Thu gọn B = 1 - 4x (0,225 đ)."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "-2",
+            -2,
+            "C = -2",
+            "C=-2"
+          ],
+          "description": "Ý 1: Khai triển đúng (x^3 - 3x^2 + 3x - 1) - (x^3 + 1) + (3x^2 - 3x) (0,4 đ). Ý 2: Thu gọn C = -2 (0,225 đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "0",
+            0,
+            "D = 0",
+            "D=0"
+          ],
+          "description": "Ý 1: Khai triển đúng (x^3 - 8) - (x^3 + 8) + 16 (0,3 đ). Ý 2: Rút gọn D = 0 (0,2 đ). Ý 3: Kết luận biểu thức không phụ thuộc vào x (0,125 đ). LƯU Ý: Thiếu câu kết luận trừ 0,125đ."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "3",
+            3,
+            "x = 3",
+            "x=3",
+            "S = {3}"
+          ],
+          "description": "Ý 1: Khai triển vế trái thành (x^3 + 1) - (x^3 - 9x) = 28 (0,5 đ). Ý 2: Thu gọn được 9x + 1 = 28 <=> 9x = 27 (0,5 đ). Ý 3: Tìm được x = 3 và kết luận (0,25 đ)."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "4",
+            4,
+            "P = 4",
+            "P=4"
+          ],
+          "description": "Ý 1: Rút gọn biểu thức P = (x^3 + 8) - (x^3 - 8) - 3x = 16 - 3x (0,75 đ). Ý 2: Thay x = 4 vào tính được P = 16 - 3.4 = 4 (0,5 đ). LƯU Ý: Không rút gọn mà thay số trực tiếp chỉ được 0,5đ."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "18x^2 + 54",
+            "18x^2+54",
+            "18(x^2+3)",
+            "504",
+            504,
+            "504 cm^3",
+            "504cm3",
+            "V = 504"
+          ],
+          "description": "Ý 1 (1,0 đ): Viết đúng biểu thức V = (x + 3)^3 - (x - 3)^3 và rút gọn ra 18x^2 + 54. Ý 2 (0,5 đ): Thay x = 5 vào tính được V = 504 cm^3. LƯU Ý: Quên đơn vị cm^3 trừ 0,25đ."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "28",
+            28,
+            "M = 28",
+            "M=28"
+          ],
+          "description": "Ý 1: Biến đổi M = (a + b)[(a + b)^2 - 3ab] hoặc M = (a + b)^3 - 3ab(a + b) (0,5 đ). Ý 2: Thay số a + b = 4 và ab = 3 vào tính được M = 4.(4^2 - 3.3) = 28 (0,5 đ)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "A",
+          "3": "B",
+          "4": "D",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            2,
+            "A = 2",
+            "A=2"
+          ],
+          "description": "Ý 1: Khai triển đúng (x^3 + 1) - (x^3 - 1) (0,4 đ). Ý 2: Thu gọn A = 2 (0,225 đ)."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "9x - 1",
+            "9x-1",
+            "-1 + 9x",
+            "B = 9x - 1"
+          ],
+          "description": "Ý 1: Khai triển đúng (27x^3 - 1) - (27x^3 - 9x) (0,4 đ). Ý 2: Thu gọn B = 9x - 1 (0,225 đ)."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "16",
+            16,
+            "C = 16",
+            "C=16"
+          ],
+          "description": "Ý 1: Khai triển đúng (x^3 + 6x^2 + 12x + 8) - (x^3 - 8) - (6x^2 + 12x) (0,4 đ). Ý 2: Thu gọn C = 16 (0,225 đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "0",
+            0,
+            "D = 0",
+            "D=0"
+          ],
+          "description": "Ý 1: Khai triển đúng (x^3 - 1) - (x^3 + 8) + 9 (0,3 đ). Ý 2: Rút gọn D = 0 và kết luận không phụ thuộc vào x (0,325 đ). LƯU Ý: Thiếu câu kết luận trừ 0,125đ."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "9",
+            9,
+            "x = 9",
+            "x=9",
+            "S = {9}"
+          ],
+          "description": "Ý 1: Khai triển vế trái thành (x^3 - 8) - (x^3 - x) = 1 (0,5 đ). Ý 2: Thu gọn được x - 8 = 1 <=> x = 9 (0,5 đ). Ý 3: Kết luận x = 9 (0,25 đ)."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "4",
+            4,
+            "P = 4",
+            "P=4"
+          ],
+          "description": "Ý 1: Rút gọn biểu thức P = (x^3 + 1) - (x^3 - 27) - 2x = 28 - 2x (0,75 đ). Ý 2: Thay x = 12 vào tính được P = 28 - 2.12 = 4 (0,5 đ)."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "6x^2 + 2",
+            "6x^2+2",
+            "2(3x^2+1)",
+            "386",
+            386,
+            "386 cm^3",
+            "386cm3",
+            "V = 386"
+          ],
+          "description": "Ý 1 (1,0 đ): Viết đúng biểu thức V = (x + 1)^3 - (x - 1)^3 và rút gọn ra 6x^2 + 2. Ý 2 (0,5 đ): Thay x = 8 vào tính được V = 386 cm^3. LƯU Ý: Quên đơn vị cm^3 trừ 0,25đ."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "72",
+            72,
+            "M = 72",
+            "M=72"
+          ],
+          "description": "Ý 1: Biến đổi M = (a + b)[(a + b)^2 - 3ab] hoặc M = (a + b)^3 - 3ab(a + b) (0,5 đ). Ý 2: Thay số a + b = 6 và ab = 8 vào tính được M = 6.(6^2 - 3.8) = 72 (0,5 đ)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "C",
+          "3": "B",
+          "4": "A",
+          "5": "D"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "128",
+            128,
+            "A = 128",
+            "A=128"
+          ],
+          "description": "Ý 1: Khai triển đúng (x^3 + 64) - (x^3 - 64) (0,4 đ). Ý 2: Thu gọn A = 128 (0,225 đ)."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "1 - 9x",
+            "1-9x",
+            "-9x + 1",
+            "-9x+1",
+            "B = 1 - 9x"
+          ],
+          "description": "Ý 1: Khai triển đúng (27x^3 + 1) - (27x^3 + 9x) (0,4 đ). Ý 2: Thu gọn B = 1 - 9x (0,225 đ)."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "-16",
+            -16,
+            "C = -16",
+            "C=-16"
+          ],
+          "description": "Ý 1: Khai triển đúng (x^3 - 6x^2 + 12x - 8) - (x^3 + 8) + (6x^2 - 12x) (0,4 đ). Ý 2: Thu gọn C = -16 (0,225 đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "0",
+            0,
+            "D = 0",
+            "D=0"
+          ],
+          "description": "Ý 1: Khai triển đúng (x^3 - 64) - (x^3 + 1) + 65 (0,3 đ). Ý 2: Rút gọn D = 0 và kết luận không phụ thuộc vào x (0,325 đ). LƯU Ý: Thiếu câu kết luận trừ 0,125đ."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "3",
+            3,
+            "x = 3",
+            "x=3",
+            "S = {3}"
+          ],
+          "description": "Ý 1: Khai triển vế trái thành (x^3 + 8) - (x^3 - 4x) = 20 (0,5 đ). Ý 2: Thu gọn được 4x + 8 = 20 <=> 4x = 12 (0,5 đ). Ý 3: Kết luận x = 3 (0,25 đ)."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "15",
+            15,
+            "P = 15",
+            "P=15"
+          ],
+          "description": "Ý 1: Rút gọn biểu thức P = (x^3 + 64) - (x^3 - 1) - 5x = 65 - 5x (0,75 đ). Ý 2: Thay x = 10 vào tính được P = 65 - 5.10 = 15 (0,5 đ)."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "12x^2 + 16",
+            "12x^2+16",
+            "4(3x^2+4)",
+            "604",
+            604,
+            "604 cm^3",
+            "604cm3",
+            "V = 604"
+          ],
+          "description": "Ý 1 (1,0 đ): Viết đúng biểu thức V = (x + 2)^3 - (x - 2)^3 và rút gọn ra 12x^2 + 16. Ý 2 (0,5 đ): Thay x = 7 vào tính được V = 604 cm^3. LƯU Ý: Quên đơn vị cm^3 trừ 0,25đ."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "133",
+            133,
+            "M = 133",
+            "M=133"
+          ],
+          "description": "Ý 1: Biến đổi M = (a + b)[(a + b)^2 - 3ab] hoặc M = (a + b)^3 - 3ab(a + b) (0,5 đ). Ý 2: Thay số a + b = 7 và ab = 10 vào tính được M = 7.(7^2 - 3.10) = 133 (0,5 đ)."
+        }
+      }
+    }
+  }
+}

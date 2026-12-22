@@ -1,0 +1,691 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "BÀI 16: TAM GIÁC CÂN - TAM GIÁC VUÔNG CÂN - TAM GIÁC ĐỀU",
+    "period": "Tuần 12 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_12_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.26,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 18.26,
+        "y0": 5.36,
+        "x1": 20.86,
+        "y1": 5.98
+      },
+      "3": {
+        "x0": 18.26,
+        "y0": 6.29,
+        "x1": 20.86,
+        "y1": 6.91
+      },
+      "4": {
+        "x0": 18.26,
+        "y0": 7.22,
+        "x1": 20.86,
+        "y1": 7.84
+      },
+      "5": {
+        "x0": 18.26,
+        "y0": 8.16,
+        "x1": 20.86,
+        "y1": 8.78
+      },
+      "6": {
+        "x0": 18.26,
+        "y0": 9.09,
+        "x1": 20.86,
+        "y1": 9.71
+      },
+      "7": {
+        "x0": 18.26,
+        "y0": 10.02,
+        "x1": 20.86,
+        "y1": 10.64
+      },
+      "8": {
+        "x0": 18.26,
+        "y0": 11.21,
+        "x1": 20.86,
+        "y1": 11.83
+      },
+      "9": {
+        "x0": 18.26,
+        "y0": 12.32,
+        "x1": 20.86,
+        "y1": 12.94
+      },
+      "10": {
+        "x0": 18.26,
+        "y0": 13.26,
+        "x1": 20.86,
+        "y1": 13.88
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "65^\\circ | 65° | 65 độ | 65",
+          "2": "40^\\circ | 40° | 40 độ | 40",
+          "3": "45^\\circ | 45° | 45 độ | 45",
+          "4": "Tam giác đều | đều",
+          "5": "19 cm | 19\\text{ cm} | 19",
+          "6": "11",
+          "7": "6 | 6,0 | 6.0",
+          "8": "-1/27 | -\\dfrac{1}{27} | -\\frac{1}{27}",
+          "9": "35^\\circ | 35° | 35 độ | 35",
+          "10": "Đỉnh B | B | tại B"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhóm hợp lý các phân số cùng mẫu: (5/9 + 4/9) + (-7/11 + -4/11). Ý 2 (0.25đ): Tính đúng tổng từng ngoặc 1 + (-1) = 0.\nb) CÁCH GIẢI KHÁC: Quy đồng mẫu chung (MC = 99) rồi cộng tử số: (55 - 63 + 44 - 36)/99 = 0/99 = 0. Vẫn cho trọn 0.5đ nếu tính đúng.\nc) QUY TẮC TRỪ ĐIỂM: Nhóm đúng nhưng tính sai dấu ở một ngoặc trừ 0.25đ; viết kết quả dạng 0/99 hoặc 0/11 chưa rút gọn về 0 trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-5/7",
+            "-\\dfrac{5}{7}",
+            "-\\frac{5}{7}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt thừa số chung 5/7 ra ngoài: (5/7) * [(-8/13) + (-5/13)]. Ý 2 (0.25đ): Tính trong ngoặc bằng -1 và nhân ra kết quả cuối cùng -5/7.\nb) CÁCH GIẢI KHÁC: Nhân trực tiếp hai tích rồi cộng phân số cùng mẫu: -40/91 + (-25/91) = -65/91 = -5/7. Vẫn đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Không rút gọn phân số -65/91 về tối giản -5/7 trừ 0.125đ; sai dấu âm trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "6/5",
+            "1,2",
+            "1.2",
+            "1 1/5",
+            "\\dfrac{6}{5}"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Khai căn và tính lũy thừa đúng: sqrt(49/25) = 7/5 và (-1/2)^2 = 1/4. Ý 2 (0.25đ): Thực hiện phép chia trước trừ sau: 7/5 - (1/4) * (4/5) = 7/5 - 1/5 = 6/5 (hoặc 1,2).\nb) CÁCH GIẢI KHÁC: Đổi sang số thập phân: 1,4 - 0,25 : 1,25 = 1,4 - 0,2 = 1,2.\nc) QUY TẮC TRỪ ĐIỂM: Tính (-1/2)^2 = -1/4 trừ 0.25đ; thực hiện phép trừ 7/5 - 1/4 trước phép chia sai thứ tự thực hiện phép tính trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "3/4",
+            "0,75",
+            "0.75",
+            "\\dfrac{3}{4}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng trong ngoặc tròn (2/3 - 1/6) = 3/6 = 1/2. Ý 2 (0.25đ): Tính ngoặc vuông [1/2 - 1/2] = 0 và kết luận 3/4 - 0 = 3/4.\nb) CÁCH GIẢI KHÁC: Phá ngoặc đổi dấu: 3/4 - 1/2 + 2/3 - 1/6 = (9 - 6 + 8 - 2)/12 = 9/12 = 3/4.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc quên đổi dấu hạng tử sau trừ 0.25đ; không rút gọn 9/12 về 3/4 trừ 0.125đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng giá trị tuyệt đối và căn bậc hai: |-3/4| = 3/4; sqrt(1/16) = 1/4; đổi 0,75 = 3/4. Ý 2 (0.25đ): Thực hiện chia trước cộng trừ sau: (3/4)*(2/3) + 1/4 - 3/4 = 1/2 + 1/4 - 3/4 = 0.\nb) CÁCH GIẢI KHÁC: Đưa hết về số thập phân: 0,75 : 1,5 + 0,25 - 0,75 = 0,5 + 0,25 - 0,75 = 0.\nc) QUY TẮC TRỪ ĐIỂM: Tính |-3/4| = -3/4 trừ 0.25đ; tính 1/4 - 3/4 trước phép chia trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "6"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đưa tử số về lũy thừa cơ số nguyên tố 2 và 3: 4^3 * 9^2 = (2^2)^3 * (3^2)^2 = 2^6 * 3^4. Ý 2 (0.25đ): Rút gọn lũy thừa cùng cơ số: (2^6 * 3^4)/(2^5 * 3^3) = 2^1 * 3^1 = 6.\nb) CÁCH GIẢI KHÁC: Tính giá trị trực tiếp: (64 * 81)/(32 * 27) = 2 * 3 = 6.\nc) QUY TẮC TRỪ ĐIỂM: Nhân sai số mũ lũy thừa của lũy thừa (ví dụ (2^2)^3 = 2^5) trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1/10",
+            "1/10",
+            "x = 0,1",
+            "0,1",
+            "0.1",
+            "x = \\dfrac{1}{10}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chuyển vế đổi dấu đúng: x = -1/2 + 3/5. Ý 2 (0.25đ): Quy đồng và tính đúng x = -5/10 + 6/10 = 1/10 (hoặc 0,1).\nb) CÁCH GIẢI KHÁC: Đổi sang số thập phân: x - 0,6 = -0,5 => x = 0,1.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế không đổi dấu (-1/2 - 3/5 = -11/10) trừ 0.25đ; thiếu kết luận 'Vậy x = ...' không trừ điểm nếu đã viết rõ dòng cuối x = 1/10."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -2",
+            "-2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chuyển vế tính tích: (2/3)x = -5/6 - 1/2 = -8/6 = -4/3. Ý 2 (0.25đ): Tìm x = (-4/3) : (2/3) = (-4/3) * (3/2) = -2.\nb) CÁCH GIẢI KHÁC: Nhân cả hai vế với MC = 6: 4x + 3 = -5 => 4x = -8 => x = -2.\nc) QUY TẮC TRỪ ĐIỂM: Tính sai -5/6 - 1/2 trừ 0.25đ; chia phân số quên nghịch đảo trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1; x = -1/3",
+            "x = 1 hoặc x = -1/3",
+            "x \\in \\{1; -1/3\\}",
+            "1; -1/3",
+            "x = 1",
+            "x = -1/3",
+            "-\\dfrac{1}{3}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chia đúng 2 trường hợp: x - 1/3 = 2/3 hoặc x - 1/3 = -2/3. Ý 2 (0.25đ): Giải đúng cả hai nghiệm x = 1 và x = -1/3.\nb) CÁCH GIẢI KHÁC: Lập bảng xét 2 trường hợp x >= 1/3 và x < 1/3 rồi đối chiếu điều kiện.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu trường hợp âm (chỉ tìm được x = 1) chỉ cho 0.25đ; đúng 1 trong 2 nghiệm sau khi chia 2 trường hợp cho 0.375đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1/4; x = -5/4",
+            "x = 1/4 hoặc x = -5/4",
+            "x = 0,25; x = -1,25",
+            "x \\in \\{1/4; -5/4\\}",
+            "1/4; -5/4",
+            "0,25; -1,25",
+            "x = 1/4",
+            "x = -5/4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đưa về dạng lũy thừa bậc 2 và chia 2 trường hợp: x + 1/2 = 3/4 hoặc x + 1/2 = -3/4. Ý 2 (0.25đ): Giải đúng cả hai nghiệm x = 1/4 (0,25) và x = -5/4 (-1,25).\nb) CÁCH GIẢI KHÁC: Dùng hằng đẳng thức hiệu hai bình phương: (x + 1/2 - 3/4)(x + 1/2 + 3/4) = 0 => (x - 1/4)(x + 5/4) = 0.\nc) QUY TẮC TRỪ ĐIỂM: Quên giá trị âm (-3/4) chỉ tìm được x = 1/4 cho tối đa 0.25đ; tính sai -3/4 - 1/2 trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "tam giác ABH = tam giác ACH (c.c.c)",
+            "AH vuông góc BC",
+            "AH là tia phân giác góc BAC",
+            "\\triangle ABH = \\triangle ACH",
+            "AH \\perp BC"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM (Tổng 1.0đ, bao gồm 0.25đ hình vẽ toàn bài): Ý 1 (0.25đ): Vẽ hình chính xác (có ký hiệu trung điểm H trên BC, hai cạnh bên AB = AC, góc vuông tại M, N). Ý 2 (0.25đ): Xét tam giác ABH và tam giác ACH nêu đủ 3 yếu tố: AB = AC (gt), BH = CH (H là trung điểm BC), AH chung => tam giác ABH = tam giác ACH (c.c.c). Ý 3 (0.25đ): Suy ra góc AHB = góc AHC (2 góc tương ứng), mà góc AHB + góc AHC = 180 độ (kề bù) => góc AHB = góc AHC = 90 độ => AH vuông góc BC. Ý 4 (0.25đ): Suy ra góc BAH = góc CAH (2 góc tương ứng) => AH là tia phân giác của góc BAC.\nb) CÁCH GIẢI KHÁC: Có thể chứng minh tam giác ABH = tam giác ACH theo trường hợp c.g.c (AB = AC, góc B = góc C do tam giác ABC cân tại A, BH = CH).\nc) QUY TẮC TRỪ ĐIỂM: Không vẽ hình hoặc vẽ sai bản chất (không cân tại A) không chấm điểm chứng minh hình học; thiếu giải thích 'hai góc kề bù' khi suy ra 90 độ trừ 0.125đ; thiếu kết luận phân giác trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "HM = HN",
+            "tam giác HMN cân tại H",
+            "\\triangle HMN cân"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Xét hai tam giác vuông HMB (vuông tại M) và HNC (vuông tại N) có HB = HC (gt) và góc B = góc C (hai góc ở đáy tam giác ABC cân tại A). Ý 2 (0.25đ): Kết luận tam giác HMB = tam giác HNC (cạnh huyền - góc nhọn). Ý 3 (0.25đ): Suy ra HM = HN (hai cạnh tương ứng). Ý 4 (0.25đ): Xét tam giác HMN có HM = HN => tam giác HMN cân tại H.\nb) CÁCH GIẢI KHÁC: Chứng minh hai tam giác vuông AMH và ANH bằng nhau (cạnh huyền AH chung, góc MAH = góc NAH theo câu a) => HM = HN => tam giác HMN cân tại H. Vẫn hưởng trọn 1.0đ.\nc) QUY TẮC TRỪ ĐIỂM: Không chỉ rõ yếu tố vuông góc (hoặc góc HMB = góc HNC = 90 độ) khi dùng trường hợp cạnh huyền - góc nhọn trừ 0.125đ; thiếu kết luận 'cân tại H' trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTLN của A là 3 khi x = 3",
+            "max A = 3 khi x = 3",
+            "3 khi x = 3",
+            "3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập luận đánh giá mẫu số: Vì |x - 3| >= 0 với mọi x thuộc R => |x - 3| + 4 >= 4 > 0 với mọi x thuộc R. Do tử số 12 > 0 nên A = 12/(|x - 3| + 4) <= 12/4 = 3. Ý 2 (0.25đ): Chỉ ra dấu '=' xảy ra khi và chỉ khi |x - 3| = 0 <=> x = 3 và kết luận GTLN của A bằng 3 tại x = 3.\nb) CÁCH GIẢI KHÁC: Lập luận phân số có tử số dương không đổi (12 > 0) đạt giá trị lớn nhất khi mẫu số dương đạt giá trị nhỏ nhất; tìm GTNN của mẫu |x - 3| + 4 bằng 4 tại x = 3 rồi suy ra max A = 3.\nc) QUY TẮC TRỪ ĐIỂM: Tìm được GTLN = 3 nhưng không chỉ ra điều kiện dấu '=' (x = 3) trừ 0.25đ; viết nhầm chiều bất đẳng thức (A >= 3) trừ 0.25đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "55^\\circ | 55° | 55 độ | 55",
+          "2": "50^\\circ | 50° | 50 độ | 50",
+          "3": "45^\\circ | 45° | 45 độ | 45",
+          "4": "Tam giác đều | đều",
+          "5": "22 cm | 22\\text{ cm} | 22",
+          "6": "12",
+          "7": "8 | 8,0 | 8.0",
+          "8": "1/16 | \\dfrac{1}{16} | \\frac{1}{16}",
+          "9": "40^\\circ | 40° | 40 độ | 40",
+          "10": "Đỉnh C | C | tại C"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhóm hợp lý các phân số cùng mẫu: (7/12 + 5/12) + (-5/8 + -3/8). Ý 2 (0.25đ): Tính đúng tổng từng ngoặc 1 + (-1) = 0.\nb) CÁCH GIẢI KHÁC: Quy đồng mẫu chung (MC = 24): (14 - 15 + 10 - 9)/24 = 0/24 = 0. Vẫn đạt trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Nhóm đúng nhưng tính sai dấu trừ 0.25đ; để kết quả 0/24 chưa rút gọn về 0 trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-4/9",
+            "-\\dfrac{4}{9}",
+            "-\\frac{4}{9}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt thừa số chung 4/9 ra ngoài: (4/9) * [(-11/17) + (-6/17)]. Ý 2 (0.25đ): Tính trong ngoặc bằng -1 và nhân ra kết quả cuối cùng -4/9.\nb) CÁCH GIẢI KHÁC: Nhân hai tích rồi cộng phân số cùng mẫu: -44/153 + (-24/153) = -68/153 = -4/9.\nc) QUY TẮC TRỪ ĐIỂM: Không rút gọn -68/153 về -4/9 trừ 0.125đ; sai dấu âm trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "7/5",
+            "1,4",
+            "1.4",
+            "1 2/5",
+            "\\dfrac{7}{5}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Khai căn và tính lũy thừa đúng: sqrt(64/25) = 8/5 và (-1/3)^2 = 1/9. Ý 2 (0.25đ): Thực hiện phép chia trước trừ sau: 8/5 - (1/9) * (9/5) = 8/5 - 1/5 = 7/5 (hoặc 1,4).\nb) CÁCH GIẢI KHÁC: Đổi sang số thập phân: 1,6 - 0,2 = 1,4.\nc) QUY TẮC TRỪ ĐIỂM: Tính (-1/3)^2 = -1/9 trừ 0.25đ; trừ 8/5 - 1/9 trước phép chia trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "5/6",
+            "\\dfrac{5}{6}",
+            "\\frac{5}{6}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng trong ngoặc tròn (3/4 - 1/12) = 8/12 = 2/3. Ý 2 (0.25đ): Tính ngoặc vuông [2/3 - 2/3] = 0 và kết luận 5/6 - 0 = 5/6.\nb) CÁCH GIẢI KHÁC: Phá ngoặc đổi dấu: 5/6 - 2/3 + 3/4 - 1/12 = (10 - 8 + 9 - 1)/12 = 10/12 = 5/6.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu trừ 0.25đ; không rút gọn 10/12 về 5/6 trừ 0.125đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng giá trị tuyệt đối và căn bậc hai: |-2/3| = 2/3; sqrt(1/4) = 1/2; đổi 1,0 = 1. Ý 2 (0.25đ): Thực hiện phép chia trước cộng trừ sau: (2/3)*(3/4) + 1/2 - 1 = 1/2 + 1/2 - 1 = 0.\nb) CÁCH GIẢI KHÁC: Đổi sang số thập phân ở bước sau: 0,5 + 0,5 - 1,0 = 0.\nc) QUY TẮC TRỪ ĐIỂM: Tính |-2/3| = -2/3 trừ 0.25đ; tính 1/2 - 1 trước phép chia trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "6"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đưa tử số về lũy thừa cơ số 2 và 3: 8^2 * 9^3 = (2^3)^2 * (3^2)^3 = 2^6 * 3^6. Ý 2 (0.25đ): Rút gọn lũy thừa cùng cơ số: (2^6 * 3^6)/(2^5 * 3^5) = 2^1 * 3^1 = 6.\nb) CÁCH GIẢI KHÁC: Tính giá trị trực tiếp: (64 * 729)/(32 * 243) = 2 * 3 = 6.\nc) QUY TẮC TRỪ ĐIỂM: Tính sai số mũ lũy thừa của lũy thừa (ví dụ (2^3)^2 = 2^5) trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5/12",
+            "5/12",
+            "x = \\dfrac{5}{12}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chuyển vế đổi dấu đúng: x = -1/4 + 2/3. Ý 2 (0.25đ): Quy đồng và tính đúng x = -3/12 + 8/12 = 5/12.\nb) CÁCH GIẢI KHÁC: Quy đồng mẫu chung 12 cả hai vế: 12x - 8 = -3 => 12x = 5 => x = 5/12.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế không đổi dấu (-1/4 - 2/3 = -11/12) trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -1",
+            "-1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chuyển vế tính tích: (3/4)x = -5/12 - 1/3 = -9/12 = -3/4. Ý 2 (0.25đ): Tìm x = (-3/4) : (3/4) = -1.\nb) CÁCH GIẢI KHÁC: Nhân cả hai vế với MC = 12: 9x + 4 = -5 => 9x = -9 => x = -1.\nc) QUY TẮC TRỪ ĐIỂM: Tính sai -5/12 - 1/3 trừ 0.25đ; sai dấu kết quả thành x = 1 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5/4; x = -1/4",
+            "x = 5/4 hoặc x = -1/4",
+            "x = 1,25; x = -0,25",
+            "x \\in \\{5/4; -1/4\\}",
+            "5/4; -1/4",
+            "1,25; -0,25",
+            "x = 5/4",
+            "x = -1/4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chia đúng 2 trường hợp: x - 1/2 = 3/4 hoặc x - 1/2 = -3/4. Ý 2 (0.25đ): Giải đúng cả hai nghiệm x = 5/4 (1,25) và x = -1/4 (-0,25).\nb) CÁCH GIẢI KHÁC: Xét dấu biểu thức trong trị tuyệt đối với x >= 1/2 và x < 1/2.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu trường hợp âm (chỉ tìm được x = 5/4) chỉ cho 0.25đ; đúng 1 trong 2 nghiệm sau khi chia 2 trường hợp cho 0.375đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1/3; x = -1",
+            "x = 1/3 hoặc x = -1",
+            "x \\in \\{1/3; -1\\}",
+            "1/3; -1",
+            "x = 1/3",
+            "x = -1",
+            "\\dfrac{1}{3}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đưa về dạng lũy thừa bậc 2 và chia 2 trường hợp: x + 1/3 = 2/3 hoặc x + 1/3 = -2/3. Ý 2 (0.25đ): Giải đúng cả hai nghiệm x = 1/3 và x = -1.\nb) CÁCH GIẢI KHÁC: Phân tích nhân tử: (x + 1/3 - 2/3)(x + 1/3 + 2/3) = 0 => (x - 1/3)(x + 1) = 0.\nc) QUY TẮC TRỪ ĐIỂM: Quên giá trị âm (-2/3) chỉ tìm được x = 1/3 cho tối đa 0.25đ; tính sai -2/3 - 1/3 trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "tam giác MNI = tam giác MPI (c.c.c)",
+            "MI vuông góc NP",
+            "MI là tia phân giác góc NMP",
+            "\\triangle MNI = \\triangle MPI",
+            "MI \\perp NP"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM (Tổng 1.0đ, bao gồm 0.25đ hình vẽ toàn bài): Ý 1 (0.25đ): Vẽ hình chính xác (ký hiệu trung điểm I trên NP, MN = MP, góc vuông tại E, F). Ý 2 (0.25đ): Xét tam giác MNI và tam giác MPI có MN = MP (gt), NI = PI (I là trung điểm NP), MI chung => tam giác MNI = tam giác MPI (c.c.c). Ý 3 (0.25đ): Suy ra góc MIN = góc MIP (2 góc tương ứng), mà góc MIN + góc MIP = 180 độ (kề bù) => góc MIN = góc MIP = 90 độ => MI vuông góc NP. Ý 4 (0.25đ): Suy ra góc NMI = góc PMI (2 góc tương ứng) => MI là tia phân giác của góc NMP.\nb) CÁCH GIẢI KHÁC: Chứng minh tam giác MNI = tam giác MPI theo trường hợp c.g.c (MN = MP, góc N = góc P, NI = PI).\nc) QUY TẮC TRỪ ĐIỂM: Không vẽ hình hoặc vẽ sai bản chất không chấm điểm hình học; thiếu giải thích 'kề bù' khi suy ra 90 độ trừ 0.125đ; thiếu kết luận phân giác trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "IE = IF",
+            "tam giác IEF cân tại I",
+            "\\triangle IEF cân"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Xét hai tam giác vuông IEN (vuông tại E) và IFP (vuông tại F) có IN = IP (gt) và góc N = góc P (hai góc ở đáy tam giác MNP cân tại M). Ý 2 (0.25đ): Kết luận tam giác IEN = tam giác IFP (cạnh huyền - góc nhọn). Ý 3 (0.25đ): Suy ra IE = IF (hai cạnh tương ứng). Ý 4 (0.25đ): Xét tam giác IEF có IE = IF => tam giác IEF cân tại I.\nb) CÁCH GIẢI KHÁC: Chứng minh hai tam giác vuông MEI và MFI bằng nhau (cạnh huyền MI chung, góc EMI = góc FMI theo câu a) => IE = IF => tam giác IEF cân tại I.\nc) QUY TẮC TRỪ ĐIỂM: Không chỉ rõ yếu tố vuông góc khi dùng trường hợp cạnh huyền - góc nhọn trừ 0.125đ; thiếu kết luận 'cân tại I' trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTLN của B là 3 khi x = 2",
+            "max B = 3 khi x = 2",
+            "3 khi x = 2",
+            "3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập luận đánh giá mẫu số: Vì |x - 2| >= 0 với mọi x thuộc R => |x - 2| + 5 >= 5 > 0 với mọi x thuộc R. Do tử số 15 > 0 nên B = 15/(|x - 2| + 5) <= 15/5 = 3. Ý 2 (0.25đ): Chỉ ra dấu '=' xảy ra khi và chỉ khi |x - 2| = 0 <=> x = 2 và kết luận GTLN của B bằng 3 tại x = 2.\nb) CÁCH GIẢI KHÁC: Tìm GTNN của mẫu số |x - 2| + 5 bằng 5 tại x = 2; vì tử số 15 > 0 không đổi nên B đạt GTLN bằng 15/5 = 3 khi x = 2.\nc) QUY TẮC TRỪ ĐIỂM: Tìm được GTLN = 3 nhưng thiếu điều kiện x = 2 trừ 0.25đ; viết sai chiều bất đẳng thức trừ 0.25đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "70^\\circ | 70° | 70 độ | 70",
+          "2": "70^\\circ | 70° | 70 độ | 70",
+          "3": "45^\\circ | 45° | 45 độ | 45",
+          "4": "Tam giác đều | đều",
+          "5": "22 cm | 22\\text{ cm} | 22",
+          "6": "13",
+          "7": "8 | 8,0 | 8.0",
+          "8": "-8/27 | -\\dfrac{8}{27} | -\\frac{8}{27}",
+          "9": "70^\\circ | 70° | 70 độ | 70",
+          "10": "Đỉnh A | A | tại A"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhóm hợp lý các phân số cùng mẫu: (4/13 + 9/13) + (-7/9 + -2/9). Ý 2 (0.25đ): Tính đúng tổng từng ngoặc 1 + (-1) = 0.\nb) CÁCH GIẢI KHÁC: Quy đồng mẫu chung (MC = 117): (36 - 91 + 81 - 26)/117 = 0/117 = 0. Vẫn cho trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Nhóm đúng nhưng tính sai dấu trừ 0.25đ; viết kết quả dạng 0/117 chưa rút gọn về 0 trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-6/11",
+            "-\\dfrac{6}{11}",
+            "-\\frac{6}{11}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt thừa số chung 6/11 ra ngoài: (6/11) * [(-9/14) + (-5/14)]. Ý 2 (0.25đ): Tính trong ngoặc bằng -1 và nhân ra kết quả cuối cùng -6/11.\nb) CÁCH GIẢI KHÁC: Nhân hai tích rồi cộng phân số cùng mẫu: -54/154 + (-30/154) = -84/154 = -6/11.\nc) QUY TẮC TRỪ ĐIỂM: Không rút gọn phân số -84/154 về tối giản -6/11 trừ 0.125đ; sai dấu âm trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Khai căn và tính lũy thừa đúng: sqrt(36/25) = 6/5 và (-1/2)^2 = 1/4. Ý 2 (0.25đ): Thực hiện phép chia trước trừ sau: 6/5 - (1/4) * (4/5) = 6/5 - 1/5 = 5/5 = 1.\nb) CÁCH GIẢI KHÁC: Đổi sang số thập phân: 1,2 - 0,25 : 1,25 = 1,2 - 0,2 = 1.\nc) QUY TẮC TRỪ ĐIỂM: Tính (-1/2)^2 = -1/4 trừ 0.25đ; để kết quả 5/5 chưa rút gọn về 1 trừ 0.125đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "7/8",
+            "0,875",
+            "0.875",
+            "\\dfrac{7}{8}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng trong ngoặc tròn (5/6 - 1/12) = 9/12 = 3/4. Ý 2 (0.25đ): Tính ngoặc vuông [3/4 - 3/4] = 0 và kết luận 7/8 - 0 = 7/8.\nb) CÁCH GIẢI KHÁC: Phá ngoặc đổi dấu: 7/8 - 3/4 + 5/6 - 1/12 = (21 - 18 + 20 - 2)/24 = 21/24 = 7/8.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu trừ 0.25đ; không rút gọn 21/24 về 7/8 trừ 0.125đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng giá trị tuyệt đối và căn bậc hai: |-4/5| = 4/5; sqrt(1/4) = 1/2; đổi 1,0 = 1. Ý 2 (0.25đ): Thực hiện chia trước cộng trừ sau: (4/5)*(5/8) + 1/2 - 1 = 1/2 + 1/2 - 1 = 0.\nb) CÁCH GIẢI KHÁC: Đưa về số thập phân: 0,8 : 1,6 + 0,5 - 1,0 = 0,5 + 0,5 - 1,0 = 0.\nc) QUY TẮC TRỪ ĐIỂM: Tính |-4/5| = -4/5 trừ 0.25đ; tính 1/2 - 1 trước phép chia trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "6"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đưa tử số về lũy thừa cơ số 2 và 3: 4^4 * 27^2 = (2^2)^4 * (3^3)^2 = 2^8 * 3^6. Ý 2 (0.25đ): Rút gọn lũy thừa cùng cơ số: (2^8 * 3^6)/(2^7 * 3^5) = 2^1 * 3^1 = 6.\nb) CÁCH GIẢI KHÁC: Tính giá trị trực tiếp: (256 * 729)/(128 * 243) = 2 * 3 = 6.\nc) QUY TẮC TRỪ ĐIỂM: Tính sai số mũ lũy thừa của lũy thừa (ví dụ (3^3)^2 = 3^5) trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5/12",
+            "5/12",
+            "x = \\dfrac{5}{12}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chuyển vế đổi dấu đúng: x = -1/3 + 3/4. Ý 2 (0.25đ): Quy đồng và tính đúng x = -4/12 + 9/12 = 5/12.\nb) CÁCH GIẢI KHÁC: Quy đồng mẫu chung 12 cả hai vế: 12x - 9 = -4 => 12x = 5 => x = 5/12.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế không đổi dấu (-1/3 - 3/4 = -13/12) trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -1",
+            "-1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chuyển vế tính tích: (4/5)x = -3/10 - 1/2 = -8/10 = -4/5. Ý 2 (0.25đ): Tìm x = (-4/5) : (4/5) = -1.\nb) CÁCH GIẢI KHÁC: Nhân cả hai vế với MC = 10: 8x + 5 = -3 => 8x = -8 => x = -1.\nc) QUY TẮC TRỪ ĐIỂM: Tính sai -3/10 - 1/2 trừ 0.25đ; sai dấu kết quả thành x = 1 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1; x = -1/5",
+            "x = 1 hoặc x = -1/5",
+            "x = 1; x = -0,2",
+            "x \\in \\{1; -1/5\\}",
+            "1; -1/5",
+            "1; -0,2",
+            "x = 1",
+            "x = -1/5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chia đúng 2 trường hợp: x - 2/5 = 3/5 hoặc x - 2/5 = -3/5. Ý 2 (0.25đ): Giải đúng cả hai nghiệm x = 1 và x = -1/5 (-0,2).\nb) CÁCH GIẢI KHÁC: Xét dấu biểu thức trong trị tuyệt đối với x >= 2/5 và x < 2/5.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu trường hợp âm (chỉ tìm được x = 1) chỉ cho 0.25đ; đúng 1 trong 2 nghiệm sau khi chia 2 trường hợp cho 0.375đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1; x = -3/2",
+            "x = 1 hoặc x = -3/2",
+            "x = 1; x = -1,5",
+            "x \\in \\{1; -3/2\\}",
+            "1; -3/2",
+            "1; -1,5",
+            "x = 1",
+            "x = -3/2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đưa về dạng lũy thừa bậc 2 và chia 2 trường hợp: x + 1/4 = 5/4 hoặc x + 1/4 = -5/4. Ý 2 (0.25đ): Giải đúng cả hai nghiệm x = 1 và x = -6/4 = -3/2 (-1,5).\nb) CÁCH GIẢI KHÁC: Phân tích nhân tử: (x + 1/4 - 5/4)(x + 1/4 + 5/4) = 0 => (x - 1)(x + 3/2) = 0.\nc) QUY TẮC TRỪ ĐIỂM: Quên giá trị âm (-5/4) chỉ tìm được x = 1 cho tối đa 0.25đ; không rút gọn -6/4 về -3/2 trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "tam giác DEK = tam giác DFK (c.c.c)",
+            "DK vuông góc EF",
+            "DK là tia phân giác góc EDF",
+            "\\triangle DEK = \\triangle DFK",
+            "DK \\perp EF"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM (Tổng 1.0đ, bao gồm 0.25đ hình vẽ toàn bài): Ý 1 (0.25đ): Vẽ hình chính xác (ký hiệu trung điểm K trên EF, DE = DF, góc vuông tại P, Q). Ý 2 (0.25đ): Xét tam giác DEK và tam giác DFK có DE = DF (gt), EK = FK (K là trung điểm EF), DK chung => tam giác DEK = tam giác DFK (c.c.c). Ý 3 (0.25đ): Suy ra góc DKE = góc DKF (2 góc tương ứng), mà góc DKE + góc DKF = 180 độ (kề bù) => góc DKE = góc DKF = 90 độ => DK vuông góc EF. Ý 4 (0.25đ): Suy ra góc EDK = góc FDK (2 góc tương ứng) => DK là tia phân giác của góc EDF.\nb) CÁCH GIẢI KHÁC: Chứng minh tam giác DEK = tam giác DFK theo trường hợp c.g.c (DE = DF, góc E = góc F, EK = FK).\nc) QUY TẮC TRỪ ĐIỂM: Không vẽ hình hoặc vẽ sai bản chất không chấm điểm hình học; thiếu giải thích 'kề bù' khi suy ra 90 độ trừ 0.125đ; thiếu kết luận phân giác trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "KP = KQ",
+            "tam giác KPQ cân tại K",
+            "\\triangle KPQ cân"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Xét hai tam giác vuông KPE (vuông tại P) và KQF (vuông tại Q) có KE = KF (gt) và góc E = góc F (hai góc ở đáy tam giác DEF cân tại D). Ý 2 (0.25đ): Kết luận tam giác KPE = tam giác KQF (cạnh huyền - góc nhọn). Ý 3 (0.25đ): Suy ra KP = KQ (hai cạnh tương ứng). Ý 4 (0.25đ): Xét tam giác KPQ có KP = KQ => tam giác KPQ cân tại K.\nb) CÁCH GIẢI KHÁC: Chứng minh hai tam giác vuông DPK và DQK bằng nhau (cạnh huyền DK chung, góc PDK = góc QDK theo câu a) => KP = KQ => tam giác KPQ cân tại K.\nc) QUY TẮC TRỪ ĐIỂM: Không chỉ rõ yếu tố vuông góc khi dùng trường hợp cạnh huyền - góc nhọn trừ 0.125đ; thiếu kết luận 'cân tại K' trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTLN của C là 3 khi x = 4",
+            "max C = 3 khi x = 4",
+            "3 khi x = 4",
+            "3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập luận đánh giá mẫu số: Vì |x - 4| >= 0 với mọi x thuộc R => |x - 4| + 6 >= 6 > 0 với mọi x thuộc R. Do tử số 18 > 0 nên C = 18/(|x - 4| + 6) <= 18/6 = 3. Ý 2 (0.25đ): Chỉ ra dấu '=' xảy ra khi và chỉ khi |x - 4| = 0 <=> x = 4 và kết luận GTLN của C bằng 3 tại x = 4.\nb) CÁCH GIẢI KHÁC: Tìm GTNN của mẫu số |x - 4| + 6 bằng 6 tại x = 4; vì tử số 18 > 0 không đổi nên C đạt GTLN bằng 18/6 = 3 khi x = 4.\nc) QUY TẮC TRỪ ĐIỂM: Tìm được GTLN = 3 nhưng thiếu điều kiện x = 4 trừ 0.25đ; viết sai chiều bất đẳng thức trừ 0.25đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "50^\\circ | 50° | 50 độ | 50",
+          "2": "30^\\circ | 30° | 30 độ | 30",
+          "3": "45^\\circ | 45° | 45 độ | 45",
+          "4": "60^\\circ | 60° | 60 độ | 60",
+          "5": "19 cm | 19\\text{ cm} | 19",
+          "6": "14",
+          "7": "8 | 8,0 | 8.0",
+          "8": "-1/32 | -\\dfrac{1}{32} | -\\frac{1}{32}",
+          "9": "65^\\circ | 65° | 65 độ | 65",
+          "10": "Đỉnh A | A | tại A"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhóm hợp lý các phân số cùng mẫu: (8/15 + 7/15) + (-3/7 + -4/7). Ý 2 (0.25đ): Tính đúng tổng từng ngoặc 1 + (-1) = 0.\nb) CÁCH GIẢI KHÁC: Quy đồng mẫu chung (MC = 105): (56 - 45 + 49 - 60)/105 = 0/105 = 0. Vẫn cho trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Nhóm đúng nhưng tính sai dấu trừ 0.25đ; để kết quả 0/105 chưa rút gọn về 0 trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-7/15",
+            "-\\dfrac{7}{15}",
+            "-\\frac{7}{15}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt thừa số chung 7/15 ra ngoài: (7/15) * [(-12/19) + (-7/19)]. Ý 2 (0.25đ): Tính trong ngoặc bằng -1 và nhân ra kết quả cuối cùng -7/15.\nb) CÁCH GIẢI KHÁC: Nhân hai tích rồi cộng phân số cùng mẫu: -84/285 + (-49/285) = -133/285 = -7/15.\nc) QUY TẮC TRỪ ĐIỂM: Không rút gọn -133/285 về -7/15 trừ 0.125đ; sai dấu âm trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Khai căn và tính lũy thừa đúng: sqrt(16/9) = 4/3 và (-1/2)^2 = 1/4. Ý 2 (0.25đ): Thực hiện phép chia trước trừ sau: 4/3 - (1/4) * (4/3) = 4/3 - 1/3 = 3/3 = 1.\nb) CÁCH GIẢI KHÁC: Đặt thừa số chung 4/3: (4/3)*(1 - 1/4) = (4/3)*(3/4) = 1.\nc) QUY TẮC TRỪ ĐIỂM: Tính (-1/2)^2 = -1/4 trừ 0.25đ; để kết quả 3/3 chưa rút gọn về 1 trừ 0.125đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "4/5",
+            "0,8",
+            "0.8",
+            "\\dfrac{4}{5}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng trong ngoặc tròn (5/6 - 1/3) = 3/6 = 1/2. Ý 2 (0.25đ): Tính ngoặc vuông [1/2 - 1/2] = 0 và kết luận 4/5 - 0 = 4/5 (hoặc 0,8).\nb) CÁCH GIẢI KHÁC: Phá ngoặc đổi dấu: 4/5 - 1/2 + 5/6 - 1/3 = (24 - 15 + 25 - 10)/30 = 24/30 = 4/5.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu trừ 0.25đ; không rút gọn 24/30 về 4/5 trừ 0.125đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng giá trị tuyệt đối và căn bậc hai: |-5/6| = 5/6; sqrt(1/4) = 1/2; đổi 1,0 = 1. Ý 2 (0.25đ): Thực hiện chia trước cộng trừ sau: (5/6)*(3/5) + 1/2 - 1 = 1/2 + 1/2 - 1 = 0.\nb) CÁCH GIẢI KHÁC: Đổi sang số thập phân ở bước sau: 0,5 + 0,5 - 1,0 = 0.\nc) QUY TẮC TRỪ ĐIỂM: Tính |-5/6| = -5/6 trừ 0.25đ; tính 1/2 - 1 trước phép chia trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "6"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đưa tử số về lũy thừa cơ số 2 và 3: 16^2 * 9^3 = (2^4)^2 * (3^2)^3 = 2^8 * 3^6. Ý 2 (0.25đ): Rút gọn lũy thừa cùng cơ số: (2^8 * 3^6)/(2^7 * 3^5) = 2^1 * 3^1 = 6.\nb) CÁCH GIẢI KHÁC: Tính giá trị trực tiếp: (256 * 729)/(128 * 243) = 2 * 3 = 6.\nc) QUY TẮC TRỪ ĐIỂM: Tính sai số mũ lũy thừa của lũy thừa (ví dụ (2^4)^2 = 2^6) trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3/10",
+            "3/10",
+            "x = 0,3",
+            "0,3",
+            "0.3",
+            "x = \\dfrac{3}{10}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chuyển vế đổi dấu đúng: x = -1/2 + 4/5. Ý 2 (0.25đ): Quy đồng và tính đúng x = -5/10 + 8/10 = 3/10 (hoặc 0,3).\nb) CÁCH GIẢI KHÁC: Đổi sang số thập phân: x - 0,8 = -0,5 => x = 0,3.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế không đổi dấu (-1/2 - 4/5 = -13/10) trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -1",
+            "-1"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Chuyển vế tính tích: (3/5)x = -7/20 - 1/4 = -12/20 = -3/5. Ý 2 (0.25đ): Tìm x = (-3/5) : (3/5) = -1.\nb) CÁCH GIẢI KHÁC: Nhân cả hai vế với MC = 20: 12x + 5 = -7 => 12x = -12 => x = -1.\nc) QUY TẮC TRỪ ĐIỂM: Tính sai -7/20 - 1/4 trừ 0.25đ; sai dấu kết quả thành x = 1 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1; x = -1/2",
+            "x = 1 hoặc x = -1/2",
+            "x = 1; x = -0,5",
+            "x \\in \\{1; -1/2\\}",
+            "1; -1/2",
+            "1; -0,5",
+            "x = 1",
+            "x = -1/2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chia đúng 2 trường hợp: x - 1/4 = 3/4 hoặc x - 1/4 = -3/4. Ý 2 (0.25đ): Giải đúng cả hai nghiệm x = 1 và x = -2/4 = -1/2 (-0,5).\nb) CÁCH GIẢI KHÁC: Đổi sang số thập phân: |x - 0,25| = 0,75 => x = 1 hoặc x = -0,5.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu trường hợp âm (chỉ tìm được x = 1) chỉ cho 0.25đ; không rút gọn -2/4 về -1/2 trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2/5; x = -4/5",
+            "x = 2/5 hoặc x = -4/5",
+            "x = 0,4; x = -0,8",
+            "x \\in \\{2/5; -4/5\\}",
+            "2/5; -4/5",
+            "0,4; -0,8",
+            "x = 2/5",
+            "x = -4/5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đưa về dạng lũy thừa bậc 2 và chia 2 trường hợp: x + 1/5 = 3/5 hoặc x + 1/5 = -3/5. Ý 2 (0.25đ): Giải đúng cả hai nghiệm x = 2/5 (0,4) và x = -4/5 (-0,8).\nb) CÁCH GIẢI KHÁC: Phân tích nhân tử: (x + 1/5 - 3/5)(x + 1/5 + 3/5) = 0 => (x - 2/5)(x + 4/5) = 0.\nc) QUY TẮC TRỪ ĐIỂM: Quên giá trị âm (-3/5) chỉ tìm được x = 2/5 cho tối đa 0.25đ; tính sai -3/5 - 1/5 trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "tam giác ABM = tam giác ACM (c.c.c)",
+            "AM vuông góc BC",
+            "AM là tia phân giác góc BAC",
+            "\\triangle ABM = \\triangle ACM",
+            "AM \\perp BC"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM (Tổng 1.0đ, bao gồm 0.25đ hình vẽ toàn bài): Ý 1 (0.25đ): Vẽ hình chính xác (ký hiệu trung điểm M trên BC, AB = AC, góc vuông tại E, F). Ý 2 (0.25đ): Xét tam giác ABM và tam giác ACM có AB = AC (gt), BM = CM (M là trung điểm BC), AM chung => tam giác ABM = tam giác ACM (c.c.c). Ý 3 (0.25đ): Suy ra góc AMB = góc AMC (2 góc tương ứng), mà góc AMB + góc AMC = 180 độ (kề bù) => góc AMB = góc AMC = 90 độ => AM vuông góc BC. Ý 4 (0.25đ): Suy ra góc BAM = góc CAM (2 góc tương ứng) => AM là tia phân giác của góc BAC.\nb) CÁCH GIẢI KHÁC: Chứng minh tam giác ABM = tam giác ACM theo trường hợp c.g.c (AB = AC, góc B = góc C, BM = CM).\nc) QUY TẮC TRỪ ĐIỂM: Không vẽ hình hoặc vẽ sai bản chất không chấm điểm hình học; thiếu giải thích 'kề bù' khi suy ra 90 độ trừ 0.125đ; thiếu kết luận phân giác trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "ME = MF",
+            "tam giác MEF cân tại M",
+            "\\triangle MEF cân"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Xét hai tam giác vuông MEB (vuông tại E) và MFC (vuông tại F) có MB = MC (gt) và góc B = góc C (hai góc ở đáy tam giác ABC cân tại A). Ý 2 (0.25đ): Kết luận tam giác MEB = tam giác MFC (cạnh huyền - góc nhọn). Ý 3 (0.25đ): Suy ra ME = MF (hai cạnh tương ứng). Ý 4 (0.25đ): Xét tam giác MEF có ME = MF => tam giác MEF cân tại M.\nb) CÁCH GIẢI KHÁC: Chứng minh hai tam giác vuông AEM và AFM bằng nhau (cạnh huyền AM chung, góc EAM = góc FAM theo câu a) => ME = MF => tam giác MEF cân tại M.\nc) QUY TẮC TRỪ ĐIỂM: Không chỉ rõ yếu tố vuông góc khi dùng trường hợp cạnh huyền - góc nhọn trừ 0.125đ; thiếu kết luận 'cân tại M' trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTLN của D là 5 khi x = 5",
+            "max D = 5 khi x = 5",
+            "5 khi x = 5",
+            "5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập luận đánh giá mẫu số: Vì |x - 5| >= 0 với mọi x thuộc R => |x - 5| + 4 >= 4 > 0 với mọi x thuộc R. Do tử số 20 > 0 nên D = 20/(|x - 5| + 4) <= 20/4 = 5. Ý 2 (0.25đ): Chỉ ra dấu '=' xảy ra khi và chỉ khi |x - 5| = 0 <=> x = 5 và kết luận GTLN của D bằng 5 tại x = 5.\nb) CÁCH GIẢI KHÁC: Tìm GTNN của mẫu số |x - 5| + 4 bằng 4 tại x = 5; vì tử số 20 > 0 không đổi nên D đạt GTLN bằng 20/4 = 5 khi x = 5.\nc) QUY TẮC TRỪ ĐIỂM: Tìm được GTLN = 5 nhưng thiếu điều kiện x = 5 trừ 0.25đ; viết sai chiều bất đẳng thức trừ 0.25đ."
+        }
+      }
+    }
+  }
+}

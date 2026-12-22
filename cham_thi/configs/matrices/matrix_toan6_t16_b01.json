@@ -1,0 +1,840 @@
+{
+  "exam_info": {
+    "subject": "Toán 6",
+    "topic": "Tổng duyệt Số học HK1 - BCNN xếp hàng, Số nguyên Z & Tổng lũy thừa chia hết",
+    "period": "Tuần 16 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_16_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.89,
+        "x1": 20.86,
+        "y1": 5.51
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.65,
+        "x1": 20.86,
+        "y1": 6.27
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 6.42,
+        "x1": 20.86,
+        "y1": 7.04
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 7.18,
+        "x1": 20.86,
+        "y1": 7.8
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 7.94,
+        "x1": 20.86,
+        "y1": 8.56
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 8.7,
+        "x1": 20.86,
+        "y1": 9.32
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 9.47,
+        "x1": 20.86,
+        "y1": 10.09
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 10.23,
+        "x1": 20.86,
+        "y1": 10.85
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 10.99,
+        "x1": 20.86,
+        "y1": 11.61
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 11.76,
+        "x1": 20.86,
+        "y1": 12.38
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "-40",
+            "(-40)"
+          ],
+          "2": [
+            "35",
+            "+35"
+          ],
+          "3": [
+            "60",
+            "+60"
+          ],
+          "4": [
+            "-27",
+            "(-27)"
+          ],
+          "5": [
+            "36",
+            "+36"
+          ],
+          "6": [
+            "12",
+            "+12"
+          ],
+          "7": [
+            "0"
+          ],
+          "8": [
+            "40 cm^2",
+            "40 cm2",
+            "40 cm²",
+            "40cm^2",
+            "40cm2",
+            "40cm²",
+            "40"
+          ],
+          "9": [
+            "40 cm^2",
+            "40 cm2",
+            "40 cm²",
+            "40cm^2",
+            "40cm2",
+            "40cm²",
+            "40"
+          ],
+          "10": [
+            "4",
+            "4 trục",
+            "4 trục đối xứng"
+          ]
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-100"
+          ],
+          "description": "Thực hiện phép tính $(-125) + 48 + 125 + (-148)$ = -100 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -100 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "70"
+          ],
+          "description": "Thực hiện phép tính $345 - (345 - 87) + (-17)$ = 70 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng 70 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "-2800",
+            "-2 800",
+            "-2.800"
+          ],
+          "description": "Thực hiện phép tính $(-28) \\cdot 64 + (-28) \\cdot 36$ = -2800 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -2800 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-1000",
+            "-1 000",
+            "-1.000"
+          ],
+          "description": "Thực hiện phép tính $53 \\cdot (-15) + (-15) \\cdot 47 + 500$ = -1000 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -1000 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "30"
+          ],
+          "description": "Thực hiện phép tính $2^4 \\cdot 5 - [131 - (13 - 4)^2]$ = 30 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng 30 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "-149"
+          ],
+          "description": "Thực hiện phép tính $(-2)^3 \\cdot 15 + 120 : (-4) + 2026^0$ = -149 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -149 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -9",
+            "x = -9",
+            "-9",
+            "x=-9"
+          ],
+          "description": "Tìm số nguyên x biết $3x + 17 = -10$ => x = -9 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = -9 đạt 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12",
+            "x = 12",
+            "12",
+            "x=12"
+          ],
+          "description": "Tìm số nguyên x biết $45 - 2(x + 4) = 13$ => x = 12 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = 12 đạt 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 0",
+            "x = 0",
+            "0",
+            "x=0"
+          ],
+          "description": "Tìm số nguyên x biết $(x - 3)^3 = -27$ => x = 0 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = 0 đạt 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{6; 12\\}",
+            "x thuộc {6; 12}"
+          ],
+          "description": "Tìm số nguyên x biết $x \\in \\text{ƯC}(36, 48)$ và $x > 5$ => x thuộc {6; 12} (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x thuộc {6; 12} đạt 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "243",
+            "243 học sinh",
+            "243 HS",
+            "x = 243"
+          ],
+          "description": "Câu 13a (1.0đ): Gọi số HS khối 6 là x (x thuộc N*, 200 <= x <= 260) (0.25đ). Lập luận (x - 3) thuộc BC(10, 12, 15) và tìm BCNN(10, 12, 15) = 60 (0.5đ). Do 197 <= x - 3 <= 257 suy ra x - 3 = 240 => x = 243 học sinh & kết luận (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "27",
+            "27 nhóm"
+          ],
+          "description": "Câu 13b (1.0đ): Chia đều 243 học sinh thành các nhóm 9 em: 243 : 9 = 27 (nhóm) và kết luận đầy đủ (1.0đ). Nếu câu a sai nhưng câu b lấy kết quả câu a chia đúng cho 9 (chia hết) thì chấm tối đa 0.5đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "ĐPCM",
+            "chia hết"
+          ],
+          "description": "Câu 14 (0.5đ): Tổng $A$ có $60$ số hạng, chia thành $20$ nhóm (mỗi nhóm $3$ số hạng liên tiếp): $A = (2+2^2+2^3) + (2^4+2^5+2^6) + \\dots + (2^{58}+2^{59}+2^{60}) = 2(1+2+4) + 2^4(1+2+4) + \\dots + 2^{58}(1+2+4) = 7(2 + 2^4 + \\dots + 2^{58}) \\ \\vdots \\ 7$. Bước 1 (0.25đ): Nhóm đúng số hạng liên tiếp và đặt thừa số chung tạo nhân tử chia hết. Bước 2 (0.25đ): Rút gọn xuất hiện nhân tử chia hết và kết luận ĐPCM."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "-40",
+            "(-40)"
+          ],
+          "2": [
+            "42",
+            "+42"
+          ],
+          "3": [
+            "60",
+            "+60"
+          ],
+          "4": [
+            "-32",
+            "(-32)"
+          ],
+          "5": [
+            "60",
+            "+60"
+          ],
+          "6": [
+            "15",
+            "+15"
+          ],
+          "7": [
+            "0"
+          ],
+          "8": [
+            "36 cm^2",
+            "36 cm2",
+            "36 cm²",
+            "36cm^2",
+            "36cm2",
+            "36cm²",
+            "36"
+          ],
+          "9": [
+            "40 cm^2",
+            "40 cm2",
+            "40 cm²",
+            "40cm^2",
+            "40cm2",
+            "40cm²",
+            "40"
+          ],
+          "10": [
+            "2",
+            "2 trục",
+            "2 trục đối xứng"
+          ]
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-100"
+          ],
+          "description": "Thực hiện phép tính $(-136) + 59 + 136 + (-159)$ = -100 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -100 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "70"
+          ],
+          "description": "Thực hiện phép tính $428 - (428 - 95) + (-25)$ = 70 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng 70 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "-3400",
+            "-3 400",
+            "-3.400"
+          ],
+          "description": "Thực hiện phép tính $(-34) \\cdot 73 + (-34) \\cdot 27$ = -3400 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -3400 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-1000",
+            "-1 000",
+            "-1.000"
+          ],
+          "description": "Thực hiện phép tính $62 \\cdot (-18) + (-18) \\cdot 38 + 800$ = -1000 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -1000 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "44"
+          ],
+          "description": "Thực hiện phép tính $3^3 \\cdot 4 - [145 - (15 - 6)^2]$ = 44 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng 44 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "-299"
+          ],
+          "description": "Thực hiện phép tính $(-3)^3 \\cdot 10 + 150 : (-5) + 2026^0$ = -299 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -299 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -8",
+            "x = -8",
+            "-8",
+            "x=-8"
+          ],
+          "description": "Tìm số nguyên x biết $4x + 19 = -13$ => x = -8 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = -8 đạt 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 9",
+            "x = 9",
+            "9",
+            "x=9"
+          ],
+          "description": "Tìm số nguyên x biết $52 - 3(x + 2) = 19$ => x = 9 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = 9 đạt 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 0",
+            "x = 0",
+            "0",
+            "x=0"
+          ],
+          "description": "Tìm số nguyên x biết $(x - 2)^3 = -8$ => x = 0 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = 0 đạt 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{10; 20\\}",
+            "x thuộc {10; 20}"
+          ],
+          "description": "Tìm số nguyên x biết $x \\in \\text{ƯC}(40, 60)$ và $x > 6$ => x thuộc {10; 20} (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x thuộc {10; 20} đạt 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "245",
+            "245 học sinh",
+            "245 HS",
+            "x = 245"
+          ],
+          "description": "Câu 13a (1.0đ): Gọi số HS khối 6 là x (x thuộc N*, 200 <= x <= 280) (0.25đ). Lập luận (x - 5) thuộc BC(8, 12, 15) và tìm BCNN(8, 12, 15) = 120 (0.5đ). Do 195 <= x - 5 <= 275 suy ra x - 5 = 240 => x = 245 học sinh & kết luận (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "35",
+            "35 nhóm"
+          ],
+          "description": "Câu 13b (1.0đ): Chia đều 245 học sinh thành các nhóm 7 em: 245 : 7 = 35 (nhóm) và kết luận đầy đủ (1.0đ)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "ĐPCM",
+            "chia hết"
+          ],
+          "description": "Câu 14 (0.5đ): Nhóm $3$ số hạng liên tiếp ($20$ nhóm): $A = 3(1+3+9) + 3^4(1+3+9) + \\dots + 3^{58}(1+3+9) = 13(3 + 3^4 + \\dots + 3^{58}) \\ \\vdots \\ 13$. Bước 1 (0.25đ): Nhóm đúng số hạng liên tiếp và đặt thừa số chung tạo nhân tử chia hết. Bước 2 (0.25đ): Rút gọn xuất hiện nhân tử chia hết và kết luận ĐPCM."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "-50",
+            "(-50)"
+          ],
+          "2": [
+            "29",
+            "+29"
+          ],
+          "3": [
+            "70",
+            "+70"
+          ],
+          "4": [
+            "-64",
+            "(-64)"
+          ],
+          "5": [
+            "30",
+            "+30"
+          ],
+          "6": [
+            "14",
+            "+14"
+          ],
+          "7": [
+            "0"
+          ],
+          "8": [
+            "60 cm^2",
+            "60 cm2",
+            "60 cm²",
+            "60cm^2",
+            "60cm2",
+            "60cm²",
+            "60"
+          ],
+          "9": [
+            "60 cm^2",
+            "60 cm2",
+            "60 cm²",
+            "60cm^2",
+            "60cm2",
+            "60cm²",
+            "60"
+          ],
+          "10": [
+            "3",
+            "3 trục",
+            "3 trục đối xứng"
+          ]
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-100"
+          ],
+          "description": "Thực hiện phép tính $(-148) + 63 + 148 + (-163)$ = -100 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -100 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "50"
+          ],
+          "description": "Thực hiện phép tính $512 - (512 - 74) + (-24)$ = 50 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng 50 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "-4200",
+            "-4 200",
+            "-4.200"
+          ],
+          "description": "Thực hiện phép tính $(-42) \\cdot 81 + (-42) \\cdot 19$ = -4200 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -4200 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-1000",
+            "-1 000",
+            "-1.000"
+          ],
+          "description": "Thực hiện phép tính $44 \\cdot (-25) + (-25) \\cdot 56 + 1500$ = -1000 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -1000 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "35"
+          ],
+          "description": "Thực hiện phép tính $2^5 \\cdot 3 - [110 - (12 - 5)^2]$ = 35 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng 35 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "-189"
+          ],
+          "description": "Thực hiện phép tính $(-2)^3 \\cdot 20 + 180 : (-6) + 2026^0$ = -189 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -189 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -7",
+            "x = -7",
+            "-7",
+            "x=-7"
+          ],
+          "description": "Tìm số nguyên x biết $5x + 21 = -14$ => x = -7 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = -7 đạt 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 8",
+            "x = 8",
+            "8",
+            "x=8"
+          ],
+          "description": "Tìm số nguyên x biết $64 - 4(x + 3) = 20$ => x = 8 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = 8 đạt 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = -4",
+            "x = -4",
+            "-4",
+            "x=-4"
+          ],
+          "description": "Tìm số nguyên x biết $(x + 1)^3 = -27$ => x = -4 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = -4 đạt 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{8; 16\\}",
+            "x thuộc {8; 16}"
+          ],
+          "description": "Tìm số nguyên x biết $x \\in \\text{ƯC}(32, 48)$ và $x > 6$ => x thuộc {8; 16} (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x thuộc {8; 16} đạt 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "184",
+            "184 học sinh",
+            "184 HS",
+            "x = 184"
+          ],
+          "description": "Câu 13a (1.0đ): Gọi số HS khối 6 là x (x thuộc N*, 150 <= x <= 200) (0.25đ). Lập luận (x - 4) thuộc BC(9, 12, 18) và tìm BCNN(9, 12, 18) = 36 (0.5đ). Do 146 <= x - 4 <= 196 suy ra x - 4 = 180 => x = 184 học sinh & kết luận (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "23",
+            "23 nhóm"
+          ],
+          "description": "Câu 13b (1.0đ): Chia đều 184 học sinh thành các nhóm 8 em: 184 : 8 = 23 (nhóm) và kết luận đầy đủ (1.0đ)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "ĐPCM",
+            "chia hết"
+          ],
+          "description": "Câu 14 (0.5đ): Nhóm $4$ số hạng liên tiếp ($10$ nhóm): $A = 2(1+2+4+8) + 2^5(1+2+4+8) + \\dots + 2^{37}(1+2+4+8) = 15(2 + 2^5 + \\dots + 2^{37}) \\ \\vdots \\ 15$. Bước 1 (0.25đ): Nhóm đúng số hạng liên tiếp và đặt thừa số chung tạo nhân tử chia hết. Bước 2 (0.25đ): Rút gọn xuất hiện nhân tử chia hết và kết luận ĐPCM."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "-50",
+            "(-50)"
+          ],
+          "2": [
+            "54",
+            "+54"
+          ],
+          "3": [
+            "80",
+            "+80"
+          ],
+          "4": [
+            "-125",
+            "(-125)"
+          ],
+          "5": [
+            "42",
+            "+42"
+          ],
+          "6": [
+            "16",
+            "+16"
+          ],
+          "7": [
+            "0"
+          ],
+          "8": [
+            "56 cm^2",
+            "56 cm2",
+            "56 cm²",
+            "56cm^2",
+            "56cm2",
+            "56cm²",
+            "56"
+          ],
+          "9": [
+            "50 cm^2",
+            "50 cm2",
+            "50 cm²",
+            "50cm^2",
+            "50cm2",
+            "50cm²",
+            "50"
+          ],
+          "10": [
+            "6",
+            "6 trục",
+            "6 trục đối xứng"
+          ]
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-100"
+          ],
+          "description": "Thực hiện phép tính $(-164) + 75 + 164 + (-175)$ = -100 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -100 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "50"
+          ],
+          "description": "Thực hiện phép tính $619 - (619 - 83) + (-33)$ = 50 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng 50 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "-3700",
+            "-3 700",
+            "-3.700"
+          ],
+          "description": "Thực hiện phép tính $(-37) \\cdot 58 + (-37) \\cdot 42$ = -3700 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -3700 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-1000",
+            "-1 000",
+            "-1.000"
+          ],
+          "description": "Thực hiện phép tính $71 \\cdot (-20) + (-20) \\cdot 29 + 1000$ = -1000 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -1000 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "44"
+          ],
+          "description": "Thực hiện phép tính $5^2 \\cdot 4 - [120 - (14 - 6)^2]$ = 44 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng 44 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "-235"
+          ],
+          "description": "Thực hiện phép tính $(-3)^3 \\cdot 8 + 160 : (-8) + 2026^0$ = -235 (0.5đ): bước biến đổi/tính trung gian đúng 0.25đ, kết quả cuối cùng đúng -235 đạt 0.25đ. Chấp nhận cả cách tính hợp lý lẫn tính lần lượt từ trái sang phải nếu đúng hoàn toàn."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -6",
+            "x = -6",
+            "-6",
+            "x=-6"
+          ],
+          "description": "Tìm số nguyên x biết $6x + 25 = -11$ => x = -6 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = -6 đạt 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 8",
+            "x = 8",
+            "8",
+            "x=8"
+          ],
+          "description": "Tìm số nguyên x biết $70 - 5(x + 1) = 25$ => x = 8 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = 8 đạt 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 0",
+            "x = 0",
+            "0",
+            "x=0"
+          ],
+          "description": "Tìm số nguyên x biết $(x - 4)^3 = -64$ => x = 0 (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x = 0 đạt 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{5; 15\\}",
+            "x thuộc {5; 15}"
+          ],
+          "description": "Tìm số nguyên x biết $x \\in \\text{ƯC}(45, 60)$ và $x > 4$ => x thuộc {5; 15} (0.5đ): bước biến đổi trung gian (chuyển vế/tìm ƯCLN/đưa về lũy thừa bậc 3) đúng 0.25đ, tìm ra đúng kết quả x thuộc {5; 15} đạt 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "306",
+            "306 học sinh",
+            "306 HS",
+            "x = 306"
+          ],
+          "description": "Câu 13a (1.0đ): Gọi số HS khối 6 là x (x thuộc N*, 250 <= x <= 320) (0.25đ). Lập luận (x - 6) thuộc BC(10, 15, 20) và tìm BCNN(10, 15, 20) = 60 (0.5đ). Do 244 <= x - 6 <= 314 suy ra x - 6 = 300 => x = 306 học sinh & kết luận (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "34",
+            "34 nhóm"
+          ],
+          "description": "Câu 13b (1.0đ): Chia đều 306 học sinh thành các nhóm 9 em: 306 : 9 = 34 (nhóm) và kết luận đầy đủ (1.0đ)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "ĐPCM",
+            "chia hết"
+          ],
+          "description": "Câu 14 (0.5đ): Nhóm $2$ số hạng liên tiếp ($20$ nhóm): $A = 5(1+5) + 5^3(1+5) + \\dots + 5^{39}(1+5) = 6(5 + 5^3 + \\dots + 5^{39}) \\ \\vdots \\ 6$. Bước 1 (0.25đ): Nhóm đúng số hạng liên tiếp và đặt thừa số chung tạo nhân tử chia hết. Bước 2 (0.25đ): Rút gọn xuất hiện nhân tử chia hết và kết luận ĐPCM."
+        }
+      }
+    }
+  }
+}

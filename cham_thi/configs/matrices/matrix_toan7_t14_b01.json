@@ -1,0 +1,809 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "Chuyên sâu Tỉ lệ thức, Dãy tỉ số bằng nhau & Tam giác cân",
+    "period": "Tuần 14 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_14_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.52,
+        "x1": 20.86,
+        "y1": 5.14
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.5,
+        "x1": 20.86,
+        "y1": 6.12
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 6.52,
+        "x1": 20.86,
+        "y1": 7.14
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 7.41,
+        "x1": 20.86,
+        "y1": 8.03
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 8.39,
+        "x1": 20.86,
+        "y1": 9.01
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 9.37,
+        "x1": 20.86,
+        "y1": 9.99
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 10.35,
+        "x1": 20.86,
+        "y1": 10.97
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 11.24,
+        "x1": 20.86,
+        "y1": 11.86
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 12.14,
+        "x1": 20.86,
+        "y1": 12.76
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 12.99,
+        "x1": 20.86,
+        "y1": 13.61
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "10",
+          "2": "-6",
+          "3": "7",
+          "4": "10",
+          "5": "\\dfrac{6}{9} | 6/9 | \\dfrac{2}{3} | 2/3",
+          "6": "20",
+          "7": "6",
+          "8": "20",
+          "9": "12",
+          "10": "70^\\circ | 70° | 70 độ | 70"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5",
+            "5",
+            "x=5",
+            "Vậy x = 5",
+            "S = {5}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ tỉ lệ thức (x - 2)/5 = 3/5 suy ra hai tử bằng nhau vì cùng mẫu dương: x - 2 = 3. Ý 2 (0.25đ): Chuyển vế tính đúng x = 3 + 2 = 5 và kết luận Vậy x = 5. CÁCH GIẢI KHÁC: Học sinh có thể nhân chéo 5(x - 2) = 15 => x - 2 = 3 => x = 5 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Tính đúng x - 2 = 3 nhưng chuyển vế sai dấu dẫn đến kết quả sai chỉ cho 0.25đ; thiếu câu kết luận Vậy x = 5 trừ 0.125đ nếu trình bày cẩu thả."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7",
+            "7",
+            "x=7",
+            "Vậy x = 7",
+            "S = {7}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Biến đổi tìm được x + 3 = (4 * 5)/2 = 10 (hoặc quy đồng mẫu 4: (x + 3)/4 = 10/4 => x + 3 = 10). Ý 2 (0.25đ): Tính đúng x = 10 - 3 = 7 và kết luận Vậy x = 7. CÁCH GIẢI KHÁC: Nhân chéo 2(x + 3) = 20 => 2x + 6 = 20 => 2x = 14 => x = 7 (hưởng trọn điểm). LƯU Ý TRỪ ĐIỂM: Sai bước nhân chéo hoặc quy đồng cho 0đ; đúng bước 1 nhưng tính nhầm 10 - 3 cho 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1",
+            "1",
+            "x=1",
+            "Vậy x = 1",
+            "S = {1}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Thiết lập được x - 5 = (6 * (-2))/3 = -4 (hoặc quy đồng mẫu 6: (x - 5)/6 = -4/6 => x - 5 = -4). Ý 2 (0.25đ): Chuyển vế tính đúng x = -4 + 5 = 1 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 3(x - 5) = -12 => 3x - 15 = -12 => 3x = 3 => x = 1 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Nhầm dấu âm ở tích 6*(-2) dẫn đến x - 5 = 4 => x = 9 cho 0đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = -7",
+            "-7",
+            "x=-7",
+            "Vậy x = -7",
+            "S = {-7}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm được x + 1 = (-8 * 3)/4 = -6 (hoặc quy đồng mẫu 8: -(x + 1)/8 = 6/8 => x + 1 = -6). Ý 2 (0.25đ): Tính đúng x = -6 - 1 = -7 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 4(x + 1) = -24 => 4x + 4 = -24 => 4x = -28 => x = -7 (đạt trọn điểm). LƯU Ý TRỪ ĐIỂM: Sai dấu khi tính -6 - 1 thành -5 chỉ chấm 0.25đ cho ý 1."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3",
+            "3",
+            "x=3",
+            "Vậy x = 3",
+            "S = {3}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (2x - 1)/3 = 5/3 suy ra 2x - 1 = 5 => 2x = 6. Ý 2 (0.25đ): Chia cả hai vế cho 2 tìm được x = 3 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 3(2x - 1) = 15 => 6x - 3 = 15 => 6x = 18 => x = 3 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Đúng đến 2x = 6 nhưng chia nhầm cho 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = -2",
+            "-2",
+            "x=-2",
+            "Vậy x = -2",
+            "S = {-2}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (3x + 2)/5 = -4/5 suy ra 3x + 2 = -4 => 3x = -6. Ý 2 (0.25đ): Tính đúng x = -6 : 3 = -2 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 5(3x + 2) = -20 => 15x + 10 = -20 => 15x = -30 => x = -2 (hưởng trọn điểm). LƯU Ý TRỪ ĐIỂM: Chuyển vế +2 thành -4 + 2 = -2 dẫn đến x = -2/3 chỉ cho 0.125đ bước khử mẫu."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = \\dfrac{13}{2}",
+            "x = 13/2",
+            "x = 6,5",
+            "x = 6.5",
+            "x = 6\\dfrac{1}{2}",
+            "13/2",
+            "6,5",
+            "6.5"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (2x - 3)/4 = 5/2 suy ra 2x - 3 = (4 * 5)/2 = 10 => 2x = 13. Ý 2 (0.25đ): Tìm được x = 13/2 (hoặc 6,5; 6 1/2) và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 2(2x - 3) = 20 => 4x - 6 = 20 => 4x = 26 => x = 26/4 = 13/2 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Để phân số chưa tối giản 26/4 ở kết quả cuối cùng trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{10; -8\\}",
+            "x = 10 hoặc x = -8",
+            "x = 10; x = -8",
+            "x = -8; x = 10",
+            "{10; -8}",
+            "{-8; 10}",
+            "10; -8"
+          ],
+          "description": "PHÂN RÃ BIỂM: Ý 1 (0.125đ): Điều kiện xác định x != 1 (hoặc x - 1 != 0) và nhân chéo được (x - 1)^2 = 3 * 27 = 81. Ý 2 (0.125đ): Đưa về hai trường hợp x - 1 = 9 hoặc x - 1 = -9 (viết gọn x - 1 = ±9). Ý 3 (0.25đ): Giải đúng hai nghiệm x = 10 (TMĐK) và x = -8 (TMĐK), kết luận x ∈ {10; -8}. CÁCH GIẢI KHÁC: Phân tích hằng đẳng thức (x - 1)^2 - 9^2 = 0 => (x - 10)(x + 8) = 0 => x = 10 hoặc x = -8 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Thiếu trường hợp âm (chỉ ra x = 10) trừ 0.25đ; thiếu ĐKXĐ x != 1 không trừ quá 0.125đ (hoặc du di ở lớp 7 nếu không yêu cầu khắt khe, nhưng khuyến khích nhắc nhở)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{5; -1\\}",
+            "x = 5 hoặc x = -1",
+            "x = 5; x = -1",
+            "x = -1; x = 5",
+            "{5; -1}",
+            "{-1; 5}",
+            "5; -1"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ |x - 2|/5 = 3/5 suy ra |x - 2| = 3. Ý 2 (0.25đ): Chia 2 trường hợp x - 2 = 3 => x = 5 và x - 2 = -3 => x = -1, kết luận x ∈ {5; -1}. CÁCH GIẢI KHÁC: Nhân chéo 5|x - 2| = 15 => |x - 2| = 3 => x - 2 = ±3 => x ∈ {5; -1} (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Chỉ giải 1 trường hợp x - 2 = 3 => x = 5 chỉ được tối đa 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 18; y = 30",
+            "x = 18, y = 30",
+            "(18; 30)",
+            "(x; y) = (18; 30)",
+            "x = 18 và y = 30"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng tính chất của dãy tỉ số bằng nhau: x/3 = y/5 = (y - x)/(5 - 3) = 12/2 = 6. Ý 2 (0.25đ): Suy ra x = 3 * 6 = 18 và y = 5 * 6 = 30, kết luận Vậy x = 18, y = 30. CÁCH GIẢI KHÁC: Đặt x/3 = y/5 = k => x = 3k, y = 5k. Thay vào y - x = 12 => 5k - 3k = 12 => 2k = 12 => k = 6 => x = 18, y = 30 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Viết nhầm (x - y)/(5 - 3) = 12/2 bị trừ 0.25đ vì sai thứ tự hiệu; tìm đúng x = 18, y = 30 nhưng ghi ngược x = 30, y = 18 trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "\triangle ABD = \triangle ACD (c.g.c)",
+            "Tam giác ABD bằng tam giác ACD theo trường hợp cạnh - góc - cạnh"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu đúng đối tượng xét: Xét ΔABD và ΔACD có: Ý 2 (0.5đ): Chỉ ra đủ 3 yếu tố bằng nhau có giải thích: AB = AC (giả thiết / ΔABC cân tại A); góc BAD = góc CAD (vì AD là tia phân giác của góc BAC); AD là cạnh chung. Ý 3 (0.25đ): Kết luận đúng đỉnh tương ứng ΔABD = ΔACD (c.g.c). CÁCH GIẢI KHÁC: Học sinh có thể dùng tính chất tam giác ABC cân tại A nên góc B = góc C, từ đó suy ra góc ADB = góc ADC (tổng ba góc trong tam giác) để chứng minh ΔABD = ΔACD (g.c.g) vẫn đạt trọn 1.0đ. LƯU Ý TRỪ ĐIỂM: Ghi sai thứ tự đỉnh tương ứng (VD: ΔABD = ΔADC) trừ 0.25đ; thiếu lý do giả thiết hoặc thiếu trường hợp bằng nhau (c.g.c) trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "AD \\perp BC",
+            "AD là đường trung trực của đoạn thẳng BC",
+            "AD vuông góc với BC tại trung điểm D của BC"
+          ],
+          "description": "PHÂN RÃ BIỂM: Ý 1 (0.25đ): Từ ΔABD = ΔACD (cmt) suy ra DB = DC (hai cạnh tương ứng) và góc ADB = góc ADC (hai góc tương ứng). Ý 2 (0.25đ): Lập luận góc ADB + góc ADC = 180° (hai góc kề bù) => góc ADB = góc ADC = 180° : 2 = 90° => AD ⊥ BC. Ý 3 (0.25đ): Lập luận D ∈ BC và DB = DC nên D là trung điểm của đoạn thẳng BC. Ý 4 (0.25đ): Kết hợp AD ⊥ BC tại trung điểm D của BC suy ra AD là đường trung trực của đoạn thẳng BC. CÁCH GIẢI KHÁC: Chứng minh AD là đường trung trực trước nhờ tính chất cách đều (AB = AC => A thuộc trung trực BC; DB = DC => D thuộc trung trực BC => AD là đường trung trực của BC => AD ⊥ BC) vẫn đạt trọn 1.0đ. LƯU Ý TRỪ ĐIỂM: Suy thẳng AD ⊥ BC mà không giải thích tổng hai góc kề bù bằng 180° trừ 0.25đ; kết luận AD là đường trung trực nhưng thiếu ý D là trung điểm của BC (hoặc DB = DC) trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{2a + 3b}{2a - 3b} = \\dfrac{2c + 3d}{2c - 3d}",
+            "đpcm",
+            "VT = VP"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt a/b = c/d = k => a = bk và c = dk. Thay vào vế trái: VT = (2a + 3b)/(2a - 3b) = (2bk + 3b)/(2bk - 3b) = b(2k + 3) / [b(2k - 3)] = (2k + 3)/(2k - 3). Ý 2 (0.25đ): Thay vào vế phải: VP = (2c + 3d)/(2c - 3d) = (2dk + 3d)/(2dk - 3d) = d(2k + 3) / [d(2k - 3)] = (2k + 3)/(2k - 3). So sánh VT = VP và kết luận điều phải chứng minh. CÁCH GIẢI KHÁC (Dùng tính chất tỉ lệ thức và dãy tỉ số bằng nhau): Từ a/b = c/d => a/c = b/d => 2a/2c = 3b/3d. Áp dụng tính chất dãy tỉ số bằng nhau: 2a/2c = 3b/3d = (2a + 3b)/(2c + 3d) = (2a - 3b)/(2c - 3d). Từ (2a + 3b)/(2c + 3d) = (2a - 3b)/(2c - 3d) hoán vị trung tỉ suy ra (2a + 3b)/(2a - 3b) = (2c + 3d)/(2c - 3d) (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Không đặt nhân tử chung b, d mà rút gọn trực tiếp 2bk + 3b / (2bk - 3b) = (2k + 3)/(2k - 3) vẫn cho trọn điểm nếu đúng đại số, nhưng nếu rút gọn sai (VD: triệt tiêu 2bk trên tử và dưới mẫu) cho 0đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "6",
+          "2": "-5",
+          "3": "6",
+          "4": "12",
+          "5": "\\dfrac{8}{6} | 8/6 | \\dfrac{4}{3} | 4/3",
+          "6": "15",
+          "7": "8",
+          "8": "15",
+          "9": "15",
+          "10": "65^\\circ | 65° | 65 độ | 65"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7",
+            "7",
+            "x=7",
+            "Vậy x = 7",
+            "S = {7}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (x - 3)/7 = 4/7 suy ra x - 3 = 4 (do hai phân số bằng nhau có cùng mẫu số). Ý 2 (0.25đ): Tính đúng x = 4 + 3 = 7 và kết luận Vậy x = 7. CÁCH GIẢI KHÁC: Nhân chéo 7(x - 3) = 28 => x - 3 = 4 => x = 7 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Chuyển vế sai dấu thành x = 4 - 3 = 1 chỉ chấm 0.25đ cho bước khử mẫu."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5",
+            "5",
+            "x=5",
+            "Vậy x = 5",
+            "S = {5}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm được x + 4 = (6 * 3)/2 = 9 (hoặc quy đồng mẫu 6: (x + 4)/6 = 9/6 => x + 4 = 9). Ý 2 (0.25đ): Tính đúng x = 9 - 4 = 5 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 2(x + 4) = 18 => 2x + 8 = 18 => 2x = 10 => x = 5 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Đúng bước 1 nhưng tính nhầm 9 - 4 cho 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = -2",
+            "-2",
+            "x=-2",
+            "Vậy x = -2",
+            "S = {-2}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm được x - 4 = (8 * (-3))/4 = -6 (hoặc quy đồng mẫu 8: (x - 4)/8 = -6/8 => x - 4 = -6). Ý 2 (0.25đ): Tính đúng x = -6 + 4 = -2 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 4(x - 4) = -24 => 4x - 16 = -24 => 4x = -8 => x = -2 (hưởng trọn điểm). LƯU Ý TRỪ ĐIỂM: Tính nhầm -6 + 4 = -10 chỉ chấm 0.25đ cho ý 1."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = -8",
+            "-8",
+            "x=-8",
+            "Vậy x = -8",
+            "S = {-8}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm được x + 2 = (-9 * 2)/3 = -6 (hoặc quy đồng mẫu 9: -(x + 2)/9 = 6/9 => x + 2 = -6). Ý 2 (0.25đ): Tính đúng x = -6 - 2 = -8 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 3(x + 2) = -18 => 3x + 6 = -18 => 3x = -24 => x = -8 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Quên dấu trừ của mẫu -9 dẫn đến x + 2 = 6 => x = 4 cho 0đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5",
+            "5",
+            "x=5",
+            "Vậy x = 5",
+            "S = {5}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (2x - 3)/5 = 7/5 suy ra 2x - 3 = 7 => 2x = 10. Ý 2 (0.25đ): Tính đúng x = 10 : 2 = 5 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 5(2x - 3) = 35 => 10x - 15 = 35 => 10x = 50 => x = 5 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Chuyển vế -3 thành 7 - 3 = 4 => x = 2 chỉ cho 0.125đ bước khử mẫu."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = -4",
+            "-4",
+            "x=-4",
+            "Vậy x = -4",
+            "S = {-4}"
+          ],
+          "description": "PHÂN RÃ BIỂM: Ý 1 (0.25đ): Từ (3x + 5)/4 = -7/4 suy ra 3x + 5 = -7 => 3x = -12. Ý 2 (0.25đ): Tính đúng x = -12 : 3 = -4 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 4(3x + 5) = -28 => 12x + 20 = -28 => 12x = -48 => x = -4 (hưởng trọn điểm). LƯU Ý TRỪ ĐIỂM: Tính nhầm -7 - 5 = -2 chỉ cho 0.125đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = \\dfrac{11}{2}",
+            "x = 11/2",
+            "x = 5,5",
+            "x = 5.5",
+            "x = 5\\dfrac{1}{2}",
+            "11/2",
+            "5,5",
+            "5.5"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (2x - 1)/6 = 5/3 suy ra 2x - 1 = (6 * 5)/3 = 10 => 2x = 11. Ý 2 (0.25đ): Tìm được x = 11/2 (hoặc 5,5; 5 1/2) và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 3(2x - 1) = 30 => 6x - 3 = 30 => 6x = 33 => x = 33/6 = 11/2 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Không rút gọn phân số 33/6 trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{10; -6\\}",
+            "x = 10 hoặc x = -6",
+            "x = 10; x = -6",
+            "x = -6; x = 10",
+            "{10; -6}",
+            "{-6; 10}",
+            "10; -6"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.125đ): ĐKXĐ x != 2 và nhân chéo được (x - 2)^2 = 4 * 16 = 64. Ý 2 (0.125đ): Đưa về x - 2 = 8 hoặc x - 2 = -8 (x - 2 = ±8). Ý 3 (0.25đ): Giải đúng hai nghiệm x = 10 (TMĐK) và x = -6 (TMĐK), kết luận x ∈ {10; -6}. CÁCH GIẢI KHÁC: Phân tích (x - 2)^2 - 8^2 = 0 => (x - 10)(x + 6) = 0 => x = 10 hoặc x = -6 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Thiếu nghiệm âm x = -6 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{8; -2\\}",
+            "x = 8 hoặc x = -2",
+            "x = 8; x = -2",
+            "x = -2; x = 8",
+            "{8; -2}",
+            "{-2; 8}",
+            "8; -2"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ |x - 3|/4 = 5/4 suy ra |x - 3| = 5. Ý 2 (0.25đ): Xét 2 trường hợp x - 3 = 5 => x = 8 và x - 3 = -5 => x = -2, kết luận x ∈ {8; -2}. CÁCH GIẢI KHÁC: Nhân chéo 4|x - 3| = 20 => |x - 3| = 5 => x - 3 = ±5 => x ∈ {8; -2} (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Thiếu trường hợp x - 3 = -5 trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 10; y = 25",
+            "x = 10, y = 25",
+            "(10; 25)",
+            "(x; y) = (10; 25)",
+            "x = 10 và y = 25"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng tính chất dãy tỉ số bằng nhau: x/2 = y/5 = (y - x)/(5 - 2) = 15/3 = 5. Ý 2 (0.25đ): Tính đúng x = 2 * 5 = 10 và y = 5 * 5 = 25, kết luận Vậy x = 10, y = 25. CÁCH GIẢI KHÁC: Đặt x/2 = y/5 = k => x = 2k, y = 5k => 5k - 2k = 15 => 3k = 15 => k = 5 => x = 10, y = 25 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Nhầm thứ tự hiệu (x - y)/(5 - 2) trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "\triangle MNI = \triangle MPI (c.g.c)",
+            "Tam giác MNI bằng tam giác MPI theo trường hợp cạnh - góc - cạnh"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Xét ΔMNI và ΔMPI có: Ý 2 (0.5đ): Chỉ ra đủ 3 yếu tố có giải thích: MN = MP (giả thiết / ΔMNP cân tại M); góc NMI = góc PMI (vì MI là tia phân giác của góc NMP); MI là cạnh chung. Ý 3 (0.25đ): Kết luận ΔMNI = ΔMPI (c.g.c). CÁCH GIẢI KHÁC: Chứng minh theo trường hợp (g.c.g) nhờ ΔMNP cân tại M => góc N = góc P => góc MIN = góc MIP (đạt trọn 1.0đ). LƯU Ý TRỪ ĐIỂM: Viết sai đỉnh tương ứng trừ 0.25đ; thiếu lý do hoặc thiếu (c.g.c) trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "MI \\perp NP",
+            "MI là đường trung trực của đoạn thẳng NP",
+            "MI vuông góc với NP tại trung điểm I của NP"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ ΔMNI = ΔMPI (cmt) suy ra IN = IP (hai cạnh tương ứng) và góc MIN = góc MIP (hai góc tương ứng). Ý 2 (0.25đ): Vì góc MIN + góc MIP = 180° (kề bù) nên góc MIN = góc MIP = 90° => MI ⊥ NP. Ý 3 (0.25đ): Lập luận I ∈ NP và IN = IP nên I là trung điểm của NP. Ý 4 (0.25đ): Kết luận MI vuông góc với NP tại trung điểm I của NP nên MI là đường trung trực của đoạn thẳng NP. CÁCH GIẢI KHÁC: Dùng tính chất điểm cách đều hai đầu mút đoạn thẳng (MN = MP và IN = IP => MI là đường trung trực của NP => MI ⊥ NP) vẫn đạt trọn 1.0đ. LƯU Ý TRỪ ĐIỂM: Thiếu giải thích góc kề bù trừ 0.25đ; thiếu khẳng định I là trung điểm của NP trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3a + 2b}{3a - 2b} = \\dfrac{3c + 2d}{3c - 2d}",
+            "đpcm",
+            "VT = VP"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt a/b = c/d = k => a = bk và c = dk. Thay vào vế trái: VT = (3a + 2b)/(3a - 2b) = (3bk + 2b)/(3bk - 2b) = b(3k + 2) / [b(3k - 2)] = (3k + 2)/(3k - 2). Ý 2 (0.25đ): Thay vào vế phải: VP = (3c + 2d)/(3c - 2d) = (3dk + 2d)/(3dk - 2d) = d(3k + 2) / [d(3k - 2)] = (3k + 2)/(3k - 2). Suy ra VT = VP (đpcm). CÁCH GIẢI KHÁC: Từ a/b = c/d => a/c = b/d => 3a/3c = 2b/2d = (3a + 2b)/(3c + 2d) = (3a - 2b)/(3c - 2d) => (3a + 2b)/(3a - 2b) = (3c + 2d)/(3c - 2d) (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Chỉ biến đổi 1 vế hoặc rút gọn sai quy tắc phân thức cho tối đa 0.25đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "12",
+          "2": "-10",
+          "3": "9",
+          "4": "16",
+          "5": "\\dfrac{10}{8} | 10/8 | \\dfrac{5}{4} | 5/4",
+          "6": "21",
+          "7": "9",
+          "8": "21",
+          "9": "10",
+          "10": "60^\\circ | 60° | 60 độ | 60"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 9",
+            "9",
+            "x=9",
+            "Vậy x = 9",
+            "S = {9}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (x - 4)/9 = 5/9 suy ra x - 4 = 5. Ý 2 (0.25đ): Tính đúng x = 5 + 4 = 9 và kết luận Vậy x = 9. CÁCH GIẢI KHÁC: Nhân chéo 9(x - 4) = 45 => x - 4 = 5 => x = 9 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Đúng x - 4 = 5 nhưng chuyển vế sai thành x = 5 - 4 = 1 chỉ chấm 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7",
+            "7",
+            "x=7",
+            "Vậy x = 7",
+            "S = {7}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm được x + 5 = (8 * 3)/2 = 12 (hoặc quy đồng mẫu 8: (x + 5)/8 = 12/8 => x + 5 = 12). Ý 2 (0.25đ): Tính đúng x = 12 - 5 = 7 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 2(x + 5) = 24 => 2x + 10 = 24 => 2x = 14 => x = 7 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Tính nhầm 12 - 5 chỉ chấm 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = -2",
+            "-2",
+            "x=-2",
+            "Vậy x = -2",
+            "S = {-2}"
+          ],
+          "description": "PHÂN RÃ BIỂM: Ý 1 (0.25đ): Tìm được x - 6 = (10 * (-4))/5 = -8 (hoặc quy đồng mẫu 10: (x - 6)/10 = -8/10 => x - 6 = -8). Ý 2 (0.25đ): Tính đúng x = -8 + 6 = -2 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 5(x - 6) = -40 => 5x - 30 = -40 => 5x = -10 => x = -2 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Tính nhầm -8 + 6 = -14 chỉ cho 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = -13",
+            "-13",
+            "x=-13",
+            "Vậy x = -13",
+            "S = {-13}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm được x + 3 = (-6 * 5)/3 = -10 (hoặc quy đồng mẫu 6: -(x + 3)/6 = 10/6 => x + 3 = -10). Ý 2 (0.25đ): Tính đúng x = -10 - 3 = -13 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 3(x + 3) = -30 => 3x + 9 = -30 => 3x = -39 => x = -13 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Sai dấu mẫu -6 dẫn đến x + 3 = 10 => x = 7 cho 0đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7",
+            "7",
+            "x=7",
+            "Vậy x = 7",
+            "S = {7}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (2x - 5)/7 = 9/7 suy ra 2x - 5 = 9 => 2x = 14. Ý 2 (0.25đ): Tính đúng x = 14 : 2 = 7 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 7(2x - 5) = 63 => 14x - 35 = 63 => 14x = 98 => x = 7 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Chuyển vế -5 thành 9 - 5 = 4 => x = 2 chỉ cho 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = -4",
+            "-4",
+            "x=-4",
+            "Vậy x = -4",
+            "S = {-4}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (3x + 4)/5 = -8/5 suy ra 3x + 4 = -8 => 3x = -12. Ý 2 (0.25đ): Tính đúng x = -12 : 3 = -4 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 5(3x + 4) = -40 => 15x + 20 = -40 => 15x = -60 => x = -4 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Tính nhầm -8 - 4 = -4 chỉ cho 0.125đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = \\dfrac{11}{2}",
+            "x = 11/2",
+            "x = 5,5",
+            "x = 5.5",
+            "x = 5\\dfrac{1}{2}",
+            "11/2",
+            "5,5",
+            "5.5"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (2x - 5)/8 = 3/4 suy ra 2x - 5 = (8 * 3)/4 = 6 => 2x = 11. Ý 2 (0.25đ): Tìm được x = 11/2 (hoặc 5,5; 5 1/2) và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 4(2x - 5) = 24 => 8x - 20 = 24 => 8x = 44 => x = 44/8 = 11/2 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Để phân số chưa rút gọn 44/8 trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{9; -3\\}",
+            "x = 9 hoặc x = -3",
+            "x = 9; x = -3",
+            "x = -3; x = 9",
+            "{9; -3}",
+            "{-3; 9}",
+            "9; -3"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.125đ): ĐKXĐ x != 3 và nhân chéo được (x - 3)^2 = 4 * 9 = 36. Ý 2 (0.125đ): Đưa về x - 3 = 6 hoặc x - 3 = -6 (x - 3 = ±6). Ý 3 (0.25đ): Giải đúng hai nghiệm x = 9 (TMĐK) và x = -3 (TMĐK), kết luận x ∈ {9; -3}. CÁCH GIẢI KHÁC: Phân tích (x - 3)^2 - 6^2 = 0 => (x - 9)(x + 3) = 0 => x = 9 hoặc x = -3 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Thiếu nghiệm âm x = -3 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{11; -3\\}",
+            "x = 11 hoặc x = -3",
+            "x = 11; x = -3",
+            "x = -3; x = 11",
+            "{11; -3}",
+            "{-3; 11}",
+            "11; -3"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ |x - 4|/3 = 7/3 suy ra |x - 4| = 7. Ý 2 (0.25đ): Xét 2 trường hợp x - 4 = 7 => x = 11 và x - 4 = -7 => x = -3, kết luận x ∈ {11; -3}. CÁCH GIẢI KHÁC: Nhân chéo 3|x - 4| = 21 => |x - 4| = 7 => x - 4 = ±7 => x ∈ {11; -3} (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Thiếu trường hợp x - 4 = -7 trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12; y = 28",
+            "x = 12, y = 28",
+            "(12; 28)",
+            "(x; y) = (12; 28)",
+            "x = 12 và y = 28"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng tính chất dãy tỉ số bằng nhau: x/3 = y/7 = (y - x)/(7 - 3) = 16/4 = 4. Ý 2 (0.25đ): Tính đúng x = 3 * 4 = 12 và y = 7 * 4 = 28, kết luận Vậy x = 12, y = 28. CÁCH GIẢI KHÁC: Đặt x/3 = y/7 = k => x = 3k, y = 7k => 7k - 3k = 16 => 4k = 16 => k = 4 => x = 12, y = 28 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Nhầm thứ tự hiệu (x - y)/(7 - 3) trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "\triangle DEH = \triangle DFH (c.g.c)",
+            "Tam giác DEH bằng tam giác DFH theo trường hợp cạnh - góc - cạnh"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Xét ΔDEH và ΔDFH có: Ý 2 (0.5đ): Chỉ ra đủ 3 yếu tố có giải thích: DE = DF (giả thiết / ΔDEF cân tại D); góc EDH = góc FDH (vì DH là tia phân giác của góc EDF); DH là cạnh chung. Ý 3 (0.25đ): Kết luận ΔDEH = ΔDFH (c.g.c). CÁCH GIẢI KHÁC: Chứng minh theo trường hợp (g.c.g) nhờ ΔDEF cân tại D => góc E = góc F => góc DHE = góc DHF (đạt trọn 1.0đ). LƯU Ý TRỪ ĐIỂM: Viết sai đỉnh tương ứng trừ 0.25đ; thiếu lý do hoặc thiếu (c.g.c) trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "DH \\perp EF",
+            "DH là đường trung trực của đoạn thẳng EF",
+            "DH vuông góc với EF tại trung điểm H của EF"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ ΔDEH = ΔDFH (cmt) suy ra HE = HF (hai cạnh tương ứng) và góc DHE = góc DHF (hai góc tương ứng). Ý 2 (0.25đ): Vì góc DHE + góc DHF = 180° (kề bù) nên góc DHE = góc DHF = 90° => DH ⊥ EF. Ý 3 (0.25đ): Lập luận H ∈ EF và HE = HF nên H là trung điểm của EF. Ý 4 (0.25đ): Kết luận DH vuông góc với EF tại trung điểm H của EF nên DH là đường trung trực của đoạn thẳng EF. CÁCH GIẢI KHÁC: Dùng tính chất điểm cách đều hai đầu mút đoạn thẳng (DE = DF và HE = HF => DH là đường trung trực của EF => DH ⊥ EF) vẫn đạt trọn 1.0đ. LƯU Ý TRỪ ĐIỂM: Thiếu giải thích góc kề bù trừ 0.25đ; thiếu khẳng định H là trung điểm của EF trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4a + b}{4a - b} = \\dfrac{4c + d}{4c - d}",
+            "đpcm",
+            "VT = VP"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt a/b = c/d = k => a = bk và c = dk. Thay vào vế trái: VT = (4a + b)/(4a - b) = (4bk + b)/(4bk - b) = b(4k + 1) / [b(4k - 1)] = (4k + 1)/(4k - 1). Ý 2 (0.25đ): Thay vào vế phải: VP = (4c + d)/(4c - d) = (4dk + d)/(4dk - d) = d(4k + 1) / [d(4k - 1)] = (4k + 1)/(4k - 1). Suy ra VT = VP (đpcm). CÁCH GIẢI KHÁC: Từ a/b = c/d => a/c = b/d => 4a/4c = b/d = (4a + b)/(4c + d) = (4a - b)/(4c - d) => (4a + b)/(4a - b) = (4c + d)/(4c - d) (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Khi đặt nhân tử chung b trên tử (4bk + b) viết nhầm thành b(4k + 0) trừ 0.25đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "14",
+          "2": "-12",
+          "3": "14",
+          "4": "20",
+          "5": "\\dfrac{6}{10} | 6/10 | \\dfrac{3}{5} | 3/5",
+          "6": "24",
+          "7": "10",
+          "8": "35",
+          "9": "15",
+          "10": "50^\\circ | 50° | 50 độ | 50"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 8",
+            "8",
+            "x=8",
+            "Vậy x = 8",
+            "S = {8}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (x - 5)/8 = 3/8 suy ra x - 5 = 3. Ý 2 (0.25đ): Tính đúng x = 3 + 5 = 8 và kết luận Vậy x = 8. CÁCH GIẢI KHÁC: Nhân chéo 8(x - 5) = 24 => x - 5 = 3 => x = 8 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Chuyển vế sai dấu thành x = 3 - 5 = -2 chỉ chấm 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2",
+            "2",
+            "x=2",
+            "Vậy x = 2",
+            "S = {2}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm được x + 6 = (10 * 4)/5 = 8 (hoặc quy đồng mẫu 10: (x + 6)/10 = 8/10 => x + 6 = 8). Ý 2 (0.25đ): Tính đúng x = 8 - 6 = 2 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 5(x + 6) = 40 => 5x + 30 = 40 => 5x = 10 => x = 2 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Tính nhầm 8 - 6 chỉ chấm 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1",
+            "1",
+            "x=1",
+            "Vậy x = 1",
+            "S = {1}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm được x - 7 = (9 * (-2))/3 = -6 (hoặc quy đồng mẫu 9: (x - 7)/9 = -6/9 => x - 7 = -6). Ý 2 (0.25đ): Tính đúng x = -6 + 7 = 1 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 3(x - 7) = -18 => 3x - 21 = -18 => 3x = 3 => x = 1 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Tính nhầm -6 + 7 = -13 chỉ cho 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = -10",
+            "-10",
+            "x=-10",
+            "Vậy x = -10",
+            "S = {-10}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm được x + 4 = (-10 * 3)/5 = -6 (hoặc quy đồng mẫu 10: -(x + 4)/10 = 6/10 => x + 4 = -6). Ý 2 (0.25đ): Tính đúng x = -6 - 4 = -10 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 5(x + 4) = -30 => 5x + 20 = -30 => 5x = -50 => x = -10 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Quên dấu âm của -10 dẫn đến x + 4 = 6 => x = 2 cho 0đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 6",
+            "6",
+            "x=6",
+            "Vậy x = 6",
+            "S = {6}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (2x - 7)/9 = 5/9 suy ra 2x - 7 = 5 => 2x = 12. Ý 2 (0.25đ): Tính đúng x = 12 : 2 = 6 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 9(2x - 7) = 45 => 18x - 63 = 45 => 18x = 108 => x = 6 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Chuyển vế -7 thành 5 - 7 = -2 => x = -1 chỉ cho 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = -3",
+            "-3",
+            "x=-3",
+            "Vậy x = -3",
+            "S = {-3}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (3x + 1)/7 = -8/7 suy ra 3x + 1 = -8 => 3x = -9. Ý 2 (0.25đ): Tính đúng x = -9 : 3 = -3 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 7(3x + 1) = -56 => 21x + 7 = -56 => 21x = -63 => x = -3 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Tính nhầm -8 - 1 = -7 chỉ cho 0.125đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5",
+            "5",
+            "x=5",
+            "Vậy x = 5",
+            "S = {5}"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ (2x - 7)/6 = 1/2 suy ra 2x - 7 = (6 * 1)/2 = 3 => 2x = 10. Ý 2 (0.25đ): Tính đúng x = 10 : 2 = 5 và kết luận. CÁCH GIẢI KHÁC: Nhân chéo 2(2x - 7) = 6 => 4x - 14 = 6 => 4x = 20 => x = 5 (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Chuyển vế sai thành 2x = -4 chỉ cho 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{9; -1\\}",
+            "x = 9 hoặc x = -1",
+            "x = 9; x = -1",
+            "x = -1; x = 9",
+            "{9; -1}",
+            "{-1; 9}",
+            "9; -1"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.125đ): ĐKXĐ x != 4 và nhân chéo được (x - 4)^2 = 5 * 5 = 25. Ý 2 (0.125đ): Đưa về x - 4 = 5 hoặc x - 4 = -5 (x - 4 = ±5). Ý 3 (0.25đ): Giải đúng hai nghiệm x = 9 (TMĐK) và x = -1 (TMĐK), kết luận x ∈ {9; -1}. CÁCH GIẢI KHÁC: Phân tích (x - 4)^2 - 5^2 = 0 => (x - 9)(x + 1) = 0 => x = 9 hoặc x = -1 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Thiếu nghiệm âm x = -1 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{7; 3\\}",
+            "x = 7 hoặc x = 3",
+            "x = 7; x = 3",
+            "x = 3; x = 7",
+            "{7; 3}",
+            "{3; 7}",
+            "7; 3"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ |x - 5|/7 = 2/7 suy ra |x - 5| = 2. Ý 2 (0.25đ): Xét 2 trường hợp x - 5 = 2 => x = 7 và x - 5 = -2 => x = 3, kết luận x ∈ {7; 3}. CÁCH GIẢI KHÁC: Nhân chéo 7|x - 5| = 14 => |x - 5| = 2 => x - 5 = ±2 => x ∈ {7; 3} (đạt trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Thiếu trường hợp x - 5 = -2 trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 24; y = 42",
+            "x = 24, y = 42",
+            "(24; 42)",
+            "(x; y) = (24; 42)",
+            "x = 24 và y = 42"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng tính chất dãy tỉ số bằng nhau: x/4 = y/7 = (y - x)/(7 - 4) = 18/3 = 6. Ý 2 (0.25đ): Tính đúng x = 4 * 6 = 24 và y = 7 * 6 = 42, kết luận Vậy x = 24, y = 42. CÁCH GIẢI KHÁC: Đặt x/4 = y/7 = k => x = 4k, y = 7k => 7k - 4k = 18 => 3k = 18 => k = 6 => x = 24, y = 42 (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Nhầm thứ tự hiệu (x - y)/(7 - 4) trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "\triangle PQK = \triangle PRK (c.g.c)",
+            "Tam giác PQK bằng tam giác PRK theo trường hợp cạnh - góc - cạnh"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Xét ΔPQK và ΔPRK có: Ý 2 (0.5đ): Chỉ ra đủ 3 yếu tố có giải thích: PQ = PR (giả thiết / ΔPQR cân tại P); góc QPK = góc RPK (vì PK là tia phân giác của góc QPR); PK là cạnh chung. Ý 3 (0.25đ): Kết luận ΔPQK = ΔPRK (c.g.c). CÁCH GIẢI KHÁC: Chứng minh theo trường hợp (g.c.g) nhờ ΔPQR cân tại P => góc Q = góc R => góc PKQ = góc PKR (đạt trọn 1.0đ). LƯU Ý TRỪ ĐIỂM: Viết sai đỉnh tương ứng trừ 0.25đ; thiếu lý do hoặc thiếu (c.g.c) trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "PK \\perp QR",
+            "PK là đường trung trực của đoạn thẳng QR",
+            "PK vuông góc với QR tại trung điểm K của QR"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Từ ΔPQK = ΔPRK (cmt) suy ra KQ = KR (hai cạnh tương ứng) và góc PKQ = góc PKR (hai góc tương ứng). Ý 2 (0.25đ): Vì góc PKQ + góc PKR = 180° (kề bù) nên góc PKQ = góc PKR = 90° => PK ⊥ QR. Ý 3 (0.25đ): Lập luận K ∈ QR và KQ = KR nên K là trung điểm của QR. Ý 4 (0.25đ): Kết luận PK vuông góc với QR tại trung điểm K của QR nên PK là đường trung trực của đoạn thẳng QR. CÁCH GIẢI KHÁC: Dùng tính chất điểm cách đều hai đầu mút đoạn thẳng (PQ = PR và KQ = KR => PK là đường trung trực của QR => PK ⊥ QR) vẫn đạt trọn 1.0đ. LƯU Ý TRỪ ĐIỂM: Thiếu giải thích góc kề bù trừ 0.25đ; thiếu khẳng định K là trung điểm của QR trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5a + 2b}{5a - 2b} = \\dfrac{5c + 2d}{5c - 2d}",
+            "đpcm",
+            "VT = VP"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt a/b = c/d = k => a = bk và c = dk. Thay vào vế trái: VT = (5a + 2b)/(5a - 2b) = (5bk + 2b)/(5bk - 2b) = b(5k + 2) / [b(5k - 2)] = (5k + 2)/(5k - 2). Ý 2 (0.25đ): Thay vào vế phải: VP = (5c + 2d)/(5c - 2d) = (5dk + 2d)/(5dk - 2d) = d(5k + 2) / [d(5k - 2)] = (5k + 2)/(5k - 2). Suy ra VT = VP (đpcm). CÁCH GIẢI KHÁC: Từ a/b = c/d => a/c = b/d => 5a/5c = 2b/2d = (5a + 2b)/(5c + 2d) = (5a - 2b)/(5c - 2d) => (5a + 2b)/(5a - 2b) = (5c + 2d)/(5c - 2d) (hưởng trọn 0.5đ). LƯU Ý TRỪ ĐIỂM: Chỉ biến đổi một vế hoặc rút gọn sai quy tắc phân thức cho tối đa 0.25đ."
+        }
+      }
+    }
+  }
+}

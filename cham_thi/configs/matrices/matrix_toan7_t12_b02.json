@@ -1,0 +1,870 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "BÀI 16: ĐƯỜNG TRUNG TRỰC CỦA ĐOẠN THẲNG & TÍNH CHẤT BA ĐƯỜNG TRUNG TRỰC CỦA TAM GIÁC",
+    "period": "Tuần 12 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_12_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.26,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 18.26,
+        "y0": 5.31,
+        "x1": 20.86,
+        "y1": 5.93
+      },
+      "3": {
+        "x0": 18.26,
+        "y0": 6.19,
+        "x1": 20.86,
+        "y1": 6.81
+      },
+      "4": {
+        "x0": 18.26,
+        "y0": 7.07,
+        "x1": 20.86,
+        "y1": 7.69
+      },
+      "5": {
+        "x0": 18.26,
+        "y0": 7.96,
+        "x1": 20.86,
+        "y1": 8.58
+      },
+      "6": {
+        "x0": 18.26,
+        "y0": 8.97,
+        "x1": 20.86,
+        "y1": 9.59
+      },
+      "7": {
+        "x0": 18.26,
+        "y0": 10.17,
+        "x1": 20.86,
+        "y1": 10.79
+      },
+      "8": {
+        "x0": 18.26,
+        "y0": 11.19,
+        "x1": 20.86,
+        "y1": 11.81
+      },
+      "9": {
+        "x0": 18.26,
+        "y0": 12.32,
+        "x1": 20.86,
+        "y1": 12.94
+      },
+      "10": {
+        "x0": 18.26,
+        "y0": 13.39,
+        "x1": 20.86,
+        "y1": 14.01
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "Trung điểm",
+            "trung điểm",
+            "điểm chính giữa"
+          ],
+          "2": [
+            "6 cm",
+            "6cm",
+            "6"
+          ],
+          "3": [
+            "Tam giác cân",
+            "tam giác cân",
+            "cân",
+            "cân tại M",
+            "tam giác MAB cân"
+          ],
+          "4": [
+            "Ba đỉnh",
+            "ba đỉnh",
+            "3 đỉnh",
+            "các đỉnh",
+            "ba đỉnh của tam giác"
+          ],
+          "5": [
+            "Đỉnh A",
+            "đỉnh A",
+            "A",
+            "đỉnh a",
+            "a"
+          ],
+          "6": [
+            "15",
+            "x = 15",
+            "x=15"
+          ],
+          "7": [
+            "11/12",
+            "\\frac{11}{12}",
+            "\\dfrac{11}{12}"
+          ],
+          "8": [
+            "5",
+            "5.0"
+          ],
+          "9": [
+            "4/25",
+            "\\frac{4}{25}",
+            "\\dfrac{4}{25}",
+            "0.16",
+            "0,16"
+          ],
+          "10": [
+            "Trung trực",
+            "trung trực",
+            "Đường trung trực",
+            "đường trung trực",
+            "đường trung trực của đoạn AB",
+            "trung trực của AB"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "1/2",
+            "0.5",
+            "0,5",
+            "\\frac{1}{2}",
+            "\\dfrac{1}{2}"
+          ],
+          "description": "Ý 1 (0.25đ): Bỏ dấu ngoặc đúng và nhóm hợp lý các phân số cùng mẫu: (3/8 - 7/8) + (5/6 + 1/6). Ý 2 (0.25đ): Tính ra từng nhóm: -4/8 + 6/6 = -1/2 + 1 và cho kết quả cuối cùng là 1/2 (hoặc 0.5). CÁCH GIẢI KHÁC: Quy đồng mẫu chung 24 cho cả 4 phân số rồi tính ra 12/24 = 1/2 vẫn đạt trọn vẹn 0.5đ. LƯU Ý: Nếu nhầm dấu khi phá ngoặc trừ -0.25đ; nếu kết quả chưa tối giản (-2/4 chẳng hạn) trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-7/11",
+            "\\frac{-7}{11}",
+            "-\\frac{7}{11}",
+            "\\dfrac{-7}{11}",
+            "-\\dfrac{7}{11}"
+          ],
+          "description": "Ý 1 (0.25đ): Áp dụng tính chất phân phối đặt thừa số chung 7/11: 7/11 * [(-5/9) + (-4/9)] hoặc 7/11 * (-5/9 - 4/9). Ý 2 (0.25đ): Tính trong ngoặc được -9/9 = -1, nhân với 7/11 ra kết quả cuối cùng là -7/11. CÁCH GIẢI KHÁC: Nhân từng tích (-35/99 + -28/99 = -63/99 = -7/11) vẫn được 0.5đ. LƯU Ý: Sai dấu ra 7/11 chỉ cho 0.25đ ở bước đặt nhân tử."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "7/2",
+            "3.5",
+            "3,5",
+            "\\frac{7}{2}",
+            "\\dfrac{7}{2}"
+          ],
+          "description": "Ý 1 (0.25đ): Khai căn bậc hai số học chính xác: sqrt(81/4) = 9/2 và sqrt(4/9) = 2/3. Đổi 1.5 = 3/2. Ý 2 (0.25đ): Thực hiện phép nhân 1.5 * 2/3 = (3/2) * (2/3) = 1, sau đó trừ: 9/2 - 1 = 7/2 (hoặc 3.5). LƯU Ý: Khai căn sai một trong hai căn trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-5",
+            "- 5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính lũy thừa chính xác: (-1/2)^3 = -1/8; (-2/3)^2 = 4/9. Ý 2 (0.25đ): Thực hiện phép nhân: (-1/8)*8 = -1; (4/9)*9 = 4. Ra kết quả: -1 - 4 = -5. LƯU Ý: Nhầm dấu lũy thừa bậc chẵn (-2/3)^2 thành -4/9 dẫn đến kết quả -1 - (-4) = 3 trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1/6",
+            "\\frac{1}{6}",
+            "\\dfrac{1}{6}"
+          ],
+          "description": "Ý 1 (0.25đ): Thực hiện phép tính trong ngoặc tròn: 1/2 - 5/6 = 3/6 - 5/6 = -2/6 = -1/3. Ý 2 (0.25đ): Tính trong ngoặc vuông: 1/3 - (-1/3) = 1/3 + 1/3 = 2/3, sau đó lấy 5/6 - 2/3 = 5/6 - 4/6 = 1/6. CÁCH GIẢI KHÁC: Phá toàn bộ ngoặc từ ngoài vào trong: 5/6 - 1/3 + 1/2 - 5/6 = 1/2 - 1/3 = 1/6 đạt điểm tối đa 0.5đ. LƯU Ý: Phá ngoặc sai dấu trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "6"
+          ],
+          "description": "Ý 1 (0.25đ): Đưa về tích lũy thừa các cơ số nguyên tố 2 và 3: 6^3 = (2*3)^3 = 2^3 * 3^3; 4^3 = (2^2)^3 = 2^6. Biểu thức = (2^3 * 3^3 * 2^4) / (3^2 * 2^6) = (2^7 * 3^3) / (2^6 * 3^2). Ý 2 (0.25đ): Rút gọn lũy thừa cùng cơ số: 2^(7-6) * 3^(3-2) = 2^1 * 3^1 = 6. CÁCH GIẢI KHÁC: Tính trực tiếp giá trị số: (216 * 16) / (9 * 64) = 3456 / 576 = 6 vẫn được trọn 0.5đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-9",
+            "x = -9",
+            "x=-9"
+          ],
+          "description": "Ý 1 (0.25đ): Áp dụng quy tắc tỉ lệ thức / nhân chéo: x * 4 = 12 * (-3) hoặc x = [12 * (-3)] / 4. Ý 2 (0.25đ): Tính đúng x = -36 / 4 = -9 và kết luận. CÁCH GIẢI KHÁC: Quy đồng mẫu hai vế: x/12 = -9/12 suy ra x = -9 được 0.5đ. LƯU Ý: Sai dấu (ra 9) trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "-1/3",
+            "\\frac{-1}{3}",
+            "-\\frac{1}{3}",
+            "\\dfrac{-1}{3}",
+            "-\\dfrac{1}{3}",
+            "x = -1/3",
+            "x=-1/3"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: (3/5)x = -7/10 + 1/2. Tính vế phải: (3/5)x = -2/10 = -1/5. Ý 2 (0.25đ): Tìm x: x = (-1/5) : (3/5) = (-1/5) * (5/3) = -1/3. Kết luận x = -1/3. LƯU Ý: Chuyển vế không đổi dấu trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1/6 hoặc x = -3/2",
+            "x = 1/6; x = -3/2",
+            "x = 1/6; x = -1.5",
+            "1/6; -3/2",
+            "1/6 và -3/2",
+            "x in {1/6; -3/2}"
+          ],
+          "description": "Ý 1 (0.25đ): Chia đúng hai trường hợp: TH1: x + 2/3 = 5/6; TH2: x + 2/3 = -5/6. Ý 2 (0.25đ): Giải từng trường hợp: TH1 ra x = 5/6 - 2/3 = 1/6; TH2 ra x = -5/6 - 2/3 = -9/6 = -3/2 (hoặc -1.5). Kết luận có 2 nghiệm. LƯU Ý: Chỉ giải 1 trường hợp nhận tối đa 0.25đ; quên không rút gọn -9/6 trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "-1/6",
+            "\\frac{-1}{6}",
+            "-\\frac{1}{6}",
+            "\\dfrac{-1}{6}",
+            "-\\dfrac{1}{6}",
+            "x = -1/6",
+            "x=-1/6"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi vế phải về lũy thừa bậc 3: -8/27 = (-2/3)^3. Suy ra x - 1/2 = -2/3. Ý 2 (0.25đ): Chuyển vế tìm x: x = -2/3 + 1/2 = -4/6 + 3/6 = -1/6. Kết luận x = -1/6. LƯU Ý: Nhầm (-2/3)^3 thành (2/3)^3 dẫn đến x = 7/6 trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "DB = DC",
+            "BD = CD",
+            "D là trung điểm của BC",
+            "\\triangle ABD = \\triangle ACD"
+          ],
+          "description": "Ý 1 (0.25đ): Nêu được AB = AC do tam giác ABC cân tại A. Ý 2 (0.25đ): Nêu được góc BAD = góc CAD do AD là tia phân giác của góc BAC. Ý 3 (0.25đ): Chỉ ra AD là cạnh chung của hai tam giác. Ý 4 (0.25đ): Kết luận tam giác ABD = tam giác ACD theo trường hợp cạnh - góc - cạnh (c.g.c). Ý 5 (0.25đ): Suy ra DB = DC (hai cạnh tương ứng). CÁCH GIẢI KHÁC: Vì tam giác ABC cân tại A, phân giác AD đồng thời là đường trung tuyến nên D là trung điểm BC => DB = DC (được chấp nhận nếu học sinh đã học tính chất này, cho trọn vẹn 1.25đ). LƯU Ý: Không ghi lí do ở các bước suy ra trừ tối đa 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DE = DF",
+            "\\triangle ADE = \\triangle ADF",
+            "\\triangle BDE = \\triangle CDF"
+          ],
+          "description": "Ý 1 (0.25đ): Lập luận DE vuông góc với AB tại E => góc AED = 90 độ; DF vuông góc với AC tại F => góc AFD = 90 độ (hai tam giác ADE và ADF vuông). Ý 2 (0.25đ): Chỉ ra AD là cạnh huyền chung. Ý 3 (0.25đ): Chỉ ra góc EAD = góc FAD (do AD là phân giác). Ý 4 (0.25đ): Kết luận tam giác vuông ADE = tam giác vuông ADF (cạnh huyền - góc nhọn). Ý 5 (0.25đ): Suy ra DE = DF (hai cạnh tương ứng). CÁCH GIẢI KHÁC: Chứng minh tam giác BDE = tam giác CDF (cạnh huyền - góc nhọn): BD = CD (chứng minh câu a), góc B = góc C (tam giác ABC cân) => DE = DF. Hoặc dùng tính chất điểm D thuộc tia phân giác của góc BAC thì cách đều hai cạnh của góc => DE = DF (được 1.25đ nếu giải thích rõ ràng)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "90^\\circ",
+            "90 độ",
+            "90",
+            "90 deg",
+            "vuông góc"
+          ],
+          "2": [
+            "8 cm",
+            "8cm",
+            "8"
+          ],
+          "3": [
+            "Tam giác cân",
+            "tam giác cân",
+            "cân",
+            "cân tại N",
+            "tam giác NPQ cân"
+          ],
+          "4": [
+            "Ba đỉnh",
+            "ba đỉnh",
+            "3 đỉnh",
+            "các đỉnh",
+            "ba đỉnh của tam giác ABC"
+          ],
+          "5": [
+            "Đỉnh M",
+            "đỉnh M",
+            "M",
+            "đỉnh m",
+            "m"
+          ],
+          "6": [
+            "12",
+            "x = 12",
+            "x=12"
+          ],
+          "7": [
+            "13/14",
+            "\\frac{13}{14}",
+            "\\dfrac{13}{14}"
+          ],
+          "8": [
+            "5",
+            "5.0"
+          ],
+          "9": [
+            "9/16",
+            "\\frac{9}{16}",
+            "\\dfrac{9}{16}",
+            "0.5625"
+          ],
+          "10": [
+            "Tam giác cân",
+            "tam giác cân",
+            "cân",
+            "cân tại M"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "1/2",
+            "0.5",
+            "0,5",
+            "\\frac{1}{2}",
+            "\\dfrac{1}{2}"
+          ],
+          "description": "Ý 1 (0.25đ): Bỏ dấu ngoặc đúng và nhóm hợp lý: (5/12 - 11/12) + (3/7 + 4/7). Ý 2 (0.25đ): Tính ra -6/12 + 7/7 = -1/2 + 1 = 1/2 (hoặc 0.5). CÁCH GIẢI KHÁC: Quy đồng mẫu chung 84 rồi tính ra 42/84 = 1/2 vẫn cho trọn 0.5đ. LƯU Ý: Phá ngoặc sai dấu trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-8/13",
+            "\\frac{-8}{13}",
+            "-\\frac{8}{13}",
+            "\\dfrac{-8}{13}",
+            "-\\dfrac{8}{13}"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt thừa số chung 8/13: 8/13 * [(-7/10) + (-3/10)]. Ý 2 (0.25đ): Tính trong ngoặc: -10/10 = -1, nhân với 8/13 ra -8/13. LƯU Ý: Tính riêng từng tích rồi cộng đúng vẫn được 0.5đ; sai dấu ra 8/13 cho 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "9/2",
+            "4.5",
+            "4,5",
+            "\\frac{9}{2}",
+            "\\dfrac{9}{2}"
+          ],
+          "description": "Ý 1 (0.25đ): Khai căn đúng: sqrt(121/4) = 11/2; sqrt(4/25) = 2/5; đổi 2.5 = 5/2. Ý 2 (0.25đ): Tính phép nhân: (5/2) * (2/5) = 1; tính trừ: 11/2 - 1 = 9/2 (hoặc 4.5). LƯU Ý: Khai căn sai một vị trí trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "Ý 1 (0.25đ): Tính đúng các lũy thừa: (-1/3)^2 = 1/9; (-1/2)^4 = 1/16. Ý 2 (0.25đ): Thực hiện phép nhân: (1/9)*18 = 2; (1/16)*32 = 2. Trừ ra 2 - 2 = 0. LƯU Ý: Tính lũy thừa sai dấu dẫn đến 2 - (-2) = 4 trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "5/12",
+            "\\frac{5}{12}",
+            "\\dfrac{5}{12}"
+          ],
+          "description": "Ý 1 (0.25đ): Tính trong ngoặc tròn: 2/3 - 7/12 = 8/12 - 7/12 = 1/12. Tính trong ngoặc vuông: 1/4 - 1/12 = 3/12 - 1/12 = 2/12 = 1/6. Ý 2 (0.25đ): Tính ra kết quả cuối: 7/12 - 2/12 = 5/12. CÁCH GIẢI KHÁC: Bỏ ngoặc 7/12 - 1/4 + 2/3 - 7/12 = 2/3 - 1/4 = 5/12 được trọn 0.5đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Ý 1 (0.25đ): Đưa về thừa số nguyên tố 2 và 5: 10^3 = (2*5)^3 = 2^3 * 5^3; 4^3 = (2^2)^3 = 2^6. Tử số = 2^3 * 5^3 * 2^3 = 2^6 * 5^3; Mẫu số = 5^2 * 2^6. Ý 2 (0.25đ): Rút gọn 2^6 với 2^6, còn 5^3 / 5^2 = 5. CÁCH GIẢI KHÁC: (1000 * 8) / (25 * 64) = 8000 / 1600 = 5 được 0.5đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-6",
+            "x = -6",
+            "x=-6"
+          ],
+          "description": "Ý 1 (0.25đ): Nhân chéo: x = [15 * (-2)] / 5. Ý 2 (0.25đ): Tính ra x = -30 / 5 = -6. Kết luận x = -6. LƯU Ý: Tính sai dấu trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "-1/4",
+            "\\frac{-1}{4}",
+            "-\\frac{1}{4}",
+            "\\dfrac{-1}{4}",
+            "-\\dfrac{1}{4}",
+            "x = -1/4",
+            "x=-1/4",
+            "-0.25",
+            "-0,25"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: (4/7)x = -10/21 + 1/3 = -10/21 + 7/21 = -3/21 = -1/7. Ý 2 (0.25đ): Tìm x: x = (-1/7) : (4/7) = -1/4. Kết luận x = -1/4. LƯU Ý: Chuyển vế quên đổi dấu trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1/4 hoặc x = -5/4",
+            "x = 1/4; x = -5/4",
+            "1/4; -5/4",
+            "1/4 và -5/4",
+            "0.25; -1.25"
+          ],
+          "description": "Ý 1 (0.25đ): Tách 2 trường hợp: x + 1/2 = 3/4 hoặc x + 1/2 = -3/4. Ý 2 (0.25đ): Tính từng trường hợp: x = 3/4 - 1/2 = 1/4; x = -3/4 - 1/2 = -5/4. Kết luận có 2 nghiệm. LƯU Ý: Thiếu 1 trường hợp cho tối đa 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "0",
+            "x = 0",
+            "x=0"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi -1/27 = (-1/3)^3. Suy ra x - 1/3 = -1/3. Ý 2 (0.25đ): Chuyển vế x = -1/3 + 1/3 = 0. Kết luận x = 0. LƯU Ý: Khai căn bậc 3 nhầm dấu trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "DN = DP",
+            "ND = PD",
+            "D là trung điểm của NP",
+            "\\triangle MND = \\triangle MPD"
+          ],
+          "description": "Ý 1 (0.25đ): Tam giác MNP cân tại M nên MN = MP. Ý 2 (0.25đ): Do MD là phân giác của góc NMP nên góc NMD = góc PMD. Ý 3 (0.25đ): MD là cạnh chung. Ý 4 (0.25đ): Suy ra tam giác MND = tam giác MPD (c.g.c). Ý 5 (0.25đ): Suy ra DN = DP (hai cạnh tương ứng). CÁCH GIẢI KHÁC: Tam giác MNP cân tại M, đường phân giác MD đồng thời là đường trung tuyến => D là trung điểm của NP => DN = DP (được trọn 1.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DE = DF",
+            "\\triangle MDE = \\triangle MDF",
+            "\\triangle NDE = \\triangle PDF"
+          ],
+          "description": "Ý 1 (0.25đ): Lập luận DE vuông góc MN tại E => tam giác MDE vuông tại E; DF vuông góc MP tại F => tam giác MDF vuông tại F. Ý 2 (0.25đ): MD là cạnh huyền chung. Ý 3 (0.25đ): Góc EMD = góc FMD (do MD là phân giác góc NMP). Ý 4 (0.25đ): Suy ra tam giác vuông MDE = tam giác vuông MDF (cạnh huyền - góc nhọn). Ý 5 (0.25đ): Suy ra DE = DF (hai cạnh tương ứng). CÁCH GIẢI KHÁC: Chứng minh tam giác NDE = tam giác PDF (cạnh huyền - góc nhọn) với DN = DP, góc N = góc P => DE = DF (đạt trọn 1.25đ)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "Đường trung trực",
+            "đường trung trực",
+            "Trung trực",
+            "trung trực"
+          ],
+          "2": [
+            "9 cm",
+            "9cm",
+            "9"
+          ],
+          "3": [
+            "Tam giác cân",
+            "tam giác cân",
+            "cân",
+            "cân tại E",
+            "tam giác ECD cân"
+          ],
+          "4": [
+            "Trung trực",
+            "trung trực",
+            "Đường trung trực",
+            "đường trung trực",
+            "ba đường trung trực"
+          ],
+          "5": [
+            "Đỉnh D",
+            "đỉnh D",
+            "D",
+            "đỉnh d",
+            "d"
+          ],
+          "6": [
+            "12",
+            "x = 12",
+            "x=12"
+          ],
+          "7": [
+            "9/10",
+            "\\frac{9}{10}",
+            "\\dfrac{9}{10}",
+            "0.9",
+            "0,9"
+          ],
+          "8": [
+            "5",
+            "5.0"
+          ],
+          "9": [
+            "16/81",
+            "\\frac{16}{81}",
+            "\\dfrac{16}{81}"
+          ],
+          "10": [
+            "Trung trực",
+            "trung trực",
+            "Đường trung trực",
+            "đường trung trực",
+            "ba đường trung trực"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "Ý 1 (0.25đ): Bỏ ngoặc và nhóm phân số cùng mẫu hợp lý: (4/9 - 13/9) + (3/5 + 2/5). Ý 2 (0.25đ): Tính ra từng nhóm: -9/9 + 5/5 = -1 + 1 = 0. CÁCH GIẢI KHÁC: Quy đồng mẫu chung 45 rồi tính: (20 + 27 - 65 + 18)/45 = 0/45 = 0 được 0.5đ. LƯU Ý: Phá ngoặc sai dấu trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-9/14",
+            "\\frac{-9}{14}",
+            "-\\frac{9}{14}",
+            "\\dfrac{-9}{14}",
+            "-\\dfrac{9}{14}"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt thừa số chung 9/14: 9/14 * [(-8/15) + (-7/15)]. Ý 2 (0.25đ): Tính trong ngoặc: -15/15 = -1, nhân với 9/14 ra kết quả -9/14. LƯU Ý: Tính riêng từng tích rút gọn rồi cộng đúng vẫn cho trọn 0.5đ; sai dấu ra 9/14 trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3/2",
+            "1.5",
+            "1,5",
+            "\\frac{3}{2}",
+            "\\dfrac{3}{2}"
+          ],
+          "description": "Ý 1 (0.25đ): Khai căn đúng: sqrt(49/4) = 7/2; sqrt(16/9) = 4/3; đổi 1.5 = 3/2. Ý 2 (0.25đ): Tính nhân: (3/2) * (4/3) = 2; tính trừ: 7/2 - 2 = 3/2 (hoặc 1.5). LƯU Ý: Khai căn sai một biểu thức trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "4"
+          ],
+          "description": "Ý 1 (0.25đ): Tính đúng lũy thừa: (-1/2)^4 = 1/16; (-1/3)^3 = -1/27. Ý 2 (0.25đ): Thực hiện phép nhân: (1/16)*48 = 3; (-1/27)*27 = -1. Ra kết quả: 3 - (-1) = 3 + 1 = 4. LƯU Ý: Nhầm dấu ở (-1/3)^3 dẫn đến 3 - 1 = 2 trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1/2",
+            "0.5",
+            "0,5",
+            "\\frac{1}{2}",
+            "\\dfrac{1}{2}"
+          ],
+          "description": "Ý 1 (0.25đ): Tính trong ngoặc tròn: 5/6 - 7/12 = 10/12 - 7/12 = 3/12 = 1/4. Tính trong ngoặc vuông: 1/2 - 1/4 = 1/4. Ý 2 (0.25đ): Ra kết quả cuối: 3/4 - 1/4 = 2/4 = 1/2 (hoặc 0.5). CÁCH GIẢI KHÁC: Bỏ ngoặc: 3/4 - 1/2 + 5/6 - 7/12 = 1/4 - 7/12 + 5/6 = -4/12 + 10/12 = 6/12 = 1/2 được 0.5đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "3"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi về cơ số nguyên tố 2 và 3: 12^2 = (3 * 2^2)^2 = 3^2 * 2^4; 4^2 = (2^2)^2 = 2^4; 9^2 = (3^2)^2 = 3^4. Tử số = 3^2 * 2^4 * 3^3 = 2^4 * 3^5. Mẫu số = 2^4 * 3^4. Ý 2 (0.25đ): Rút gọn 2^4 với 2^4 và 3^5 / 3^4 = 3. CÁCH GIẢI KHÁC: (144 * 27) / (16 * 81) = (9 * 16 * 27) / (16 * 81) = 243 / 81 = 3 được 0.5đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-6",
+            "x = -6",
+            "x=-6"
+          ],
+          "description": "Ý 1 (0.25đ): Nhân chéo: x = [16 * (-3)] / 8. Ý 2 (0.25đ): Tính ra x = -48 / 8 = -6. Kết luận x = -6. LƯU Ý: Rút gọn 16 với 8 được 2, rồi 2 * (-3) = -6 được trọn điểm; sai dấu trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "-1/2",
+            "-0.5",
+            "-0,5",
+            "\\frac{-1}{2}",
+            "-\\frac{1}{2}",
+            "\\dfrac{-1}{2}",
+            "-\\dfrac{1}{2}",
+            "x = -1/2",
+            "x=-1/2"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: (2/5)x = -19/20 + 3/4 = -19/20 + 15/20 = -4/20 = -1/5. Ý 2 (0.25đ): Tìm x: x = (-1/5) : (2/5) = (-1/5) * (5/2) = -1/2. Kết luận x = -1/2. LƯU Ý: Quy đồng sai mẫu vế phải trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1/8 hoặc x = -13/8",
+            "x = 1/8; x = -13/8",
+            "1/8; -13/8",
+            "1/8 và -13/8",
+            "0.125; -1.625"
+          ],
+          "description": "Ý 1 (0.25đ): Xét hai trường hợp: TH1: x + 3/4 = 7/8; TH2: x + 3/4 = -7/8. Ý 2 (0.25đ): Giải từng TH: x = 7/8 - 6/8 = 1/8; x = -7/8 - 6/8 = -13/8. Kết luận có 2 nghiệm. LƯU Ý: Thiếu 1 trường hợp cho tối đa 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "-1/4",
+            "-0.25",
+            "-0,25",
+            "\\frac{-1}{4}",
+            "-\\frac{1}{4}",
+            "\\dfrac{-1}{4}",
+            "-\\dfrac{1}{4}",
+            "x = -1/4",
+            "x=-1/4"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi vế phải: -1/8 = (-1/2)^3. Suy ra x - 1/4 = -1/2. Ý 2 (0.25đ): Chuyển vế: x = -1/2 + 1/4 = -2/4 + 1/4 = -1/4. Kết luận x = -1/4. LƯU Ý: Khai căn lũy thừa sai dấu trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "ME = MF",
+            "EM = FM",
+            "M là trung điểm của EF",
+            "\\triangle DME = \\triangle DMF"
+          ],
+          "description": "Ý 1 (0.25đ): Do tam giác DEF cân tại D nên DE = DF. Ý 2 (0.25đ): Do DM là phân giác của góc EDF nên góc EDM = góc FDM. Ý 3 (0.25đ): DM là cạnh chung. Ý 4 (0.25đ): Kết luận tam giác DME = tam giác DMF (c.g.c). Ý 5 (0.25đ): Suy ra ME = MF (hai cạnh tương ứng). CÁCH GIẢI KHÁC: Tam giác DEF cân tại D có DM là đường phân giác nên đồng thời là đường trung tuyến => M là trung điểm EF => ME = MF (cho trọn 1.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "MH = MK",
+            "\\triangle DMH = \\triangle DMK",
+            "\\triangle EMH = \\triangle FMK"
+          ],
+          "description": "Ý 1 (0.25đ): MH vuông góc DE tại H => tam giác DMH vuông tại H; MK vuông góc DF tại K => tam giác DMK vuông tại K. Ý 2 (0.25đ): DM là cạnh huyền chung. Ý 3 (0.25đ): Góc HDM = góc KDM (do DM là tia phân giác góc EDF). Ý 4 (0.25đ): Kết luận tam giác vuông DMH = tam giác vuông DMK (cạnh huyền - góc nhọn). Ý 5 (0.25đ): Suy ra MH = MK (hai cạnh tương ứng). CÁCH GIẢI KHÁC: Dùng tam giác vuông EMH = tam giác vuông FMK (cạnh huyền ME = MF, góc E = góc F do tam giác DEF cân) => MH = MK (trọn 1.25đ)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "Đường trung trực",
+            "đường trung trực",
+            "Trung trực",
+            "trung trực"
+          ],
+          "2": [
+            "7 cm",
+            "7cm",
+            "7"
+          ],
+          "3": [
+            "Tam giác cân",
+            "tam giác cân",
+            "cân",
+            "cân tại H",
+            "tam giác HAB cân"
+          ],
+          "4": [
+            "Ngoại tiếp",
+            "ngoại tiếp",
+            "Đường tròn ngoại tiếp",
+            "đường tròn ngoại tiếp"
+          ],
+          "5": [
+            "Đỉnh H",
+            "đỉnh H",
+            "H",
+            "đỉnh h",
+            "h"
+          ],
+          "6": [
+            "14",
+            "x = 14",
+            "x=14"
+          ],
+          "7": [
+            "7/8",
+            "\\frac{7}{8}",
+            "\\dfrac{7}{8}",
+            "0.875"
+          ],
+          "8": [
+            "5",
+            "5.0"
+          ],
+          "9": [
+            "9/25",
+            "\\frac{9}{25}",
+            "\\dfrac{9}{25}",
+            "0.36",
+            "0,36"
+          ],
+          "10": [
+            "Bằng nhau",
+            "bằng nhau",
+            "nhau",
+            "MA = MB"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "Ý 1 (0.25đ): Bỏ ngoặc đúng và nhóm phân số cùng mẫu: (7/15 - 22/15) + (4/9 + 5/9). Ý 2 (0.25đ): Tính từng ngoặc: -15/15 + 9/9 = -1 + 1 = 0. CÁCH GIẢI KHÁC: Quy đồng mẫu chung 45: (21 + 20 - 66 + 25)/45 = 0/45 = 0 được 0.5đ. LƯU Ý: Sai dấu khi phá ngoặc trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-11/17",
+            "\\frac{-11}{17}",
+            "-\\frac{11}{17}",
+            "\\dfrac{-11}{17}",
+            "-\\dfrac{11}{17}"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt thừa số chung 11/17: 11/17 * [(-9/16) + (-7/16)]. Ý 2 (0.25đ): Tính trong ngoặc: -16/16 = -1, nhân với 11/17 ra kết quả -11/17. LƯU Ý: Làm trực tiếp từng phép nhân rồi cộng đúng vẫn được 0.5đ; ra kết quả sai dấu 11/17 trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "9/10",
+            "0.9",
+            "0,9",
+            "\\frac{9}{10}",
+            "\\dfrac{9}{10}"
+          ],
+          "description": "Ý 1 (0.25đ): Khai căn đúng: sqrt(144/25) = 12/5; sqrt(25/16) = 5/4; đổi 1.2 = 6/5. Ý 2 (0.25đ): Tính nhân: (6/5) * (5/4) = 6/4 = 3/2; tính trừ: 12/5 - 3/2 = 24/10 - 15/10 = 9/10 (hoặc 0.9). LƯU Ý: Khai căn sai một vị trí trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "4"
+          ],
+          "description": "Ý 1 (0.25đ): Tính lũy thừa chính xác: (-1/5)^2 = 1/25; (-1/2)^3 = -1/8. Ý 2 (0.25đ): Thực hiện phép nhân: (1/25)*50 = 2; (-1/8)*16 = -2. Lấy 2 - (-2) = 2 + 2 = 4. LƯU Ý: Nhầm dấu lũy thừa lẻ (-1/2)^3 thành 1/8 dẫn đến 2 - 2 = 0 trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1/2",
+            "0.5",
+            "0,5",
+            "\\frac{1}{2}",
+            "\\dfrac{1}{2}"
+          ],
+          "description": "Ý 1 (0.25đ): Tính trong ngoặc tròn: 7/8 - 3/4 = 7/8 - 6/8 = 1/8. Tính trong ngoặc vuông: 1/4 - 1/8 = 2/8 - 1/8 = 1/8. Ý 2 (0.25đ): Ra kết quả cuối: 5/8 - 1/8 = 4/8 = 1/2 (hoặc 0.5). CÁCH GIẢI KHÁC: Bỏ ngoặc 5/8 - 1/4 + 7/8 - 3/4 = 12/8 - 1 = 3/2 - 1 = 1/2 được 0.5đ. LƯU Ý: Quên rút gọn 4/8 về 1/2 trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "4"
+          ],
+          "description": "Ý 1 (0.25đ): Đưa về lũy thừa các cơ số nguyên tố: 15^2 = (3*5)^2 = 3^2 * 5^2; 6^2 = (2*3)^2 = 2^2 * 3^2. Biểu thức = (3^2 * 5^2 * 2^4) / (5^2 * 2^2 * 3^2). Ý 2 (0.25đ): Rút gọn 3^2 với 3^2, 5^2 với 5^2, còn lại 2^4 / 2^2 = 2^2 = 4. CÁCH GIẢI KHÁC: (225 * 16) / (25 * 36) = 3600 / 900 = 4 được trọn 0.5đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-15",
+            "x = -15",
+            "x=-15"
+          ],
+          "description": "Ý 1 (0.25đ): Nhân chéo: x = [18 * (-5)] / 6. Ý 2 (0.25đ): Tính x = -90 / 6 = -15. Kết luận x = -15. CÁCH GIẢI KHÁC: Rút gọn 18 với 6 được 3, lấy 3 * (-5) = -15; sai dấu ra 15 trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "-1/3",
+            "\\frac{-1}{3}",
+            "-\\frac{1}{3}",
+            "\\dfrac{-1}{3}",
+            "-\\dfrac{1}{3}",
+            "x = -1/3",
+            "x=-1/3"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: (3/4)x = -13/20 + 2/5 = -13/20 + 8/20 = -5/20 = -1/4. Ý 2 (0.25đ): Tìm x: x = (-1/4) : (3/4) = (-1/4) * (4/3) = -1/3. Kết luận x = -1/3. LƯU Ý: Chuyển vế sai dấu vế phải trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1/2 hoặc x = -7/6",
+            "x = 1/2; x = -7/6",
+            "1/2; -7/6",
+            "1/2 và -7/6",
+            "0.5; -7/6"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp: TH1: x + 1/3 = 5/6; TH2: x + 1/3 = -5/6. Ý 2 (0.25đ): Giải từng TH: x = 5/6 - 2/6 = 3/6 = 1/2; x = -5/6 - 2/6 = -7/6. Kết luận có 2 nghiệm. LƯU Ý: Thiếu 1 trường hợp cho tối đa 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "-1",
+            "x = -1",
+            "x=-1"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi vế phải: -27/8 = (-3/2)^3. Suy ra x - 1/2 = -3/2. Ý 2 (0.25đ): Chuyển vế: x = -3/2 + 1/2 = -2/2 = -1. Kết luận x = -1. LƯU Ý: Nhầm -27/8 thành (3/2)^3 ra x = 2 trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "DI = DK",
+            "ID = KD",
+            "D là trung điểm của IK",
+            "\\triangle HDI = \\triangle HDK"
+          ],
+          "description": "Ý 1 (0.25đ): Tam giác HIK cân tại H nên HI = HK. Ý 2 (0.25đ): HD là tia phân giác của góc IHK nên góc IHD = góc KHD. Ý 3 (0.25đ): HD là cạnh chung. Ý 4 (0.25đ): Kết luận tam giác HDI = tam giác HDK (c.g.c). Ý 5 (0.25đ): Suy ra DI = DK (hai cạnh tương ứng). CÁCH GIẢI KHÁC: Tam giác HIK cân tại H có đường phân giác HD đồng thời là trung tuyến => D là trung điểm IK => DI = DK (cho trọn 1.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DE = DF",
+            "\\triangle HDE = \\triangle HDF",
+            "\\triangle IDE = \\triangle KDF"
+          ],
+          "description": "Ý 1 (0.25đ): Lập luận DE vuông góc HI tại E => tam giác HDE vuông tại E; DF vuông góc HK tại F => tam giác HDF vuông tại F. Ý 2 (0.25đ): HD là cạnh huyền chung. Ý 3 (0.25đ): Góc EHD = góc FHD (do HD là phân giác góc IHK). Ý 4 (0.25đ): Kết luận tam giác vuông HDE = tam giác vuông HDF (cạnh huyền - góc nhọn). Ý 5 (0.25đ): Suy ra DE = DF (hai cạnh tương ứng). CÁCH GIẢI KHÁC: Dùng tam giác vuông IDE = tam giác vuông KDF (cạnh huyền DI = DK, góc I = góc K do tam giác HIK cân) => DE = DF (cho trọn 1.25đ)."
+        }
+      }
+    }
+  }
+}

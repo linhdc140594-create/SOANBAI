@@ -1,0 +1,485 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "SỐ VÔ TỈ. CĂN BẬC HAI SỐ HỌC",
+    "period": "Tuần 04 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_04_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "A",
+          "3": "A",
+          "4": "B",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "16",
+            16
+          ],
+          "description": "Phương pháp giải: Tính giá trị các căn bậc hai số học trước, sau đó thực hiện phép nhân, cuối cùng là phép cộng trừ từ trái sang phải.\n- Bước 1 (0.25đ): Tính đúng các căn bậc hai: = 6 + 11 - 0.2 * 5.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 17 - 1.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 16.\n*Lưu ý: Học sinh tính sai một căn bậc hai trừ 0.25đ. Sai thứ tự thực hiện phép tính (cộng trừ trước nhân chia) không cho điểm từ bước đó."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "8",
+            8
+          ],
+          "description": "Phương pháp giải: Tính giá trị căn bậc hai và bình phương của căn bậc hai.\n- Bước 1 (0.25đ): Tính đúng các căn và lũy thừa: = 3 * (4/3) - 2 * 0.5 + 5.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 4 - 1 + 5.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 8.\n*Lưu ý: Học sinh có thể đổi 0.5 thành 1/2 để tính toán, vẫn cho điểm tối đa nếu đúng."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "5.2",
+            "5,2",
+            "26/5",
+            5.2
+          ],
+          "description": "Phương pháp giải: Tính căn bậc hai của phân số và số thập phân.\n- Bước 1 (0.25đ): Tính đúng các căn: = (5/7) * 7 - (3/4) * (4/3) + 1.2.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 5 - 1 + 1.2.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 5.2 (hoặc 26/5).\n*Lưu ý: Chấp nhận kết quả dạng phân số tối giản hoặc số thập phân."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            2
+          ],
+          "description": "Phương pháp giải: Tính căn bậc hai ở cả tử và mẫu, sau đó rút gọn phân số.\n- Bước 1 (0.25đ): Tính đúng các căn: = (8 - 2 * 3) / (0.4 + 0.6).\n- Bước 2 (0.25đ): Tính giá trị tử và mẫu: = (8 - 6) / 1.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 2."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "9/16",
+            "0.5625",
+            "0,5625"
+          ],
+          "description": "Phương pháp giải: Bình phương hai vế để tìm x.\n- Bước 1 (0.25đ): Nêu điều kiện x >= 0 (có thể ngầm hiểu nếu học sinh ra luôn kết quả bình phương).\n- Bước 2 (0.25đ): Biến đổi x = (3/4)^2.\n- Bước 3 (0.125đ): Kết quả x = 9/16.\n*Lưu ý: Nếu học sinh viết x = 3/4 (quên bình phương) hoặc x = ±9/16 (sai bản chất căn bậc hai số học) thì không cho điểm kết quả."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "16",
+            16
+          ],
+          "description": "Phương pháp giải: Chuyển vế, tìm căn bậc hai của x rồi bình phương.\n- Bước 1 (0.25đ): Chuyển vế: 3√x = 12.\n- Bước 2 (0.25đ): Tìm √x = 4.\n- Bước 3 (0.125đ): Kết quả x = 16."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "5/7; -5/7",
+            "-5/7; 5/7",
+            "±5/7",
+            "5/7 và -5/7",
+            "x=5/7 hoặc x=-5/7"
+          ],
+          "description": "Phương pháp giải: Giải phương trình bậc hai dạng x^2 = a (a > 0).\n- Bước 1 (0.25đ): Nhận diện được x = ±√(25/49).\n- Bước 2 (0.375đ): Kết luận đúng 2 nghiệm x = 5/7 và x = -5/7.\n*Lưu ý CỰC KỲ QUAN TRỌNG: Nếu học sinh chỉ ghi 1 nghiệm x = 5/7, trừ 0.375đ (chỉ cho 0.25đ bước hiểu bài). Bắt buộc phải có đủ 2 nghiệm."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "12",
+            12
+          ],
+          "description": "Phương pháp giải: Cô lập biểu thức chứa căn, bình phương hai vế.\n- Bước 1 (0.25đ): Chuyển vế: √(2x + 1) = 5.\n- Bước 2 (0.25đ): Bình phương: 2x + 1 = 25 => 2x = 24.\n- Bước 3 (0.125đ): Kết quả x = 12."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "12",
+            "12m",
+            "12 m",
+            12
+          ],
+          "description": "Phương pháp giải: Sử dụng công thức diện tích hình vuông S = a^2 => a = √S.\n- Bước 1 (0.75đ): Viết đúng phép tính a = √144.\n- Bước 2 (0.5đ): Tính đúng kết quả 12 và có đơn vị (m).\n*Lưu ý: Thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "2990000",
+            "2.990.000",
+            "2 990 000",
+            "2990000 đồng",
+            "2.990.000 đồng",
+            "2.990.000đ",
+            2990000
+          ],
+          "description": "Phương pháp giải: Tính chu vi, trừ đi phần cổng để ra chiều dài lưới, sau đó nhân với đơn giá.\n- Bước 1 (0.25đ): Tính chu vi mảnh đất: 12 * 4 = 48 (m).\n- Bước 2 (0.5đ): Tính chiều dài lưới thép cần mua: 48 - 2 = 46 (m).\n- Bước 3 (0.5đ): Tính số tiền: 46 * 65000 = 2990000 (đồng).\n*Lưu ý: Học sinh có thể gộp bước 1 và 2. Thiếu đơn vị ở kết quả cuối cùng trừ 0.25đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "B",
+          "3": "C",
+          "4": "A",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "17.8",
+            "17,8",
+            "89/5",
+            17.8
+          ],
+          "description": "Phương pháp giải: Tính giá trị các căn bậc hai số học trước, sau đó thực hiện phép nhân, cuối cùng là phép cộng trừ.\n- Bước 1 (0.25đ): Tính đúng các căn: = 7 + 12 - 0.3 * 4.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 19 - 1.2.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 17.8."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "10.2",
+            "10,2",
+            "51/5",
+            10.2
+          ],
+          "description": "Phương pháp giải: Tính giá trị căn bậc hai và bình phương của căn bậc hai.\n- Bước 1 (0.25đ): Tính đúng các căn và lũy thừa: = 4 * (5/4) - 3 * 0.6 + 7.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 5 - 1.8 + 7.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 10.2."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "4.3",
+            "4,3",
+            "43/10",
+            4.3
+          ],
+          "description": "Phương pháp giải: Tính căn bậc hai của phân số và số thập phân.\n- Bước 1 (0.25đ): Tính đúng các căn: = (4/9) * 9 - (2/5) * (5/2) + 1.3.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 4 - 1 + 1.3.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 4.3."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "4",
+            4
+          ],
+          "description": "Phương pháp giải: Tính căn bậc hai ở cả tử và mẫu, sau đó rút gọn phân số.\n- Bước 1 (0.25đ): Tính đúng các căn: = (10 - 3 * 2) / (0.5 + 0.5).\n- Bước 2 (0.25đ): Tính giá trị tử và mẫu: = (10 - 6) / 1.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 4."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "16/25",
+            "0.64",
+            "0,64"
+          ],
+          "description": "Phương pháp giải: Bình phương hai vế để tìm x.\n- Bước 1 (0.25đ): Nêu điều kiện x >= 0.\n- Bước 2 (0.25đ): Biến đổi x = (4/5)^2.\n- Bước 3 (0.125đ): Kết quả x = 16/25."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "25",
+            25
+          ],
+          "description": "Phương pháp giải: Chuyển vế, tìm căn bậc hai của x rồi bình phương.\n- Bước 1 (0.25đ): Chuyển vế: 2√x = 10.\n- Bước 2 (0.25đ): Tìm √x = 5.\n- Bước 3 (0.125đ): Kết quả x = 25."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "4/9; -4/9",
+            "-4/9; 4/9",
+            "±4/9",
+            "4/9 và -4/9",
+            "x=4/9 hoặc x=-4/9"
+          ],
+          "description": "Phương pháp giải: Giải phương trình bậc hai dạng x^2 = a (a > 0).\n- Bước 1 (0.25đ): Nhận diện được x = ±√(16/81).\n- Bước 2 (0.375đ): Kết luận đúng 2 nghiệm x = 4/9 và x = -4/9.\n*Lưu ý: Thiếu 1 nghiệm trừ 0.375đ."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "8",
+            8
+          ],
+          "description": "Phương pháp giải: Cô lập biểu thức chứa căn, bình phương hai vế.\n- Bước 1 (0.25đ): Chuyển vế: √(3x + 1) = 5.\n- Bước 2 (0.25đ): Bình phương: 3x + 1 = 25 => 3x = 24.\n- Bước 3 (0.125đ): Kết quả x = 8."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "14",
+            "14m",
+            "14 m",
+            14
+          ],
+          "description": "Phương pháp giải: Sử dụng công thức diện tích hình vuông S = a^2 => a = √S.\n- Bước 1 (0.75đ): Viết đúng phép tính a = √196.\n- Bước 2 (0.5đ): Tính đúng kết quả 14 và có đơn vị (m)."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "3240000",
+            "3.240.000",
+            "3 240 000",
+            "3240000 đồng",
+            "3.240.000 đồng",
+            "3.240.000đ",
+            3240000
+          ],
+          "description": "Phương pháp giải: Tính chu vi, trừ đi phần cổng để ra chiều dài lưới, sau đó nhân với đơn giá.\n- Bước 1 (0.25đ): Tính chu vi mảnh đất: 14 * 4 = 56 (m).\n- Bước 2 (0.5đ): Tính chiều dài lưới thép cần mua: 56 - 2 = 54 (m).\n- Bước 3 (0.5đ): Tính số tiền: 54 * 60000 = 3240000 (đồng)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "C",
+          "3": "A",
+          "4": "B",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "19.8",
+            "19,8",
+            "99/5",
+            19.8
+          ],
+          "description": "Phương pháp giải: Tính giá trị các căn bậc hai số học trước, sau đó thực hiện phép nhân, cuối cùng là phép cộng trừ.\n- Bước 1 (0.25đ): Tính đúng các căn: = 8 + 13 - 0.4 * 3.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 21 - 1.2.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 19.8."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "9.2",
+            "9,2",
+            "46/5",
+            9.2
+          ],
+          "description": "Phương pháp giải: Tính giá trị căn bậc hai và bình phương của căn bậc hai.\n- Bước 1 (0.25đ): Tính đúng các căn và lũy thừa: = 5 * (6/5) - 4 * 0.7 + 6.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 6 - 2.8 + 6.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 9.2."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "3.4",
+            "3,4",
+            "17/5",
+            3.4
+          ],
+          "description": "Phương pháp giải: Tính căn bậc hai của phân số và số thập phân.\n- Bước 1 (0.25đ): Tính đúng các căn: = (3/8) * 8 - (5/3) * (3/5) + 1.4.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 3 - 1 + 1.4.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 3.4."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "3",
+            3
+          ],
+          "description": "Phương pháp giải: Tính căn bậc hai ở cả tử và mẫu, sau đó rút gọn phân số.\n- Bước 1 (0.25đ): Tính đúng các căn: = (11 - 2 * 4) / (0.6 + 0.4).\n- Bước 2 (0.25đ): Tính giá trị tử và mẫu: = (11 - 8) / 1.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 3."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "25/36"
+          ],
+          "description": "Phương pháp giải: Bình phương hai vế để tìm x.\n- Bước 1 (0.25đ): Nêu điều kiện x >= 0.\n- Bước 2 (0.25đ): Biến đổi x = (5/6)^2.\n- Bước 3 (0.125đ): Kết quả x = 25/36."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "25",
+            25
+          ],
+          "description": "Phương pháp giải: Chuyển vế, tìm căn bậc hai của x rồi bình phương.\n- Bước 1 (0.25đ): Chuyển vế: 4√x = 20.\n- Bước 2 (0.25đ): Tìm √x = 5.\n- Bước 3 (0.125đ): Kết quả x = 25."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "6/11; -6/11",
+            "-6/11; 6/11",
+            "±6/11",
+            "6/11 và -6/11",
+            "x=6/11 hoặc x=-6/11"
+          ],
+          "description": "Phương pháp giải: Giải phương trình bậc hai dạng x^2 = a (a > 0).\n- Bước 1 (0.25đ): Nhận diện được x = ±√(36/121).\n- Bước 2 (0.375đ): Kết luận đúng 2 nghiệm x = 6/11 và x = -6/11.\n*Lưu ý: Thiếu 1 nghiệm trừ 0.375đ."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "9",
+            9
+          ],
+          "description": "Phương pháp giải: Cô lập biểu thức chứa căn, bình phương hai vế.\n- Bước 1 (0.25đ): Chuyển vế: √(2x + 7) = 5.\n- Bước 2 (0.25đ): Bình phương: 2x + 7 = 25 => 2x = 18.\n- Bước 3 (0.125đ): Kết quả x = 9."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "15",
+            "15m",
+            "15 m",
+            15
+          ],
+          "description": "Phương pháp giải: Sử dụng công thức diện tích hình vuông S = a^2 => a = √S.\n- Bước 1 (0.75đ): Viết đúng phép tính a = √225.\n- Bước 2 (0.5đ): Tính đúng kết quả 15 và có đơn vị (m)."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "3990000",
+            "3.990.000",
+            "3 990 000",
+            "3990000 đồng",
+            "3.990.000 đồng",
+            "3.990.000đ",
+            3990000
+          ],
+          "description": "Phương pháp giải: Tính chu vi, trừ đi phần cổng để ra chiều dài lưới, sau đó nhân với đơn giá.\n- Bước 1 (0.25đ): Tính chu vi mảnh đất: 15 * 4 = 60 (m).\n- Bước 2 (0.5đ): Tính chiều dài lưới thép cần mua: 60 - 3 = 57 (m).\n- Bước 3 (0.5đ): Tính số tiền: 57 * 70000 = 3990000 (đồng)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "A",
+          "3": "A",
+          "4": "C",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "21",
+            21
+          ],
+          "description": "Phương pháp giải: Tính giá trị các căn bậc hai số học trước, sau đó thực hiện phép nhân, cuối cùng là phép cộng trừ.\n- Bước 1 (0.25đ): Tính đúng các căn: = 9 + 14 - 0.5 * 4.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 23 - 2.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 21."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "11",
+            11
+          ],
+          "description": "Phương pháp giải: Tính giá trị căn bậc hai và bình phương của căn bậc hai.\n- Bước 1 (0.25đ): Tính đúng các căn và lũy thừa: = 6 * (7/6) - 5 * 0.8 + 8.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 7 - 4 + 8.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 11."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "5.5",
+            "5,5",
+            "11/2",
+            5.5
+          ],
+          "description": "Phương pháp giải: Tính căn bậc hai của phân số và số thập phân.\n- Bước 1 (0.25đ): Tính đúng các căn: = (5/6) * 6 - (7/2) * (2/7) + 1.5.\n- Bước 2 (0.25đ): Thực hiện phép nhân: = 5 - 1 + 1.5.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 5.5."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "3",
+            3
+          ],
+          "description": "Phương pháp giải: Tính căn bậc hai ở cả tử và mẫu, sau đó rút gọn phân số.\n- Bước 1 (0.25đ): Tính đúng các căn: = (12 - 3 * 3) / (0.7 + 0.3).\n- Bước 2 (0.25đ): Tính giá trị tử và mẫu: = (12 - 9) / 1.\n- Bước 3 (0.125đ): Kết quả cuối cùng: = 3."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "4/9"
+          ],
+          "description": "Phương pháp giải: Bình phương hai vế để tìm x.\n- Bước 1 (0.25đ): Nêu điều kiện x >= 0.\n- Bước 2 (0.25đ): Biến đổi x = (2/3)^2.\n- Bước 3 (0.125đ): Kết quả x = 4/9."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "16",
+            16
+          ],
+          "description": "Phương pháp giải: Chuyển vế, tìm căn bậc hai của x rồi bình phương.\n- Bước 1 (0.25đ): Chuyển vế: 5√x = 20.\n- Bước 2 (0.25đ): Tìm √x = 4.\n- Bước 3 (0.125đ): Kết quả x = 16."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "3/8; -3/8",
+            "-3/8; 3/8",
+            "±3/8",
+            "3/8 và -3/8",
+            "x=3/8 hoặc x=-3/8"
+          ],
+          "description": "Phương pháp giải: Giải phương trình bậc hai dạng x^2 = a (a > 0).\n- Bước 1 (0.25đ): Nhận diện được x = ±√(9/64).\n- Bước 2 (0.375đ): Kết luận đúng 2 nghiệm x = 3/8 và x = -3/8.\n*Lưu ý: Thiếu 1 nghiệm trừ 0.375đ."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "12",
+            12
+          ],
+          "description": "Phương pháp giải: Cô lập biểu thức chứa căn, bình phương hai vế.\n- Bước 1 (0.25đ): Chuyển vế: √(4x + 1) = 7.\n- Bước 2 (0.25đ): Bình phương: 4x + 1 = 49 => 4x = 48.\n- Bước 3 (0.125đ): Kết quả x = 12."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "16",
+            "16m",
+            "16 m",
+            16
+          ],
+          "description": "Phương pháp giải: Sử dụng công thức diện tích hình vuông S = a^2 => a = √S.\n- Bước 1 (0.75đ): Viết đúng phép tính a = √256.\n- Bước 2 (0.5đ): Tính đúng kết quả 16 và có đơn vị (m)."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "3050000",
+            "3.050.000",
+            "3 050 000",
+            "3050000 đồng",
+            "3.050.000 đồng",
+            "3.050.000đ",
+            3050000
+          ],
+          "description": "Phương pháp giải: Tính chu vi, trừ đi phần cổng để ra chiều dài lưới, sau đó nhân với đơn giá.\n- Bước 1 (0.25đ): Tính chu vi mảnh đất: 16 * 4 = 64 (m).\n- Bước 2 (0.5đ): Tính chiều dài hàng rào cần thi công: 64 - 3 = 61 (m).\n- Bước 3 (0.5đ): Tính số tiền: 61 * 50000 = 3050000 (đồng)."
+        }
+      }
+    }
+  }
+}

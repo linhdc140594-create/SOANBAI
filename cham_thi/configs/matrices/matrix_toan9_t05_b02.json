@@ -1,0 +1,524 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "HỆ PHƯƠNG TRÌNH - GIẢI TAM GIÁC VUÔNG - LẬP HỆ THỰC TẾ",
+    "period": "Tuần 05 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_05_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "1": {
+        "A": [
+          1.23,
+          7.76
+        ],
+        "B": [
+          6.17,
+          7.76
+        ],
+        "C": [
+          11.13,
+          7.76
+        ],
+        "D": [
+          16.08,
+          7.76
+        ]
+      },
+      "2": {
+        "A": [
+          1.23,
+          8.87
+        ],
+        "B": [
+          6.17,
+          8.87
+        ],
+        "C": [
+          11.12,
+          8.87
+        ],
+        "D": [
+          16.08,
+          8.87
+        ]
+      },
+      "3": {
+        "A": [
+          1.23,
+          9.98
+        ],
+        "B": [
+          6.17,
+          9.98
+        ],
+        "C": [
+          11.12,
+          9.98
+        ],
+        "D": [
+          16.08,
+          9.98
+        ]
+      },
+      "4": {
+        "A": [
+          1.23,
+          11.09
+        ],
+        "B": [
+          6.17,
+          11.09
+        ],
+        "C": [
+          11.12,
+          11.09
+        ],
+        "D": [
+          16.08,
+          11.09
+        ]
+      },
+      "5": {
+        "A": [
+          1.23,
+          12.71
+        ],
+        "B": [
+          6.17,
+          12.71
+        ],
+        "C": [
+          11.12,
+          12.71
+        ],
+        "D": [
+          16.08,
+          12.71
+        ]
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "B",
+          "4": "B",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "(3;1)",
+            "x = 3; y = 1",
+            "x = 3, y = 1",
+            "x=3; y=1",
+            "x=3, y=1",
+            "3; 1",
+            "3;1",
+            "S = {(3; 1)}",
+            "S={(3; 1)}"
+          ],
+          "description": "Ý 1 (0.50đ): Nhân hai vế các phương trình với hệ số thích hợp để đưa về cùng/đối hệ số của một ẩn (ví dụ: nhân PT (1) với 3 và PT (2) với 2 được hệ 9x - 6y = 21 và 4x + 6y = 18). Ý 2 (0.50đ): Thực hiện phép cộng/trừ đại số hai phương trình để khử một ẩn và giải ra ẩn thứ nhất (13x = 39 suy ra x = 3). Ý 3 (0.25đ): Thay x = 3 vào một trong các phương trình ban đầu tìm được y = 1 và kết luận nghiệm của hệ phương trình là (x; y) = (3; 1). Chấp nhận phương pháp thế tương đương cho đủ điểm từng bước. Lỗi trừ điểm: Tính sai dấu khi cộng/trừ đại số trừ 0.50đ; thiếu kết luận cặp nghiệm trừ 0.25đ."
+        },
+        "câu_1b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "(2;1)",
+            "x = 2; y = 1",
+            "x = 2, y = 1",
+            "x=2; y=1",
+            "x=2, y=1",
+            "2; 1",
+            "2;1",
+            "S = {(2; 1)}",
+            "S={(2; 1)}"
+          ],
+          "description": "Ý 1 (0.50đ): Biến đổi nhân hệ số đưa về hệ số đối/bằng nhau (ví dụ: nhân PT (1) với 2 và PT (2) với 3 được hệ 4x + 6y = 14 và 9x - 6y = 12). Ý 2 (0.50đ): Cộng hai vế hai phương trình khử y thu được 13x = 26 suy ra x = 2. Ý 3 (0.25đ): Thay x = 2 vào PT ban đầu tìm được y = 1 và kết luận cặp nghiệm (x; y) = (2; 1). Chấp nhận phương pháp thế hợp lý. Thiếu kết luận nghiệm trừ 0.25đ."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "BC = 10 cm; AC = 8 cm",
+            "BC = 10; AC = 8",
+            "BC = 10cm, AC = 8cm",
+            "10 cm và 8 cm",
+            "10 và 8",
+            "10; 8",
+            "BC = 10 cm",
+            "AC = 8 cm"
+          ],
+          "description": "Ý 1 (0.75đ): Trong tam giác vuông ABC vuông tại A, áp dụng tỉ số lượng giác: cos B = AB / BC => BC = AB / cos B = 6 / (3/5) = 10 cm. Ý 2 (0.50đ): Áp dụng định lý Pythagore tính AC = sqrt(BC^2 - AB^2) = sqrt(10^2 - 6^2) = sqrt(64) = 8 cm (hoặc dùng sin B, tan B). Lỗi trừ điểm: Quên đơn vị cm trừ 0.25đ toàn bài; tính sai công thức lượng giác không cho điểm ý 1."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "AH = 4.8 cm; BH = 3.6 cm",
+            "AH = 4,8 cm; BH = 3,6 cm",
+            "AH = 4.8; BH = 3.6",
+            "AH = 4,8; BH = 3,6",
+            "AH = 24/5 cm; BH = 18/5 cm",
+            "AH = 24/5; BH = 18/5",
+            "4.8 cm và 3.6 cm",
+            "4,8 cm và 3,6 cm",
+            "4.8; 3.6",
+            "4,8; 3,6"
+          ],
+          "description": "Ý 1 (0.75đ): Áp dụng hệ thức lượng AH * BC = AB * AC => AH = (AB * AC) / BC = (6 * 8) / 10 = 4.8 cm (hoặc 24/5 cm). Ý 2 (0.50đ): Áp dụng hệ thức lượng AB^2 = BH * BC => BH = AB^2 / BC = 6^2 / 10 = 3.6 cm (hoặc BH = sqrt(AB^2 - AH^2) = 3.6 cm, hoặc 18/5 cm). Quên đơn vị trừ tối đa 0.25đ."
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "180000 đồng và 120000 đồng",
+            "180 000 đồng và 120 000 đồng",
+            "180.000 đồng và 120.000 đồng",
+            "180000 và 120000",
+            "180 000 và 120 000",
+            "180.000 và 120.000",
+            "x = 180000; y = 120000",
+            "x = 180000, y = 120000",
+            "x = 180 000, y = 120 000",
+            "cặp sách 180000 đồng, dụng cụ học tập 120000 đồng",
+            "cặp sách: 180 000 đồng; dụng cụ: 120 000 đồng",
+            "180k và 120k",
+            "180000; 120000"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi giá niêm yết của chiếc cặp sách là x (đồng) và bộ dụng cụ học tập là y (đồng). Đặt điều kiện đúng: 0 < x, y < 300 000 (hoặc x, y > 0). Ý 2 (0.50đ): Lập luận phương trình tổng giá niêm yết: x + y = 300 000 (1). Ý 3 (0.50đ): Biểu diễn giá sau giảm: cặp sách là 0.9x đồng, bộ dụng cụ là 0.8y đồng. Lập luận phương trình tổng số tiền thực trả: 0.9x + 0.8y = 258 000 (2). Ý 4 (0.25đ): Viết hệ phương trình gồm (1) và (2). Ý 5 (0.50đ): Giải hệ phương trình tìm được x = 180 000. Ý 6 (0.25đ): Tìm được y = 120 000. Ý 7 (0.25đ): Đối chiếu điều kiện và kết luận: Giá niêm yết chiếc cặp sách là 180 000 đồng, bộ dụng cụ học tập là 120 000 đồng. Lưu ý: Thiếu điều kiện hoặc đơn vị trừ 0.25đ; quên đối chiếu điều kiện trừ 0.25đ; viết nhầm số tiền giảm 0.1x và 0.2y thành phương trình thực tế thì không cho điểm PT (2)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "A",
+          "3": "A",
+          "4": "A",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "(2;1)",
+            "x = 2; y = 1",
+            "x = 2, y = 1",
+            "x=2; y=1",
+            "x=2, y=1",
+            "2; 1",
+            "2;1",
+            "S = {(2; 1)}",
+            "S={(2; 1)}"
+          ],
+          "description": "Ý 1 (0.50đ): Nhân hai vế PT (1) với 2 và PT (2) với 3 để đưa về cùng/đối hệ số của y: 4x - 6y = 2 và 9x + 6y = 24. Ý 2 (0.50đ): Cộng đại số hai phương trình: 13x = 26 suy ra x = 2. Ý 3 (0.25đ): Thay x = 2 vào PT tìm được y = 1 và kết luận tập nghiệm là (x; y) = (2; 1). Chấp nhận phương pháp thế tương đương. Thiếu kết luận trừ 0.25đ."
+        },
+        "câu_1b": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "(3;1)",
+            "x = 3; y = 1",
+            "x = 3, y = 1",
+            "x=3; y=1",
+            "x=3, y=1",
+            "3; 1",
+            "3;1",
+            "S = {(3; 1)}",
+            "S={(3; 1)}"
+          ],
+          "description": "Ý 1 (0.50đ): Nhân PT (1) với 3 và PT (2) với 2 được hệ 9x + 6y = 33 và 4x - 6y = 6. Ý 2 (0.50đ): Cộng hai phương trình vế theo vế được 13x = 39 suy ra x = 3. Ý 3 (0.25đ): Thay x = 3 vào tìm được y = 1 và kết luận nghiệm (x; y) = (3; 1). Chấp nhận phương pháp thế."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "BC = 20 cm; AB = 16 cm",
+            "BC = 20; AB = 16",
+            "BC = 20cm, AB = 16cm",
+            "20 cm và 16 cm",
+            "20 và 16",
+            "20; 16",
+            "BC = 20 cm",
+            "AB = 16 cm"
+          ],
+          "description": "Ý 1 (0.75đ): Trong tam giác vuông ABC vuông tại A, sin B = AC / BC => BC = AC / sin B = 12 / (3/5) = 20 cm. Ý 2 (0.50đ): Áp dụng định lý Pythagore tính AB = sqrt(BC^2 - AC^2) = sqrt(20^2 - 12^2) = sqrt(256) = 16 cm. Quên đơn vị trừ 0.25đ."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "AH = 9.6 cm; S = 96 cm^2",
+            "AH = 9,6 cm; S = 96 cm2",
+            "AH = 9.6; S = 96",
+            "AH = 9,6; S = 96",
+            "AH = 48/5 cm; S = 96 cm^2",
+            "AH = 48/5; S = 96",
+            "9.6 cm và 96 cm^2",
+            "9,6 cm và 96 cm^2",
+            "9.6; 96",
+            "9,6; 96"
+          ],
+          "description": "Ý 1 (0.75đ): Áp dụng hệ thức lượng AH = (AB * AC) / BC = (16 * 12) / 20 = 9.6 cm (hoặc 48/5 cm). Ý 2 (0.50đ): Tính diện tích tam giác vuông S = (1/2) * AB * AC = (1/2) * 16 * 12 = 96 cm^2 (hoặc S = (1/2) * AH * BC = 96 cm^2). Thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "300000 đồng và 200000 đồng",
+            "300 000 đồng và 200 000 đồng",
+            "300.000 đồng và 200.000 đồng",
+            "300000 và 200000",
+            "300 000 và 200 000",
+            "300.000 và 200.000",
+            "x = 300000; y = 200000",
+            "x = 300000, y = 200000",
+            "x = 300 000, y = 200 000",
+            "áo đồng phục 300000 đồng, giày thể thao 200000 đồng",
+            "áo: 300 000 đồng; giày: 200 000 đồng",
+            "300k và 200k",
+            "300000; 200000"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi giá niêm yết của áo đồng phục là x (đồng), giày thể thao là y (đồng). ĐK: 0 < x, y < 500 000. Ý 2 (0.50đ): Lập phương trình tổng giá niêm yết: x + y = 500 000 (1). Ý 3 (0.50đ): Giá sau giảm: áo là 0.85x đồng, giày là 0.9y đồng. Lập phương trình tổng số tiền thực trả: 0.85x + 0.9y = 435 000 (2). Ý 4 (0.25đ): Viết hệ phương trình. Ý 5 (0.50đ): Giải hệ phương trình tìm được x = 300 000. Ý 6 (0.25đ): Tìm được y = 200 000. Ý 7 (0.25đ): Đối chiếu điều kiện và kết luận: Áo đồng phục giá 300 000 đồng, giày thể thao giá 200 000 đồng. Lỗi trừ điểm: Thiếu điều kiện/đơn vị trừ 0.25đ; không đối chiếu nghiệm trừ 0.25đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "B",
+          "3": "C",
+          "4": "B",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "(2;1)",
+            "x = 2; y = 1",
+            "x = 2, y = 1",
+            "x=2; y=1",
+            "x=2, y=1",
+            "2; 1",
+            "2;1",
+            "S = {(2; 1)}",
+            "S={(2; 1)}"
+          ],
+          "description": "Ý 1 (0.50đ): Nhân PT (1) với 3 và PT (2) với 4 được hệ: 9x + 12y = 30 và 8x - 12y = 4. Ý 2 (0.50đ): Cộng hai vế hai phương trình được 17x = 34 suy ra x = 2. Ý 3 (0.25đ): Thay x = 2 vào tìm được y = 1 và kết luận nghiệm (x; y) = (2; 1). Chấp nhận phương pháp thế tương đương."
+        },
+        "câu_1b": {
+          "max_score": 1.25,
+          "results": [
+            "(1; 1)",
+            "(1;1)",
+            "x = 1; y = 1",
+            "x = 1, y = 1",
+            "x=1; y=1",
+            "x=1, y=1",
+            "1; 1",
+            "1;1",
+            "S = {(1; 1)}",
+            "S={(1; 1)}"
+          ],
+          "description": "Ý 1 (0.50đ): Nhân PT (1) với 2 và PT (2) với 3 được hệ: 4x + 6y = 10 và 9x - 6y = 3. Ý 2 (0.50đ): Cộng hai phương trình vế theo vế được 13x = 13 suy ra x = 1. Ý 3 (0.25đ): Thay x = 1 vào tìm được y = 1 và kết luận nghiệm (x; y) = (1; 1). Chấp nhận phương pháp thế."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "AC = 12 cm; BC = 13 cm",
+            "AC = 12; BC = 13",
+            "AC = 12cm, BC = 13cm",
+            "12 cm và 13 cm",
+            "12 và 13",
+            "12; 13",
+            "AC = 12 cm",
+            "BC = 13 cm"
+          ],
+          "description": "Ý 1 (0.75đ): Trong tam giác vuông ABC vuông tại A: tan B = AC / AB => AC = AB * tan B = 5 * (12/5) = 12 cm. Ý 2 (0.50đ): Áp dụng định lý Pythagore: BC = sqrt(AB^2 + AC^2) = sqrt(5^2 + 12^2) = sqrt(169) = 13 cm. Quên đơn vị trừ 0.25đ."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "AH = 60/13 cm; sin C = 5/13",
+            "AH = 60/13; sin C = 5/13",
+            "60/13 cm và 5/13",
+            "60/13 và 5/13",
+            "AH ≈ 4.62 cm; sin C ≈ 0.385",
+            "AH = 60/13 cm",
+            "sin C = 5/13"
+          ],
+          "description": "Ý 1 (0.75đ): Áp dụng hệ thức lượng AH = (AB * AC) / BC = (5 * 12) / 13 = 60/13 cm (chấp nhận làm tròn xấp xỉ 4.62 cm). Ý 2 (0.50đ): Trong tam giác vuông ABC vuông tại A: sin C = AB / BC = 5/13 (hoặc cos B = 5/13 vì góc B và góc C phụ nhau; chấp nhận xấp xỉ 0.385). Chú ý: tỉ số lượng giác không có đơn vị đo."
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "300000 đồng và 300000 đồng",
+            "300 000 đồng và 300 000 đồng",
+            "300.000 đồng và 300.000 đồng",
+            "300000 và 300000",
+            "300 000 và 300 000",
+            "300.000 và 300.000",
+            "x = 300000; y = 300000",
+            "x = 300000, y = 300000",
+            "x = 300 000, y = 300 000",
+            "máy tính 300000 đồng, đèn bàn 300000 đồng",
+            "máy tính: 300 000 đồng; đèn: 300 000 đồng",
+            "mỗi loại 300000 đồng",
+            "mỗi loại 300 000 đồng",
+            "300k và 300k",
+            "300000; 300000"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi giá niêm yết của máy tính cầm tay là x (đồng), đèn bàn học là y (đồng). ĐK: 0 < x, y < 600 000. Ý 2 (0.50đ): Phương trình tổng giá niêm yết: x + y = 600 000 (1). Ý 3 (0.50đ): Giá sau giảm: máy tính là 0.8x đồng, đèn bàn là 0.9y đồng. Lập phương trình tổng số tiền thực trả: 0.8x + 0.9y = 510 000 (2). Ý 4 (0.25đ): Lập hệ phương trình. Ý 5 (0.50đ): Giải hệ phương trình tìm được x = 300 000. Ý 6 (0.25đ): Tìm được y = 300 000. Ý 7 (0.25đ): Đối chiếu điều kiện và kết luận: Giá niêm yết của máy tính là 300 000 đồng, của đèn bàn là 300 000 đồng. Quên điều kiện/đơn vị trừ 0.25đ; thiếu đối chiếu trừ 0.25đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "C",
+          "3": "B",
+          "4": "C",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "(2;1)",
+            "x = 2; y = 1",
+            "x = 2, y = 1",
+            "x=2; y=1",
+            "x=2, y=1",
+            "2; 1",
+            "2;1",
+            "S = {(2; 1)}",
+            "S={(2; 1)}"
+          ],
+          "description": "Ý 1 (0.50đ): Nhân PT (1) với 2 và PT (2) với 3 được hệ: 8x - 6y = 10 và 9x + 6y = 24. Ý 2 (0.50đ): Cộng đại số hai phương trình được 17x = 34 suy ra x = 2. Ý 3 (0.25đ): Thay x = 2 vào tìm được y = 1 và kết luận tập nghiệm (x; y) = (2; 1). Chấp nhận phương pháp thế tương đương."
+        },
+        "câu_1b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 2)",
+            "(2;2)",
+            "x = 2; y = 2",
+            "x = 2, y = 2",
+            "x=2; y=2",
+            "x=2, y=2",
+            "2; 2",
+            "2;2",
+            "S = {(2; 2)}",
+            "S={(2; 2)}"
+          ],
+          "description": "Ý 1 (0.50đ): Nhân PT (1) với 3 và PT (2) với 2 được hệ: 9x - 6y = 6 và 4x + 6y = 20. Ý 2 (0.50đ): Cộng hai phương trình được 13x = 26 suy ra x = 2. Ý 3 (0.25đ): Thay x = 2 vào tìm được y = 2 và kết luận nghiệm (x; y) = (2; 2). Chấp nhận phương pháp thế."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "AB = 12 cm; AC = 9 cm",
+            "AB = 12; AC = 9",
+            "AB = 12cm, AC = 9cm",
+            "12 cm và 9 cm",
+            "12 và 9",
+            "12; 9",
+            "AB = 12 cm",
+            "AC = 9 cm"
+          ],
+          "description": "Ý 1 (0.75đ): Trong tam giác vuông ABC vuông tại A: cos B = AB / BC => AB = BC * cos B = 15 * (4/5) = 12 cm. Ý 2 (0.50đ): Áp dụng định lý Pythagore tính AC = sqrt(BC^2 - AB^2) = sqrt(15^2 - 12^2) = sqrt(81) = 9 cm. Quên ghi đơn vị cm trừ 0.25đ."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "AH = 7.2 cm; S = 54 cm^2",
+            "AH = 7,2 cm; S = 54 cm2",
+            "AH = 7.2; S = 54",
+            "AH = 7,2; S = 54",
+            "AH = 36/5 cm; S = 54 cm^2",
+            "AH = 36/5; S = 54",
+            "7.2 cm và 54 cm^2",
+            "7,2 cm và 54 cm^2",
+            "7.2; 54",
+            "7,2; 54"
+          ],
+          "description": "Ý 1 (0.75đ): Áp dụng hệ thức lượng AH = (AB * AC) / BC = (12 * 9) / 15 = 7.2 cm (hoặc 36/5 cm). Ý 2 (0.50đ): Diện tích tam giác vuông S = (1/2) * AB * AC = (1/2) * 12 * 9 = 54 cm^2 (hoặc S = (1/2) * AH * BC = 54 cm^2). Quên ghi đơn vị trừ 0.25đ."
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "240000 đồng và 160000 đồng",
+            "240 000 đồng và 160 000 đồng",
+            "240.000 đồng và 160.000 đồng",
+            "240000 và 160000",
+            "240 000 và 160 000",
+            "240.000 và 160.000",
+            "x = 240000; y = 160000",
+            "x = 240000, y = 160000",
+            "x = 240 000, y = 160 000",
+            "ba lô 240000 đồng, mũ bảo hiểm 160000 đồng",
+            "ba lô: 240 000 đồng; mũ bảo hiểm: 160 000 đồng",
+            "240k và 160k",
+            "240000; 160000"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi giá niêm yết của chiếc ba lô là x (đồng), chiếc mũ bảo hiểm là y (đồng). ĐK: 0 < x, y < 400 000. Ý 2 (0.50đ): Lập phương trình tổng giá niêm yết: x + y = 400 000 (1). Ý 3 (0.50đ): Giá sau giảm: ba lô là 0.9x đồng, mũ bảo hiểm là 0.85y đồng. Lập phương trình tổng số tiền thực trả: 0.9x + 0.85y = 352 000 (2). Ý 4 (0.25đ): Viết hệ phương trình. Ý 5 (0.50đ): Giải hệ phương trình tìm được y = 160 000 (hoặc x = 240 000). Ý 6 (0.25đ): Tìm được ẩn còn lại: x = 240 000 (hoặc y = 160 000). Ý 7 (0.25đ): Đối chiếu điều kiện và kết luận: Giá niêm yết ba lô là 240 000 đồng, mũ bảo hiểm là 160 000 đồng. Lưu ý: Không đặt điều kiện hoặc quên đơn vị trừ 0.25đ; thiếu đối chiếu điều kiện trừ 0.25đ."
+        }
+      }
+    }
+  }
+}

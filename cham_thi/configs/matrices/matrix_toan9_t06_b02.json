@@ -1,0 +1,450 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "ĐỀ ÔN THI GIỮA HỌC KỲ 1 (CHUẨN CẤU TRÚC ĐỔI MỚI - BUỔI 02)",
+    "period": "Tuần 06 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_06_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 17.66,
+        "y0": 4.41,
+        "x1": 20.86,
+        "y1": 5.03
+      },
+      "2": {
+        "x0": 17.66,
+        "y0": 5.16,
+        "x1": 20.86,
+        "y1": 5.78
+      },
+      "3": {
+        "x0": 17.66,
+        "y0": 5.91,
+        "x1": 20.86,
+        "y1": 6.53
+      },
+      "4": {
+        "x0": 17.66,
+        "y0": 6.66,
+        "x1": 20.86,
+        "y1": 7.28
+      },
+      "5": {
+        "x0": 17.66,
+        "y0": 7.42,
+        "x1": 20.86,
+        "y1": 8.04
+      },
+      "6": {
+        "x0": 17.66,
+        "y0": 8.17,
+        "x1": 20.86,
+        "y1": 8.79
+      },
+      "7": {
+        "x0": 17.66,
+        "y0": 8.92,
+        "x1": 20.86,
+        "y1": 9.54
+      },
+      "8": {
+        "x0": 17.66,
+        "y0": 9.67,
+        "x1": 20.86,
+        "y1": 10.29
+      },
+      "9": {
+        "x0": 17.66,
+        "y0": 10.43,
+        "x1": 20.86,
+        "y1": 11.05
+      },
+      "10": {
+        "x0": 17.66,
+        "y0": 11.18,
+        "x1": 20.86,
+        "y1": 11.8
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "3/5",
+          "2": "4/5",
+          "3": "4/3",
+          "4": "0,6",
+          "5": "45°",
+          "6": "8 m",
+          "7": "30 m",
+          "8": "2 m",
+          "9": "2000 m",
+          "10": "5 cm"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "(2;1)",
+            "x = 2; y = 1",
+            "x = 2, y = 1",
+            "x=2, y=1",
+            "2; 1",
+            "2 và 1"
+          ],
+          "description": "Ý 1 (0.5đ): Cộng từng vế hai phương trình (3x - y) + (2x + y) = 10 <=> 5x = 10 <=> x = 2. Ý 2 (0.5đ): Thay x = 2 vào 2x + y = 5 được 2(2) + y = 5 <=> y = 1. Ý 3 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (2; 1). Hướng giải tương đương: Dùng phương pháp thế (rút y = 3x - 5 thế vào pt 2) vẫn cho điểm tối đa nếu giải đúng."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "(3;2)",
+            "x = 3; y = 2",
+            "x = 3, y = 2",
+            "x=3, y=2",
+            "3; 2",
+            "3 và 2"
+          ],
+          "description": "Ý 1 (0.5đ): Khai triển và thu gọn hệ phương trình về dạng chuẩn: { 3x - 2y = 5 ; 2x + 3y = 12 }. Ý 2 (0.5đ): Nhân hệ số và cộng đại số: nhân pt đầu với 3, pt hai với 2 được 13x = 39 <=> x = 3. Ý 3 (0.25đ): Thay x = 3 vào tìm được y = 2 và kết luận nghiệm duy nhất (x; y) = (3; 2). Lưu ý lỗi sai: Khai triển sai dấu ngoặc 3(x - 1) hoặc cộng nhầm hệ số khi khử ẩn."
+        },
+        "câu_12a": {
+          "max_score": 1.25,
+          "results": [
+            "(sqrt(x) + 2)/(x - 1)",
+            "(căn x + 2)/(x - 1)",
+            "(sqrt(x)+2)/(x-1)",
+            "(\\sqrt{x} + 2)/(x - 1)",
+            "(\\sqrt{x}+2)/(x-1)",
+            "(sqrt(x)+2)/((sqrt(x)-1)(sqrt(x)+1))"
+          ],
+          "description": "Ý 1 (0.5đ): Với x >= 0, x != 1, quy đồng mẫu số chung là (\\sqrt{x} - 1)(\\sqrt{x} + 1) = x - 1: A = [x + 2 - \\sqrt{x}(\\sqrt{x} - 1)] / (x - 1). Ý 2 (0.5đ): Khai triển tử số: x + 2 - x + \\sqrt{x} = \\sqrt{x} + 2. Ý 3 (0.25đ): Viết kết quả thu gọn A = (\\sqrt{x} + 2)/(x - 1) và kết luận. Lưu ý lỗi sai: Quên đổi dấu khi trừ phân thức dẫn đến tử thức thành -\\sqrt{x}."
+        },
+        "câu_12b": {
+          "max_score": 1.25,
+          "results": [
+            "sqrt(x)/(sqrt(x) - 2)",
+            "căn x / (căn x - 2)",
+            "sqrt(x)/(sqrt(x)-2)",
+            "(\\sqrt{x})/(\\sqrt{x} - 2)",
+            "\\dfrac{\\sqrt{x}}{\\sqrt{x} - 2}"
+          ],
+          "description": "Ý 1 (0.5đ): Thu gọn ngoặc đơn: quy đồng mẫu \\sqrt{x}(\\sqrt{x} - 2), tử thành x - 4 = (\\sqrt{x}-2)(\\sqrt{x}+2), rút gọn được (\\sqrt{x}+2)/\\sqrt{x}. Ý 2 (0.5đ): Thực hiện phép chia: nhân nghịch đảo x/(x - 4) = x / [(\\sqrt{x}-2)(\\sqrt{x}+2)], triệt tiêu (\\sqrt{x}+2) và rút gọn x/\\sqrt{x} = \\sqrt{x}. Ý 3 (0.25đ): Ra kết quả cuối cùng B = \\sqrt{x}/(\\sqrt{x} - 2) và kết luận. Lưu ý lỗi sai: Triệt tiêu sai phân thức hoặc không đảo ngược khi chia."
+        },
+        "câu_13": {
+          "max_score": 2.5,
+          "results": [
+            "30 m và 20 m",
+            "30m và 20m",
+            "30 và 20",
+            "30; 20",
+            "x = 30, y = 20",
+            "x = 30; y = 20",
+            "chiều dài 30m, chiều rộng 20m",
+            "dài 30m, rộng 20m",
+            "30m, 20m"
+          ],
+          "description": "Ý 1 (0.5đ): Gọi chiều dài ban đầu là x (m), chiều rộng là y (m). ĐK: x > y > 2; x > 5. Diện tích ban đầu là xy (m^2). Ý 2 (0.5đ): Lập luận TH1: (x + 3)(y - 2) = xy - 6 <=> xy - 2x + 3y - 6 = xy - 6 <=> 2x - 3y = 0 (1). Ý 3 (0.5đ): Lập luận TH2: (x - 5)(y + 5) = xy + 25 <=> xy + 5x - 5y - 25 = xy + 25 <=> x - y = 10 (2). Ý 4 (0.75đ): Từ (1) và (2) lập hệ pt, giải tìm được x = 30, y = 20; đối chiếu thỏa mãn điều kiện. Ý 5 (0.25đ): Kết luận chiều dài ban đầu là 30 m, chiều rộng ban đầu là 20 m. Lưu ý lỗi sai: Thiếu điều kiện ẩn hoặc thiếu đối chiếu điều kiện (-0.25đ); quên ghi đơn vị đo (-0.25đ)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "4/5",
+          "2": "3/5",
+          "3": "3/4",
+          "4": "0,8",
+          "5": "60°",
+          "6": "6 m",
+          "7": "40 m",
+          "8": "3 m",
+          "9": "3000 m",
+          "10": "6 cm"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "(3;1)",
+            "x = 3; y = 1",
+            "x = 3, y = 1",
+            "x=3, y=1",
+            "3; 1",
+            "3 và 1"
+          ],
+          "description": "Ý 1 (0.5đ): Cộng từng vế hai phương trình: 5x = 15 <=> x = 3. Ý 2 (0.5đ): Thay x = 3 vào 2x + y = 7 => 2(3) + y = 7 <=> y = 1. Ý 3 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (3; 1)."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 3)",
+            "(2;3)",
+            "x = 2; y = 3",
+            "x = 2, y = 3",
+            "x=2, y=3",
+            "2; 3",
+            "2 và 3"
+          ],
+          "description": "Ý 1 (0.5đ): Khai triển và thu gọn hệ phương trình: { 2x + 3y = 13 ; 3x - 2y = 0 }. Ý 2 (0.5đ): Nhân hệ số và cộng đại số: nhân pt đầu với 2, pt sau với 3 được 13x = 26 <=> x = 2. Ý 3 (0.25đ): Thay x = 2 vào pt tìm được y = 3 và kết luận nghiệm (x; y) = (2; 3)."
+        },
+        "câu_12a": {
+          "max_score": 1.25,
+          "results": [
+            "(sqrt(x) + 3)/(x - 1)",
+            "(căn x + 3)/(x - 1)",
+            "(sqrt(x)+3)/(x-1)",
+            "(\\sqrt{x} + 3)/(x - 1)",
+            "(\\sqrt{x}+3)/(x-1)",
+            "(sqrt(x)+3)/((sqrt(x)-1)(sqrt(x)+1))"
+          ],
+          "description": "Ý 1 (0.5đ): Quy đồng mẫu thức chung x - 1: A = [x + 3 - \\sqrt{x}(\\sqrt{x} - 1)] / (x - 1). Ý 2 (0.5đ): Phá ngoặc và rút gọn tử thức: x + 3 - x + \\sqrt{x} = \\sqrt{x} + 3. Ý 3 (0.25đ): Kết luận A = (\\sqrt{x} + 3)/(x - 1) với x >= 0, x != 1."
+        },
+        "câu_12b": {
+          "max_score": 1.25,
+          "results": [
+            "sqrt(x)/(sqrt(x) - 3)",
+            "căn x / (căn x - 3)",
+            "sqrt(x)/(sqrt(x)-3)",
+            "(\\sqrt{x})/(\\sqrt{x} - 3)",
+            "\\dfrac{\\sqrt{x}}{\\sqrt{x} - 3}"
+          ],
+          "description": "Ý 1 (0.5đ): Rút gọn biểu thức trong ngoặc đơn: [x - 9] / [\\sqrt{x}(\\sqrt{x} - 3)] = (\\sqrt{x} + 3)/\\sqrt{x}. Ý 2 (0.5đ): Thực hiện phép chia: nhân với nghịch đảo x/(x - 9), triệt tiêu nhân tử chung (\\sqrt{x} + 3) và x/\\sqrt{x}. Ý 3 (0.25đ): Ra kết quả B = \\sqrt{x}/(\\sqrt{x} - 3) và kết luận."
+        },
+        "câu_13": {
+          "max_score": 2.5,
+          "results": [
+            "40 m và 25 m",
+            "40m và 25m",
+            "40 và 25",
+            "40; 25",
+            "x = 40, y = 25",
+            "x = 40; y = 25",
+            "chiều dài 40m, chiều rộng 25m",
+            "dài 40m, rộng 25m",
+            "40m, 25m"
+          ],
+          "description": "Ý 1 (0.5đ): Gọi chiều dài là x (m), chiều rộng là y (m). ĐK: x > y > 5. Diện tích ban đầu: xy (m^2). Ý 2 (0.5đ): TH1: (x - 5)(y + 5) = xy + 50 <=> 5x - 5y - 25 = 50 <=> x - y = 15 (1). Ý 3 (0.5đ): TH2: (x + 10)(y - 5) = xy <=> -5x + 10y - 50 = 0 <=> x - 2y = -10 (2). Ý 4 (0.75đ): Lập hệ { x - y = 15 ; x - 2y = -10 }, giải ra y = 25, x = 40; đối chiếu thỏa mãn điều kiện. Ý 5 (0.25đ): Kết luận chiều dài ban đầu là 40 m, chiều rộng ban đầu là 25 m."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "5/13",
+          "2": "12/13",
+          "3": "12/5",
+          "4": "5/13",
+          "5": "30°",
+          "6": "4 m",
+          "7": "20 m",
+          "8": "2,5 m",
+          "9": "2500 m",
+          "10": "8 cm"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "(2;1)",
+            "x = 2; y = 1",
+            "x = 2, y = 1",
+            "x=2, y=1",
+            "2; 1",
+            "2 và 1"
+          ],
+          "description": "Ý 1 (0.5đ): Cộng từng vế hai phương trình: 5x = 10 <=> x = 2. Ý 2 (0.5đ): Thay x = 2 vào x + y = 3 => y = 1. Ý 3 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (2; 1)."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 3)",
+            "(2;3)",
+            "x = 2; y = 3",
+            "x = 2, y = 3",
+            "x=2, y=3",
+            "2; 3",
+            "2 và 3"
+          ],
+          "description": "Ý 1 (0.5đ): Khai triển và thu gọn hệ phương trình: { 3x + 4y = 18 ; 2x - 3y = -5 }. Ý 2 (0.5đ): Nhân hệ số và cộng đại số: nhân pt đầu với 3, pt hai với 4 được 17x = 34 <=> x = 2. Ý 3 (0.25đ): Thay x = 2 vào tìm được y = 3 và kết luận nghiệm (x; y) = (2; 3)."
+        },
+        "câu_12a": {
+          "max_score": 1.25,
+          "results": [
+            "2(sqrt(x) + 1)/(x - 4)",
+            "(2*sqrt(x) + 2)/(x - 4)",
+            "(2sqrt(x) + 2)/(x - 4)",
+            "(2 căn x + 2)/(x - 4)",
+            "2(\\sqrt{x} + 1)/(x - 4)",
+            "\\dfrac{2(\\sqrt{x} + 1)}{x - 4}"
+          ],
+          "description": "Ý 1 (0.5đ): Quy đồng mẫu thức chung x - 4 = (\\sqrt{x}-2)(\\sqrt{x}+2): A = [x + 2 - \\sqrt{x}(\\sqrt{x} - 2)] / (x - 4). Ý 2 (0.5đ): Phá ngoặc và rút gọn tử thức: x + 2 - x + 2\\sqrt{x} = 2\\sqrt{x} + 2 = 2(\\sqrt{x} + 1). Ý 3 (0.25đ): Kết luận A = 2(\\sqrt{x} + 1)/(x - 4) với x >= 0, x != 4."
+        },
+        "câu_12b": {
+          "max_score": 1.25,
+          "results": [
+            "sqrt(x)/(sqrt(x) - 1)",
+            "căn x / (căn x - 1)",
+            "sqrt(x)/(sqrt(x)-1)",
+            "(\\sqrt{x})/(\\sqrt{x} - 1)",
+            "\\dfrac{\\sqrt{x}}{\\sqrt{x} - 1}"
+          ],
+          "description": "Ý 1 (0.5đ): Quy đồng trong ngoặc đơn: [x - 1] / [\\sqrt{x}(\\sqrt{x} - 1)] = (\\sqrt{x} + 1)/\\sqrt{x}. Ý 2 (0.5đ): Nhân nghịch đảo x/(x - 1), triệt tiêu (\\sqrt{x} + 1) và x/\\sqrt{x}. Ý 3 (0.25đ): Ra kết quả B = \\sqrt{x}/(\\sqrt{x} - 1) và kết luận."
+        },
+        "câu_13": {
+          "max_score": 2.5,
+          "results": [
+            "25 m và 15 m",
+            "25m và 15m",
+            "25 và 15",
+            "25; 15",
+            "x = 25, y = 15",
+            "x = 25; y = 15",
+            "chiều dài 25m, chiều rộng 15m",
+            "dài 25m, rộng 15m",
+            "25m, 15m"
+          ],
+          "description": "Ý 1 (0.5đ): Gọi chiều dài là x (m), chiều rộng là y (m). ĐK: x > y > 3; x > 5. Diện tích ban đầu: xy (m^2). Ý 2 (0.5đ): TH1: (x + 5)(y - 3) = xy - 15 <=> -3x + 5y = 0 <=> 3x - 5y = 0 (1). Ý 3 (0.5đ): TH2: (x - 5)(y + 5) = xy + 25 <=> 5x - 5y = 50 <=> x - y = 10 (2). Ý 4 (0.75đ): Lập hệ { 3x - 5y = 0 ; x - y = 10 }, giải được y = 15, x = 25; đối chiếu thỏa mãn điều kiện. Ý 5 (0.25đ): Kết luận chiều dài ban đầu là 25 m, chiều rộng ban đầu là 15 m."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "12/13",
+          "2": "5/13",
+          "3": "5/12",
+          "4": "12/13",
+          "5": "60°",
+          "6": "10 m",
+          "7": "30 m",
+          "8": "4 m",
+          "9": "4000 m",
+          "10": "12 cm"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "(3;2)",
+            "x = 3; y = 2",
+            "x = 3, y = 2",
+            "x=3, y=2",
+            "3; 2",
+            "3 và 2"
+          ],
+          "description": "Ý 1 (0.5đ): Cộng từng vế hai phương trình: 5x = 15 <=> x = 3. Ý 2 (0.5đ): Thay x = 3 vào 3x + y = 11 => 9 + y = 11 <=> y = 2. Ý 3 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (3; 2)."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 2)",
+            "(2;2)",
+            "x = 2; y = 2",
+            "x = 2, y = 2",
+            "x=2, y=2",
+            "2; 2",
+            "2 và 2"
+          ],
+          "description": "Ý 1 (0.5đ): Khai triển và thu gọn hệ phương trình: { 3x + 2y = 10 ; 2x - 3y = -2 }. Ý 2 (0.5đ): Nhân hệ số và cộng đại số: nhân pt đầu với 3, pt hai với 2 được 13x = 26 <=> x = 2. Ý 3 (0.25đ): Thay x = 2 vào tìm được y = 2 và kết luận nghiệm (x; y) = (2; 2)."
+        },
+        "câu_12a": {
+          "max_score": 1.25,
+          "results": [
+            "2/(sqrt(x) - 2)",
+            "2/(căn x - 2)",
+            "2/(\\sqrt{x} - 2)",
+            "\\dfrac{2}{\\sqrt{x} - 2}",
+            "(2*sqrt(x) + 4)/(x - 4)",
+            "2(sqrt(x) + 2)/(x - 4)",
+            "(2sqrt(x) + 4)/(x - 4)",
+            "\\dfrac{2(\\sqrt{x} + 2)}{x - 4}"
+          ],
+          "description": "Ý 1 (0.5đ): Quy đồng mẫu thức chung x - 4: A = [x + 4 - \\sqrt{x}(\\sqrt{x} - 2)] / (x - 4). Ý 2 (0.5đ): Thu gọn tử số: x + 4 - x + 2\\sqrt{x} = 2\\sqrt{x} + 4 = 2(\\sqrt{x} + 2). Ý 3 (0.25đ): Rút gọn tiếp phân thức: 2(\\sqrt{x} + 2)/[(\\sqrt{x}-2)(\\sqrt{x}+2)] = 2/(\\sqrt{x} - 2) (hoặc để dạng 2(\\sqrt{x}+2)/(x-4)) và kết luận."
+        },
+        "câu_12b": {
+          "max_score": 1.25,
+          "results": [
+            "sqrt(x)/(sqrt(x) - 4)",
+            "căn x / (căn x - 4)",
+            "sqrt(x)/(sqrt(x)-4)",
+            "(\\sqrt{x})/(\\sqrt{x} - 4)",
+            "\\dfrac{\\sqrt{x}}{\\sqrt{x} - 4}"
+          ],
+          "description": "Ý 1 (0.5đ): Rút gọn trong ngoặc đơn: [x - 16] / [\\sqrt{x}(\\sqrt{x} - 4)] = (\\sqrt{x} + 4)/\\sqrt{x}. Ý 2 (0.5đ): Nhân nghịch đảo x/(x - 16), triệt tiêu (\\sqrt{x} + 4) và x/\\sqrt{x}. Ý 3 (0.25đ): Ra kết quả B = \\sqrt{x}/(\\sqrt{x} - 4) và kết luận."
+        },
+        "câu_13": {
+          "max_score": 2.5,
+          "results": [
+            "35 m và 20 m",
+            "35m và 20m",
+            "35 và 20",
+            "35; 20",
+            "x = 35, y = 20",
+            "x = 35; y = 20",
+            "chiều dài 35m, chiều rộng 20m",
+            "dài 35m, rộng 20m",
+            "35m, 20m"
+          ],
+          "description": "Ý 1 (0.5đ): Gọi chiều dài là x (m), chiều rộng là y (m). ĐK: x > y > 2; x > 5. Diện tích ban đầu: xy (m^2). Ý 2 (0.5đ): TH1: (x + 5)(y - 2) = xy + 20 <=> -2x + 5y = 30 <=> 2x - 5y = -30 (1). Ý 3 (0.5đ): TH2: (x - 5)(y + 4) = xy + 20 <=> 4x - 5y = 40 (2). Ý 4 (0.75đ): Lấy (2) trừ (1) được 2x = 70 <=> x = 35; thế vào tìm y = 20; đối chiếu thỏa mãn điều kiện. Ý 5 (0.25đ): Kết luận chiều dài ban đầu của sân trường là 35 m, chiều rộng ban đầu là 20 m."
+        }
+      }
+    }
+  }
+}

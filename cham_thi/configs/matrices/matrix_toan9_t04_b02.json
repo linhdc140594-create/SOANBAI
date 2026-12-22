@@ -1,0 +1,447 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "PHƯƠNG TRÌNH TÍCH",
+    "period": "Tuần 04 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_04_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "C",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "3/2; -3",
+            "-3; 3/2",
+            "1.5; -3",
+            "-3; 1.5",
+            "3/2",
+            "-3",
+            "1.5",
+            "S = {3/2; -3}",
+            "S = {-3; 1.5}"
+          ],
+          "description": "Phương pháp giải: Cho từng nhân tử bằng 0. Ý 1 (0.3đ): Biến đổi tương đương 2x - 3 = 0 hoặc 3x + 9 = 0. Ý 2 (0.325đ): Giải ra x = 3/2 hoặc x = -3 và kết luận tập nghiệm. Lưu ý sư phạm: Học sinh thường sai dấu khi chuyển vế (ví dụ 3x = 9 thay vì -9). Trừ 0.1đ nếu thiếu kết luận tập nghiệm S."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "2; -2",
+            "-2; 2",
+            "2",
+            "-2",
+            "S = {2; -2}",
+            "S = {-2; 2}"
+          ],
+          "description": "Phương pháp giải: Đặt nhân tử chung. Ý 1 (0.3đ): Đặt (x - 2) làm nhân tử chung, thu được (x - 2)(2x + 3 + x + 3) = 0 <=> (x - 2)(3x + 6) = 0. Ý 2 (0.325đ): Giải x - 2 = 0 hoặc 3x + 6 = 0, tìm được x = 2 hoặc x = -2 và kết luận. Lưu ý sư phạm: Bắt lỗi thu gọn sai trong ngoặc thứ hai. Nếu học sinh nhân phá ngoặc rồi bấm máy tính ra nghiệm đúng, chỉ cho tối đa 0.3đ vì không thể hiện kỹ năng giải phương trình tích."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "-4; -2/3",
+            "-2/3; -4",
+            "-4",
+            "-2/3",
+            "S = {-4; -2/3}",
+            "S = {-2/3; -4}"
+          ],
+          "description": "Phương pháp giải: Sử dụng hằng đẳng thức A^2 - B^2 = (A-B)(A+B). Ý 1 (0.3đ): Biến đổi thành (2x + 3 - x + 1)(2x + 3 + x - 1) = 0 <=> (x + 4)(3x + 2) = 0. Ý 2 (0.325đ): Giải ra x = -4 hoặc x = -2/3 và kết luận. Lưu ý sư phạm: Lỗi rất phổ biến là phá ngoặc sai dấu ở cụm -(x-1) thành -x-1 thay vì -x+1. Nếu sai dấu bước này, chấm 0đ phần sau."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "3; 4",
+            "4; 3",
+            "3",
+            "4",
+            "S = {3; 4}",
+            "S = {4; 3}"
+          ],
+          "description": "Phương pháp giải: Tách hạng tử bậc nhất để đưa về phương trình tích. Ý 1 (0.3đ): Tách -7x = -3x - 4x, nhóm hạng tử x(x - 3) - 4(x - 3) = 0 <=> (x - 3)(x - 4) = 0. Ý 2 (0.325đ): Giải ra x = 3 hoặc x = 4 và kết luận. Lưu ý sư phạm: Chấp nhận mọi cách tách đúng (ví dụ dùng hằng đẳng thức). Nếu chỉ ghi kết quả từ máy tính mà không có bước biến đổi, cho 0đ."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "3; 2",
+            "x=3 và y=2"
+          ],
+          "description": "Phương pháp giải: Cộng đại số. Ý 1 (0.5đ): Cộng vế theo vế triệt tiêu y, được 5x = 15 <=> x = 3. Ý 2 (0.5đ): Thế x = 3 vào một trong hai phương trình ban đầu tìm được y = 2. Ý 3 (0.25đ): Kết luận nghiệm của hệ (x; y) = (3; 2). Lưu ý sư phạm: Trừ 0.25đ nếu kết luận sai thứ tự (y; x) hoặc thiếu kết luận."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "3; 2",
+            "x=3 và y=2"
+          ],
+          "description": "Phương pháp giải: Nhân hệ số rồi cộng đại số. Ý 1 (0.5đ): Nhân PT(1) với 3, PT(2) với 2 để cân bằng hệ số của y, cộng vế theo vế được 13x = 39 <=> x = 3. Ý 2 (0.5đ): Thế x = 3 tìm được y = 2. Ý 3 (0.25đ): Kết luận nghiệm (x; y) = (3; 2). Lưu ý sư phạm: Học sinh có thể chọn triệt tiêu x (nhân chéo hệ số 2 và 3 rồi trừ vế), vẫn cho điểm tối đa nếu làm đúng."
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "20 và 5",
+            "20; 5",
+            "x=20, y=5",
+            "20km/h, 5km/h",
+            "20 km/h và 5 km/h",
+            "vận tốc ca nô 20, dòng nước 5"
+          ],
+          "description": "Bài toán thực tế. Ý 1 (0.25đ): Gọi ẩn x, y và đặt điều kiện x > y > 0, đơn vị km/h. Ý 2 (1.0đ): Lập luận vận tốc xuôi/ngược và lập 2 phương trình: 3(x+y) + 2(x-y) = 105 và 2(x+y) + 3(x-y) = 95. Ý 3 (0.75đ): Rút gọn thành hệ 5x + y = 105 và 5x - y = 95, giải ra x = 20, y = 5. Ý 4 (0.5đ): Đối chiếu điều kiện và kết luận. Lưu ý sư phạm: Thiếu điều kiện hoặc đơn vị trừ 0.25đ toàn bài. Nếu lập sai phương trình, chấm 0đ phần sau."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "A",
+          "3": "B",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "3; -5/2",
+            "-5/2; 3",
+            "3; -2.5",
+            "-2.5; 3",
+            "3",
+            "-5/2",
+            "-2.5",
+            "S = {3; -5/2}",
+            "S = {-2.5; 3}"
+          ],
+          "description": "Phương pháp giải: Cho từng nhân tử bằng 0. Ý 1 (0.3đ): Biến đổi 3x - 9 = 0 hoặc 2x + 5 = 0. Ý 2 (0.325đ): Giải ra x = 3 hoặc x = -5/2 và kết luận. Lưu ý sư phạm: Chấp nhận nghiệm thập phân -2.5. Trừ 0.1đ nếu thiếu kết luận tập nghiệm."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "-1; 2",
+            "2; -1",
+            "-1",
+            "2",
+            "S = {-1; 2}",
+            "S = {2; -1}"
+          ],
+          "description": "Phương pháp giải: Đặt nhân tử chung. Ý 1 (0.3đ): Đặt (x + 1) chung, thu được (x + 1)(3x - 2 + x - 6) = 0 <=> (x + 1)(4x - 8) = 0. Ý 2 (0.325đ): Giải x = -1 hoặc x = 2 và kết luận. Lưu ý sư phạm: Bắt chặt lỗi cộng trừ sai các hạng tử tự do (-2 - 6 = -8)."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "0; 2",
+            "2; 0",
+            "0",
+            "2",
+            "S = {0; 2}",
+            "S = {2; 0}"
+          ],
+          "description": "Phương pháp giải: Hằng đẳng thức hiệu hai bình phương. Ý 1 (0.3đ): Biến đổi (3x - 2 - x - 2)(3x - 2 + x + 2) = 0 <=> (2x - 4)(4x) = 0. Ý 2 (0.325đ): Giải ra x = 2 hoặc x = 0 và kết luận. Lưu ý sư phạm: Học sinh hay sai lầm khi chia cả 2 vế cho x làm mất nghiệm x = 0, nếu vi phạm cho 0đ phần giải nghiệm."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "3; 5",
+            "5; 3",
+            "3",
+            "5",
+            "S = {3; 5}",
+            "S = {5; 3}"
+          ],
+          "description": "Phương pháp giải: Phân tích đa thức thành nhân tử. Ý 1 (0.3đ): Tách -8x = -3x - 5x, nhóm thành (x - 3)(x - 5) = 0. Ý 2 (0.325đ): Giải ra x = 3 hoặc x = 5 và kết luận. Lưu ý sư phạm: Không cho điểm nếu chỉ ghi đáp án từ máy tính."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 3)",
+            "x = 3; y = 3",
+            "x=3, y=3",
+            "3; 3",
+            "x=3 và y=3"
+          ],
+          "description": "Phương pháp giải: Cộng đại số. Ý 1 (0.5đ): Cộng vế theo vế triệt tiêu y, được 5x = 15 <=> x = 3. Ý 2 (0.5đ): Thế x = 3 tìm được y = 3. Ý 3 (0.25đ): Kết luận nghiệm (x; y) = (3; 3)."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 3)",
+            "x = 2; y = 3",
+            "x=2, y=3",
+            "2; 3",
+            "x=2 và y=3"
+          ],
+          "description": "Phương pháp giải: Nhân hệ số rồi cộng đại số. Ý 1 (0.5đ): Nhân PT(1) với 3, PT(2) với 2, cộng vế theo vế được 13x = 26 <=> x = 2. Ý 2 (0.5đ): Thế x = 2 tìm được y = 3. Ý 3 (0.25đ): Kết luận nghiệm (x; y) = (2; 3)."
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "24 và 4",
+            "24; 4",
+            "x=24, y=4",
+            "24km/h, 4km/h",
+            "24 km/h và 4 km/h",
+            "vận tốc ca nô 24, dòng nước 4"
+          ],
+          "description": "Bài toán thực tế. Ý 1 (0.25đ): Gọi ẩn x, y, điều kiện x > y > 0. Ý 2 (1.0đ): Lập hệ 3(x+y) + 2(x-y) = 124 và 2(x+y) + 3(x-y) = 116. Ý 3 (0.75đ): Rút gọn thành 5x + y = 124 và 5x - y = 116, giải ra x = 24, y = 4. Ý 4 (0.5đ): Đối chiếu và kết luận. Lưu ý: Trừ điểm nếu thiếu đơn vị km/h."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "D",
+          "3": "B",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "3; -5/2",
+            "-5/2; 3",
+            "3; -2.5",
+            "-2.5; 3",
+            "3",
+            "-5/2",
+            "-2.5",
+            "S = {3; -5/2}"
+          ],
+          "description": "Phương pháp giải: Cho từng nhân tử bằng 0. Ý 1 (0.3đ): 4x - 12 = 0 hoặc 2x + 5 = 0. Ý 2 (0.325đ): Giải ra x = 3 hoặc x = -5/2 và kết luận."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "1; 3",
+            "3; 1",
+            "1",
+            "3",
+            "S = {1; 3}",
+            "S = {3; 1}"
+          ],
+          "description": "Phương pháp giải: Đặt nhân tử chung. Ý 1 (0.3đ): Đặt (x - 3) chung, thu được (x - 3)(3x + 1 + x - 5) = 0 <=> (x - 3)(4x - 4) = 0. Ý 2 (0.325đ): Giải x = 3 hoặc x = 1 và kết luận."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "3; -1/3",
+            "-1/3; 3",
+            "3",
+            "-1/3",
+            "S = {3; -1/3}",
+            "S = {-1/3; 3}"
+          ],
+          "description": "Phương pháp giải: Hằng đẳng thức. Ý 1 (0.3đ): Biến đổi (2x - 1 - x - 2)(2x - 1 + x + 2) = 0 <=> (x - 3)(3x + 1) = 0. Ý 2 (0.325đ): Giải ra x = 3 hoặc x = -1/3 và kết luận. Lưu ý: Sai dấu khi phá ngoặc -(x+2) thành -x+2 sẽ bị 0đ phần sau."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "2; 7",
+            "7; 2",
+            "2",
+            "7",
+            "S = {2; 7}",
+            "S = {7; 2}"
+          ],
+          "description": "Phương pháp giải: Phân tích đa thức thành nhân tử. Ý 1 (0.3đ): Tách -9x = -2x - 7x, nhóm thành (x - 2)(x - 7) = 0. Ý 2 (0.325đ): Giải ra x = 2 hoặc x = 7 và kết luận."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "3; 2",
+            "x=3 và y=2"
+          ],
+          "description": "Phương pháp giải: Cộng đại số. Ý 1 (0.5đ): Cộng vế theo vế triệt tiêu y, được 4x = 12 <=> x = 3. Ý 2 (0.5đ): Thế x = 3 tìm được y = 2. Ý 3 (0.25đ): Kết luận nghiệm (x; y) = (3; 2)."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 3)",
+            "x = 2; y = 3",
+            "x=2, y=3",
+            "2; 3",
+            "x=2 và y=3"
+          ],
+          "description": "Phương pháp giải: Nhân hệ số rồi cộng đại số. Ý 1 (0.5đ): Nhân PT(1) với 2, PT(2) với 3, cộng vế theo vế được 13x = 26 <=> x = 2. Ý 2 (0.5đ): Thế x = 2 tìm được y = 3. Ý 3 (0.25đ): Kết luận nghiệm (x; y) = (2; 3)."
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "25 và 5",
+            "25; 5",
+            "x=25, y=5",
+            "25km/h, 5km/h",
+            "25 km/h và 5 km/h",
+            "vận tốc ca nô 25, dòng nước 5"
+          ],
+          "description": "Bài toán thực tế. Ý 1 (0.25đ): Gọi ẩn x, y, điều kiện x > y > 0. Ý 2 (1.0đ): Lập hệ 4(x+y) + 3(x-y) = 180 và 3(x+y) + 4(x-y) = 170. Ý 3 (0.75đ): Rút gọn thành 7x + y = 180 và 7x - y = 170, giải ra x = 25, y = 5. Ý 4 (0.5đ): Đối chiếu và kết luận."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "D",
+          "3": "B",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "3; -2",
+            "-2; 3",
+            "3",
+            "-2",
+            "S = {3; -2}",
+            "S = {-2; 3}"
+          ],
+          "description": "Phương pháp giải: Cho từng nhân tử bằng 0. Ý 1 (0.3đ): 5x - 15 = 0 hoặc 2x + 4 = 0. Ý 2 (0.325đ): Giải ra x = 3 hoặc x = -2 và kết luận."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "-2; 2",
+            "2; -2",
+            "-2",
+            "2",
+            "S = {-2; 2}",
+            "S = {2; -2}"
+          ],
+          "description": "Phương pháp giải: Đặt nhân tử chung. Ý 1 (0.3đ): Đặt (x + 2) chung, thu được (x + 2)(2x - 3 + x - 3) = 0 <=> (x + 2)(3x - 6) = 0. Ý 2 (0.325đ): Giải x = -2 hoặc x = 2 và kết luận."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "-2; 1/2",
+            "1/2; -2",
+            "-2; 0.5",
+            "0.5; -2",
+            "-2",
+            "1/2",
+            "0.5",
+            "S = {-2; 1/2}"
+          ],
+          "description": "Phương pháp giải: Hằng đẳng thức. Ý 1 (0.3đ): Biến đổi (3x + 1 - x + 3)(3x + 1 + x - 3) = 0 <=> (2x + 4)(4x - 2) = 0. Ý 2 (0.325đ): Giải ra x = -2 hoặc x = 1/2 và kết luận. Chấp nhận nghiệm thập phân 0.5."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "4; 5",
+            "5; 4",
+            "4",
+            "5",
+            "S = {4; 5}",
+            "S = {5; 4}"
+          ],
+          "description": "Phương pháp giải: Phân tích đa thức thành nhân tử. Ý 1 (0.3đ): Tách -9x = -4x - 5x, nhóm thành (x - 4)(x - 5) = 0. Ý 2 (0.325đ): Giải ra x = 4 hoặc x = 5 và kết luận."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "3; 2",
+            "x=3 và y=2"
+          ],
+          "description": "Phương pháp giải: Cộng đại số. Ý 1 (0.5đ): Cộng vế theo vế triệt tiêu y, được 6x = 18 <=> x = 3. Ý 2 (0.5đ): Thế x = 3 tìm được y = 2. Ý 3 (0.25đ): Kết luận nghiệm (x; y) = (3; 2)."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "3; 2",
+            "x=3 và y=2"
+          ],
+          "description": "Phương pháp giải: Nhân hệ số rồi cộng đại số. Ý 1 (0.5đ): Nhân PT(1) với 2, PT(2) với 3, cộng vế theo vế được 17x = 51 <=> x = 3. Ý 2 (0.5đ): Thế x = 3 tìm được y = 2. Ý 3 (0.25đ): Kết luận nghiệm (x; y) = (3; 2)."
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "27 và 3",
+            "27; 3",
+            "x=27, y=3",
+            "27km/h, 3km/h",
+            "27 km/h và 3 km/h",
+            "vận tốc ca nô 27, dòng nước 3"
+          ],
+          "description": "Bài toán thực tế. Ý 1 (0.25đ): Gọi ẩn x, y, điều kiện x > y > 0. Ý 2 (1.0đ): Lập hệ 3(x+y) + 2(x-y) = 138 và 2(x+y) + 3(x-y) = 132. Ý 3 (0.75đ): Rút gọn thành 5x + y = 138 và 5x - y = 132, giải ra x = 27, y = 3. Ý 4 (0.5đ): Đối chiếu và kết luận."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "Hệ phương trình, Rút gọn biểu thức, Tiếp tuyến & Tam giác đồng dạng",
+    "period": "Tuần 12 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_12_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.41,
+        "y0": 4.43,
+        "x1": 21.01,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 18.26,
+        "y0": 5.2,
+        "x1": 20.86,
+        "y1": 5.82
+      },
+      "3": {
+        "x0": 18.26,
+        "y0": 5.96,
+        "x1": 20.86,
+        "y1": 6.58
+      },
+      "4": {
+        "x0": 18.26,
+        "y0": 6.85,
+        "x1": 20.86,
+        "y1": 7.47
+      },
+      "5": {
+        "x0": 18.26,
+        "y0": 7.75,
+        "x1": 20.86,
+        "y1": 8.37
+      },
+      "6": {
+        "x0": 18.26,
+        "y0": 8.68,
+        "x1": 20.86,
+        "y1": 9.3
+      },
+      "7": {
+        "x0": 18.26,
+        "y0": 9.75,
+        "x1": 20.86,
+        "y1": 10.37
+      },
+      "8": {
+        "x0": 18.26,
+        "y0": 10.83,
+        "x1": 20.86,
+        "y1": 11.45
+      },
+      "9": {
+        "x0": 18.26,
+        "y0": 11.59,
+        "x1": 20.86,
+        "y1": 12.21
+      },
+      "10": {
+        "x0": 18.26,
+        "y0": 12.35,
+        "x1": 20.86,
+        "y1": 12.97
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "12 cm",
+          "2": "60°",
+          "3": "R",
+          "4": "√17 - 4",
+          "5": "x > 3",
+          "6": "2√5",
+          "7": "(3; 1)",
+          "8": "4,8 cm",
+          "9": "BC",
+          "10": "5π m"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "x = 2; y = 1",
+            "x=2, y=1",
+            "x = 2 và y = 1",
+            "2; 1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Nhân phương trình đầu với 2 được 4x + 2y = 10, lập hệ mới {4x + 2y = 10; 3x - 2y = 4}. Ý 2 (0.25đ): Cộng vế với vế hai phương trình được 7x = 14 => x = 2. Ý 3 (0.25đ): Thay x = 2 vào phương trình 2x + y = 5 tìm được y = 1. Ý 4 (0.25đ): Kết luận nghiệm duy nhất của hệ phương trình là (x; y) = (2; 1). b) NHIỀU CÁCH GIẢI: Cách 1 (Cộng đại số): Khử y như trên. Cách 2 (Phương pháp thế): Từ PT(1) rút y = 5 - 2x thế vào PT(2) được 3x - 2(5 - 2x) = 4 <=> 7x = 14 <=> x = 2 => y = 1. Học sinh giải đúng theo bất kỳ cách nào đều hưởng trọn điểm. c) QUY TẮC TRỪ ĐIỂM: Thiếu câu kết luận nghiệm trừ 0.125đ - 0.25đ. Tính sai một ẩn nhưng đúng phương pháp và ẩn còn lại cho tối đa 0.75đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "P = √x",
+            "√x",
+            "căn x",
+            "P = 3",
+            "3",
+            "P = √x và P = 3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng mẫu thức trong ngoặc với mẫu chung x - 4 = (√x - 2)(√x + 2) và biến đổi phép chia thành nhân nghịch đảo: P = [√x(√x - 2) + 4√x]/(x - 4) * (x - 4)/(√x + 2). Ý 2 (0.25đ): Thu gọn tử thức và rút gọn nhân tử (x - 4) được P = (x + 2√x)/(√x + 2). Ý 3 (0.25đ): Đặt nhân tử chung √x ở tử và rút gọn (√x + 2) được kết quả P = √x. Ý 4 (0.25đ): Đối chiếu x = 9 thỏa mãn điều kiện xác định (x >= 0, x != 4) và thay vào tính được P = √9 = 3. Ý 5 (0.25đ): Kết luận đầy đủ P = √x và với x = 9 thì P = 3. b) NHIỀU CÁCH GIẢI: Cách 1: Quy đồng rồi nhân nghịch đảo. Cách 2: Nhân phân phối biểu thức ngoài ngoặc (x - 4)/(√x + 2) = √x - 2 vào từng phân thức trong ngoặc: √x(√x - 2)/(√x + 2) + 4√x/(√x + 2) = (x - 2√x + 4√x)/(√x + 2) = √x. c) QUY TẮC TRỪ ĐIỂM: Không kiểm tra/đối chiếu ĐKXĐ trước khi thay x = 9 trừ 0.125đ. Rút gọn sai P nhưng thay x = 9 tính đúng theo biểu thức sai cho 0.25đ ý tính giá trị."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "50 km/h và 40 km/h",
+            "Ô tô: 50 km/h, xe máy: 40 km/h",
+            "vận tốc ô tô là 50 km/h, vận tốc xe máy là 40 km/h",
+            "x = 50, y = 40",
+            "50 và 40",
+            "50; 40"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Gọi vận tốc của ô tô là x (km/h) và vận tốc của xe máy là y (km/h) (0.25đ); đặt điều kiện x > y > 0 hoặc x > 10, y > 0 (0.25đ). Ý 2 (0.5đ): Lập phương trình biểu thị mỗi giờ ô tô đi nhanh hơn xe máy 10 km: x - y = 10. Ý 3 (0.5đ): Tính quãng đường mỗi xe đi trong 2 giờ (2x và 2y) và lập phương trình gặp nhau trên quãng đường 180 km: 2x + 2y = 180 <=> x + y = 90. Ý 4 (0.5đ): Giải hệ phương trình {x - y = 10; x + y = 90} tìm được x = 50 và y = 40. Ý 5 (0.5đ): Đối chiếu điều kiện thỏa mãn (0.25đ) và kết luận vận tốc ô tô là 50 km/h, vận tốc xe máy là 40 km/h (0.25đ). b) NHIỀU CÁCH GIẢI: Cách 1: Lập hệ 2 phương trình 2 ẩn như trên. Cách 2: Lập phương trình 1 ẩn: Gọi vận tốc xe máy là x (km/h, x > 0), vận tốc ô tô là x + 10 (km/h). Phương trình: 2x + 2(x + 10) = 180 <=> 4x = 160 <=> x = 40 => vận tốc ô tô là 50 km/h. c) QUY TẮC TRỪ ĐIỂM: Thiếu đơn vị đo hoặc thiếu điều kiện của ẩn trừ 0.25đ. Không đối chiếu điều kiện trước khi kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "bốn điểm A, B, O, C cùng thuộc một đường tròn",
+            "tứ giác ABOC nội tiếp",
+            "cùng thuộc đường tròn đường kính AO",
+            "A, B, O, C cùng thuộc đường tròn đường kính AO"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Vẽ hình chính xác (điểm A ngoài (O), hai tiếp tuyến AB, AC, nối OA cắt BC tại H). Ý 2 (0.5đ): Lập luận AB là tiếp tuyến của (O) tại B => AB vuông góc OB => góc ABO = 90° => tam giác ABO vuông tại B => ba điểm A, B, O cùng thuộc đường tròn đường kính AO. Ý 3 (0.25đ): Lập luận tương tự AC là tiếp tuyến tại C => góc ACO = 90° => ba điểm A, C, O cùng thuộc đường tròn đường kính AO. Ý 4 (0.25đ): Kết luận bốn điểm A, B, O, C cùng thuộc đường tròn đường kính AO (tâm là trung điểm AO). b) NHIỀU CÁCH GIẢI: Cách 1: Dùng tính chất tam giác vuông nội tiếp đường tròn đường kính cạnh huyền AO. Cách 2: Gọi I là trung điểm của AO, chứng minh IB = IC = IA = IO = AO/2 nhờ đường trung tuyến ứng với cạnh huyền trong hai tam giác vuông ABO và ACO. Cách 3: Chứng minh tứ giác ABOC có tổng hai góc đối ABO + ACO = 90° + 90° = 180° nên nội tiếp đường tròn đường kính AO. c) QUY TẮC TRỪ ĐIỂM: Vẽ hình sai hoặc không vẽ hình không chấm điểm hình học (0đ). Không giải thích vì sao góc ABO = 90° (tính chất tiếp tuyến) trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OA vuông góc BC tại H",
+            "OA ⊥ BC",
+            "ΔOHB ~ ΔOBA",
+            "OH . OA = R^2",
+            "OH.OA = R²"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu được AB = AC (tính chất hai tiếp tuyến cắt nhau) và OB = OC (= R). Ý 2 (0.25đ): Suy ra OA là đường trung trực của đoạn thẳng BC => OA vuông góc BC tại H. Ý 3 (0.25đ): Xét tam giác OHB và tam giác OBA chỉ ra góc OHB = góc OBA = 90° và góc O (góc AOB) chung. Ý 4 (0.25đ): Kết luận tam giác OHB đồng dạng với tam giác OBA theo trường hợp góc - góc (g.g). Ý 5 (0.25đ): Lập tỉ số đồng dạng OH/OB = OB/OA => OB^2 = OH.OA, thay OB = R suy ra OH.OA = R^2 (đpcm). b) NHIỀU CÁCH GIẢI: Cách 1: Chứng minh đường trung trực và xét tam giác đồng dạng g.g như barem. Cách 2: Chứng minh tam giác ABC cân tại A có AO là phân giác (tính chất hai tiếp tuyến cắt nhau) nên AO đồng thời là đường cao => OA vuông góc BC tại H. Cách 3 (Chứng minh đẳng thức): Có thể dùng hệ thức lượng trong tam giác vuông OBA đường cao BH: OB^2 = OH.OA <=> R^2 = OH.OA (vẫn phải chứng minh được tam giác đồng dạng theo đúng yêu cầu đề bài mới đạt trọn điểm). c) QUY TẮC TRỪ ĐIỂM: Viết sai thứ tự đỉnh đồng dạng (VD: ΔOHB ~ ΔOAB) trừ 0.125đ. Dùng thẳng hệ thức lượng mà bỏ qua bước chứng minh hai tam giác đồng dạng trừ 0.5đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "8 cm",
+          "2": "70°",
+          "3": "Tiếp tuyến",
+          "4": "√11 - 3",
+          "5": "x > 5",
+          "6": "2√3",
+          "7": "(3; 2)",
+          "8": "7,2 cm",
+          "9": "AC",
+          "10": "6π m"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "x = 2; y = 1",
+            "x=2, y=1",
+            "x = 2 và y = 1",
+            "2; 1"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.5đ): Nhân phương trình đầu với 3 được hệ {9x + 3y = 21; 2x - 3y = 1}. Ý 2 (0.25đ): Cộng hai phương trình vế theo vế được 11x = 22 => x = 2. Ý 3 (0.25đ): Thay x = 2 vào phương trình 3x + y = 7 tìm được y = 1. Ý 4 (0.25đ): Kết luận nghiệm của hệ phương trình là (x; y) = (2; 1). b) NHIỀU CÁCH GIẢI: Cách 1 (Cộng đại số): Nhân 3 vào PT(1) để khử y. Cách 2 (Phương pháp thế): Từ PT(1) rút y = 7 - 3x thế vào PT(2) được 2x - 3(7 - 3x) = 1 <=> 11x = 22 <=> x = 2 => y = 1. Học sinh làm đúng cách nào cũng đạt tối đa điểm. c) QUY TẮC TRỪ ĐIỂM: Thiếu câu kết luận nghiệm trừ 0.125đ - 0.25đ. Nhầm dấu khi chuyển vế trừ 0.25đ - 0.5đ tùy mức độ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "P = √x",
+            "√x",
+            "căn x",
+            "P = 4",
+            "4",
+            "P = √x và P = 4"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Quy đồng trong ngoặc mẫu chung x - 9 = (√x - 3)(√x + 3) và nghịch đảo phép chia: P = [√x(√x - 3) + 6√x]/(x - 9) * (x - 9)/(√x + 3). Ý 2 (0.25đ): Thu gọn tử thức và giản ước (x - 9) được P = (x + 3√x)/(√x + 3). Ý 3 (0.25đ): Phân tích tử thành √x(√x + 3) và rút gọn được P = √x. Ý 4 (0.25đ): Kiểm tra x = 16 thỏa mãn ĐKXĐ (x >= 0, x != 9), thay vào tính được P = √16 = 4. Ý 5 (0.25đ): Kết luận P = √x và với x = 16 thì P = 4. b) NHIỀU CÁCH GIẢI: Cách 1: Quy đồng trong ngoặc trước rồi chia. Cách 2: Nhân phân phối (x - 9)/(√x + 3) = √x - 3 vào từng hạng tử trong ngoặc để khử mẫu rồi cộng trừ phân thức cùng mẫu (√x + 3). c) QUY TẮC TRỪ ĐIỂM: Quên đối chiếu ĐKXĐ của x = 16 trừ 0.125đ. Rút gọn sai nhưng thay x = 16 tính đúng theo kết quả rút gọn sai cho 0.25đ ý tính giá trị."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "60 km/h và 40 km/h",
+            "Ô tô: 60 km/h, xe máy: 40 km/h",
+            "vận tốc ô tô là 60 km/h, vận tốc xe máy là 40 km/h",
+            "x = 60, y = 40",
+            "60 và 40",
+            "60; 40"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.5đ): Gọi vận tốc ô tô là x (km/h), vận tốc xe máy là y (km/h) (0.25đ); điều kiện x > y > 0 (0.25đ). Ý 2 (0.5đ): Lập phương trình thứ nhất từ dữ kiện ô tô đi nhanh hơn xe máy 20 km/h: x - y = 20. Ý 3 (0.5đ): Lập phương trình thứ hai từ dữ kiện đi ngược chiều sau 1,5 giờ gặp nhau trên quãng đường 150 km: 1,5x + 1,5y = 150 <=> x + y = 100. Ý 4 (0.5đ): Giải hệ phương trình {x - y = 20; x + y = 100} tìm được x = 60 và y = 40. Ý 5 (0.5đ): Đối chiếu điều kiện thỏa mãn (0.25đ) và kết luận vận tốc ô tô là 60 km/h, xe máy là 40 km/h (0.25đ). b) NHIỀU CÁCH GIẢI: Cách 1: Lập hệ 2 phương trình 2 ẩn. Cách 2: Lập phương trình 1 ẩn: Gọi vận tốc xe máy là x (km/h, x > 0), vận tốc ô tô là x + 20 (km/h). Ta có PT: 1,5x + 1,5(x + 20) = 150 <=> 3x = 120 <=> x = 40 => vận tốc ô tô là 60 km/h. c) QUY TẮC TRỪ ĐIỂM: Thiếu đơn vị hoặc thiếu điều kiện của ẩn trừ 0.25đ. Không đối chiếu điều kiện trước khi kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "bốn điểm A, B, O, C cùng thuộc một đường tròn",
+            "tứ giác ABOC nội tiếp",
+            "cùng thuộc đường tròn đường kính AO",
+            "A, B, O, C cùng thuộc đường tròn đường kính AO"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Vẽ đúng hình (điểm A ngoài (O), vẽ hai tiếp tuyến AB, AC, nối OA cắt BC tại H). Ý 2 (0.5đ): Chứng minh AB vuông góc OB (tính chất tiếp tuyến) => tam giác ABO vuông tại B => A, B, O cùng thuộc đường tròn đường kính AO. Ý 3 (0.25đ): Chứng minh AC vuông góc OC => tam giác ACO vuông tại C => A, C, O cùng thuộc đường tròn đường kính AO. Ý 4 (0.25đ): Kết luận bốn điểm A, B, O, C cùng thuộc đường tròn đường kính AO. b) NHIỀU CÁCH GIẢI: Cách 1: Dùng hai tam giác vuông ABO và ACO chung cạnh huyền AO. Cách 2: Gọi M là trung điểm AO, chứng minh MA = MB = MC = MO = AO/2. Cách 3: Chứng minh tứ giác ABOC có tổng hai góc đối bằng 180° nên nội tiếp đường tròn đường kính AO. c) QUY TẮC TRỪ ĐIỂM: Không vẽ hình hoặc vẽ sai bản chất hình học thì không chấm điểm cả câu 13. Thiếu lý do vuông góc trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OA vuông góc BC tại H",
+            "OA ⊥ BC",
+            "ΔOHB ~ ΔOBA",
+            "OH . OA = R^2",
+            "OH.OA = R²"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Chỉ ra AB = AC (tính chất hai tiếp tuyến cắt nhau) và OB = OC = R. Ý 2 (0.25đ): Suy ra OA là đường trung trực của BC => OA vuông góc BC tại H. Ý 3 (0.25đ): Xét tam giác OHB và tam giác OBA có góc OHB = góc OBA = 90° và góc O chung. Ý 4 (0.25đ): Kết luận tam giác OHB đồng dạng tam giác OBA (g.g). Ý 5 (0.25đ): Suy ra tỉ số OH/OB = OB/OA => OH.OA = OB^2 = R^2 (đpcm). b) NHIỀU CÁCH GIẢI: Cách 1: Chứng minh đường trung trực và xét tam giác đồng dạng góc - góc. Cách 2: Chứng minh AO là phân giác góc BAC của tam giác cân ABC nên AO vuông góc BC tại H, sau đó chứng minh hai tam giác vuông đồng dạng do có chung góc nhọn O. c) QUY TẮC TRỪ ĐIỂM: Viết sai thứ tự đỉnh tương ứng của hai tam giác đồng dạng trừ 0.125đ. Suy trực tiếp OH.OA = R^2 từ hệ thức lượng mà không chứng minh tam giác đồng dạng trừ 0.5đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "15 cm",
+          "2": "130°",
+          "3": "2",
+          "4": "√26 - 5",
+          "5": "x > 4",
+          "6": "2√2",
+          "7": "(3; 1)",
+          "8": "13 cm",
+          "9": "AO",
+          "10": "7π m"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "x = 2; y = 1",
+            "x=2, y=1",
+            "x = 2 và y = 1",
+            "2; 1"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.5đ): Nhân phương trình đầu với 2 được hệ {4x - 2y = 6; x + 2y = 4}. Ý 2 (0.25đ): Cộng từng vế hai phương trình được 5x = 10 => x = 2. Ý 3 (0.25đ): Thay x = 2 vào phương trình x + 2y = 4 tìm được y = 1. Ý 4 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (2; 1). b) NHIỀU CÁCH GIẢI: Cách 1 (Cộng đại số): Nhân 2 vào PT(1) để khử y. Cách 2 (Phương pháp thế): Từ PT(1) rút y = 2x - 3 thế vào PT(2) được x + 2(2x - 3) = 4 <=> 5x = 10 <=> x = 2 => y = 1. Cách 3: Rút x = 4 - 2y từ PT(2) thế vào PT(1). Học sinh giải đúng theo cách nào cũng cho điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Thiếu câu kết luận nghiệm trừ 0.125đ - 0.25đ. Sai dấu khi thế hoặc cộng trừ trừ 0.25đ - 0.5đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "P = √x",
+            "√x",
+            "căn x",
+            "P = 5",
+            "5",
+            "P = √x và P = 5"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Quy đồng trong ngoặc với mẫu chung x - 1 = (√x - 1)(√x + 1) và nhân nghịch đảo phân thức chia: P = [√x(√x + 1) - 2√x]/(x - 1) * (x - 1)/(√x - 1). Ý 2 (0.25đ): Thu gọn tử thức và giản ước (x - 1) được P = (x - √x)/(√x - 1). Ý 3 (0.25đ): Đặt nhân tử chung √x ở tử và rút gọn (√x - 1) được P = √x. Ý 4 (0.25đ): Đối chiếu x = 25 thỏa mãn ĐKXĐ (x >= 0, x != 1) và tính được P = √25 = 5. Ý 5 (0.25đ): Kết luận P = √x và với x = 25 thì P = 5. b) NHIỀU CÁCH GIẢI: Cách 1: Quy đồng mẫu trong ngoặc rồi chia. Cách 2: Phân tích (x - 1)/(√x - 1) = √x + 1 rồi nhân phân phối vào từng hạng tử trong ngoặc: √x(√x + 1)/(√x - 1) - 2√x/(√x - 1) = (x + √x - 2√x)/(√x - 1) = √x. c) QUY TẮC TRỪ ĐIỂM: Không đối chiếu ĐKXĐ của x = 25 trừ 0.125đ. Rút gọn sai nhưng thay x = 25 tính đúng theo kết quả sai được 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "60 km/h và 45 km/h",
+            "Ô tô: 60 km/h, xe máy: 45 km/h",
+            "vận tốc ô tô là 60 km/h, vận tốc xe máy là 45 km/h",
+            "x = 60, y = 45",
+            "60 và 45",
+            "60; 45"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.5đ): Gọi vận tốc của ô tô là x (km/h), vận tốc của xe máy là y (km/h) (0.25đ); điều kiện x > y > 0 (0.25đ). Ý 2 (0.5đ): Lập phương trình biểu thị mỗi giờ ô tô đi nhanh hơn xe máy 15 km: x - y = 15. Ý 3 (0.5đ): Lập phương trình biểu thị hai xe đi ngược chiều sau 2 giờ gặp nhau trên quãng đường 210 km: 2x + 2y = 210 <=> x + y = 105. Ý 4 (0.5đ): Giải hệ phương trình {x - y = 15; x + y = 105} tìm được x = 60 và y = 45. Ý 5 (0.5đ): Đối chiếu điều kiện thỏa mãn (0.25đ) và kết luận vận tốc ô tô là 60 km/h, vận tốc xe máy là 45 km/h (0.25đ). b) NHIỀU CÁCH GIẢI: Cách 1: Lập hệ 2 phương trình 2 ẩn. Cách 2: Lập phương trình 1 ẩn: Gọi vận tốc xe máy là x (km/h, x > 0), vận tốc ô tô là x + 15 (km/h). PT: 2x + 2(x + 15) = 210 <=> 4x = 180 <=> x = 45 => vận tốc ô tô là 60 km/h. c) QUY TẮC TRỪ ĐIỂM: Thiếu đơn vị hoặc thiếu điều kiện của ẩn trừ 0.25đ. Thiếu bước đối chiếu điều kiện trước khi kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "bốn điểm A, B, O, C cùng thuộc một đường tròn",
+            "tứ giác ABOC nội tiếp",
+            "cùng thuộc đường tròn đường kính AO",
+            "A, B, O, C cùng thuộc đường tròn đường kính AO"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Vẽ đúng hình (điểm A ngoài (O), hai tiếp tuyến AB, AC, nối OA cắt BC tại H). Ý 2 (0.5đ): Lập luận AB là tiếp tuyến tại B => AB vuông góc OB => tam giác ABO vuông tại B => A, B, O cùng thuộc đường tròn đường kính AO. Ý 3 (0.25đ): Lập luận AC là tiếp tuyến tại C => AC vuông góc OC => tam giác ACO vuông tại C => A, C, O cùng thuộc đường tròn đường kính AO. Ý 4 (0.25đ): Kết luận bốn điểm A, B, O, C cùng thuộc đường tròn đường kính AO. b) NHIỀU CÁCH GIẢI: Cách 1: Sử dụng tính chất hai tam giác vuông chung cạnh huyền AO. Cách 2: Gọi K là trung điểm AO, chứng minh KA = KB = KC = KO = AO/2. Cách 3: Chứng minh tứ giác ABOC nội tiếp do có tổng hai góc đối ABO + ACO = 180°. c) QUY TẮC TRỪ ĐIỂM: Không vẽ hình hoặc vẽ sai hình cơ bản không chấm điểm câu 13. Thiếu lý do vuông góc do tính chất tiếp tuyến trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OA vuông góc BC tại H",
+            "OA ⊥ BC",
+            "ΔOHB ~ ΔOBA",
+            "OH . OA = R^2",
+            "OH.OA = R²"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Nêu được AB = AC (tính chất hai tiếp tuyến cắt nhau) và OB = OC = R. Ý 2 (0.25đ): Suy ra OA là đường trung trực của đoạn thẳng BC => OA vuông góc BC tại H. Ý 3 (0.25đ): Xét tam giác OHB và tam giác OBA chỉ ra góc OHB = góc OBA = 90° và góc O chung. Ý 4 (0.25đ): Kết luận tam giác OHB đồng dạng tam giác OBA (trường hợp góc - góc). Ý 5 (0.25đ): Suy ra tỉ số đồng dạng OH/OB = OB/OA => OH.OA = OB^2 = R^2 (đpcm). b) NHIỀU CÁCH GIẢI: Cách 1: Chứng minh đường trung trực và tam giác đồng dạng g.g. Cách 2: Dùng tính chất tia phân giác của tam giác cân ABC tại A để suy ra AO vuông góc BC tại H, sau đó xét hai tam giác vuông đồng dạng. c) QUY TẮC TRỪ ĐIỂM: Viết sai thứ tự đỉnh đồng dạng trừ 0.125đ. Bỏ qua bước chứng minh hai tam giác đồng dạng mà dùng thẳng hệ thức lượng trừ 0.5đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "12 cm",
+          "2": "110°",
+          "3": "5 cm",
+          "4": "√7 - 2",
+          "5": "x > 6",
+          "6": "6√3",
+          "7": "(3; 1)",
+          "8": "2,4 cm",
+          "9": "OA",
+          "10": "8π m"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(1; 2)",
+            "x = 1; y = 2",
+            "x=1, y=2",
+            "x = 1 và y = 2",
+            "1; 2"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.5đ): Nhân phương trình thứ hai với 2 được hệ {x + 2y = 5; 6x - 2y = 2}. Ý 2 (0.25đ): Cộng hai phương trình vế theo vế được 7x = 7 => x = 1. Ý 3 (0.25đ): Thay x = 1 vào phương trình x + 2y = 5 (hoặc 3x - y = 1) tìm được y = 2. Ý 4 (0.25đ): Kết luận nghiệm duy nhất của hệ phương trình là (x; y) = (1; 2). b) NHIỀU CÁCH GIẢI: Cách 1 (Cộng đại số): Nhân 2 vào PT(2) để khử y. Cách 2 (Phương pháp thế): Từ PT(2) rút y = 3x - 1 thế vào PT(1) được x + 2(3x - 1) = 5 <=> 7x = 7 <=> x = 1 => y = 2. Cách 3: Rút x = 5 - 2y từ PT(1) thế vào PT(2). Học sinh giải đúng cách nào cũng đạt tối đa điểm. c) QUY TẮC TRỪ ĐIỂM: Thiếu câu kết luận nghiệm trừ 0.125đ - 0.25đ. Nhầm dấu khi nhân hoặc chuyển vế trừ 0.25đ - 0.5đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "P = √x",
+            "√x",
+            "căn x",
+            "P = 3",
+            "3",
+            "P = √x và P = 3"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Quy đồng trong ngoặc với mẫu chung x - 4 = (√x - 2)(√x + 2) và nhân nghịch đảo phân thức chia: P = [√x(√x + 2) - 4√x]/(x - 4) * (x - 4)/(√x - 2). Ý 2 (0.25đ): Thu gọn tử thức và giản ước (x - 4) được P = (x - 2√x)/(√x - 2). Ý 3 (0.25đ): Đặt nhân tử chung √x ở tử và rút gọn (√x - 2) được P = √x. Ý 4 (0.25đ): Đối chiếu x = 9 thỏa mãn ĐKXĐ (x >= 0, x != 4) và tính được P = √9 = 3. Ý 5 (0.25đ): Kết luận P = √x và với x = 9 thì P = 3. b) NHIỀU CÁCH GIẢI: Cách 1: Quy đồng mẫu trong ngoặc rồi chia. Cách 2: Biến đổi (x - 4)/(√x - 2) = √x + 2 rồi nhân phân phối vào từng hạng tử trong ngoặc: √x(√x + 2)/(√x - 2) - 4√x/(√x - 2) = (x + 2√x - 4√x)/(√x - 2) = √x. c) QUY TẮC TRỪ ĐIỂM: Không đối chiếu ĐKXĐ của x = 9 trừ 0.125đ. Rút gọn sai nhưng thay x = 9 tính đúng theo biểu thức sai được 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "50 km/h và 30 km/h",
+            "Ô tô: 50 km/h, xe máy: 30 km/h",
+            "vận tốc ô tô là 50 km/h, vận tốc xe máy là 30 km/h",
+            "x = 50, y = 30",
+            "50 và 30",
+            "50; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.5đ): Gọi vận tốc của ô tô là x (km/h), vận tốc của xe máy là y (km/h) (0.25đ); điều kiện x > y > 0 (0.25đ). Ý 2 (0.5đ): Lập phương trình biểu thị mỗi giờ ô tô đi nhanh hơn xe máy 20 km: x - y = 20. Ý 3 (0.5đ): Lập phương trình biểu thị hai xe đi ngược chiều sau 2 giờ gặp nhau trên quãng đường 160 km: 2x + 2y = 160 <=> x + y = 80. Ý 4 (0.5đ): Giải hệ phương trình {x - y = 20; x + y = 80} tìm được x = 50 và y = 30. Ý 5 (0.5đ): Đối chiếu điều kiện thỏa mãn (0.25đ) và kết luận vận tốc ô tô là 50 km/h, vận tốc xe máy là 30 km/h (0.25đ). b) NHIỀU CÁCH GIẢI: Cách 1: Lập hệ 2 phương trình 2 ẩn. Cách 2: Lập phương trình 1 ẩn: Gọi vận tốc xe máy là x (km/h, x > 0), vận tốc ô tô là x + 20 (km/h). PT: 2x + 2(x + 20) = 160 <=> 4x = 120 <=> x = 30 => vận tốc ô tô là 50 km/h. c) QUY TẮC TRỪ ĐIỂM: Thiếu đơn vị hoặc thiếu điều kiện của ẩn trừ 0.25đ. Không đối chiếu điều kiện trước khi kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "bốn điểm A, B, O, C cùng thuộc một đường tròn",
+            "tứ giác ABOC nội tiếp",
+            "cùng thuộc đường tròn đường kính AO",
+            "A, B, O, C cùng thuộc đường tròn đường kính AO"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Vẽ đúng hình (điểm A ngoài (O), hai tiếp tuyến AB, AC, nối OA cắt BC tại H). Ý 2 (0.5đ): Chứng minh AB vuông góc OB (tính chất tiếp tuyến) => tam giác ABO vuông tại B => A, B, O cùng thuộc đường tròn đường kính AO. Ý 3 (0.25đ): Chứng minh AC vuông góc OC => tam giác ACO vuông tại C => A, C, O cùng thuộc đường tròn đường kính AO. Ý 4 (0.25đ): Kết luận bốn điểm A, B, O, C cùng thuộc đường tròn đường kính AO. b) NHIỀU CÁCH GIẢI: Cách 1: Dùng tính chất hai tam giác vuông chung cạnh huyền AO. Cách 2: Gọi E là trung điểm AO, chứng minh EA = EB = EC = EO = AO/2. Cách 3: Chứng minh tứ giác ABOC có tổng hai góc đối ABO + ACO = 180° nên nội tiếp đường tròn đường kính AO. c) QUY TẮC TRỪ ĐIỂM: Không vẽ hình hoặc vẽ sai hình cơ bản không chấm điểm cả câu 13. Thiếu giải thích góc vuông do tiếp tuyến trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OA vuông góc BC tại H",
+            "OA ⊥ BC",
+            "ΔOHB ~ ΔOBA",
+            "OH . OA = R^2",
+            "OH.OA = R²"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Chỉ ra AB = AC (tính chất hai tiếp tuyến cắt nhau) và OB = OC = R. Ý 2 (0.25đ): Suy ra OA là đường trung trực của đoạn thẳng BC => OA vuông góc BC tại H. Ý 3 (0.25đ): Xét tam giác OHB và tam giác OBA có góc OHB = góc OBA = 90° và góc O chung. Ý 4 (0.25đ): Kết luận tam giác OHB đồng dạng tam giác OBA (trường hợp góc - góc). Ý 5 (0.25đ): Lập tỉ số đồng dạng OH/OB = OB/OA => OH.OA = OB^2 = R^2 (đpcm). b) NHIỀU CÁCH GIẢI: Cách 1: Chứng minh đường trung trực và xét tam giác đồng dạng g.g. Cách 2: Dùng tính chất đường phân giác của tam giác cân ABC tại A để suy ra AO vuông góc BC tại H, sau đó chứng minh hai tam giác vuông đồng dạng. c) QUY TẮC TRỪ ĐIỂM: Viết sai thứ tự đỉnh tương ứng của hai tam giác đồng dạng trừ 0.125đ. Suy trực tiếp OH.OA = R^2 từ hệ thức lượng mà không chứng minh hai tam giác đồng dạng trừ 0.5đ."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "LẬP PHƯƠNG CỦA MỘT TỔNG HOẶC MỘT HIỆU",
+    "period": "Tuần 04 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_04_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "C",
+          "3": "C",
+          "4": "A",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2x^3 + 24x",
+            "2x^3+24x",
+            "2x(x^2+12)",
+            "2x(x^2 + 12)"
+          ],
+          "description": "Phương pháp: Khai triển hằng đẳng thức lập phương của một tổng và một hiệu, sau đó thu gọn.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: A = (x^3 + 6x^2 + 12x + 8) + (x^3 - 6x^2 + 12x - 8) (0.375đ).\n  + Thu gọn chính xác: A = 2x^3 + 24x (0.25đ).\n- Lưu ý sư phạm: Học sinh thường sai dấu ở ngoặc thứ hai, cần kiểm tra kỹ. Nếu học sinh làm gộp bước nhưng kết quả đúng vẫn cho điểm tối đa."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            2
+          ],
+          "description": "Phương pháp: Khai triển hằng đẳng thức và trừ đi 6x^2.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: B = (x^3 + 3x^2 + 3x + 1) - (x^3 - 3x^2 + 3x - 1) - 6x^2 (0.375đ).\n  + Thu gọn chính xác: B = 2 (0.25đ).\n- Lưu ý sư phạm: Bắt lỗi sai dấu khi phá ngoặc có dấu trừ đằng trước -(x-1)^3. Nếu sai dấu dẫn đến kết quả sai, trừ toàn bộ 0.25đ phần thu gọn."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "7x - 1",
+            "7x-1",
+            "-1 + 7x"
+          ],
+          "description": "Phương pháp: Khai triển (x-1)^3 và nhân đa thức x(x+2)(x-2) dựa vào hằng đẳng thức hiệu hai bình phương.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: C = (x^3 - 3x^2 + 3x - 1) - (x^3 - 4x) + 3x^2 (0.375đ).\n  + Thu gọn chính xác: C = 7x - 1 (0.25đ).\n- Lưu ý sư phạm: Học sinh hay nhầm x(x+2)(x-2) thành x(x^2+4) hoặc sai dấu khi phá ngoặc -(x^3 - 4x) thành -x^3 - 4x. Cần trừ điểm nghiêm ngặt lỗi này."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "1",
+            1
+          ],
+          "description": "Phương pháp: Khai triển lập phương của một tổng và nhân đơn thức với đa thức.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: D = (x^3 + 3x^2 + 3x + 1) - (x^3 + 3x^2) - 3x (0.375đ).\n  + Thu gọn chính xác: D = 1 (0.25đ).\n- Lưu ý sư phạm: Chú ý bước nhân -x^2(x+3) phải ra -x^3 - 3x^2. Sai dấu trừ điểm phần khai triển."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "1000000",
+            "1.000.000",
+            "1 000 000",
+            "10^6",
+            1000000
+          ],
+          "description": "Phương pháp: Đưa đa thức về dạng hằng đẳng thức lập phương của một hiệu rồi thay số.\n- Biểu điểm chi tiết:\n  + Rút gọn đúng: P = (x - 1)^3 (0.75đ).\n  + Thay x = 101 và tính đúng: P = (101 - 1)^3 = 100^3 = 1.000.000 (0.5đ).\n- Lưu ý sư phạm: Nếu học sinh không rút gọn mà thay số trực tiếp tính ra đúng kết quả, chỉ cho tối đa 0.5đ toàn bài. Bắt buộc phải có bước rút gọn để đạt điểm tối đa."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "6",
+            "x=6",
+            "x = 6",
+            6
+          ],
+          "description": "Phương pháp: Khai triển vế trái, thu gọn để đưa về phương trình bậc nhất tìm x.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: (x^3 + 3x^2 + 3x + 1) - (x^3 + 3x^2) = 19 (0.5đ).\n  + Thu gọn đúng: 3x + 1 = 19 => 3x = 18 (0.5đ).\n  + Kết luận nghiệm: x = 6 (0.25đ).\n- Lưu ý sư phạm: Lỗi sai phổ biến là chuyển vế không đổi dấu (3x = 19 + 1). Nếu sai từ bước thu gọn, không cho điểm phần kết quả."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "4625",
+            "4625 lít",
+            "4.625",
+            "4.625 lít",
+            "4625 l",
+            "4625l",
+            "4625 lit",
+            4625
+          ],
+          "description": "Phương pháp: Lập biểu thức thể tích hình lập phương V = cạnh^3. Tính hiệu thể tích mới và cũ. Thay số và đổi đơn vị.\n- Biểu điểm chi tiết:\n  + Ý 1: Viết đúng V_mới = (x + 0.5)^3 và rút gọn delta V = (x + 0.5)^3 - x^3 = 1.5x^2 + 0.75x + 0.125 (0.75đ).\n  + Ý 2: Thay x = 1.5 tính ra delta V = 4.625 m^3 (0.5đ). Đổi đúng ra 4625 lít (0.25đ).\n- Lưu ý sư phạm: Quên đổi đơn vị m^3 sang lít trừ 0.25đ. Nếu học sinh tính riêng V_mới và V_cũ rồi trừ đi vẫn cho điểm tối đa nếu kết quả đúng."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "16",
+            "M=16",
+            "M = 16",
+            16
+          ],
+          "description": "Phương pháp: Khai triển toàn bộ biểu thức, thu gọn các hạng tử chứa biến x để chứng minh kết quả là một hằng số.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: M = (x^3 + 6x^2 + 12x + 8) - (x^3 - 6x^2 + 12x - 8) - 12x^2 (0.5đ).\n  + Thu gọn ra M = 16 và có câu kết luận giá trị không phụ thuộc vào x (0.5đ).\n- Lưu ý sư phạm: Thiếu câu kết luận 'không phụ thuộc vào biến x' trừ 0.25đ. Sai dấu trong quá trình khai triển dẫn đến còn biến x thì không được điểm phần thu gọn."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "A",
+          "5": "D"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2x^3 + 54x",
+            "2x^3+54x",
+            "2x(x^2+27)",
+            "2x(x^2 + 27)"
+          ],
+          "description": "Phương pháp: Khai triển hằng đẳng thức lập phương của một tổng và một hiệu, sau đó thu gọn.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: A = (x^3 + 9x^2 + 27x + 27) + (x^3 - 9x^2 + 27x - 27) (0.375đ).\n  + Thu gọn chính xác: A = 2x^3 + 54x (0.25đ).\n- Lưu ý sư phạm: Học sinh thường tính nhầm 3^3 = 9 thay vì 27. Nếu sai lỗi này, trừ điểm phần khai triển."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "16",
+            16
+          ],
+          "description": "Phương pháp: Khai triển hằng đẳng thức và trừ đi 12x^2.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: B = (x^3 + 6x^2 + 12x + 8) - (x^3 - 6x^2 + 12x - 8) - 12x^2 (0.375đ).\n  + Thu gọn chính xác: B = 16 (0.25đ).\n- Lưu ý sư phạm: Bắt lỗi sai dấu khi phá ngoặc có dấu trừ đằng trước -(x-2)^3. Nếu sai dấu dẫn đến kết quả sai, trừ toàn bộ 0.25đ phần thu gọn."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "21x - 8",
+            "21x-8",
+            "-8 + 21x"
+          ],
+          "description": "Phương pháp: Khai triển (x-2)^3 và nhân đa thức x(x+3)(x-3) dựa vào hằng đẳng thức hiệu hai bình phương.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: C = (x^3 - 6x^2 + 12x - 8) - (x^3 - 9x) + 6x^2 (0.375đ).\n  + Thu gọn chính xác: C = 21x - 8 (0.25đ).\n- Lưu ý sư phạm: Học sinh hay nhầm x(x+3)(x-3) thành x(x^2+9) hoặc sai dấu khi phá ngoặc -(x^3 - 9x) thành -x^3 - 9x. Cần trừ điểm nghiêm ngặt lỗi này."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "8",
+            8
+          ],
+          "description": "Phương pháp: Khai triển lập phương của một tổng và nhân đơn thức với đa thức.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: D = (x^3 + 6x^2 + 12x + 8) - (x^3 + 6x^2) - 12x (0.375đ).\n  + Thu gọn chính xác: D = 8 (0.25đ).\n- Lưu ý sư phạm: Chú ý bước nhân -x^2(x+6) phải ra -x^3 - 6x^2. Sai dấu trừ điểm phần khai triển."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "1000000",
+            "1.000.000",
+            "1 000 000",
+            "10^6",
+            1000000
+          ],
+          "description": "Phương pháp: Đưa đa thức về dạng hằng đẳng thức lập phương của một hiệu rồi thay số.\n- Biểu điểm chi tiết:\n  + Rút gọn đúng: P = (x - 2)^3 (0.75đ).\n  + Thay x = 102 và tính đúng: P = (102 - 2)^3 = 100^3 = 1.000.000 (0.5đ).\n- Lưu ý sư phạm: Nếu học sinh không rút gọn mà thay số trực tiếp tính ra đúng kết quả, chỉ cho tối đa 0.5đ toàn bài. Bắt buộc phải có bước rút gọn để đạt điểm tối đa."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "2",
+            "x=2",
+            "x = 2",
+            2
+          ],
+          "description": "Phương pháp: Khai triển vế trái, thu gọn để đưa về phương trình bậc nhất tìm x.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: (x^3 + 6x^2 + 12x + 8) - (x^3 + 6x^2) = 32 (0.5đ).\n  + Thu gọn đúng: 12x + 8 = 32 => 12x = 24 (0.5đ).\n  + Kết luận nghiệm: x = 2 (0.25đ).\n- Lưu ý sư phạm: Lỗi sai phổ biến là chuyển vế không đổi dấu (12x = 32 + 8). Nếu sai từ bước thu gọn, không cho điểm phần kết quả."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "7000",
+            "7000 lít",
+            "7.000",
+            "7.000 lít",
+            "7000 l",
+            "7000l",
+            "7000 lit",
+            7000
+          ],
+          "description": "Phương pháp: Lập biểu thức thể tích hình lập phương V = cạnh^3. Tính hiệu thể tích mới và cũ. Thay số và đổi đơn vị.\n- Biểu điểm chi tiết:\n  + Ý 1: Viết đúng V_mới = (x + 1)^3 và rút gọn delta V = (x + 1)^3 - x^3 = 3x^2 + 3x + 1 (0.75đ).\n  + Ý 2: Thay x = 1 tính ra delta V = 7 m^3 (0.5đ). Đổi đúng ra 7000 lít (0.25đ).\n- Lưu ý sư phạm: Quên đổi đơn vị m^3 sang lít trừ 0.25đ. Nếu học sinh tính riêng V_mới và V_cũ rồi trừ đi vẫn cho điểm tối đa nếu kết quả đúng."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "54",
+            "M=54",
+            "M = 54",
+            54
+          ],
+          "description": "Phương pháp: Khai triển toàn bộ biểu thức, thu gọn các hạng tử chứa biến x để chứng minh kết quả là một hằng số.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: M = (x^3 + 9x^2 + 27x + 27) - (x^3 - 9x^2 + 27x - 27) - 18x^2 (0.5đ).\n  + Thu gọn ra M = 54 và có câu kết luận giá trị không phụ thuộc vào x (0.5đ).\n- Lưu ý sư phạm: Thiếu câu kết luận 'không phụ thuộc vào biến x' trừ 0.25đ. Sai dấu trong quá trình khai triển dẫn đến còn biến x thì không được điểm phần thu gọn."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "C",
+          "3": "C",
+          "4": "A",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2x^3 + 6x",
+            "2x^3+6x",
+            "2x(x^2+3)",
+            "2x(x^2 + 3)"
+          ],
+          "description": "Phương pháp: Khai triển hằng đẳng thức lập phương của một tổng và một hiệu, sau đó thu gọn.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: A = (x^3 + 3x^2 + 3x + 1) + (x^3 - 3x^2 + 3x - 1) (0.375đ).\n  + Thu gọn chính xác: A = 2x^3 + 6x (0.25đ).\n- Lưu ý sư phạm: Học sinh thường sai dấu ở ngoặc thứ hai, cần kiểm tra kỹ. Nếu học sinh làm gộp bước nhưng kết quả đúng vẫn cho điểm tối đa."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "54",
+            54
+          ],
+          "description": "Phương pháp: Khai triển hằng đẳng thức và trừ đi 18x^2.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: B = (x^3 + 9x^2 + 27x + 27) - (x^3 - 9x^2 + 27x - 27) - 18x^2 (0.375đ).\n  + Thu gọn chính xác: B = 54 (0.25đ).\n- Lưu ý sư phạm: Bắt lỗi sai dấu khi phá ngoặc có dấu trừ đằng trước -(x-3)^3. Nếu sai dấu dẫn đến kết quả sai, trừ toàn bộ 0.25đ phần thu gọn."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "31x - 27",
+            "31x-27",
+            "-27 + 31x"
+          ],
+          "description": "Phương pháp: Khai triển (x-3)^3 và nhân đa thức x(x+2)(x-2) dựa vào hằng đẳng thức hiệu hai bình phương.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: C = (x^3 - 9x^2 + 27x - 27) - (x^3 - 4x) + 9x^2 (0.375đ).\n  + Thu gọn chính xác: C = 31x - 27 (0.25đ).\n- Lưu ý sư phạm: Học sinh hay nhầm x(x+2)(x-2) thành x(x^2+4) hoặc sai dấu khi phá ngoặc -(x^3 - 4x) thành -x^3 - 4x. Cần trừ điểm nghiêm ngặt lỗi này."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "27",
+            27
+          ],
+          "description": "Phương pháp: Khai triển lập phương của một tổng và nhân đơn thức với đa thức.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: D = (x^3 + 9x^2 + 27x + 27) - (x^3 + 9x^2) - 27x (0.375đ).\n  + Thu gọn chính xác: D = 27 (0.25đ).\n- Lưu ý sư phạm: Chú ý bước nhân -x^2(x+9) phải ra -x^3 - 9x^2. Sai dấu trừ điểm phần khai triển."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "1000000",
+            "1.000.000",
+            "1 000 000",
+            "10^6",
+            1000000
+          ],
+          "description": "Phương pháp: Đưa đa thức về dạng hằng đẳng thức lập phương của một tổng rồi thay số.\n- Biểu điểm chi tiết:\n  + Rút gọn đúng: P = (x + 1)^3 (0.75đ).\n  + Thay x = 99 và tính đúng: P = (99 + 1)^3 = 100^3 = 1.000.000 (0.5đ).\n- Lưu ý sư phạm: Nếu học sinh không rút gọn mà thay số trực tiếp tính ra đúng kết quả, chỉ cho tối đa 0.5đ toàn bài. Bắt buộc phải có bước rút gọn để đạt điểm tối đa."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "5",
+            "x=5",
+            "x = 5",
+            5
+          ],
+          "description": "Phương pháp: Khai triển vế trái, thu gọn để đưa về phương trình bậc nhất tìm x.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: (x^3 + 3x^2 + 3x + 1) - (x^3 + 3x^2) = 16 (0.5đ).\n  + Thu gọn đúng: 3x + 1 = 16 => 3x = 15 (0.5đ).\n  + Kết luận nghiệm: x = 5 (0.25đ).\n- Lưu ý sư phạm: Lỗi sai phổ biến là chuyển vế không đổi dấu (3x = 16 + 1). Nếu sai từ bước thu gọn, không cho điểm phần kết quả."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "7625",
+            "7625 lít",
+            "7.625",
+            "7.625 lít",
+            "7625 l",
+            "7625l",
+            "7625 lit",
+            7625
+          ],
+          "description": "Phương pháp: Lập biểu thức thể tích hình lập phương V = cạnh^3. Tính hiệu thể tích mới và cũ. Thay số và đổi đơn vị.\n- Biểu điểm chi tiết:\n  + Ý 1: Viết đúng V_mới = (x + 0.5)^3 và rút gọn delta V = (x + 0.5)^3 - x^3 = 1.5x^2 + 0.75x + 0.125 (0.75đ).\n  + Ý 2: Thay x = 2 tính ra delta V = 7.625 m^3 (0.5đ). Đổi đúng ra 7625 lít (0.25đ).\n- Lưu ý sư phạm: Quên đổi đơn vị m^3 sang lít trừ 0.25đ. Nếu học sinh tính riêng V_mới và V_cũ rồi trừ đi vẫn cho điểm tối đa nếu kết quả đúng."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "2",
+            "M=2",
+            "M = 2",
+            2
+          ],
+          "description": "Phương pháp: Khai triển toàn bộ biểu thức, thu gọn các hạng tử chứa biến x để chứng minh kết quả là một hằng số.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: M = (x^3 + 3x^2 + 3x + 1) - (x^3 - 3x^2 + 3x - 1) - 6x^2 (0.5đ).\n  + Thu gọn ra M = 2 và có câu kết luận giá trị không phụ thuộc vào x (0.5đ).\n- Lưu ý sư phạm: Thiếu câu kết luận 'không phụ thuộc vào biến x' trừ 0.25đ. Sai dấu trong quá trình khai triển dẫn đến còn biến x thì không được điểm phần thu gọn."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "A",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "16x^3 + 12x",
+            "16x^3+12x",
+            "4x(4x^2+3)",
+            "4x(4x^2 + 3)"
+          ],
+          "description": "Phương pháp: Khai triển hằng đẳng thức lập phương của một tổng và một hiệu, sau đó thu gọn.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: A = (8x^3 + 12x^2 + 6x + 1) + (8x^3 - 12x^2 + 6x - 1) (0.375đ).\n  + Thu gọn chính xác: A = 16x^3 + 12x (0.25đ).\n- Lưu ý sư phạm: Học sinh thường tính nhầm (2x)^3 = 2x^3 thay vì 8x^3. Nếu sai lỗi này, trừ điểm phần khai triển."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "128",
+            128
+          ],
+          "description": "Phương pháp: Khai triển hằng đẳng thức và trừ đi 24x^2.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: B = (x^3 + 12x^2 + 48x + 64) - (x^3 - 12x^2 + 48x - 64) - 24x^2 (0.375đ).\n  + Thu gọn chính xác: B = 128 (0.25đ).\n- Lưu ý sư phạm: Bắt lỗi sai dấu khi phá ngoặc có dấu trừ đằng trước -(x-4)^3. Nếu sai dấu dẫn đến kết quả sai, trừ toàn bộ 0.25đ phần thu gọn."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "12x - 1",
+            "12x-1",
+            "-1 + 12x"
+          ],
+          "description": "Phương pháp: Khai triển (x-1)^3 và nhân đa thức x(x+3)(x-3) dựa vào hằng đẳng thức hiệu hai bình phương.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: C = (x^3 - 3x^2 + 3x - 1) - (x^3 - 9x) + 3x^2 (0.375đ).\n  + Thu gọn chính xác: C = 12x - 1 (0.25đ).\n- Lưu ý sư phạm: Học sinh hay nhầm x(x+3)(x-3) thành x(x^2+9) hoặc sai dấu khi phá ngoặc -(x^3 - 9x) thành -x^3 - 9x. Cần trừ điểm nghiêm ngặt lỗi này."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "6x",
+            "6*x"
+          ],
+          "description": "Phương pháp: Khai triển lập phương của một tổng và nhân đơn thức với đa thức.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: D = (8x^3 + 12x^2 + 6x + 1) - (8x^3 + 12x^2) - 1 (0.375đ).\n  + Thu gọn chính xác: D = 6x (0.25đ).\n- Lưu ý sư phạm: Chú ý bước nhân -4x(2x^2+3x) phải ra -8x^3 - 12x^2. Sai dấu trừ điểm phần khai triển."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "1000000",
+            "1.000.000",
+            "1 000 000",
+            "10^6",
+            1000000
+          ],
+          "description": "Phương pháp: Đưa đa thức về dạng hằng đẳng thức lập phương của một tổng rồi thay số.\n- Biểu điểm chi tiết:\n  + Rút gọn đúng: P = (x + 2)^3 (0.75đ).\n  + Thay x = 98 và tính đúng: P = (98 + 2)^3 = 100^3 = 1.000.000 (0.5đ).\n- Lưu ý sư phạm: Nếu học sinh không rút gọn mà thay số trực tiếp tính ra đúng kết quả, chỉ cho tối đa 0.5đ toàn bài. Bắt buộc phải có bước rút gọn để đạt điểm tối đa."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "3",
+            "x=3",
+            "x = 3",
+            3
+          ],
+          "description": "Phương pháp: Khai triển vế trái, thu gọn để đưa về phương trình bậc nhất tìm x.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: (x^3 + 6x^2 + 12x + 8) - (x^3 + 6x^2) = 44 (0.5đ).\n  + Thu gọn đúng: 12x + 8 = 44 => 12x = 36 (0.5đ).\n  + Kết luận nghiệm: x = 3 (0.25đ).\n- Lưu ý sư phạm: Lỗi sai phổ biến là chuyển vế không đổi dấu (12x = 44 + 8). Nếu sai từ bước thu gọn, không cho điểm phần kết quả."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "2375",
+            "2375 lít",
+            "2.375",
+            "2.375 lít",
+            "2375 l",
+            "2375l",
+            "2375 lit",
+            2375
+          ],
+          "description": "Phương pháp: Lập biểu thức thể tích hình lập phương V = cạnh^3. Tính hiệu thể tích mới và cũ. Thay số và đổi đơn vị.\n- Biểu điểm chi tiết:\n  + Ý 1: Viết đúng V_mới = (x + 0.5)^3 và rút gọn delta V = (x + 0.5)^3 - x^3 = 1.5x^2 + 0.75x + 0.125 (0.75đ).\n  + Ý 2: Thay x = 1 tính ra delta V = 2.375 m^3 (0.5đ). Đổi đúng ra 2375 lít (0.25đ).\n- Lưu ý sư phạm: Quên đổi đơn vị m^3 sang lít trừ 0.25đ. Nếu học sinh tính riêng V_mới và V_cũ rồi trừ đi vẫn cho điểm tối đa nếu kết quả đúng."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "128",
+            "M=128",
+            "M = 128",
+            128
+          ],
+          "description": "Phương pháp: Khai triển toàn bộ biểu thức, thu gọn các hạng tử chứa biến x để chứng minh kết quả là một hằng số.\n- Biểu điểm chi tiết:\n  + Khai triển đúng: M = (x^3 + 12x^2 + 48x + 64) - (x^3 - 12x^2 + 48x - 64) - 24x^2 (0.5đ).\n  + Thu gọn ra M = 128 và có câu kết luận giá trị không phụ thuộc vào x (0.5đ).\n- Lưu ý sư phạm: Thiếu câu kết luận 'không phụ thuộc vào biến x' trừ 0.25đ. Sai dấu trong quá trình khai triển dẫn đến còn biến x thì không được điểm phần thu gọn."
+        }
+      }
+    }
+  }
+}

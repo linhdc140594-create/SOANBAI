@@ -1,0 +1,616 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "ĐỀ ÔN TẬP KIỂM TRA GIỮA HỌC KỲ 1 (ĐỀ SỐ 01)",
+    "period": "Tuần 06 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_06_Buoi_01.tex",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 17.66,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 17.66,
+        "y0": 5.14,
+        "x1": 20.86,
+        "y1": 5.76
+      },
+      "3": {
+        "x0": 17.66,
+        "y0": 5.85,
+        "x1": 20.86,
+        "y1": 6.47
+      },
+      "4": {
+        "x0": 17.66,
+        "y0": 6.56,
+        "x1": 20.86,
+        "y1": 7.18
+      },
+      "5": {
+        "x0": 17.66,
+        "y0": 7.28,
+        "x1": 20.86,
+        "y1": 7.9
+      },
+      "6": {
+        "x0": 17.66,
+        "y0": 7.99,
+        "x1": 20.86,
+        "y1": 8.61
+      },
+      "7": {
+        "x0": 17.66,
+        "y0": 8.7,
+        "x1": 20.86,
+        "y1": 9.32
+      },
+      "8": {
+        "x0": 17.66,
+        "y0": 9.41,
+        "x1": 20.86,
+        "y1": 10.03
+      },
+      "9": {
+        "x0": 18.4,
+        "y0": 10.13,
+        "x1": 21.6,
+        "y1": 10.75
+      },
+      "10": {
+        "x0": 17.66,
+        "y0": 10.84,
+        "x1": 20.86,
+        "y1": 11.46
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "6",
+          "2": "5",
+          "3": "100",
+          "4": "16",
+          "5": "400",
+          "6": "19",
+          "7": "3x^2 y^2",
+          "8": "2x - 3",
+          "9": "100",
+          "10": "110"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-5x",
+            "- 5x",
+            "-5*x"
+          ],
+          "description": "Ý 1: Triển khai nhân đơn thức với đa thức đúng: 2x^2 - 6x - 2x^2 + x (0.25đ). Ý 2: Rút gọn chính xác ra -5x (0.25đ). Lưu ý sư phạm: Học sinh hay nhầm dấu khi nhân -x với (2x - 1), cần kiểm tra kỹ bước đổi dấu thành +x."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-6",
+            -6
+          ],
+          "description": "Ý 1: Triển khai nhân đa thức và đơn thức: x^2 + 3x - 2x - 6 - x^2 - x (0.25đ). Ý 2: Rút gọn ra -6 (0.25đ). Lỗi sai thường gặp: Sai dấu ở bước nhân (x-2)(x+3) hoặc trừ x(x+1)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "13",
+            13
+          ],
+          "description": "Ý 1: Khai triển hằng đẳng thức (x+3)^2 = x^2+6x+9 và (x-2)(x+2) = x^2-4, chú ý dấu trừ đằng trước: (x^2 + 6x + 9) - (x^2 - 4) - 6x (0.25đ). Ý 2: Rút gọn chính xác ra kết quả 13 (0.25đ). Lỗi sai bắt chặt: Không đổi dấu -(-4) thành +4."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "2x^2 y - 3x + 1",
+            "2x^2y - 3x + 1",
+            "2x^2*y - 3x + 1"
+          ],
+          "description": "Ý 1: Viết rõ phép chia từng phần tử cho 4x^2 y^2 (0.25đ). Ý 2: Tính đúng kết quả cuối cùng 2x^2 y - 3x + 1 (0.25đ). Lỗi hay gặp: Thiếu số +1 ở cuối do lầm tưởng 4x^2y^2 : 4x^2y^2 = 0."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3,
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Ý 1: Phá ngoặc và rút gọn vế trái: x^2 - 2x - x^2 + 4x = 6 tương đương 2x = 6 (0.25đ). Ý 2: Tính ra x = 3 (0.25đ). Chú ý: Thiếu bước trung gian nhưng ra đúng vẫn châm chước, tuy nhiên sai bước phá ngoặc trừ hết điểm."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2"
+          ],
+          "description": "Ý 1: Triển khai HĐT và nhân đơn thức: x^2 + 2x + 1 - x^2 + 2x = 9 tương đương 4x + 1 = 9 => 4x = 8 (0.25đ). Ý 2: Tính ra x = 2 (0.25đ). Nhắc nhở: Chú ý lỗi đổi dấu khi thực hiện -x(x - 2)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2"
+          ],
+          "description": "Ý 1: Triển khai HĐT: x^2 + 6x + 9 - (x^2 - 4) = 25 tương đương 6x + 13 = 25 => 6x = 12 (0.25đ). Ý 2: Tính ra x = 2 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "4",
+            4,
+            "x = 4",
+            "x=4"
+          ],
+          "description": "Ý 1: Áp dụng hằng đẳng thức bậc 3 và bậc 2: x^3 - 1 - x(x^2 - 4) = 15 tương đương 4x = 16 (0.25đ). Ý 2: Tính ra x = 4 (0.25đ). Lỗi phổ biến: Quên hằng đẳng thức x^3 - 1 hoặc nhân sai dấu phần -x(x^2-4)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chứng minh ABDC là hình bình hành",
+            "ABDC là hình bình hành"
+          ],
+          "description": "Ý 1: Nêu được M là trung điểm BC theo giả thiết (0.25đ). Ý 2: Nêu được M là trung điểm AD do D thuộc tia đối MA và MD=MA (0.5đ). Ý 3: Kết luận ABDC là hbh do hai đường chéo cắt nhau tại trung điểm (0.5đ). Lỗi bắt chặt: Nếu thiếu lập luận hai đường chéo, trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "10",
+            10,
+            "10 cm",
+            "10cm",
+            "AD = 10",
+            "AD=10cm"
+          ],
+          "description": "Ý 1: Lập luận hình bình hành có góc A vuông nên là hình chữ nhật (0.5đ). Ý 2: Tính BC = 10cm bằng định lý Pythagore (0.5đ). Ý 3: Kết luận AD = BC = 10cm do là hcn (0.25đ). Lỗi: Trừ 0.25đ nếu học sinh quên ghi đơn vị 'cm' ở kết quả cuối."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "5",
+            5,
+            "min = 5",
+            "GTNN bằng 5",
+            "5 khi x = 3",
+            "A = 5 tại x = 3"
+          ],
+          "description": "Ý 1: Biến đổi tách hằng đẳng thức: A = (x-3)^2 + 5 (0.5đ). Ý 2: Lập luận (x-3)^2 >= 0 với mọi x, suy ra A >= 5 (0.25đ). Ý 3: Kết luận GTNN là 5 khi x - 3 = 0 hay x = 3 (0.25đ). Chú ý: Nếu chỉ ra kết quả mà không có bước biến đổi bình phương sẽ không có điểm."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "7",
+          "2": "6",
+          "3": "400",
+          "4": "25",
+          "5": "2600",
+          "6": "37",
+          "7": "5x^2 y^2",
+          "8": "4x - 5",
+          "9": "110",
+          "10": "115"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-5x",
+            "- 5x",
+            "-5*x"
+          ],
+          "description": "Ý 1: Nhân đúng ra 3x^2 - 6x - 3x^2 + x (0.25đ). Ý 2: Rút gọn đúng bằng -5x (0.25đ). Lỗi thường gặp: Nhân -x với (3x - 1) quên đổi dấu."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-12",
+            -12
+          ],
+          "description": "Ý 1: Triển khai đúng x^2 + 4x - 3x - 12 - x^2 - x (0.25đ). Ý 2: Rút gọn ra -12 (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "25",
+            25
+          ],
+          "description": "Ý 1: Khai triển (x+4)^2 = x^2+8x+16 và (x-3)(x+3)=x^2-9, thu được x^2 + 8x + 16 - (x^2 - 9) - 8x (0.25đ). Ý 2: Kết quả cuối bằng 25 (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2 y - 5x + 2",
+            "3x^2y - 5x + 2",
+            "3x^2*y - 5x + 2"
+          ],
+          "description": "Ý 1: Chia từng đơn thức cho 3x^2 y^2 (0.25đ). Ý 2: Rút gọn ra kết quả 3x^2 y - 5x + 2 (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "4",
+            4,
+            "x = 4",
+            "x=4"
+          ],
+          "description": "Ý 1: Rút gọn vế trái x^2 - 3x - x^2 + 5x = 8 => 2x = 8 (0.25đ). Ý 2: Tìm được x = 4 (0.25đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2"
+          ],
+          "description": "Ý 1: Khai triển x^2 + 4x + 4 - x^2 + 2x = 16 => 6x + 4 = 16 => 6x = 12 (0.25đ). Ý 2: Nghiệm x = 2 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2"
+          ],
+          "description": "Ý 1: Khai triển x^2 + 4x + 4 - (x^2 - 9) = 21 => 4x + 13 = 21 => 4x = 8 (0.25đ). Ý 2: Nghiệm x = 2 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3,
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Ý 1: HĐT tổng 2 lập phương x^3 + 1 - x(x^2 - 9) = 28 => 9x + 1 = 28 => 9x = 27 (0.25đ). Ý 2: Nghiệm x = 3 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chứng minh ABDC là hình bình hành",
+            "ABDC là hình bình hành"
+          ],
+          "description": "Tương tự mã 101: Chứng minh hai đường chéo cắt nhau tại trung điểm M (1.25đ, chia các bước 0.25-0.5-0.5)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "13",
+            13,
+            "13 cm",
+            "13cm",
+            "AD = 13",
+            "AD=13cm"
+          ],
+          "description": "Ý 1: Chứng minh hbh có 1 góc vuông là hcn (0.5đ). Ý 2: Tính BC = 13 bằng Pythagore với 5^2+12^2=169 (0.5đ). Ý 3: Kết luận đường chéo AD = 13cm (0.25đ). Thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "7",
+            7,
+            "min = 7",
+            "GTNN bằng 7",
+            "7 khi x = 2",
+            "A = 7 tại x = 2"
+          ],
+          "description": "Ý 1: Đưa về dạng (x-2)^2 + 7 (0.5đ). Ý 2: Đánh giá >= 7 (0.25đ). Ý 3: Kết luận Min = 7 tại x=2 (0.25đ)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "8",
+          "2": "7",
+          "3": "400",
+          "4": "36",
+          "5": "4800",
+          "6": "35",
+          "7": "3x^2 y",
+          "8": "3x - 2",
+          "9": "80",
+          "10": "100"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-5x",
+            "- 5x",
+            "-5*x"
+          ],
+          "description": "Ý 1: Triển khai 4x^2 - 8x - 4x^2 + 3x (0.25đ). Ý 2: Rút gọn ra -5x (0.25đ)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-2",
+            -2
+          ],
+          "description": "Ý 1: Triển khai x^2 + 2x - x - 2 - x^2 - x (0.25đ). Ý 2: Rút gọn kết quả bằng -2 (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "20",
+            20
+          ],
+          "description": "Ý 1: Khai triển hằng đẳng thức x^2 + 4x + 4 - (x^2 - 16) - 4x (0.25đ). Ý 2: Rút gọn kết quả bằng 20 (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "5x^2 y - 7x + 3",
+            "5x^2y - 7x + 3",
+            "5x^2*y - 7x + 3"
+          ],
+          "description": "Ý 1: Tách phép chia 3 hạng tử cho 2x^2 y^2 (0.25đ). Ý 2: Rút gọn ra 5x^2 y - 7x + 3 (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3,
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Ý 1: x^2 - 4x - x^2 + 7x = 9 => 3x = 9 (0.25đ). Ý 2: x = 3 (0.25đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2"
+          ],
+          "description": "Ý 1: x^2 + 2x + 1 - x^2 + 3x = 11 => 5x + 1 = 11 => 5x = 10 (0.25đ). Ý 2: x = 2 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2"
+          ],
+          "description": "Ý 1: x^2 + 6x + 9 - (x^2 - 1) = 22 => 6x + 10 = 22 => 6x = 12 (0.25đ). Ý 2: x = 2 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3,
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Ý 1: HĐT hiệu 2 lập phương x^3 - 8 - x(x^2 - 4) = 4 => 4x - 8 = 4 => 4x = 12 (0.25đ). Ý 2: x = 3 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chứng minh ABDC là hình bình hành",
+            "ABDC là hình bình hành"
+          ],
+          "description": "Chứng minh 2 đường chéo giao tại trung điểm như mã 101. (0.25đ - 0.5đ - 0.5đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "17",
+            17,
+            "17 cm",
+            "17cm",
+            "AD = 17",
+            "AD=17cm"
+          ],
+          "description": "Ý 1: Hình bình hành có 1 góc vuông là hcn (0.5đ). Ý 2: Dùng Pytago tính BC^2 = 8^2+15^2=289 => BC = 17cm (0.5đ). Ý 3: AD = 17cm (0.25đ). Bắt lỗi quên đơn vị trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "4",
+            4,
+            "min = 4",
+            "GTNN bằng 4",
+            "4 khi x = 4",
+            "A = 4 tại x = 4"
+          ],
+          "description": "Ý 1: Biến đổi thành (x-4)^2 + 4 (0.5đ). Ý 2: (x-4)^2 >= 0 suy ra A >= 4 (0.25đ). Ý 3: Min là 4 tại x = 4 (0.25đ)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "8",
+          "2": "7",
+          "3": "900",
+          "4": "49",
+          "5": "7000",
+          "6": "65",
+          "7": "4x^2 y^2",
+          "8": "3x - 2",
+          "9": "80",
+          "10": "105"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-5x",
+            "- 5x",
+            "-5*x"
+          ],
+          "description": "Ý 1: Khai triển 2x^2 - 8x - 2x^2 + 3x (0.25đ). Ý 2: Rút gọn bằng -5x (0.25đ)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-20",
+            -20
+          ],
+          "description": "Ý 1: Khai triển x^2 + 5x - 4x - 20 - x^2 - x (0.25đ). Ý 2: Rút gọn bằng -20 (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "29",
+            29
+          ],
+          "description": "Ý 1: Khai triển x^2 + 10x + 25 - (x^2 - 4) - 10x (0.25đ). Ý 2: Rút gọn bằng 29 (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2 y - 4x + 2",
+            "3x^2y - 4x + 2",
+            "3x^2*y - 4x + 2"
+          ],
+          "description": "Ý 1: Thực hiện chia 3 hạng tử (0.25đ). Ý 2: Rút gọn kết quả 3x^2 y - 4x + 2 (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "4",
+            4,
+            "x = 4",
+            "x=4"
+          ],
+          "description": "Ý 1: Khai triển x^2 - 5x - x^2 + 8x = 12 => 3x = 12 (0.25đ). Ý 2: x = 4 (0.25đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3,
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Ý 1: Khai triển x^2 + 4x + 4 - x^2 + x = 19 => 5x + 4 = 19 => 5x = 15 (0.25đ). Ý 2: x = 3 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3,
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Ý 1: Khai triển x^2 + 4x + 4 - (x^2 - 16) = 32 => 4x + 20 = 32 => 4x = 12 (0.25đ). Ý 2: x = 3 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3,
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Ý 1: HĐT tổng 2 lập phương x^3 + 8 - x(x^2 - 4) = 20 => 4x + 8 = 20 => 4x = 12 (0.25đ). Ý 2: x = 3 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chứng minh ABDC là hình bình hành",
+            "ABDC là hình bình hành"
+          ],
+          "description": "Tương tự mã 101, chứng minh thông qua tính chất đường chéo của tứ giác. (0.25 - 0.5 - 0.5đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "15",
+            15,
+            "15 cm",
+            "15cm",
+            "AD = 15",
+            "AD=15cm"
+          ],
+          "description": "Ý 1: Giải thích ABDC là hcn (0.5đ). Ý 2: Pytago BC^2 = 9^2+12^2=225 => BC = 15cm (0.5đ). Ý 3: AD = 15cm (0.25đ). Trừ 0.25đ nếu không ghi đơn vị."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "3",
+            3,
+            "min = 3",
+            "GTNN bằng 3",
+            "3 khi x = 5",
+            "A = 3 tại x = 5"
+          ],
+          "description": "Ý 1: Đưa biểu thức về (x-5)^2 + 3 (0.5đ). Ý 2: Lập luận (x-5)^2 >= 0 để A >= 3 (0.25đ). Ý 3: Kết luận GTNN là 3 khi x = 5 (0.25đ)."
+        }
+      }
+    }
+  }
+}

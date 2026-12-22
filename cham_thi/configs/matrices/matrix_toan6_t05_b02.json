@@ -1,0 +1,493 @@
+{
+  "exam_info": {
+    "subject": "Toán 6",
+    "topic": "Dấu hiệu chia hết (2, 3, 5, 9) — Tìm ƯCLN — Tứ giác thực tế",
+    "period": "Tuần 05 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_05_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.0,
+    "table_right_border": 578.0,
+    "score_box": {
+      "rect": [
+        18.0,
+        98.0,
+        108.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        116.0,
+        98.0,
+        577.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "1": {
+        "A": [
+          1.23,
+          9.58
+        ],
+        "B": [
+          6.17,
+          9.58
+        ],
+        "C": [
+          11.12,
+          9.58
+        ],
+        "D": [
+          16.08,
+          9.58
+        ]
+      },
+      "2": {
+        "A": [
+          1.23,
+          10.72
+        ],
+        "B": [
+          6.17,
+          10.72
+        ],
+        "C": [
+          11.12,
+          10.72
+        ],
+        "D": [
+          16.08,
+          10.72
+        ]
+      },
+      "3": {
+        "A": [
+          1.23,
+          11.86
+        ],
+        "B": [
+          6.17,
+          11.86
+        ],
+        "C": [
+          11.12,
+          11.86
+        ],
+        "D": [
+          16.08,
+          11.86
+        ]
+      },
+      "4": {
+        "A": [
+          1.23,
+          13.14
+        ],
+        "B": [
+          11.12,
+          13.14
+        ],
+        "C": [
+          1.22,
+          13.85
+        ],
+        "D": [
+          11.13,
+          13.85
+        ]
+      },
+      "5": {
+        "A": [
+          1.23,
+          14.99
+        ],
+        "B": [
+          6.17,
+          14.99
+        ],
+        "C": [
+          11.12,
+          14.99
+        ],
+        "D": [
+          16.08,
+          14.99
+        ]
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "C",
+          "3": "A",
+          "4": "C",
+          "5": "D"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "70"
+          ],
+          "description": "38 + 24*2 - 2^4 = 70"
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "3500"
+          ],
+          "description": "43*78 + 43*22 - 800 = 43*100 - 800 = 3500"
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "6"
+          ],
+          "description": "120 : [54 - (50 - 16)] = 120 : 20 = 6"
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "3"
+          ],
+          "description": "240 : {180 - [75 + 25]} = 240 : 80 = 3"
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "9"
+          ],
+          "description": "24 + 3(x - 2) = 45 => 3(x - 2) = 21 => x - 2 = 7 => x = 9"
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "3"
+          ],
+          "description": "2*3^x - 14 = 40 => 2*3^x = 54 => 3^x = 27 => x = 3"
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "24"
+          ],
+          "description": "x = ƯCLN(48, 72) = 24"
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "12"
+          ],
+          "description": "x in ƯC(60, 84), x > 6 => x = 12"
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "60",
+            "60m"
+          ],
+          "description": "Chu vi = (18 + 12)*2 = 60 m"
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "4640000",
+            "4640000 đồng",
+            "58m"
+          ],
+          "description": "Lưới = 58 m. Tiền = 58 * 80000 = 4640000 đồng"
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "B",
+          "3": "A",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "65"
+          ],
+          "description": "42 + 25*2 - 3^3 = 42 + 50 - 27 = 65"
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "3000"
+          ],
+          "description": "37*64 + 37*36 - 700 = 37*100 - 700 = 3000"
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "7"
+          ],
+          "description": "140 : [54 - (50 - 16)] = 140 : 20 = 7"
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "4"
+          ],
+          "description": "320 : {180 - [75 + 25]} = 320 : 80 = 4"
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "11"
+          ],
+          "description": "35 + 4(x - 3) = 67 => 4(x - 3) = 32 => x - 3 = 8 => x = 11"
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "4"
+          ],
+          "description": "3*2^x - 7 = 41 => 3*2^x = 48 => 2^x = 16 => x = 4"
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "28"
+          ],
+          "description": "x = ƯCLN(56, 84) = 28"
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "35"
+          ],
+          "description": "x in ƯC(70, 105), x > 10 => x = 35"
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "70",
+            "70m"
+          ],
+          "description": "Chu vi = (20 + 15)*2 = 70 m"
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "4020000",
+            "4020000 đồng",
+            "67m"
+          ],
+          "description": "Dây thép = 67 m. Tiền = 67 * 60000 = 4020000 đồng"
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "D",
+          "3": "A",
+          "4": "B",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "67"
+          ],
+          "description": "45 + 18*3 - 2^5 = 45 + 54 - 32 = 67"
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "4000"
+          ],
+          "description": "52*73 + 52*27 - 1200 = 52*100 - 1200 = 4000"
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "6"
+          ],
+          "description": "180 : [60 - (46 - 16)] = 180 : 30 = 6"
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "4"
+          ],
+          "description": "400 : {210 - [85 + 25]} = 400 : 100 = 4"
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "13"
+          ],
+          "description": "28 + 5(x - 4) = 73 => 5(x - 4) = 45 => x - 4 = 9 => x = 13"
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "4"
+          ],
+          "description": "5*2^x - 12 = 68 => 5*2^x = 80 => 2^x = 16 => x = 4"
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "18"
+          ],
+          "description": "x = ƯCLN(54, 90) = 18"
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "15"
+          ],
+          "description": "x in ƯC(45, 75), x > 5 => x = 15"
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "5.6",
+            "5.6m",
+            "560",
+            "560cm"
+          ],
+          "description": "Chu vi = (160 + 120)*2 = 560 cm = 5.6 m"
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "252000",
+            "252000 đồng"
+          ],
+          "description": "Chi phí = 5.6 * 45000 = 252000 đồng"
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "B",
+          "3": "C",
+          "4": "A",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "74"
+          ],
+          "description": "56 + 15*3 - 3^3 = 56 + 45 - 27 = 74"
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "5000"
+          ],
+          "description": "64*82 + 64*18 - 1400 = 64*100 - 1400 = 5000"
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "8"
+          ],
+          "description": "200 : [55 - (46 - 16)] = 200 : 25 = 8"
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "5"
+          ],
+          "description": "500 : {220 - [95 + 25]} = 500 : 100 = 5"
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "13"
+          ],
+          "description": "36 + 6(x - 5) = 84 => 6(x - 5) = 48 => x - 5 = 8 => x = 13"
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "3"
+          ],
+          "description": "4*3^x - 22 = 86 => 4*3^x = 108 => 3^x = 27 => x = 3"
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "32"
+          ],
+          "description": "x = ƯCLN(64, 96) = 32"
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "20"
+          ],
+          "description": "x in ƯC(40, 60), x > 10 => x = 20"
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "10",
+            "10m"
+          ],
+          "description": "Chu vi = 2.5 * 4 = 10 m"
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "1150000",
+            "1150000 đồng"
+          ],
+          "description": "Tiền = 10 * 115000 = 1150000 đồng"
+        }
+      }
+    }
+  }
+}

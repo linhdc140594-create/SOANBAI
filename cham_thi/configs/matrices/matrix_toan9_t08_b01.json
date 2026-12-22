@@ -1,0 +1,435 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "MỘT SỐ HỆ THỨC GIỮA CẠNH VÀ GÓC TRONG TAM GIÁC VUÔNG",
+    "period": "Tuần 08 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_08_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 17.66,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 17.66,
+        "y0": 5.17,
+        "x1": 20.86,
+        "y1": 5.79
+      },
+      "3": {
+        "x0": 17.66,
+        "y0": 5.91,
+        "x1": 20.86,
+        "y1": 6.53
+      },
+      "4": {
+        "x0": 17.66,
+        "y0": 6.65,
+        "x1": 20.86,
+        "y1": 7.27
+      },
+      "5": {
+        "x0": 17.66,
+        "y0": 7.4,
+        "x1": 20.86,
+        "y1": 8.02
+      },
+      "6": {
+        "x0": 17.66,
+        "y0": 8.14,
+        "x1": 20.86,
+        "y1": 8.76
+      },
+      "7": {
+        "x0": 17.66,
+        "y0": 8.88,
+        "x1": 20.86,
+        "y1": 9.5
+      },
+      "8": {
+        "x0": 17.66,
+        "y0": 9.62,
+        "x1": 20.86,
+        "y1": 10.24
+      },
+      "9": {
+        "x0": 17.66,
+        "y0": 10.68,
+        "x1": 20.86,
+        "y1": 11.3
+      },
+      "10": {
+        "x0": 17.66,
+        "y0": 11.73,
+        "x1": 20.86,
+        "y1": 12.35
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "5 cm",
+          "2": "4 cm",
+          "3": "6 cm",
+          "4": "3 cm",
+          "5": "0,8",
+          "6": "4",
+          "7": "45°",
+          "8": "2 m",
+          "9": "(5; 2)",
+          "10": "6"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "x = 3; y = 1",
+            "x=3, y=1",
+            "3; 1",
+            "(3; 1)"
+          ],
+          "description": "Ý 1 (0,50 điểm): Cộng từng vế hai phương trình: (2x + y) + (3x - y) = 7 + 8 ⇔ 5x = 15 ⇔ x = 3. Ý 2 (0,50 điểm): Thay x = 3 vào phương trình thứ nhất: 2·3 + y = 7 ⇔ y = 7 - 6 = 1. Ý 3 (0,25 điểm): Kết luận hệ có nghiệm duy nhất (x; y) = (3; 1). Học sinh có thể dùng phương pháp cộng đại số hoặc phương pháp thế đều chấp nhận. LƯU Ý: Thiếu kết luận nghiệm trừ 0,25 điểm; thay x tìm y sai thì phần kết luận không có điểm; không ghi nghiệm dạng cặp (x; y) trừ 0,10–0,25 điểm tùy mức độ; tính sai x ở bước cộng đại số thì chỉ cho điểm tối đa 0,25 nếu có cộng trừ cơ bản đúng hướng."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\sqrt{x}",
+            "căn x",
+            "P = \\sqrt{x}",
+            "√x",
+            "sqrt(x)"
+          ],
+          "description": "Ý 1 (0,50 điểm): Phân tích x - 4 = (√x - 2)(√x + 2); quy đồng trong ngoặc: √x(√x - 2) + 4√x = x - 2√x + 4√x = x + 2√x, viết được tử x + 2√x trên mẫu x - 4. Ý 2 (0,50 điểm): Thực hiện phép chia: nhân nghịch đảo với (x - 4)/(√x + 2). Ý 3 (0,25 điểm): Rút gọn nhân tử chung: (x + 2√x)/(√x + 2) = √x(√x + 2)/(√x + 2) = √x. LƯU Ý: Quên điều kiện x > 0, x ≠ 4 trừ 0,25 điểm; quy đồng sai dấu hoặc rút gọn sai mẫu trừ 0,50 điểm; nếu không xét ĐKXĐ nhưng vẫn ra đúng √x cho tối đa 1,00 điểm; kết luận thiếu \"P = √x với x > 0, x ≠ 4\" trừ 0,25 điểm."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "400 sản phẩm và 300 sản phẩm",
+            "Tổ I: 400, Tổ II: 300",
+            "x=400, y=300",
+            "400; 300",
+            "400 và 300",
+            "400 sản phẩm, 300 sản phẩm"
+          ],
+          "description": "Ý 1 (0,50 điểm): Gọi x, y lần lượt là số sản phẩm tổ I, tổ II phải sản xuất theo kế hoạch; đặt điều kiện x, y ∈ N*, x, y < 700. Ý 2 (0,50 điểm): Lập phương trình kế hoạch: x + y = 700. Ý 3 (0,50 điểm): Lập đúng biểu thức vượt mức: tổ I 1,15x; tổ II 1,20y và phương trình thực tế 1,15x + 1,20y = 820. Ý 4 (0,75 điểm): Giải hệ đúng: y = 300, x = 400, có kiểm tra điều kiện. Ý 5 (0,25 điểm): Kết luận đúng: tổ I 400 sản phẩm; tổ II 300 sản phẩm. Phương pháp tương đương: học sinh có thể đặt ẩn và giải bằng hệ hai phương trình hoặc lập phương trình một ẩn đều được điểm tương ứng. LƯU Ý: Đặt ẩn thiếu đơn vị hoặc thiếu điều kiện trừ 0,25 điểm; biểu thức vượt mức viết sai 15% thành 0,15x hoặc 20% thành 0,20y thì phần lập phương trình thực tế không có điểm; giải đúng nhưng không đối chiếu điều kiện trừ 0,25 điểm; thiếu kết luận trừ 0,25 điểm; đổi tên hai tổ nhưng kết luận ngược thứ tự bài yêu cầu trừ 0,25 điểm."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "C = 30°",
+            "C = 30",
+            "AB = 4 cm",
+            "AC = 4\\sqrt{3} cm",
+            "AC ≈ 6,93 cm",
+            "AH = 2\\sqrt{3} cm",
+            "AH ≈ 3,46 cm",
+            "AB = 4; AC = 4√3; AH = 2√3",
+            "4; 4√3; 2√3"
+          ],
+          "description": "Ý 1 (0,25 điểm): Tính đúng C = 90° - 60° = 30°. Ý 2 (0,50 điểm): Tính AB = BC·cosB = 8·cos60° = 8·1/2 = 4 cm. Ý 3 (0,50 điểm): Tính AC = BC·sinB = 8·sin60° = 8·√3/2 = 4√3 cm. Ý 4 (0,25 điểm): Tính AH bằng hệ thức AB·AC = AH·BC hoặc 1/AH² = 1/AB² + 1/AC²: AH = 4·4√3/8 = 2√3 cm. Có thể dùng hệ thức lượng hoặc công thức cạnh-góc đều chấp nhận. LƯU Ý: Không ghi đơn vị cm ở mỗi kết quả trừ 0,10–0,25 điểm; viết AC hoặc AH dưới dạng thập phân không chính xác tuyệt đối chỉ cho tối đa 0,25 điểm ý đó; không vẽ hình hoặc xác định sai điểm H thì phần hệ thức AH không cho điểm tối đa; tính C sai nhưng các cạnh dùng kết quả C sai để tính tiếp thì xem như không cho điểm phần liên quan."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "ADHE là hình chữ nhật",
+            "DE = AH",
+            "DE = AH = 2\\sqrt{3} cm",
+            "DE = AH = 2√3 cm",
+            "tứ giác ADHE có ba góc vuông"
+          ],
+          "description": "Ý 1 (0,50 điểm): Chứng minh tứ giác ADHE có DAE = 90°, ADH = 90°, AEH = 90°. Ý 2 (0,25 điểm): Kết luận tứ giác ADHE có ba góc vuông nên là hình chữ nhật. Ý 3 (0,25 điểm): Trong hình chữ nhật, hai đường chéo bằng nhau nên DE = AH. Có thể chứng minh bằng hình bình hành có một góc vuông hoặc tứ giác có ba góc vuông. LƯU Ý: Nêu thiếu một trong ba góc vuông trừ 0,25 điểm; kết luận hình chữ nhật không nêu căn cứ trừ 0,25 điểm; chứng minh DE = AH mà không nêu tính chất đường chéo hình chữ nhật trừ 0,25 điểm."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "6 cm",
+          "2": "5 cm",
+          "3": "8 cm",
+          "4": "4 cm",
+          "5": "0,6",
+          "6": "4",
+          "7": "45°",
+          "8": "3 m",
+          "9": "(5; 3)",
+          "10": "7"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "x = 3; y = 1",
+            "x=3, y=1",
+            "3; 1",
+            "(3; 1)"
+          ],
+          "description": "Ý 1 (0,50 điểm): Cộng từng vế hai phương trình: (3x + y) + (2x - y) = 10 + 5 ⇔ 5x = 15 ⇔ x = 3. Ý 2 (0,50 điểm): Thay x = 3 vào phương trình thứ nhất: 3·3 + y = 10 ⇔ y = 10 - 9 = 1. Ý 3 (0,25 điểm): Kết luận hệ có nghiệm duy nhất (x; y) = (3; 1). Học sinh có thể dùng phương pháp cộng đại số hoặc phương pháp thế. LƯU Ý: Thiếu kết luận nghiệm trừ 0,25 điểm; thay x tìm y sai thì phần kết luận không có điểm; không ghi nghiệm dạng cặp (x; y) trừ 0,10–0,25 điểm tùy mức độ; tính sai x do cộng đại số thì chỉ cho điểm tối đa 0,25 nếu có phép cộng cơ bản đúng hướng."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\sqrt{x}",
+            "căn x",
+            "P = \\sqrt{x}",
+            "√x",
+            "sqrt(x)"
+          ],
+          "description": "Ý 1 (0,50 điểm): Phân tích x - 9 = (√x - 3)(√x + 3); quy đồng trong ngoặc: √x(√x - 3) + 6√x = x - 3√x + 6√x = x + 3√x, viết được tử x + 3√x trên mẫu x - 9. Ý 2 (0,50 điểm): Thực hiện phép chia: nhân nghịch đảo với (x - 9)/(√x + 3). Ý 3 (0,25 điểm): Rút gọn nhân tử chung: (x + 3√x)/(√x + 3) = √x(√x + 3)/(√x + 3) = √x. LƯU Ý: Quên điều kiện x > 0, x ≠ 9 trừ 0,25 điểm; quy đồng sai dấu hoặc rút gọn sai mẫu trừ 0,50 điểm; nếu không xét ĐKXĐ nhưng rút gọn đúng √x cho tối đa 1,00 điểm; kết luận thiếu \"P = √x với x > 0, x ≠ 9\" trừ 0,25 điểm."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "500 áo len và 300 áo len",
+            "Tổ I: 500, Tổ II: 300",
+            "x=500, y=300",
+            "500; 300",
+            "500 và 300",
+            "500 chiếc áo len, 300 chiếc áo len"
+          ],
+          "description": "Ý 1 (0,50 điểm): Gọi x, y lần lượt là số áo len tổ I, tổ II dự định dệt theo kế hoạch; đặt điều kiện x, y ∈ N*, x, y < 800. Ý 2 (0,50 điểm): Lập phương trình kế hoạch: x + y = 800. Ý 3 (0,50 điểm): Lập đúng biểu thức vượt mức: tổ I 1,20x; tổ II 1,15y và phương trình thực tế 1,20x + 1,15y = 945. Ý 4 (0,75 điểm): Giải hệ đúng: x = 500, y = 300, có kiểm tra điều kiện. Ý 5 (0,25 điểm): Kết luận đúng: tổ I dệt 500 chiếc áo len; tổ II dệt 300 chiếc áo len. Phương pháp tương đương: học sinh có thể đặt ẩn và giải bằng hệ hai phương trình hoặc lập phương trình một ẩn. LƯU Ý: Đặt ẩn thiếu đơn vị hoặc thiếu điều kiện trừ 0,25 điểm; biểu thức vượt mức viết sai 20% thành 0,20x hoặc 15% thành 0,15y thì phần lập phương trình thực tế không có điểm; giải đúng nhưng không đối chiếu điều kiện trừ 0,25 điểm; thiếu kết luận trừ 0,25 điểm; kết luận nhầm tổ I, tổ II trừ 0,25 điểm."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "C = 60°",
+            "C = 60",
+            "AC = 5 cm",
+            "AB = 5\\sqrt{3} cm",
+            "AB ≈ 8,66 cm",
+            "AH = \\dfrac{5\\sqrt{3}}{2} cm",
+            "AH = 5√3/2 cm",
+            "AH ≈ 4,33 cm",
+            "AC = 5; AB = 5√3; AH = 5√3/2",
+            "5; 5√3; 5√3/2"
+          ],
+          "description": "Ý 1 (0,25 điểm): Tính đúng C = 90° - 30° = 60°. Ý 2 (0,50 điểm): Tính AC = BC·sinB = 10·sin30° = 10·1/2 = 5 cm. Ý 3 (0,50 điểm): Tính AB = BC·cosB = 10·cos30° = 10·√3/2 = 5√3 cm. Ý 4 (0,25 điểm): Tính AH bằng hệ thức AB·AC = AH·BC hoặc 1/AH² = 1/AB² + 1/AC²: AH = 5√3·5/10 = (5√3)/2 cm. Có thể dùng hệ thức lượng hoặc công thức cạnh-góc đều chấp nhận. LƯU Ý: Không ghi đơn vị cm ở mỗi kết quả trừ 0,10–0,25 điểm; viết AH dạng thập phân không chính xác tuyệt đối hoặc không rút gọn phân số chỉ cho tối đa 0,25 điểm ý đó; không vẽ hình hoặc xác định sai điểm H thì phần hệ thức AH không cho điểm tối đa; tính C sai nhưng các cạnh dùng kết quả C sai để tính tiếp thì xem như không cho điểm phần liên quan."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "AD·AB = AE·AC",
+            "AD . AB = AE . AC",
+            "AD·AB = AE·AC = AH^2",
+            "AD.AB = AH^2 và AE.AC = AH^2"
+          ],
+          "description": "Ý 1 (0,50 điểm): Trong tam giác ABH vuông tại H, đường cao HD, áp dụng hệ thức lượng: AD·AB = AH². Ý 2 (0,25 điểm): Trong tam giác ACH vuông tại H, đường cao HE, áp dụng hệ thức lượng: AE·AC = AH². Ý 3 (0,25 điểm): Suy ra AD·AB = AE·AC = AH² (đpcm). Có thể chứng minh bằng tam giác đồng dạng hoặc hệ thức lượng. LƯU Ý: Viết sai hệ thức cho tam giác ABH hoặc ACH trừ 0,50 điểm; thiếu luận cứ trung gian AH² trừ 0,25–0,50 điểm; nêu đúng hai hệ thức nhưng không suy ra kết luận rõ ràng trừ 0,25 điểm."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "8 cm",
+          "2": "3 cm",
+          "3": "5 cm",
+          "4": "5 cm",
+          "5": "5/13",
+          "6": "1",
+          "7": "45°",
+          "8": "2,5 m",
+          "9": "(5; 4)",
+          "10": "8"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "x = 3; y = 1",
+            "x=3, y=1",
+            "3; 1",
+            "(3; 1)"
+          ],
+          "description": "Ý 1 (0,50 điểm): Cộng từng vế hai phương trình: (2x - y) + (x + y) = 5 + 4 ⇔ 3x = 9 ⇔ x = 3. Ý 2 (0,50 điểm): Thay x = 3 vào phương trình thứ hai: 3 + y = 4 ⇔ y = 1. Ý 3 (0,25 điểm): Kết luận hệ có nghiệm duy nhất (x; y) = (3; 1). Học sinh có thể dùng phương pháp cộng đại số hoặc phương pháp thế. LƯU Ý: Thiếu kết luận nghiệm trừ 0,25 điểm; thay x tìm y sai thì phần kết luận không có điểm; không ghi nghiệm dạng cặp (x; y) trừ 0,10–0,25 điểm tùy mức độ; tính sai x do cộng đại số thì chỉ cho điểm tối đa 0,25 nếu có phép cộng cơ bản đúng hướng."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\sqrt{x}",
+            "căn x",
+            "P = \\sqrt{x}",
+            "√x",
+            "sqrt(x)"
+          ],
+          "description": "Ý 1 (0,50 điểm): Phân tích x - 1 = (√x - 1)(√x + 1); quy đồng trong ngoặc: √x(√x - 1) + 2√x = x - √x + 2√x = x + √x, viết được tử x + √x trên mẫu x - 1. Ý 2 (0,50 điểm): Thực hiện phép chia: nhân nghịch đảo với (x - 1)/(√x + 1). Ý 3 (0,25 điểm): Rút gọn nhân tử chung: (x + √x)/(√x + 1) = √x(√x + 1)/(√x + 1) = √x. LƯU Ý: Quên điều kiện x > 0, x ≠ 1 trừ 0,25 điểm; quy đồng sai dấu hoặc rút gọn sai mẫu trừ 0,50 điểm; nếu không xét ĐKXĐ nhưng rút gọn đúng √x cho tối đa 1,00 điểm; kết luận thiếu \"P = √x với x > 0, x ≠ 1\" trừ 0,25 điểm."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "300 chi tiết máy và 300 chi tiết máy",
+            "mỗi xưởng: 300 chi tiết máy",
+            "x=300, y=300",
+            "300; 300",
+            "300 và 300",
+            "Xưởng I: 300, Xưởng II: 300"
+          ],
+          "description": "Ý 1 (0,50 điểm): Gọi x, y lần lượt là số chi tiết máy xưởng I, xưởng II phải đúc theo kế hoạch; đặt điều kiện x, y ∈ N*, x, y < 600. Ý 2 (0,50 điểm): Lập phương trình kế hoạch: x + y = 600. Ý 3 (0,50 điểm): Lập đúng biểu thức vượt mức: xưởng I 1,10x; xưởng II 1,15y và phương trình thực tế 1,10x + 1,15y = 675. Ý 4 (0,75 điểm): Giải hệ đúng: y = 300, x = 300, có kiểm tra điều kiện. Ý 5 (0,25 điểm): Kết luận đúng: theo kế hoạch, mỗi xưởng phải đúc 300 chi tiết máy. Phương pháp tương đương: học sinh có thể đặt ẩn và giải bằng hệ hai phương trình hoặc lập phương trình một ẩn. LƯU Ý: Đặt ẩn thiếu đơn vị hoặc thiếu điều kiện trừ 0,25 điểm; biểu thức vượt mức viết sai 10% thành 0,10x hoặc 15% thành 0,15y thì phần lập phương trình thực tế không có điểm; giải đúng nhưng không đối chiếu điều kiện trừ 0,25 điểm; thiếu kết luận trừ 0,25 điểm; kết luận chỉ nêu một xưởng trừ 0,25 điểm."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "C = 30°",
+            "C = 30",
+            "AB = 6 cm",
+            "AC = 6\\sqrt{3} cm",
+            "AC ≈ 10,39 cm",
+            "AH = 3\\sqrt{3} cm",
+            "AH ≈ 5,20 cm",
+            "AB = 6; AC = 6√3; AH = 3√3",
+            "6; 6√3; 3√3"
+          ],
+          "description": "Ý 1 (0,25 điểm): Tính đúng C = 90° - 60° = 30°. Ý 2 (0,50 điểm): Tính AB = BC·cosB = 12·cos60° = 12·1/2 = 6 cm. Ý 3 (0,50 điểm): Tính AC = BC·sinB = 12·sin60° = 12·√3/2 = 6√3 cm. Ý 4 (0,25 điểm): Tính AH bằng hệ thức AB·AC = AH·BC hoặc 1/AH² = 1/AB² + 1/AC²: AH = 6·6√3/12 = 3√3 cm. Có thể dùng hệ thức lượng hoặc công thức cạnh-góc đều chấp nhận. LƯU Ý: Không ghi đơn vị cm ở mỗi kết quả trừ 0,10–0,25 điểm; viết AC hoặc AH dưới dạng thập phân không chính xác tuyệt đối chỉ cho tối đa 0,25 điểm ý đó; không vẽ hình hoặc xác định sai điểm H thì phần hệ thức AH không cho điểm tối đa; tính C sai nhưng các cạnh dùng kết quả C sai để tính tiếp thì xem như không cho điểm phần liên quan."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "ADHE là hình chữ nhật",
+            "DE = AH",
+            "DE = AH = 3\\sqrt{3} cm",
+            "DE = AH = 3√3 cm",
+            "tứ giác ADHE có ba góc vuông"
+          ],
+          "description": "Ý 1 (0,50 điểm): Chứng minh tứ giác ADHE có DAE = 90°, ADH = 90°, AEH = 90°. Ý 2 (0,25 điểm): Kết luận tứ giác ADHE có ba góc vuông nên là hình chữ nhật. Ý 3 (0,25 điểm): Trong hình chữ nhật, hai đường chéo bằng nhau nên DE = AH. Có thể chứng minh bằng hình bình hành có một góc vuông hoặc tứ giác có ba góc vuông. LƯU Ý: Nêu thiếu một trong ba góc vuông trừ 0,25 điểm; kết luận hình chữ nhật không nêu căn cứ trừ 0,25 điểm; chứng minh DE = AH mà không nêu tính chất đường chéo hình chữ nhật trừ 0,25 điểm."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "7 cm",
+          "2": "7 cm",
+          "3": "9 cm",
+          "4": "2 cm",
+          "5": "12/13",
+          "6": "2",
+          "7": "45°",
+          "8": "4 m",
+          "9": "(5; 1)",
+          "10": "9"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 5/2)",
+            "(3; 2,5)",
+            "x = 3; y = 5/2",
+            "x=3, y=2.5",
+            "x = 3, y = 2,5",
+            "3; 5/2",
+            "3; 2,5",
+            "(3; 2,5)"
+          ],
+          "description": "Ý 1 (0,50 điểm): Cộng từng vế hai phương trình: (x + 2y) + (3x - 2y) = 8 + 4 ⇔ 4x = 12 ⇔ x = 3. Ý 2 (0,50 điểm): Thay x = 3 vào phương trình thứ nhất: 3 + 2y = 8 ⇔ 2y = 5 ⇔ y = 5/2 = 2,5. Ý 3 (0,25 điểm): Kết luận hệ có nghiệm duy nhất (x; y) = (3; 5/2) hay (3; 2,5). Học sinh có thể dùng phương pháp cộng đại số hoặc phương pháp thế. LƯU Ý AN TOÀN CHẤM: Đáp án gốc ghi y = 2 là sai số học; bước 2y = 5 bắt buộc y = 5/2 = 2,5. Chấm đúng cho học sinh ghi y = 2,5 hoặc y = 5/2. LƯU Ý: Thiếu kết luận nghiệm trừ 0,25 điểm; thay x tìm y sai (y = 2) là lỗi số học ở Ý 2, chỉ cho tối đa 0,50 điểm; không ghi nghiệm dạng cặp (x; y) trừ 0,10–0,25 điểm tùy mức độ; tính sai x do cộng đại số thì chỉ cho điểm tối đa 0,25 nếu có phép cộng cơ bản đúng hướng."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\sqrt{x}",
+            "căn x",
+            "P = \\sqrt{x}",
+            "√x",
+            "sqrt(x)"
+          ],
+          "description": "Ý 1 (0,50 điểm): Phân tích x - 16 = (√x - 4)(√x + 4); quy đồng trong ngoặc: √x(√x - 4) + 8√x = x - 4√x + 8√x = x + 4√x, viết được tử x + 4√x trên mẫu x - 16. Ý 2 (0,50 điểm): Thực hiện phép chia: nhân nghịch đảo với (x - 16)/(√x + 4). Ý 3 (0,25 điểm): Rút gọn nhân tử chung: (x + 4√x)/(√x + 4) = √x(√x + 4)/(√x + 4) = √x. LƯU Ý: Quên điều kiện x > 0, x ≠ 16 trừ 0,25 điểm; quy đồng sai dấu hoặc rút gọn sai mẫu trừ 0,50 điểm; nếu không xét ĐKXĐ nhưng rút gọn đúng √x cho tối đa 1,00 điểm; kết luận thiếu \"P = √x với x > 0, x ≠ 16\" trừ 0,25 điểm."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "200 kg và 300 kg",
+            "Lớp 9A: 200 kg, Lớp 9B: 300 kg",
+            "x=200, y=300",
+            "200; 300",
+            "200 và 300",
+            "200 kg giấy vụn, 300 kg giấy vụn"
+          ],
+          "description": "Ý 1 (0,50 điểm): Gọi x, y lần lượt là số ki-lô-gam giấy vụn lớp 9A, 9B thu gom theo kế hoạch; đặt điều kiện x, y ∈ N*, x, y < 500. Ý 2 (0,50 điểm): Lập phương trình kế hoạch: x + y = 500. Ý 3 (0,50 điểm): Lập đúng biểu thức vượt mức: lớp 9A 1,15x; lớp 9B 1,10y và phương trình thực tế 1,15x + 1,10y = 560. Ý 4 (0,75 điểm): Giải hệ đúng: x = 200, y = 300, có kiểm tra điều kiện. Ý 5 (0,25 điểm): Kết luận đúng: lớp 9A thu gom 200 kg; lớp 9B thu gom 300 kg. Phương pháp tương đương: học sinh có thể đặt ẩn và giải bằng hệ hai phương trình hoặc lập phương trình một ẩn. LƯU Ý: Đặt ẩn thiếu đơn vị hoặc thiếu điều kiện trừ 0,25 điểm; biểu thức vượt mức viết sai 15% thành 0,15x hoặc 10% thành 0,10y thì phần lập phương trình thực tế không có điểm; giải đúng nhưng không đối chiếu điều kiện trừ 0,25 điểm; thiếu kết luận trừ 0,25 điểm; kết luận nhầm lớp 9A, 9B trừ 0,25 điểm."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "C = 60°",
+            "C = 60",
+            "AC = 7 cm",
+            "AB = 7\\sqrt{3} cm",
+            "AB ≈ 12,12 cm",
+            "AH = \\dfrac{7\\sqrt{3}}{2} cm",
+            "AH = 7√3/2 cm",
+            "AH ≈ 6,06 cm",
+            "AC = 7; AB = 7√3; AH = 7√3/2",
+            "7; 7√3; 7√3/2"
+          ],
+          "description": "Ý 1 (0,25 điểm): Tính đúng C = 90° - 30° = 60°. Ý 2 (0,50 điểm): Tính AC = BC·sinB = 14·sin30° = 14·1/2 = 7 cm. Ý 3 (0,50 điểm): Tính AB = BC·cosB = 14·cos30° = 14·√3/2 = 7√3 cm. Ý 4 (0,25 điểm): Tính AH bằng hệ thức AB·AC = AH·BC hoặc 1/AH² = 1/AB² + 1/AC²: AH = 7√3·7/14 = (7√3)/2 cm. Có thể dùng hệ thức lượng hoặc công thức cạnh-góc đều chấp nhận. LƯU Ý: Không ghi đơn vị cm ở mỗi kết quả trừ 0,10–0,25 điểm; viết AH dạng thập phân không chính xác tuyệt đối hoặc không rút gọn phân số chỉ cho tối đa 0,25 điểm ý đó; không vẽ hình hoặc xác định sai điểm H thì phần hệ thức AH không cho điểm tối đa; tính C sai nhưng các cạnh dùng kết quả C sai để tính tiếp thì xem như không cho điểm phần liên quan."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "AD·AB = AE·AC",
+            "AD . AB = AE . AC",
+            "AD·AB = AE·AC = AH^2",
+            "AD.AB = AH^2 và AE.AC = AH^2"
+          ],
+          "description": "Ý 1 (0,50 điểm): Trong tam giác ABH vuông tại H, đường cao HD, áp dụng hệ thức lượng: AD·AB = AH². Ý 2 (0,25 điểm): Trong tam giác ACH vuông tại H, đường cao HE, áp dụng hệ thức lượng: AE·AC = AH². Ý 3 (0,25 điểm): Suy ra AD·AB = AE·AC = AH² (đpcm). Có thể chứng minh bằng tam giác đồng dạng hoặc hệ thức lượng. LƯU Ý: Viết sai hệ thức cho tam giác ABH hoặc ACH trừ 0,50 điểm; thiếu luận cứ trung gian AH² trừ 0,25–0,50 điểm; nêu đúng hai hệ thức nhưng không suy ra kết luận rõ ràng trừ 0,25 điểm."
+        }
+      }
+    }
+  }
+}

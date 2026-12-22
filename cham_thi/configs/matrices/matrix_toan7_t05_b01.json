@@ -1,0 +1,560 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "Bài 7: Tập hợp các số thực. Giá trị tuyệt đối của một số thực",
+    "period": "Tuần 05 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_05_Buoi_01.tex",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "1": {
+        "A": [
+          1.05,
+          7.6
+        ],
+        "B": [
+          6.0,
+          7.6
+        ],
+        "C": [
+          10.95,
+          7.6
+        ],
+        "D": [
+          15.9,
+          7.6
+        ]
+      },
+      "2": {
+        "A": [
+          1.05,
+          8.75
+        ],
+        "B": [
+          6.0,
+          8.75
+        ],
+        "C": [
+          10.95,
+          8.75
+        ],
+        "D": [
+          15.9,
+          8.75
+        ]
+      },
+      "3": {
+        "A": [
+          1.05,
+          9.9
+        ],
+        "B": [
+          6.0,
+          9.9
+        ],
+        "C": [
+          10.95,
+          9.9
+        ],
+        "D": [
+          15.9,
+          9.9
+        ]
+      },
+      "4": {
+        "A": [
+          1.05,
+          11.05
+        ],
+        "B": [
+          6.0,
+          11.05
+        ],
+        "C": [
+          10.95,
+          11.05
+        ],
+        "D": [
+          15.9,
+          11.05
+        ]
+      },
+      "5": {
+        "A": [
+          1.05,
+          12.2
+        ],
+        "B": [
+          6.0,
+          12.2
+        ],
+        "C": [
+          10.95,
+          12.2
+        ],
+        "D": [
+          15.9,
+          12.2
+        ]
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "D",
+          "2": "A",
+          "3": "B",
+          "4": "C",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.5,
+          "results": [
+            "3/4",
+            "0.75"
+          ],
+          "description": "Ý 1 (0.25đ): Tính đúng căn bậc hai và giá trị tuyệt đối: \\sqrt{16/25} = 4/5 (hoặc 0.8); |-0.8| = 0.8. Ý 2 (0.25đ): Thực hiện phép tính 0.8 - 0.8 + 0.75 = 0.75 (hoặc 3/4)."
+        },
+        "câu_2b": {
+          "max_score": 0.5,
+          "results": [
+            "12/5",
+            "2.4"
+          ],
+          "description": "Ý 1 (0.25đ): Tính |-2.4| = 2.4 và áp dụng tính chất phân phối: 2.4 * (13/17 + 4/17). Ý 2 (0.25đ): Tính trong ngoặc bằng 1 và kết luận kết quả bằng 2.4 (hoặc 12/5)."
+        },
+        "câu_2c": {
+          "max_score": 0.75,
+          "results": [
+            "3/10",
+            "0.3"
+          ],
+          "description": "Ý 1 (0.25đ): Tính lũy thừa và căn bậc hai: (-1/2)^2 = 1/4 (hoặc 0.25); \\sqrt{0.09} = 0.3. Ý 2 (0.25đ): Tính giá trị tuyệt đối: |5/4 - 1| = |1/4| = 0.25. Ý 3 (0.25đ): Thực hiện phép cộng trừ: 0.25 + 0.3 - 0.25 = 0.3 (hoặc 3/10)."
+        },
+        "câu_2d": {
+          "max_score": 0.75,
+          "results": [
+            "2",
+            2
+          ],
+          "description": "Ý 1 (0.25đ): Tính giá trị tuyệt đối và phép trừ trong ngoặc tròn: 0.75 - |-1/2| = 3/4 - 1/2 = 1/4. Ý 2 (0.25đ): Tính phép trừ trong ngoặc vuông: 2/3 - 1/4 = 5/12. Ý 3 (0.25đ): Thực hiện phép chia: 5/6 : 5/12 = 5/6 * 12/5 = 2."
+        },
+        "câu_3a": {
+          "max_score": 0.5,
+          "results": [
+            "5/4; -5/4",
+            "1.25; -1.25",
+            "x = 5/4 hoặc x = -5/4",
+            "\\pm 5/4",
+            "5/4 và -5/4"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế tìm được |x| = 1/2 + 3/4 = 5/4. Ý 2 (0.25đ): Suy ra 2 trường hợp x = 5/4 hoặc x = -5/4. Lưu ý: Học sinh chỉ tìm được 1 nghiệm dương thì chỉ cho 0.25đ toàn bài."
+        },
+        "câu_3b": {
+          "max_score": 0.5,
+          "results": [
+            "5/4; -1/4",
+            "1.25; -0.25",
+            "x = 5/4 hoặc x = -1/4",
+            "5/4 và -1/4"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp x - 1/2 = 3/4 hoặc x - 1/2 = -3/4. Ý 2 (0.25đ): Giải đúng x = 5/4 hoặc x = -1/4. Lưu ý: Thiếu 1 trong 2 trường hợp trừ 0.25đ."
+        },
+        "câu_3c": {
+          "max_score": 0.75,
+          "results": [
+            "1/3; -1",
+            "x = 1/3 hoặc x = -1",
+            "1/3 và -1"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế và chia 2 tìm được |x + 1/3| = (5/6 + 1/2) : 2 = 2/3. Ý 2 (0.25đ): Chia 2 trường hợp x + 1/3 = 2/3 hoặc x + 1/3 = -2/3. Ý 3 (0.25đ): Giải ra x = 1/3 hoặc x = -1."
+        },
+        "câu_3d": {
+          "max_score": 0.75,
+          "results": [
+            "1/2; -3/10",
+            "0.5; -0.3",
+            "x = 1/2 hoặc x = -3/10",
+            "1/2 và -3/10"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp 2x - 1/5 = 4/5 hoặc 2x - 1/5 = -4/5. Ý 2 (0.25đ): Giải 2x = 1 hoặc 2x = -3/5. Ý 3 (0.25đ): Tìm được x = 1/2 hoặc x = -3/10."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "A2 = 120^\\circ; A3 = 60^\\circ",
+            "120; 60",
+            "120^\\circ; 60^\\circ"
+          ],
+          "description": "Ý 1 (0.75đ): Lập luận góc A1 và A2 kề bù nên A1 + A2 = 180^\\circ => A2 = 180^\\circ - 60^\\circ = 120^\\circ. Ý 2 (0.5đ): Lập luận góc A1 và A3 đối đỉnh nên A3 = A1 = 60^\\circ. Lưu ý: Học sinh không ghi lý do (kề bù, đối đỉnh) trừ 0.25đ mỗi ý. Quên ký hiệu độ trừ 0.25đ toàn bài."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "B3 = 60^\\circ; B1 = 60^\\circ",
+            "60; 60",
+            "60^\\circ; 60^\\circ"
+          ],
+          "description": "Ý 1 (0.75đ): Lập luận vì a // b nên góc B3 = góc A3 = 60^\\circ (hai góc đồng vị). Ý 2 (0.5đ): Lập luận vì a // b nên góc B1 = góc A1 = 60^\\circ (hai góc đồng vị). (Học sinh có thể dùng so le trong, so le ngoài, đối đỉnh để tính gián tiếp vẫn cho điểm tối đa nếu lập luận đúng). Lưu ý: Không nêu a // b trước khi suy ra góc bằng nhau trừ 0.25đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "B",
+          "3": "B",
+          "4": "B",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.5,
+          "results": [
+            "2/5",
+            "0.4"
+          ],
+          "description": "Ý 1 (0.25đ): Tính đúng căn bậc hai và giá trị tuyệt đối: \\sqrt{9/16} = 3/4 (hoặc 0.75); |-0.75| = 0.75. Ý 2 (0.25đ): Thực hiện phép tính 0.75 - 0.75 + 0.4 = 0.4 (hoặc 2/5)."
+        },
+        "câu_2b": {
+          "max_score": 0.5,
+          "results": [
+            "18/5",
+            "3.6"
+          ],
+          "description": "Ý 1 (0.25đ): Tính |-3.6| = 3.6 và áp dụng tính chất phân phối: 3.6 * (11/15 + 4/15). Ý 2 (0.25đ): Tính trong ngoặc bằng 1 và kết luận kết quả bằng 3.6 (hoặc 18/5)."
+        },
+        "câu_2c": {
+          "max_score": 0.75,
+          "results": [
+            "2/5",
+            "0.4"
+          ],
+          "description": "Ý 1 (0.25đ): Tính lũy thừa và căn bậc hai: (-1/2)^2 = 1/4 (hoặc 0.25); \\sqrt{0.16} = 0.4. Ý 2 (0.25đ): Tính giá trị tuyệt đối: |3/4 - 1/2| = |1/4| = 0.25. Ý 3 (0.25đ): Thực hiện phép cộng trừ: 0.25 + 0.4 - 0.25 = 0.4 (hoặc 2/5)."
+        },
+        "câu_2d": {
+          "max_score": 0.75,
+          "results": [
+            "1",
+            1
+          ],
+          "description": "Ý 1 (0.25đ): Tính giá trị tuyệt đối và phép trừ trong ngoặc tròn: 0.5 - |-1/3| = 1/2 - 1/3 = 1/6. Ý 2 (0.25đ): Tính phép trừ trong ngoặc vuông: 3/4 - 1/6 = 7/12. Ý 3 (0.25đ): Thực hiện phép chia: 7/12 : 7/12 = 1."
+        },
+        "câu_3a": {
+          "max_score": 0.5,
+          "results": [
+            "5/6; -5/6",
+            "x = 5/6 hoặc x = -5/6",
+            "\\pm 5/6",
+            "5/6 và -5/6"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế tìm được |x| = 1/6 + 2/3 = 5/6. Ý 2 (0.25đ): Suy ra 2 trường hợp x = 5/6 hoặc x = -5/6. Lưu ý: Học sinh chỉ tìm được 1 nghiệm dương thì chỉ cho 0.25đ toàn bài."
+        },
+        "câu_3b": {
+          "max_score": 0.5,
+          "results": [
+            "1; -1/3",
+            "x = 1 hoặc x = -1/3",
+            "1 và -1/3"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp x - 1/3 = 2/3 hoặc x - 1/3 = -2/3. Ý 2 (0.25đ): Giải đúng x = 1 hoặc x = -1/3. Lưu ý: Thiếu 1 trong 2 trường hợp trừ 0.25đ."
+        },
+        "câu_3c": {
+          "max_score": 0.75,
+          "results": [
+            "1/4; -3/4",
+            "0.25; -0.75",
+            "x = 1/4 hoặc x = -3/4",
+            "1/4 và -3/4"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế và chia 3 tìm được |x + 1/4| = (1 + 1/2) : 3 = 1/2. Ý 2 (0.25đ): Chia 2 trường hợp x + 1/4 = 1/2 hoặc x + 1/4 = -1/2. Ý 3 (0.25đ): Giải ra x = 1/4 hoặc x = -3/4."
+        },
+        "câu_3d": {
+          "max_score": 0.75,
+          "results": [
+            "1; -2/3",
+            "x = 1 hoặc x = -2/3",
+            "1 và -2/3"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp 2x - 1/3 = 5/3 hoặc 2x - 1/3 = -5/3. Ý 2 (0.25đ): Giải 2x = 2 hoặc 2x = -4/3. Ý 3 (0.25đ): Tìm được x = 1 hoặc x = -2/3."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "A1 = 70^\\circ; A4 = 110^\\circ",
+            "70; 110",
+            "70^\\circ; 110^\\circ"
+          ],
+          "description": "Ý 1 (0.75đ): Lập luận góc A1 và A2 kề bù nên A1 + A2 = 180^\\circ => A1 = 180^\\circ - 110^\\circ = 70^\\circ. Ý 2 (0.5đ): Lập luận góc A2 và A4 đối đỉnh nên A4 = A2 = 110^\\circ. Lưu ý: Học sinh không ghi lý do (kề bù, đối đỉnh) trừ 0.25đ mỗi ý. Quên ký hiệu độ trừ 0.25đ toàn bài."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "B4 = 110^\\circ; B2 = 110^\\circ",
+            "110; 110",
+            "110^\\circ; 110^\\circ"
+          ],
+          "description": "Ý 1 (0.75đ): Lập luận vì a // b nên góc B4 = góc A4 = 110^\\circ (hai góc đồng vị). Ý 2 (0.5đ): Lập luận vì a // b nên góc B2 = góc A2 = 110^\\circ (hai góc đồng vị). (Học sinh có thể dùng so le trong, so le ngoài, đối đỉnh để tính gián tiếp vẫn cho điểm tối đa nếu lập luận đúng). Lưu ý: Không nêu a // b trước khi suy ra góc bằng nhau trừ 0.25đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "C",
+          "3": "C",
+          "4": "B",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.5,
+          "results": [
+            "3/5",
+            "0.6"
+          ],
+          "description": "Ý 1 (0.25đ): Tính đúng căn bậc hai và giá trị tuyệt đối: \\sqrt{49/100} = 7/10 (hoặc 0.7); |-0.7| = 0.7. Ý 2 (0.25đ): Thực hiện phép tính 0.7 - 0.7 + 0.6 = 0.6 (hoặc 3/5)."
+        },
+        "câu_2b": {
+          "max_score": 0.5,
+          "results": [
+            "9/2",
+            "4.5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính |-4.5| = 4.5 và áp dụng tính chất phân phối: 4.5 * (7/19 + 12/19). Ý 2 (0.25đ): Tính trong ngoặc bằng 1 và kết luận kết quả bằng 4.5 (hoặc 9/2)."
+        },
+        "câu_2c": {
+          "max_score": 0.75,
+          "results": [
+            "1/2",
+            "0.5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính lũy thừa và căn bậc hai: (-1/2)^2 = 1/4 (hoặc 0.25); \\sqrt{0.25} = 0.5. Ý 2 (0.25đ): Tính giá trị tuyệt đối: |7/4 - 1.5| = |1.75 - 1.5| = 0.25. Ý 3 (0.25đ): Thực hiện phép cộng trừ: 0.25 + 0.5 - 0.25 = 0.5 (hoặc 1/2)."
+        },
+        "câu_2d": {
+          "max_score": 0.75,
+          "results": [
+            "9/4",
+            "2.25"
+          ],
+          "description": "Ý 1 (0.25đ): Tính giá trị tuyệt đối và phép trừ trong ngoặc tròn: 0.8 - |-3/10| = 4/5 - 3/10 = 1/2. Ý 2 (0.25đ): Tính phép trừ trong ngoặc vuông: 5/6 - 1/2 = 1/3. Ý 3 (0.25đ): Thực hiện phép chia: 3/4 : 1/3 = 3/4 * 3 = 9/4."
+        },
+        "câu_3a": {
+          "max_score": 0.5,
+          "results": [
+            "9/10; -9/10",
+            "0.9; -0.9",
+            "x = 9/10 hoặc x = -9/10",
+            "\\pm 9/10",
+            "9/10 và -9/10"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế tìm được |x| = 2/5 + 1/2 = 9/10. Ý 2 (0.25đ): Suy ra 2 trường hợp x = 9/10 hoặc x = -9/10. Lưu ý: Học sinh chỉ tìm được 1 nghiệm dương thì chỉ cho 0.25đ toàn bài."
+        },
+        "câu_3b": {
+          "max_score": 0.5,
+          "results": [
+            "1; -1/5",
+            "1; -0.2",
+            "x = 1 hoặc x = -1/5",
+            "1 và -1/5"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp x - 2/5 = 3/5 hoặc x - 2/5 = -3/5. Ý 2 (0.25đ): Giải đúng x = 1 hoặc x = -1/5. Lưu ý: Thiếu 1 trong 2 trường hợp trừ 0.25đ."
+        },
+        "câu_3c": {
+          "max_score": 0.75,
+          "results": [
+            "1/4; -5/4",
+            "0.25; -1.25",
+            "x = 1/4 hoặc x = -5/4",
+            "1/4 và -5/4"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế và chia 2 tìm được |x + 1/2| = (3/4 + 3/4) : 2 = 3/4. Ý 2 (0.25đ): Chia 2 trường hợp x + 1/2 = 3/4 hoặc x + 1/2 = -3/4. Ý 3 (0.25đ): Giải ra x = 1/4 hoặc x = -5/4."
+        },
+        "câu_3d": {
+          "max_score": 0.75,
+          "results": [
+            "1; -3/4",
+            "1; -0.75",
+            "x = 1 hoặc x = -3/4",
+            "1 và -3/4"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp 2x - 1/4 = 7/4 hoặc 2x - 1/4 = -7/4. Ý 2 (0.25đ): Giải 2x = 2 hoặc 2x = -3/2. Ý 3 (0.25đ): Tìm được x = 1 hoặc x = -3/4."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "A4 = 135^\\circ; A1 = 45^\\circ",
+            "135; 45",
+            "135^\\circ; 45^\\circ"
+          ],
+          "description": "Ý 1 (0.75đ): Lập luận góc A3 và A4 kề bù nên A3 + A4 = 180^\\circ => A4 = 180^\\circ - 45^\\circ = 135^\\circ. Ý 2 (0.5đ): Lập luận góc A1 và A3 đối đỉnh nên A1 = A3 = 45^\\circ. Lưu ý: Học sinh không ghi lý do (kề bù, đối đỉnh) trừ 0.25đ mỗi ý. Quên ký hiệu độ trừ 0.25đ toàn bài."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "B1 = 45^\\circ; B3 = 45^\\circ",
+            "45; 45",
+            "45^\\circ; 45^\\circ"
+          ],
+          "description": "Ý 1 (0.75đ): Lập luận vì a // b nên góc B1 = góc A1 = 45^\\circ (hai góc đồng vị). Ý 2 (0.5đ): Lập luận vì a // b nên góc B3 = góc A3 = 45^\\circ (hai góc đồng vị). (Học sinh có thể dùng so le trong, so le ngoài, đối đỉnh để tính gián tiếp vẫn cho điểm tối đa nếu lập luận đúng). Lưu ý: Không nêu a // b trước khi suy ra góc bằng nhau trừ 0.25đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "A",
+          "3": "B",
+          "4": "C",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.5,
+          "results": [
+            "4/5",
+            "0.8"
+          ],
+          "description": "Ý 1 (0.25đ): Tính đúng căn bậc hai và giá trị tuyệt đối: \\sqrt{36/25} = 6/5 (hoặc 1.2); |-1.2| = 1.2. Ý 2 (0.25đ): Thực hiện phép tính 1.2 - 1.2 + 0.8 = 0.8 (hoặc 4/5)."
+        },
+        "câu_2b": {
+          "max_score": 0.5,
+          "results": [
+            "26/5",
+            "5.2"
+          ],
+          "description": "Ý 1 (0.25đ): Tính |-5.2| = 5.2 và áp dụng tính chất phân phối: 5.2 * (9/23 + 14/23). Ý 2 (0.25đ): Tính trong ngoặc bằng 1 và kết luận kết quả bằng 5.2 (hoặc 26/5)."
+        },
+        "câu_2c": {
+          "max_score": 0.75,
+          "results": [
+            "3/5",
+            "0.6"
+          ],
+          "description": "Ý 1 (0.25đ): Tính lũy thừa và căn bậc hai: (-1/2)^2 = 1/4 (hoặc 0.25); \\sqrt{0.36} = 0.6. Ý 2 (0.25đ): Tính giá trị tuyệt đối: |5/4 - 1| = |1/4| = 0.25. Ý 3 (0.25đ): Thực hiện phép cộng trừ: 0.25 + 0.6 - 0.25 = 0.6 (hoặc 3/5)."
+        },
+        "câu_2d": {
+          "max_score": 0.75,
+          "results": [
+            "40/27"
+          ],
+          "description": "Ý 1 (0.25đ): Tính giá trị tuyệt đối và phép trừ trong ngoặc tròn: 0.6 - |-1/4| = 3/5 - 1/4 = 7/20. Ý 2 (0.25đ): Tính phép trừ trong ngoặc vuông: 4/5 - 7/20 = 9/20. Ý 3 (0.25đ): Thực hiện phép chia: 2/3 : 9/20 = 2/3 * 20/9 = 40/27."
+        },
+        "câu_3a": {
+          "max_score": 0.5,
+          "results": [
+            "7/10; -7/10",
+            "0.7; -0.7",
+            "x = 7/10 hoặc x = -7/10",
+            "\\pm 7/10",
+            "7/10 và -7/10"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế tìm được |x| = 1/10 + 3/5 = 7/10. Ý 2 (0.25đ): Suy ra 2 trường hợp x = 7/10 hoặc x = -7/10. Lưu ý: Học sinh chỉ tìm được 1 nghiệm dương thì chỉ cho 0.25đ toàn bài."
+        },
+        "câu_3b": {
+          "max_score": 0.5,
+          "results": [
+            "1; 1/2",
+            "1; 0.5",
+            "x = 1 hoặc x = 1/2",
+            "1 và 1/2"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp x - 3/4 = 1/4 hoặc x - 3/4 = -1/4. Ý 2 (0.25đ): Giải đúng x = 1 hoặc x = 1/2. Lưu ý: Thiếu 1 trong 2 trường hợp trừ 0.25đ."
+        },
+        "câu_3c": {
+          "max_score": 0.75,
+          "results": [
+            "1/20; -9/20",
+            "0.05; -0.45",
+            "x = 1/20 hoặc x = -9/20",
+            "1/20 và -9/20"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế và chia 4 tìm được |x + 1/5| = (1/3 + 2/3) : 4 = 1/4. Ý 2 (0.25đ): Chia 2 trường hợp x + 1/5 = 1/4 hoặc x + 1/5 = -1/4. Ý 3 (0.25đ): Giải ra x = 1/20 hoặc x = -9/20."
+        },
+        "câu_3d": {
+          "max_score": 0.75,
+          "results": [
+            "1; -1/2",
+            "1; -0.5",
+            "x = 1 hoặc x = -1/2",
+            "1 và -1/2"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp 2x - 1/2 = 3/2 hoặc 2x - 1/2 = -3/2. Ý 2 (0.25đ): Giải 2x = 2 hoặc 2x = -1. Ý 3 (0.25đ): Tìm được x = 1 hoặc x = -1/2."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            "A3 = 50^\\circ; A2 = 130^\\circ",
+            "50; 130",
+            "50^\\circ; 130^\\circ"
+          ],
+          "description": "Ý 1 (0.75đ): Lập luận góc A3 và A4 kề bù nên A3 + A4 = 180^\\circ => A3 = 180^\\circ - 130^\\circ = 50^\\circ. Ý 2 (0.5đ): Lập luận góc A2 và A4 đối đỉnh nên A2 = A4 = 130^\\circ. Lưu ý: Học sinh không ghi lý do (kề bù, đối đỉnh) trừ 0.25đ mỗi ý. Quên ký hiệu độ trừ 0.25đ toàn bài."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            "B2 = 130^\\circ; B4 = 130^\\circ",
+            "130; 130",
+            "130^\\circ; 130^\\circ"
+          ],
+          "description": "Ý 1 (0.75đ): Lập luận vì a // b nên góc B2 = góc A2 = 130^\\circ (hai góc đồng vị). Ý 2 (0.5đ): Lập luận vì a // b nên góc B4 = góc A4 = 130^\\circ (hai góc đồng vị). (Học sinh có thể dùng so le trong, so le ngoài, đối đỉnh để tính gián tiếp vẫn cho điểm tối đa nếu lập luận đúng). Lưu ý: Không nêu a // b trước khi suy ra góc bằng nhau trừ 0.25đ."
+        }
+      }
+    }
+  }
+}

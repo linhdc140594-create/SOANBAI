@@ -1,0 +1,420 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "Phương trình tích và Giải bài toán bằng cách lập hệ phương trình",
+    "period": "Tuần 04 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_04_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.8,
+    "table_right_border": 578.8,
+    "score_box": {
+      "rect": [
+        18.0,
+        106.0,
+        120.0,
+        148.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.0,
+        106.0,
+        578.0,
+        148.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "C",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "5/2",
+            "2.5",
+            "-2",
+            "5/2; -2",
+            "-2; 5/2",
+            "2.5; -2",
+            "-2; 2.5"
+          ],
+          "description": "Hướng dẫn giải: Phương trình đã ở dạng tích A.B = 0.\n- Ý 1 (0.3đ): Cho từng thừa số bằng 0: 2x - 5 = 0 hoặc 3x + 6 = 0.\n- Ý 2 (0.325đ): Giải tìm được x = 5/2 và x = -2. Kết luận tập nghiệm S = {5/2; -2}."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "3",
+            "-2",
+            "3; -2",
+            "-2; 3"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình về dạng tích bằng cách đặt nhân tử chung.\n- Ý 1 (0.3đ): Đặt nhân tử chung (x - 3), ta được: (x - 3)(2x + 1 + x + 5) = 0 <=> (x - 3)(3x + 6) = 0.\n- Ý 2 (0.325đ): Giải phương trình tích: x - 3 = 0 hoặc 3x + 6 = 0. Tìm được x = 3 và x = -2. Kết luận tập nghiệm S = {3; -2}."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "-3",
+            "1/3",
+            "-3; 1/3",
+            "1/3; -3"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình về dạng tích bằng cách dùng hằng đẳng thức A² - B² = (A - B)(A + B).\n- Ý 1 (0.3đ): Áp dụng hằng đẳng thức: (2x + 1 - (x - 2))(2x + 1 + x - 2) = 0 <=> (x + 3)(3x - 1) = 0. *Lưu ý: Chấp nhận cả cách khai triển rồi rút gọn về phương trình bậc hai, sau đó phân tích thành nhân tử.*\n- Ý 2 (0.325đ): Giải phương trình tích: x + 3 = 0 hoặc 3x - 1 = 0. Tìm được x = -3 và x = 1/3. Kết luận tập nghiệm S = {-3; 1/3}."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            "3",
+            "2; 3",
+            "3; 2"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình bậc hai về dạng tích bằng phương pháp tách hạng tử.\n- Ý 1 (0.3đ): Tách -5x = -2x - 3x, ta được: x² - 2x - 3x + 6 = 0 <=> x(x - 2) - 3(x - 2) = 0 <=> (x - 2)(x - 3) = 0.\n- Ý 2 (0.325đ): Giải phương trình tích: x - 2 = 0 hoặc x - 3 = 0. Tìm được x = 2 và x = 3. Kết luận tập nghiệm S = {2; 3}."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 3)",
+            "(2, 3)",
+            "x=2, y=3",
+            "x=2; y=3",
+            "2; 3"
+          ],
+          "description": "Hướng dẫn giải: Giải hệ phương trình bằng phương pháp cộng đại số.\n- Ý 1 (0.5đ): Nhận thấy hệ số của y đối nhau, cộng vế theo vế hai phương trình để triệt tiêu y: (2x + y) + (3x - y) = 7 + 3 <=> 5x = 10.\n- Ý 2 (0.25đ): Giải tìm được x = 2.\n- Ý 3 (0.25đ): Thay x = 2 vào phương trình thứ nhất: 2(2) + y = 7, để tìm y = 3.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ là (x; y) = (2; 3). *Lưu ý: Chấp nhận giải bằng phương pháp thế.*"
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 3)",
+            "(2, 3)",
+            "x=2, y=3",
+            "x=2; y=3",
+            "2; 3"
+          ],
+          "description": "Hướng dẫn giải: Giải hệ phương trình bằng phương pháp cộng đại số.\n- Ý 1 (0.5đ): Biến đổi để hệ số của một ẩn đối nhau. Nhân PT(1) với 3 và PT(2) với 2, ta được hệ mới: {9x + 6y = 36; 4x - 6y = -10}. Sau đó cộng vế theo vế để triệt tiêu y: 13x = 26.\n- Ý 2 (0.25đ): Giải tìm được x = 2.\n- Ý 3 (0.25đ): Thay x = 2 vào phương trình thứ nhất: 3(2) + 2y = 12, để tìm y = 3.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ là (x; y) = (2; 3). *Lưu ý: Chấp nhận giải bằng phương pháp thế.*"
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "30",
+            "20",
+            "30 ngày",
+            "20 ngày",
+            "(30; 20)",
+            "x=30, y=20"
+          ],
+          "description": "Hướng dẫn giải bài toán bằng cách lập hệ phương trình.\n- Ý 1 (0.25đ): Gọi thời gian đội I và đội II làm một mình xong công việc lần lượt là x, y (ngày). Điều kiện: x > 12, y > 12.\n- Ý 2 (0.25đ): Trong 1 ngày, đội I làm được 1/x (công việc), đội II làm được 1/y (công việc).\n- Ý 3 (0.5đ): Lập phương trình thứ nhất từ dữ kiện làm chung: 1/x + 1/y = 1/12 (1).\n- Ý 4 (0.5đ): Lập phương trình thứ hai từ dữ kiện làm riêng từng phần: 4/x + 9/y = 7/12 (2).\n- Ý 5 (0.75đ): Từ (1) và (2) có hệ phương trình. Đặt u = 1/x, v = 1/y, giải hệ tìm được u = 1/30, v = 1/20. Suy ra x = 30, y = 20 (thỏa mãn điều kiện).\n- Ý 6 (0.25đ): Kết luận: Đội I làm riêng xong trong 30 ngày, đội II làm riêng xong trong 20 ngày. *Lưu ý: Cần bắt lỗi nếu học sinh thiếu điều kiện hoặc quên đối chiếu điều kiện.*"
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "A",
+          "3": "B",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            "-7/2",
+            "-3.5",
+            "2; -7/2",
+            "-7/2; 2",
+            "2; -3.5",
+            "-3.5; 2"
+          ],
+          "description": "Hướng dẫn giải: Phương trình đã ở dạng tích A.B = 0.\n- Ý 1 (0.3đ): Cho từng thừa số bằng 0: 3x - 6 = 0 hoặc 2x + 7 = 0.\n- Ý 2 (0.325đ): Giải tìm được x = 2 và x = -7/2. Kết luận tập nghiệm S = {2; -7/2}."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "-2",
+            "2",
+            "-2; 2",
+            "2; -2"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình về dạng tích bằng cách đặt nhân tử chung.\n- Ý 1 (0.3đ): Đặt nhân tử chung (x + 2), ta được: (x + 2)(3x - 1 + x - 7) = 0 <=> (x + 2)(4x - 8) = 0.\n- Ý 2 (0.325đ): Giải phương trình tích: x + 2 = 0 hoặc 4x - 8 = 0. Tìm được x = -2 và x = 2. Kết luận tập nghiệm S = {-2; 2}."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            "-1/2",
+            "-0.5",
+            "2; -1/2",
+            "-1/2; 2",
+            "2; -0.5",
+            "-0.5; 2"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình về dạng tích bằng cách dùng hằng đẳng thức A² - B² = (A - B)(A + B).\n- Ý 1 (0.3đ): Áp dụng hằng đẳng thức: (3x - 1 - (x + 3))(3x - 1 + x + 3) = 0 <=> (2x - 4)(4x + 2) = 0. *Lưu ý: Chấp nhận cả cách khai triển rồi rút gọn về phương trình bậc hai, sau đó phân tích thành nhân tử.*\n- Ý 2 (0.325đ): Giải phương trình tích: 2x - 4 = 0 hoặc 4x + 2 = 0. Tìm được x = 2 và x = -1/2. Kết luận tập nghiệm S = {2; -1/2}."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            "5",
+            "2; 5",
+            "5; 2"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình bậc hai về dạng tích bằng phương pháp tách hạng tử.\n- Ý 1 (0.3đ): Tách -7x = -2x - 5x, ta được: x² - 2x - 5x + 10 = 0 <=> x(x - 2) - 5(x - 2) = 0 <=> (x - 2)(x - 5) = 0.\n- Ý 2 (0.325đ): Giải phương trình tích: x - 2 = 0 hoặc x - 5 = 0. Tìm được x = 2 và x = 5. Kết luận tập nghiệm S = {2; 5}."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "(3, 1)",
+            "x=3, y=1",
+            "x=3; y=1",
+            "3; 1"
+          ],
+          "description": "Hướng dẫn giải: Giải hệ phương trình bằng phương pháp cộng đại số.\n- Ý 1 (0.5đ): Nhận thấy hệ số của y đối nhau, cộng vế theo vế hai phương trình để triệt tiêu y: (3x + y) + (2x - y) = 10 + 5 <=> 5x = 15.\n- Ý 2 (0.25đ): Giải tìm được x = 3.\n- Ý 3 (0.25đ): Thay x = 3 vào phương trình thứ nhất: 3(3) + y = 10, để tìm y = 1.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ là (x; y) = (3; 1). *Lưu ý: Chấp nhận giải bằng phương pháp thế.*"
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 3)",
+            "(2, 3)",
+            "x=2, y=3",
+            "x=2; y=3",
+            "2; 3"
+          ],
+          "description": "Hướng dẫn giải: Giải hệ phương trình bằng phương pháp cộng đại số.\n- Ý 1 (0.5đ): Biến đổi để hệ số của một ẩn đối nhau. Nhân PT(1) với 2 và PT(2) với 3, ta được hệ mới: {4x + 6y = 26; 9x - 6y = 0}. Sau đó cộng vế theo vế để triệt tiêu y: 13x = 26.\n- Ý 2 (0.25đ): Giải tìm được x = 2.\n- Ý 3 (0.25đ): Thay x = 2 vào phương trình thứ hai: 3(2) - 2y = 0, để tìm y = 3.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ là (x; y) = (2; 3). *Lưu ý: Chấp nhận giải bằng phương pháp thế.*"
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "24",
+            "12",
+            "24 giờ",
+            "12 giờ",
+            "(24; 12)",
+            "x=24, y=12"
+          ],
+          "description": "Hướng dẫn giải bài toán bằng cách lập hệ phương trình.\n- Ý 1 (0.25đ): Gọi thời gian tổ I và tổ II làm một mình xong công việc lần lượt là x, y (giờ). Điều kiện: x > 8, y > 8.\n- Ý 2 (0.25đ): Trong 1 giờ, tổ I làm được 1/x (công việc), tổ II làm được 1/y (công việc).\n- Ý 3 (0.5đ): Lập phương trình thứ nhất từ dữ kiện làm chung: 1/x + 1/y = 1/8 (1).\n- Ý 4 (0.5đ): Lập phương trình thứ hai từ dữ kiện làm riêng từng phần: 2/x + 5/y = 1/2 (2).\n- Ý 5 (0.75đ): Từ (1) và (2) có hệ phương trình. Đặt u = 1/x, v = 1/y, giải hệ tìm được u = 1/24, v = 1/12. Suy ra x = 24, y = 12 (thỏa mãn điều kiện).\n- Ý 6 (0.25đ): Kết luận: Tổ I làm riêng xong trong 24 giờ, tổ II làm riêng xong trong 12 giờ. *Lưu ý: Cần bắt lỗi nếu học sinh thiếu điều kiện hoặc quên đối chiếu điều kiện.*"
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "D",
+          "3": "B",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            "-3/2",
+            "-1.5",
+            "2; -3/2",
+            "-3/2; 2",
+            "2; -1.5",
+            "-1.5; 2"
+          ],
+          "description": "Hướng dẫn giải: Phương trình đã ở dạng tích A.B = 0.\n- Ý 1 (0.3đ): Cho từng thừa số bằng 0: 4x - 8 = 0 hoặc 2x + 3 = 0.\n- Ý 2 (0.325đ): Giải tìm được x = 2 và x = -3/2. Kết luận tập nghiệm S = {2; -3/2}."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "4",
+            "1",
+            "4; 1",
+            "1; 4"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình về dạng tích bằng cách đặt nhân tử chung.\n- Ý 1 (0.3đ): Đặt nhân tử chung (x - 4), ta được: (x - 4)(3x + 2 + x - 6) = 0 <=> (x - 4)(4x - 4) = 0.\n- Ý 2 (0.325đ): Giải phương trình tích: x - 4 = 0 hoặc 4x - 4 = 0. Tìm được x = 4 và x = 1. Kết luận tập nghiệm S = {4; 1}."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "4",
+            "2/3",
+            "4; 2/3",
+            "2/3; 4"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình về dạng tích bằng cách dùng hằng đẳng thức A² - B² = (A - B)(A + B).\n- Ý 1 (0.3đ): Áp dụng hằng đẳng thức: (2x - 3 - (x + 1))(2x - 3 + x + 1) = 0 <=> (x - 4)(3x - 2) = 0. *Lưu ý: Chấp nhận cả cách khai triển rồi rút gọn về phương trình bậc hai, sau đó phân tích thành nhân tử.*\n- Ý 2 (0.325đ): Giải phương trình tích: x - 4 = 0 hoặc 3x - 2 = 0. Tìm được x = 4 và x = 2/3. Kết luận tập nghiệm S = {4; 2/3}."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            "4",
+            "2; 4",
+            "4; 2"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình bậc hai về dạng tích bằng phương pháp tách hạng tử.\n- Ý 1 (0.3đ): Tách -6x = -2x - 4x, ta được: x² - 2x - 4x + 8 = 0 <=> x(x - 2) - 4(x - 2) = 0 <=> (x - 2)(x - 4) = 0.\n- Ý 2 (0.325đ): Giải phương trình tích: x - 2 = 0 hoặc x - 4 = 0. Tìm được x = 2 và x = 4. Kết luận tập nghiệm S = {2; 4}."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "(4; 2)",
+            "(4, 2)",
+            "x=4, y=2",
+            "x=4; y=2",
+            "4; 2"
+          ],
+          "description": "Hướng dẫn giải: Giải hệ phương trình bằng phương pháp cộng đại số.\n- Ý 1 (0.5đ): Nhận thấy hệ số của y đối nhau, cộng vế theo vế hai phương trình để triệt tiêu y: (x + 2y) + (3x - 2y) = 8 + 8 <=> 4x = 16.\n- Ý 2 (0.25đ): Giải tìm được x = 4.\n- Ý 3 (0.25đ): Thay x = 4 vào phương trình thứ nhất: 4 + 2y = 8, để tìm y = 2.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ là (x; y) = (4; 2). *Lưu ý: Chấp nhận giải bằng phương pháp thế.*"
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 3)",
+            "(2, 3)",
+            "x=2, y=3",
+            "x=2; y=3",
+            "2; 3"
+          ],
+          "description": "Hướng dẫn giải: Giải hệ phương trình bằng phương pháp cộng đại số.\n- Ý 1 (0.5đ): Biến đổi để hệ số của một ẩn đối nhau. Nhân PT(1) với 3 và PT(2) với 4, ta được hệ mới: {9x + 12y = 54; 8x - 12y = -20}. Sau đó cộng vế theo vế để triệt tiêu y: 17x = 34.\n- Ý 2 (0.25đ): Giải tìm được x = 2.\n- Ý 3 (0.25đ): Thay x = 2 vào phương trình thứ nhất: 3(2) + 4y = 18, để tìm y = 3.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ là (x; y) = (2; 3). *Lưu ý: Chấp nhận giải bằng phương pháp thế.*"
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "15",
+            "30",
+            "15 ngày",
+            "30 ngày",
+            "(15; 30)",
+            "x=15, y=30"
+          ],
+          "description": "Hướng dẫn giải bài toán bằng cách lập hệ phương trình.\n- Ý 1 (0.25đ): Gọi thời gian đội I và đội II làm một mình xong đoạn đường lần lượt là x, y (ngày). Điều kiện: x > 10, y > 10.\n- Ý 2 (0.25đ): Trong 1 ngày, đội I làm được 1/x (đoạn đường), đội II làm được 1/y (đoạn đường).\n- Ý 3 (0.5đ): Lập phương trình thứ nhất từ dữ kiện làm chung: 1/x + 1/y = 1/10 (1).\n- Ý 4 (0.5đ): Lập phương trình thứ hai từ dữ kiện làm riêng từng phần: 3/x + 9/y = 1/2 (2).\n- Ý 5 (0.75đ): Từ (1) và (2) có hệ phương trình. Đặt u = 1/x, v = 1/y, giải hệ tìm được u = 1/15, v = 1/30. Suy ra x = 15, y = 30 (thỏa mãn điều kiện).\n- Ý 6 (0.25đ): Kết luận: Đội I làm riêng xong trong 15 ngày, đội II làm riêng xong trong 30 ngày. *Lưu ý: Cần bắt lỗi nếu học sinh thiếu điều kiện hoặc quên đối chiếu điều kiện.*"
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "D",
+          "3": "B",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            "-4/3",
+            "2; -4/3",
+            "-4/3; 2"
+          ],
+          "description": "Hướng dẫn giải: Phương trình đã ở dạng tích A.B = 0.\n- Ý 1 (0.3đ): Cho từng thừa số bằng 0: 5x - 10 = 0 hoặc 3x + 4 = 0.\n- Ý 2 (0.325đ): Giải tìm được x = 2 và x = -4/3. Kết luận tập nghiệm S = {2; -4/3}."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "-3",
+            "2",
+            "-3; 2",
+            "2; -3"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình về dạng tích bằng cách đặt nhân tử chung.\n- Ý 1 (0.3đ): Đặt nhân tử chung (x + 3), ta được: (x + 3)(2x - 5 + x - 1) = 0 <=> (x + 3)(3x - 6) = 0.\n- Ý 2 (0.325đ): Giải phương trình tích: x + 3 = 0 hoặc 3x - 6 = 0. Tìm được x = -3 và x = 2. Kết luận tập nghiệm S = {-3; 2}."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "-3",
+            "1/2",
+            "0.5",
+            "-3; 1/2",
+            "1/2; -3",
+            "-3; 0.5",
+            "0.5; -3"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình về dạng tích bằng cách dùng hằng đẳng thức A² - B² = (A - B)(A + B).\n- Ý 1 (0.3đ): Áp dụng hằng đẳng thức: (3x + 2 - (x - 4))(3x + 2 + x - 4) = 0 <=> (2x + 6)(4x - 2) = 0. *Lưu ý: Chấp nhận cả cách khai triển rồi rút gọn về phương trình bậc hai, sau đó phân tích thành nhân tử.*\n- Ý 2 (0.325đ): Giải phương trình tích: 2x + 6 = 0 hoặc 4x - 2 = 0. Tìm được x = -3 và x = 1/2. Kết luận tập nghiệm S = {-3; 1/2}."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            "6",
+            "2; 6",
+            "6; 2"
+          ],
+          "description": "Hướng dẫn giải: Đưa phương trình bậc hai về dạng tích bằng phương pháp tách hạng tử.\n- Ý 1 (0.3đ): Tách -8x = -2x - 6x, ta được: x² - 2x - 6x + 12 = 0 <=> x(x - 2) - 6(x - 2) = 0 <=> (x - 2)(x - 6) = 0.\n- Ý 2 (0.325đ): Giải phương trình tích: x - 2 = 0 hoặc x - 6 = 0. Tìm được x = 2 và x = 6. Kết luận tập nghiệm S = {2; 6}."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "(3, 2)",
+            "x=3, y=2",
+            "x=3; y=2",
+            "3; 2"
+          ],
+          "description": "Hướng dẫn giải: Giải hệ phương trình bằng phương pháp cộng đại số.\n- Ý 1 (0.5đ): Nhận thấy hệ số của y đối nhau, cộng vế theo vế hai phương trình để triệt tiêu y: (3x + 2y) + (5x - 2y) = 13 + 11 <=> 8x = 24.\n- Ý 2 (0.25đ): Giải tìm được x = 3.\n- Ý 3 (0.25đ): Thay x = 3 vào phương trình thứ nhất: 3(3) + 2y = 13, để tìm y = 2.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ là (x; y) = (3; 2). *Lưu ý: Chấp nhận giải bằng phương pháp thế.*"
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 3)",
+            "(2, 3)",
+            "x=2, y=3",
+            "x=2; y=3",
+            "2; 3"
+          ],
+          "description": "Hướng dẫn giải: Giải hệ phương trình bằng phương pháp cộng đại số.\n- Ý 1 (0.5đ): Biến đổi để hệ số của một ẩn đối nhau. Nhân PT(1) với 2 và PT(2) với 3, ta được hệ mới: {8x + 6y = 34; 9x - 6y = 0}. Sau đó cộng vế theo vế để triệt tiêu y: 17x = 34.\n- Ý 2 (0.25đ): Giải tìm được x = 2.\n- Ý 3 (0.25đ): Thay x = 2 vào phương trình thứ hai: 3(2) - 2y = 0, để tìm y = 3.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ là (x; y) = (2; 3). *Lưu ý: Chấp nhận giải bằng phương pháp thế.*"
+        },
+        "câu_3": {
+          "max_score": 2.5,
+          "results": [
+            "9",
+            "18",
+            "9 giờ",
+            "18 giờ",
+            "(9; 18)",
+            "x=9, y=18"
+          ],
+          "description": "Hướng dẫn giải bài toán bằng cách lập hệ phương trình.\n- Ý 1 (0.25đ): Gọi thời gian người thứ nhất và người thứ hai làm một mình xong công việc lần lượt là x, y (giờ). Điều kiện: x > 6, y > 6.\n- Ý 2 (0.25đ): Trong 1 giờ, người thứ nhất làm được 1/x (công việc), người thứ hai làm được 1/y (công việc).\n- Ý 3 (0.5đ): Lập phương trình thứ nhất từ dữ kiện làm chung: 1/x + 1/y = 1/6 (1).\n- Ý 4 (0.5đ): Lập phương trình thứ hai từ dữ kiện làm riêng từng phần: 2/x + 5/y = 1/2 (2).\n- Ý 5 (0.75đ): Từ (1) và (2) có hệ phương trình. Đặt u = 1/x, v = 1/y, giải hệ tìm được u = 1/9, v = 1/18. Suy ra x = 9, y = 18 (thỏa mãn điều kiện).\n- Ý 6 (0.25đ): Kết luận: Người thứ nhất làm riêng xong trong 9 giờ, người thứ hai làm riêng xong trong 18 giờ. *Lưu ý: Cần bắt lỗi nếu học sinh thiếu điều kiện hoặc quên đối chiếu điều kiện.*"
+        }
+      }
+    }
+  }
+}

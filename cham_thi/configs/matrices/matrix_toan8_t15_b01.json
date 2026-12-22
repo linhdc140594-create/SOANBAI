@@ -1,0 +1,763 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "Hằng đẳng thức, Phân tích đa thức thành nhân tử, Phân thức & Tứ giác - Hình thoi - Hình vuông",
+    "period": "Tuần 15 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_15_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.89,
+        "x1": 20.86,
+        "y1": 5.51
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.65,
+        "x1": 20.86,
+        "y1": 6.27
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 6.42,
+        "x1": 20.86,
+        "y1": 7.04
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 7.18,
+        "x1": 20.86,
+        "y1": 7.8
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 7.94,
+        "x1": 20.86,
+        "y1": 8.56
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 8.7,
+        "x1": 20.86,
+        "y1": 9.32
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 9.47,
+        "x1": 20.86,
+        "y1": 10.09
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 10.23,
+        "x1": 20.86,
+        "y1": 10.85
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 10.99,
+        "x1": 20.86,
+        "y1": 11.61
+      },
+      "10": {
+        "x0": 18.1,
+        "y0": 11.76,
+        "x1": 20.9,
+        "y1": 12.38
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x^2+6x+9",
+            "x^2 + 6x + 9"
+          ],
+          "2": [
+            "360"
+          ],
+          "3": [
+            "(x-3)(x+3)",
+            "(x+3)(x-3)"
+          ],
+          "4": [
+            "3x^2y",
+            "3x^2.y"
+          ],
+          "5": [
+            "x != 5",
+            "x \\ne 5",
+            "x ≠ 5",
+            "x khác 5"
+          ],
+          "6": [
+            "x - 2",
+            "x-2"
+          ],
+          "7": [
+            "80°",
+            "80^\\circ",
+            "80",
+            "80 độ"
+          ],
+          "8": [
+            "115°",
+            "115^\\circ",
+            "115",
+            "115 độ"
+          ],
+          "9": [
+            "7 cm",
+            "7",
+            "7cm"
+          ],
+          "10": [
+            "5 cm",
+            "5",
+            "5cm"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "3x(x - 4)",
+            "3x(x-4)"
+          ],
+          "description": "Đặt nhân tử chung 3x đúng: 3x(x - 4)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 3 - y)(x - 3 + y)",
+            "(x - 3 + y)(x - 3 - y)"
+          ],
+          "description": "Nhóm (x^2-6x+9)-y^2 = (x-3)^2 - y^2 (0.25đ) = (x-3-y)(x-3+y) (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "(x - y)(x + 5)",
+            "(x + 5)(x - y)"
+          ],
+          "description": "Nhóm x(x-y)+5(x-y) (0.25đ) = (x-y)(x+5) (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 2)(x - 3)",
+            "(x - 3)(x - 2)"
+          ],
+          "description": "Tách hạng tử -5x = -2x - 3x (0.25đ) => (x - 2)(x - 3) (0.25đ)."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "4x + 8",
+            "4(x + 2)"
+          ],
+          "description": "Khai triển/đặt nhân tử rút gọn ra 4x + 8 (0.5đ). Nếu chỉ dừng ở (x+2).4 chưa nhân phá ngoặc trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "4"
+          ],
+          "description": "Nhận dạng hằng đẳng thức ((x-2)-(x+2))^2 hoặc khai triển rút gọn đúng bằng 4 (0.5đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1",
+            "1"
+          ],
+          "description": "Khai triển rút gọn x^2 hết, tìm được x = 1 (0.5đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2; x = 1/5",
+            "2; 1/5",
+            "x ∈ {2; 1/5}"
+          ],
+          "description": "Đặt (x-2)(5x-1)=0 (0.25đ), giải đủ 2 nghiệm x = 2 hoặc x = 1/5 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2; x = -1",
+            "2; -1",
+            "x ∈ {2; -1}"
+          ],
+          "description": "Đưa về (2x-1-3)(2x-1+3)=0 hay (2x-4)(2x+2)=0 (0.25đ), giải đủ x = 2 hoặc x = -1 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 0; x = 4; x = -4",
+            "0; 4; -4",
+            "x ∈ {0; 4; -4}"
+          ],
+          "description": "Đặt x(x^2-16)=0 = x(x-4)(x+4) (0.25đ), giải đủ 3 nghiệm x = 0; 4; -4 (0.25đ). Thiếu 0 hoặc -4 trừ 0.125đ/nghiệm."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "AEBM là hình thoi"
+          ],
+          "description": "Vẽ hình đúng (0.25đ); chứng minh D là trung điểm AB và EM => AEBM là hình bình hành (0.25đ); chứng minh DM // AC, AB ⊥ AC => EM ⊥ AB (0.25đ); suy ra hình bình hành có 2 đường chéo vuông góc là hình thoi (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "AEMC là hình bình hành",
+            "tam giác ABC vuông cân tại A"
+          ],
+          "description": "Chứng minh AEMC là hình bình hành nhờ EM // AC và EM = 2DM = AC (0.5đ); chứng minh AEBM hình vuông <=> AB = EM <=> AB = AC <=> ΔABC vuông cân tại A (0.5đ)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "min P = 5 khi x = 2, y = -3",
+            "5"
+          ],
+          "description": "Tách P = (x-2)^2 + (y+3)^2 + 5 >= 5 (0.25đ); kết luận min P = 5 tại x = 2 và y = -3 (0.25đ)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x^2-8x+16",
+            "x^2 - 8x + 16"
+          ],
+          "2": [
+            "1200",
+            "1 200"
+          ],
+          "3": [
+            "(x-4)(x+4)",
+            "(x+4)(x-4)"
+          ],
+          "4": [
+            "2x^2y^2",
+            "2x^2.y^2"
+          ],
+          "5": [
+            "x != -3",
+            "x \\ne -3",
+            "x ≠ -3",
+            "x khác -3"
+          ],
+          "6": [
+            "x + 3",
+            "x+3"
+          ],
+          "7": [
+            "95°",
+            "95^\\circ",
+            "95",
+            "95 độ"
+          ],
+          "8": [
+            "105°",
+            "105^\\circ",
+            "105",
+            "105 độ"
+          ],
+          "9": [
+            "9 cm",
+            "9",
+            "9cm"
+          ],
+          "10": [
+            "10 cm",
+            "10",
+            "10cm"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "4x(x - 5)",
+            "4x(x-5)"
+          ],
+          "description": "Đặt nhân tử chung 4x đúng: 4x(x - 5)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "(x + 2 - y)(x + 2 + y)",
+            "(x + 2 + y)(x + 2 - y)"
+          ],
+          "description": "Nhóm (x+2)^2 - y^2 (0.25đ) = (x+2-y)(x+2+y) (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "(x + y)(x - 3)",
+            "(x - 3)(x + y)"
+          ],
+          "description": "Nhóm x(x+y)-3(x+y) (0.25đ) = (x+y)(x-3) (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 3)(x - 4)",
+            "(x - 4)(x - 3)"
+          ],
+          "description": "Tách hạng tử -7x = -3x - 4x (0.25đ) => (x - 3)(x - 4) (0.25đ)."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "6x + 18",
+            "6(x + 3)"
+          ],
+          "description": "Khai triển/rút gọn đúng ra 6x + 18 (0.5đ). Nếu chỉ dừng ở 6(x+3) trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "4"
+          ],
+          "description": "Khai triển/dùng HĐT rút gọn đúng bằng 4 (0.5đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2",
+            "2"
+          ],
+          "description": "Khai triển rút gọn x^2 hết, tìm được x = 2 (0.5đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -4; x = 1/3",
+            "-4; 1/3",
+            "x ∈ {-4; 1/3}"
+          ],
+          "description": "Đặt (x+4)(3x-1)=0 (0.25đ), giải đủ 2 nghiệm x = -4 hoặc x = 1/3 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1; x = -4",
+            "1; -4",
+            "x ∈ {1; -4}"
+          ],
+          "description": "Biến đổi thành nhân tử (0.25đ), giải đủ 2 nghiệm x = 1 hoặc x = -4 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 0; x = 5; x = -5",
+            "0; 5; -5",
+            "x ∈ {0; 5; -5}"
+          ],
+          "description": "Đặt x(x^2-25)=0 (0.25đ), giải đủ 3 nghiệm x = 0; 5; -5 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "MQNI là hình thoi"
+          ],
+          "description": "Vẽ hình (0.25đ); chứng minh K là trung điểm MN, IQ => MQNI hình bình hành (0.25đ); KI // MP ⊥ MN => IQ ⊥ MN (0.25đ); suy ra MQNI là hình thoi (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "MQIP là hình bình hành",
+            "tam giác MNP vuông cân tại M"
+          ],
+          "description": "Chứng minh MQIP hình bình hành nhờ IQ // MP, IQ = MP (0.5đ); điều kiện MQNI hình vuông <=> MN = MP <=> ΔMNP vuông cân tại M (0.5đ)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "min P = 4 khi x = -3, y = 1",
+            "4"
+          ],
+          "description": "Tách P = (x+3)^2 + (y-1)^2 + 4 >= 4 (0.25đ); kết luận min P = 4 tại x = -3 và y = 1 (0.25đ)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x^2+10x+25",
+            "x^2 + 10x + 25"
+          ],
+          "2": [
+            "2600",
+            "2 600"
+          ],
+          "3": [
+            "(x-5)(x+5)",
+            "(x+5)(x-5)"
+          ],
+          "4": [
+            "4x^2y^2",
+            "4x^2.y^2"
+          ],
+          "5": [
+            "x != 7",
+            "x \\ne 7",
+            "x ≠ 7",
+            "x khác 7"
+          ],
+          "6": [
+            "x - 4",
+            "x-4"
+          ],
+          "7": [
+            "70°",
+            "70^\\circ",
+            "70",
+            "70 độ"
+          ],
+          "8": [
+            "125°",
+            "125^\\circ",
+            "125",
+            "125 độ"
+          ],
+          "9": [
+            "11 cm",
+            "11",
+            "11cm"
+          ],
+          "10": [
+            "13 cm",
+            "13",
+            "13cm"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "5x(x - 3)",
+            "5x(x-3)"
+          ],
+          "description": "Đặt nhân tử chung 5x đúng: 5x(x - 3)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 4 - y)(x - 4 + y)",
+            "(x - 4 + y)(x - 4 - y)"
+          ],
+          "description": "Nhóm (x-4)^2 - y^2 (0.25đ) = (x-4-y)(x-4+y) (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "(x - y)(x + 4)",
+            "(x + 4)(x - y)"
+          ],
+          "description": "Nhóm x(x-y)+4(x-y) (0.25đ) = (x-y)(x+4) (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 2)(x - 4)",
+            "(x - 4)(x - 2)"
+          ],
+          "description": "Tách hạng tử -6x = -2x - 4x (0.25đ) => (x - 2)(x - 4) (0.25đ)."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "8x + 32",
+            "8(x + 4)"
+          ],
+          "description": "Khai triển/rút gọn đúng ra 8x + 32 (0.5đ). Nếu chỉ dừng ở (x+4).8 trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "36"
+          ],
+          "description": "Khai triển hoặc HĐT ((2x-3)-(2x+3))^2 = (-6)^2 = 36 (0.5đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2",
+            "2"
+          ],
+          "description": "Khai triển rút gọn x^2 hết, tìm được x = 2 (0.5đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3; x = 1/4",
+            "3; 1/4",
+            "x ∈ {3; 1/4}"
+          ],
+          "description": "Đặt (x-3)(4x-1)=0 (0.25đ), giải đủ 2 nghiệm x = 3 hoặc x = 1/4 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2; x = -2/3",
+            "2; -2/3",
+            "x ∈ {2; -2/3}"
+          ],
+          "description": "Biến đổi thành (3x-6)(3x+2)=0 (0.25đ), giải đủ x = 2 hoặc x = -2/3 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 0; x = 3; x = -3",
+            "0; 3; -3",
+            "x ∈ {0; 3; -3}"
+          ],
+          "description": "Đặt x(x^2-9)=0 (0.25đ), giải đủ 3 nghiệm x = 0; 3; -3 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "DKEO là hình thoi"
+          ],
+          "description": "Vẽ hình (0.25đ); chứng minh H trung điểm DE, OK => DKEO hình bình hành (0.25đ); HO // DF ⊥ DE => OK ⊥ DE (0.25đ); suy ra DKEO là hình thoi (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "DKOF là hình bình hành",
+            "tam giác DEF vuông cân tại D"
+          ],
+          "description": "Chứng minh DKOF hình bình hành nhờ OK // DF, OK = DF (0.5đ); điều kiện DKEO hình vuông <=> DE = DF <=> ΔDEF vuông cân tại D (0.5đ)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "min P = 6 khi x = 4, y = 2",
+            "6"
+          ],
+          "description": "Tách P = (x-4)^2 + (y-2)^2 + 6 >= 6 (0.25đ); kết luận min P = 6 tại x = 4 và y = 2 (0.25đ)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x^2-12x+36",
+            "x^2 - 12x + 36"
+          ],
+          "2": [
+            "5000",
+            "5 000"
+          ],
+          "3": [
+            "(x-6)(x+6)",
+            "(x+6)(x-6)"
+          ],
+          "4": [
+            "3x^3y",
+            "3x^3.y"
+          ],
+          "5": [
+            "x != 9",
+            "x \\ne 9",
+            "x ≠ 9",
+            "x khác 9"
+          ],
+          "6": [
+            "x + 5",
+            "x+5"
+          ],
+          "7": [
+            "90°",
+            "90^\\circ",
+            "90",
+            "90 độ"
+          ],
+          "8": [
+            "100°",
+            "100^\\circ",
+            "100",
+            "100 độ"
+          ],
+          "9": [
+            "13 cm",
+            "13",
+            "13cm"
+          ],
+          "10": [
+            "17 cm",
+            "17",
+            "17cm"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "6x(x - 3)",
+            "6x(x-3)"
+          ],
+          "description": "Đặt nhân tử chung 6x đúng: 6x(x - 3)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "(x + 3 - y)(x + 3 + y)",
+            "(x + 3 + y)(x + 3 - y)"
+          ],
+          "description": "Nhóm (x+3)^2 - y^2 (0.25đ) = (x+3-y)(x+3+y) (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "(x + y)(x - 6)",
+            "(x - 6)(x + y)"
+          ],
+          "description": "Nhóm x(x+y)-6(x+y) (0.25đ) = (x+y)(x-6) (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "(x - 3)(x - 5)",
+            "(x - 5)(x - 3)"
+          ],
+          "description": "Tách hạng tử -8x = -3x - 5x (0.25đ) => (x - 3)(x - 5) (0.25đ)."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "10x + 50",
+            "10(x + 5)"
+          ],
+          "description": "Khai triển/rút gọn đúng ra 10x + 50 (0.5đ). Nếu chỉ dừng ở (x+5).10 trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "64"
+          ],
+          "description": "Khai triển hoặc HĐT ((x-4)-(x+4))^2 = (-8)^2 = 64 (0.5đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2",
+            "2"
+          ],
+          "description": "Khai triển rút gọn x^2 hết, tìm được x = 2 (0.5đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -5; x = 1/2",
+            "-5; 1/2",
+            "x ∈ {-5; 1/2}"
+          ],
+          "description": "Đặt (x+5)(2x-1)=0 (0.25đ), giải đủ 2 nghiệm x = -5 hoặc x = 1/2 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4; x = 1",
+            "4; 1",
+            "x ∈ {4; 1}"
+          ],
+          "description": "Biến đổi thành (2x-8)(2x-2)=0 (0.25đ), giải đủ x = 4 hoặc x = 1 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 0; x = 6; x = -6",
+            "0; 6; -6",
+            "x ∈ {0; 6; -6}"
+          ],
+          "description": "Đặt x(x^2-36)=0 (0.25đ), giải đủ 3 nghiệm x = 0; 6; -6 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "PKQM là hình thoi"
+          ],
+          "description": "Vẽ hình (0.25đ); chứng minh N trung điểm PQ, MK => PKQM hình bình hành (0.25đ); NM // PR ⊥ PQ => MK ⊥ PQ (0.25đ); suy ra PKQM là hình thoi (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "PKMR là hình bình hành",
+            "tam giác PQR vuông cân tại P"
+          ],
+          "description": "Chứng minh PKMR hình bình hành nhờ MK // PR, MK = PR (0.5đ); điều kiện PKQM hình vuông <=> PQ = PR <=> ΔPQR vuông cân tại P (0.5đ)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "min P = 3 khi x = -1, y = -4",
+            "3"
+          ],
+          "description": "Tách P = (x+1)^2 + (y+4)^2 + 3 >= 3 (0.25đ); kết luận min P = 3 tại x = -1 và y = -4 (0.25đ)."
+        }
+      }
+    }
+  }
+}

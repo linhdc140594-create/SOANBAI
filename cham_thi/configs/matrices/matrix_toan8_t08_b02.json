@@ -1,0 +1,649 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "Phiếu kiểm tra định kỳ",
+    "period": "Tuần 08 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_08_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.0,
+    "table_right_border": 578.0,
+    "score_box": {
+      "rect": [
+        17.0,
+        58.7,
+        120.0,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.0,
+        58.7,
+        578.0,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.26,
+        "y0": 4.33,
+        "x1": 20.86,
+        "y1": 4.95
+      },
+      "2": {
+        "x0": 18.26,
+        "y0": 5.04,
+        "x1": 20.86,
+        "y1": 5.66
+      },
+      "3": {
+        "x0": 18.26,
+        "y0": 5.75,
+        "x1": 20.86,
+        "y1": 6.37
+      },
+      "4": {
+        "x0": 18.26,
+        "y0": 6.47,
+        "x1": 20.86,
+        "y1": 7.09
+      },
+      "5": {
+        "x0": 18.26,
+        "y0": 7.18,
+        "x1": 20.86,
+        "y1": 7.8
+      },
+      "6": {
+        "x0": 18.26,
+        "y0": 7.89,
+        "x1": 20.86,
+        "y1": 8.51
+      },
+      "7": {
+        "x0": 18.26,
+        "y0": 8.61,
+        "x1": 20.86,
+        "y1": 9.23
+      },
+      "8": {
+        "x0": 18.26,
+        "y0": 9.32,
+        "x1": 20.86,
+        "y1": 9.94
+      },
+      "9": {
+        "x0": 18.26,
+        "y0": 10.03,
+        "x1": 20.86,
+        "y1": 10.65
+      },
+      "10": {
+        "x0": 18.26,
+        "y0": 10.74,
+        "x1": 20.86,
+        "y1": 11.36
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "7",
+          "2": "3",
+          "3": "-3",
+          "4": "4",
+          "5": "10200",
+          "6": "(x - 3)^2",
+          "7": "3xy - 2",
+          "8": "100",
+          "9": "Hình thoi",
+          "10": "13"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-2x^2 + 2x",
+            "2x - 2x^2",
+            "-2x(x - 1)",
+            "2x(1 - x)"
+          ],
+          "description": "Ý 1 (0.25đ): Thực hiện phép nhân đơn thức với đa thức chính xác: 2x(x^2 - 3x + 1) - x^2(2x - 4) = 2x^3 - 6x^2 + 2x - 2x^3 + 4x^2. Ý 2 (0.25đ): Thu gọn các hạng tử đồng dạng thu được kết quả: -2x^2 + 2x (hoặc 2x(1 - x)). LƯU Ý TRỪ ĐIỂM: Sai dấu một hạng tử khi nhân trừ 0.25đ; nhầm lẫn lũy thừa dẫn đến sai toàn bộ bước sau không cho điểm."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "12x + 10",
+            "10 + 12x",
+            "2(6x + 5)"
+          ],
+          "description": "Ý 1 (0.25đ): Áp dụng hằng đẳng thức mở ngoặc chính xác: (2x + 3)^2 = 4x^2 + 12x + 9 và (2x - 1)(2x + 1) = 4x^2 - 1. Ý 2 (0.25đ): Trừ hai đa thức và thu gọn: 4x^2 + 12x + 9 - (4x^2 - 1) = 4x^2 + 12x + 9 - 4x^2 + 1 = 12x + 10. LƯU Ý TRỪ ĐIỂM: Quên đổi dấu khi phá ngoặc sau dấu trừ (viết thành - 4x^2 - 1) trừ 0.25đ; học sinh làm theo cách phân tích nhân tử hoặc khai triển từng bước đều được trọn điểm."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2y^2 - 2xy + 1",
+            "3x^2 y^2 - 2xy + 1",
+            "1 - 2xy + 3x^2y^2"
+          ],
+          "description": "Ý 1 (0.25đ): Chia từng hạng tử của đa thức cho đơn thức 8x^3y^2: (24x^5y^4 : 8x^3y^2) - (16x^4y^3 : 8x^3y^2) + (8x^3y^2 : 8x^3y^2). Ý 2 (0.25đ): Kết quả rút gọn đúng từng hạng tử: 3x^2y^2 - 2xy + 1. LƯU Ý TRỪ ĐIỂM: Quên hạng tử tự do +1 (bỏ sót hoặc ghi bằng 0) trừ 0.25đ; sai lũy thừa một biến trừ 0.125đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-12"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển hai tích: (x - 3)(x + 4) = x^2 + 4x - 3x - 12 = x^2 + x - 12; và -x(x + 1) = -x^2 - x. Ý 2 (0.25đ): Rút gọn x^2 + x - 12 - x^2 - x = -12. LƯU Ý TRỪ ĐIỂM: Sai dấu khi nhân hai nhị thức hoặc khi nhân đơn thức trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-2",
+            "x = -2",
+            "x=-2",
+            "S = {-2}"
+          ],
+          "description": "Ý 1 (0.25đ): Nhân phá ngoặc và thu gọn vế trái: 3x^2 - 12x - 3x^2 = 24 <=> -12x = 24. Ý 2 (0.25đ): Tìm được nghiệm x = 24 / (-12) = -2 và kết luận. LƯU Ý TRỪ ĐIỂM: Nhầm dấu -12x thành 12x dẫn đến x = 2 trừ 0.25đ; thiếu kết luận nhưng ghi rõ x = -2 không trừ điểm."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "3; -2.5",
+            "3; -5/2",
+            "x = 3; x = -5/2",
+            "x = 3 hoặc x = -5/2",
+            "x = 3; x = -2.5",
+            "x=3, x=-5/2",
+            "S = {3; -5/2}",
+            "S = {-2.5; 3}"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt nhân tử chung đưa về phương trình tích: (x - 3)(2x + 5) = 0 <=> x - 3 = 0 hoặc 2x + 5 = 0. Ý 2 (0.25đ): Giải ra hai nghiệm x = 3 hoặc x = -5/2 (-2.5) và kết luận. CÁCH 2: Khai triển vế trái: 2x^2 - x - 15 = 0 rồi tách hạng tử / dùng phân tích thành nhân tử đưa về (x - 3)(2x + 5) = 0 vẫn cho trọn điểm. LƯU Ý TRỪ ĐIỂM: Chỉ tìm được một nghiệm x = 3 (chia hai vế cho x - 3) trừ 0.25đ; sai dấu ở một nghiệm trừ 0.125đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "5; -3",
+            "-3; 5",
+            "x = 5; x = -3",
+            "x = 5 hoặc x = -3",
+            "x=5, x=-3",
+            "S = {5; -3}",
+            "S = {-3; 5}"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi phương trình: (x - 1)^2 = 16 <=> x - 1 = 4 hoặc x - 1 = -4 (hoặc áp dụng hằng đẳng thức hiệu hai bình phương: (x - 1 - 4)(x - 1 + 4) = 0 <=> (x - 5)(x + 3) = 0). Ý 2 (0.25đ): Giải ra hai nghiệm x = 5 hoặc x = -3 và kết luận. LƯU Ý TRỪ ĐIỂM: Chỉ lấy căn dương x - 1 = 4 => x = 5 (quên trường hợp -4) trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "7; -3",
+            "-3; 7",
+            "x = 7; x = -3",
+            "x = 7 hoặc x = -3",
+            "x=7, x=-3",
+            "S = {7; -3}",
+            "S = {-3; 7}"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi vế trái về dạng bình phương: (x - 2)^2 = 25 <=> x - 2 = 5 hoặc x - 2 = -5 (hoặc chuyển vế x^2 - 4x - 21 = 0 <=> (x - 7)(x + 3) = 0). Ý 2 (0.25đ): Giải ra hai nghiệm x = 7 hoặc x = -3 và kết luận. LƯU Ý TRỪ ĐIỂM: Quên một trường hợp âm chỉ tính ra x = 7 trừ 0.25đ; tính nhầm -5 + 2 thành -7 trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "AMCE là hình chữ nhật",
+            "HBH AMCE có góc AMC = 90 độ nên là HCN",
+            "Tứ giác AMCE là hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.5đ): Chứng minh tứ giác AMCE là hình bình hành: Vì N là trung điểm của AC (gt) và N là trung điểm của ME (do E đối xứng với M qua N), nên tứ giác AMCE có hai đường chéo cắt nhau tại trung điểm của mỗi đường => AMCE là hình bình hành. Ý 2 (0.5đ): Chứng minh góc vuông: Tam giác ABC cân tại A có AM là đường trung tuyến nên AM đồng thời là đường cao => AM vuông góc với BC tại M => góc AMC = 90 độ. Ý 3 (0.25đ): Kết luận: Hình bình hành AMCE có một góc vuông (góc AMC = 90 độ) nên AMCE là hình chữ nhật. LƯU Ý TRỪ ĐIỂM: Không nêu lí do N là trung điểm ME trừ 0.125đ; không chứng minh tính chất tam giác cân suy ra AM vuông góc BC mà chỉ ghi luôn trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "ABME là hình bình hành",
+            "AE // BM và AE = BM => ABME là hình bình hành",
+            "Tứ giác ABME là hình bình hành"
+          ],
+          "description": "Ý 1 (0.5đ): Khai thác tính chất hình chữ nhật AMCE: Vì AMCE là hình chữ nhật => AE // MC và AE = MC. Ý 2 (0.5đ): Liên hệ với đoạn BM: Vì AM là trung tuyến của tam giác ABC nên M là trung điểm của BC => BM = MC. Do đó AE = BM. Lại có M thuộc BC nên MC trùng đường thẳng BC, suy ra AE // BM. Ý 3 (0.25đ): Kết luận: Tứ giác ABME có một cặp cạnh đối song song và bằng nhau (AE // BM và AE = BM) nên ABME là hình bình hành. CÁCH 2: Chứng minh AB // EM và AB = EM thông qua tam giác bằng nhau hoặc tính chất đường trung bình, nếu lập luận logic chặt chẽ vẫn đạt 1.25đ. LƯU Ý TRỪ ĐIỂM: Thiếu giải thích AE // BM do M thuộc BC trừ 0.125đ; nhầm lẫn dấu hiệu nhận biết HBH trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "2026",
+            "GTLN = 2026 khi x = 2",
+            "max B = 2026 tại x = 2",
+            "max = 2026",
+            "B_max = 2026 khi x = 2"
+          ],
+          "description": "Ý 1 (0.5đ): Biến đổi thêm bớt đưa biểu thức về dạng bình phương: B = -x^2 + 4x + 2022 = -(x^2 - 4x + 4) + 2026 = -(x - 2)^2 + 2026. Ý 2 (0.25đ): Lập luận đánh giá bất đẳng thức: Vì (x - 2)^2 >= 0 với mọi x nên -(x - 2)^2 <= 0 với mọi x, suy ra B = -(x - 2)^2 + 2026 <= 2026 với mọi x. Ý 3 (0.25đ): Tìm điều kiện dấu bằng và kết luận: Dấu '=' xảy ra khi x - 2 = 0 <=> x = 2. Vậy giá trị lớn nhất của biểu thức B là 2026 khi x = 2. LƯU Ý TRỪ ĐIỂM: Tách sai hằng đẳng thức trừ 0.5đ; thiếu tìm x khi xảy ra dấu '=' trừ 0.25đ; không có kết luận trừ 0.125đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "8",
+          "2": "3",
+          "3": "4",
+          "4": "6",
+          "5": "40400",
+          "6": "(x - 4)^2",
+          "7": "3xy - 2",
+          "8": "110",
+          "9": "Hình chữ nhật",
+          "10": "10"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-x^2 + 3x",
+            "3x - x^2",
+            "-x(x - 3)",
+            "x(3 - x)"
+          ],
+          "description": "Ý 1 (0.25đ): Nhân đơn thức với đa thức: 3x(x^2 - 2x + 1) - x^2(3x - 5) = 3x^3 - 6x^2 + 3x - 3x^3 + 5x^2. Ý 2 (0.25đ): Thu gọn các hạng tử đồng dạng: -x^2 + 3x. LƯU Ý TRỪ ĐIỂM: Sai dấu một hạng tử khi nhân trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "4x + 10",
+            "10 + 4x",
+            "2(2x + 5)"
+          ],
+          "description": "Ý 1 (0.25đ): Áp dụng hằng đẳng thức: (2x + 1)^2 = 4x^2 + 4x + 1 và (2x - 3)(2x + 3) = 4x^2 - 9. Ý 2 (0.25đ): Trừ hai đa thức và thu gọn: 4x^2 + 4x + 1 - (4x^2 - 9) = 4x^2 + 4x + 1 - 4x^2 + 9 = 4x + 10. LƯU Ý TRỪ ĐIỂM: Quên đổi dấu khi trừ (viết - 4x^2 - 9 dẫn đến kết quả 4x - 8) trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "4x^2y^2 - 3xy + 1",
+            "4x^2 y^2 - 3xy + 1",
+            "1 - 3xy + 4x^2y^2"
+          ],
+          "description": "Ý 1 (0.25đ): Chia từng hạng tử của đa thức cho 5x^3y^2: (20x^5y^4 : 5x^3y^2) - (15x^4y^3 : 5x^3y^2) + (5x^3y^2 : 5x^3y^2). Ý 2 (0.25đ): Thu gọn được kết quả: 4x^2y^2 - 3xy + 1. LƯU Ý TRỪ ĐIỂM: Bỏ quên hạng tử cuối cùng +1 trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-10"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển các tích: (x - 2)(x + 5) = x^2 + 5x - 2x - 10 = x^2 + 3x - 10; và -x(x + 3) = -x^2 - 3x. Ý 2 (0.25đ): Rút gọn: x^2 + 3x - 10 - x^2 - 3x = -10. LƯU Ý TRỪ ĐIỂM: Nhầm dấu khi nhân nhị thức trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-2",
+            "x = -2",
+            "x=-2",
+            "S = {-2}"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển và thu gọn vế trái: 4x^2 - 12x - 4x^2 = 24 <=> -12x = 24. Ý 2 (0.25đ): Tìm được nghiệm x = 24 / (-12) = -2 và kết luận. LƯU Ý TRỪ ĐIỂM: Sai dấu ra x = 2 trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "2; -4/3",
+            "-4/3; 2",
+            "x = 2; x = -4/3",
+            "x = 2 hoặc x = -4/3",
+            "x=2, x=-4/3",
+            "S = {2; -4/3}",
+            "S = {-4/3; 2}"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt nhân tử chung đưa về phương trình tích: (x - 2)(3x + 4) = 0 <=> x - 2 = 0 hoặc 3x + 4 = 0. Ý 2 (0.25đ): Giải ra hai nghiệm x = 2 hoặc x = -4/3 và kết luận. LƯU Ý TRỪ ĐIỂM: Quên một trường hợp trừ 0.25đ; tính nhầm 3x = -4 thành x = -3/4 trừ 0.125đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "7; -3",
+            "-3; 7",
+            "x = 7; x = -3",
+            "x = 7 hoặc x = -3",
+            "x=7, x=-3",
+            "S = {7; -3}",
+            "S = {-3; 7}"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi phương trình: (x - 2)^2 = 25 <=> x - 2 = 5 hoặc x - 2 = -5 (hoặc (x - 2 - 5)(x - 2 + 5) = 0 <=> (x - 7)(x + 3) = 0). Ý 2 (0.25đ): Giải ra hai nghiệm x = 7 hoặc x = -3 và kết luận. LƯU Ý TRỪ ĐIỂM: Chỉ lấy căn dương x - 2 = 5 => x = 7 trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "9; -3",
+            "-3; 9",
+            "x = 9; x = -3",
+            "x = 9 hoặc x = -3",
+            "x=9, x=-3",
+            "S = {9; -3}",
+            "S = {-3; 9}"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi vế trái về dạng bình phương: (x - 3)^2 = 36 <=> x - 3 = 6 hoặc x - 3 = -6 (hoặc x^2 - 6x - 27 = 0 <=> (x - 9)(x + 3) = 0). Ý 2 (0.25đ): Tìm được nghiệm x = 9 hoặc x = -3 và kết luận. LƯU Ý TRỪ ĐIỂM: Thiếu trường hợp âm trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "AHCK là hình chữ nhật",
+            "HBH AHCK có góc AHC = 90 độ nên là HCN",
+            "Tứ giác AHCK là hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.5đ): Chứng minh tứ giác AHCK là hình bình hành: Vì I là trung điểm của AC (gt) và I là trung điểm của HK (do K đối xứng với H qua I) => AHCK có hai đường chéo cắt nhau tại trung điểm mỗi đường nên AHCK là hình bình hành. Ý 2 (0.5đ): Chứng minh góc vuông: Vì AH là đường cao của tam giác ABC nên AH vuông góc với BC => góc AHC = 90 độ. Ý 3 (0.25đ): Kết luận: Hình bình hành AHCK có góc AHC = 90 độ nên AHCK là hình chữ nhật. LƯU Ý TRỪ ĐIỂM: Không giải thích I là trung điểm HK trừ 0.125đ; nhầm dấu hiệu nhận biết HCN trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "ABHK là hình bình hành",
+            "AK // HB và AK = HB => ABHK là hình bình hành",
+            "Tứ giác ABHK là hình bình hành"
+          ],
+          "description": "Ý 1 (0.5đ): Tam giác ABC cân tại A có AH là đường cao nên AH đồng thời là đường trung tuyến => H là trung điểm của BC => HB = HC. Ý 2 (0.5đ): Vì AHCK là hình chữ nhật => AK // HC và AK = HC. Do H thuộc BC nên AK // HB, lại có HC = HB suy ra AK = HB. Ý 3 (0.25đ): Kết luận: Tứ giác ABHK có một cặp cạnh đối song song và bằng nhau (AK // HB và AK = HB) nên ABHK là hình bình hành. CÁCH 2: Chứng minh hai tam giác ABH và KHA bằng nhau theo trường hợp c-g-c suy ra AB // HK hoặc các cạnh đối bằng nhau vẫn cho trọn điểm. LƯU Ý TRỪ ĐIỂM: Thiếu chứng minh H là trung điểm BC trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "2026",
+            "GTLN = 2026 khi x = 3",
+            "max B = 2026 tại x = 3",
+            "max = 2026",
+            "B_max = 2026 khi x = 3"
+          ],
+          "description": "Ý 1 (0.5đ): Biến đổi đưa về bình phương: B = -x^2 + 6x + 2017 = -(x^2 - 6x + 9) + 2026 = -(x - 3)^2 + 2026. Ý 2 (0.25đ): Đánh giá: Vì (x - 3)^2 >= 0 với mọi x nên -(x - 3)^2 <= 0 với mọi x, suy ra B <= 2026 với mọi x. Ý 3 (0.25đ): Dấu '=' xảy ra khi x - 3 = 0 <=> x = 3. Vậy giá trị lớn nhất của B là 2026 khi x = 3. LƯU Ý TRỪ ĐIỂM: Tách sai số hạng tự do trừ 0.5đ; thiếu tìm x tại dấu bằng trừ 0.25đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "7",
+          "2": "3",
+          "3": "14",
+          "4": "12",
+          "5": "10400",
+          "6": "(x + 5)^2",
+          "7": "3xy - 2",
+          "8": "85",
+          "9": "Hình vuông",
+          "10": "17"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-2x^2 + 4x",
+            "4x - 2x^2",
+            "-2x(x - 2)",
+            "2x(2 - x)"
+          ],
+          "description": "Ý 1 (0.25đ): Nhân đơn thức với đa thức: 2x(x^2 - 4x + 2) - x^2(2x - 6) = 2x^3 - 8x^2 + 4x - 2x^3 + 6x^2. Ý 2 (0.25đ): Thu gọn các hạng tử đồng dạng: -2x^2 + 4x. LƯU Ý TRỪ ĐIỂM: Sai dấu khi nhân với -x^2 trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "20x + 29",
+            "29 + 20x"
+          ],
+          "description": "Ý 1 (0.25đ): Áp dụng hằng đẳng thức: (2x + 5)^2 = 4x^2 + 20x + 25 và (2x - 2)(2x + 2) = 4x^2 - 4. Ý 2 (0.25đ): Trừ hai biểu thức và thu gọn: 4x^2 + 20x + 25 - (4x^2 - 4) = 4x^2 + 20x + 25 - 4x^2 + 4 = 20x + 29. LƯU Ý TRỪ ĐIỂM: Quên đổi dấu thành -4x^2 - 4 dẫn đến 20x + 21 trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2y^2 - 2xy + 1",
+            "3x^2 y^2 - 2xy + 1",
+            "1 - 2xy + 3x^2y^2"
+          ],
+          "description": "Ý 1 (0.25đ): Chia từng hạng tử của đa thức cho 6x^3y^2: (18x^5y^4 : 6x^3y^2) - (12x^4y^3 : 6x^3y^2) + (6x^3y^2 : 6x^3y^2). Ý 2 (0.25đ): Thu gọn được kết quả: 3x^2y^2 - 2xy + 1. LƯU Ý TRỪ ĐIỂM: Viết thiếu hạng tử +1 ở cuối trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-20"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển: (x - 4)(x + 5) = x^2 + 5x - 4x - 20 = x^2 + x - 20; và -x(x + 1) = -x^2 - x. Ý 2 (0.25đ): Thu gọn: x^2 + x - 20 - x^2 - x = -20. LƯU Ý TRỪ ĐIỂM: Sai dấu một hạng tử khi khai triển trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-2",
+            "x = -2",
+            "x=-2",
+            "S = {-2}"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển vế trái: 2x^2 - 10x - 2x^2 = 20 <=> -10x = 20. Ý 2 (0.25đ): Giải ra x = 20 / (-10) = -2 và kết luận. LƯU Ý TRỪ ĐIỂM: Sai dấu ra x = 2 trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "4; -3/4",
+            "4; -0.75",
+            "-3/4; 4",
+            "-0.75; 4",
+            "x = 4; x = -3/4",
+            "x = 4 hoặc x = -3/4",
+            "x = 4; x = -0.75",
+            "x=4, x=-3/4",
+            "S = {4; -3/4}",
+            "S = {-0.75; 4}"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt nhân tử chung đưa về phương trình tích: (x - 4)(4x + 3) = 0 <=> x - 4 = 0 hoặc 4x + 3 = 0. Ý 2 (0.25đ): Giải ra nghiệm x = 4 hoặc x = -3/4 (-0.75) và kết luận. LƯU Ý TRỪ ĐIỂM: Bỏ sót nghiệm x = -3/4 trừ 0.25đ; sai dấu nghiệm x = 3/4 trừ 0.125đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "9; -3",
+            "-3; 9",
+            "x = 9; x = -3",
+            "x = 9 hoặc x = -3",
+            "x=9, x=-3",
+            "S = {9; -3}",
+            "S = {-3; 9}"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi: (x - 3)^2 = 36 <=> x - 3 = 6 hoặc x - 3 = -6 (hoặc (x - 3 - 6)(x - 3 + 6) = 0 <=> (x - 9)(x + 3) = 0). Ý 2 (0.25đ): Giải ra nghiệm x = 9 hoặc x = -3 và kết luận. LƯU Ý TRỪ ĐIỂM: Quên trường hợp âm trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "11; -3",
+            "-3; 11",
+            "x = 11; x = -3",
+            "x = 11 hoặc x = -3",
+            "x=11, x=-3",
+            "S = {11; -3}",
+            "S = {-3; 11}"
+          ],
+          "description": "Ý 1 (0.25đ): Đưa vế trái về bình phương: (x - 4)^2 = 49 <=> x - 4 = 7 hoặc x - 4 = -7 (hoặc x^2 - 8x - 33 = 0 <=> (x - 11)(x + 3) = 0). Ý 2 (0.25đ): Giải ra x = 11 hoặc x = -3 và kết luận. LƯU Ý TRỪ ĐIỂM: Bỏ sót trường hợp x = -3 trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "MIPE là hình chữ nhật",
+            "HBH MIPE có góc MIP = 90 độ nên là HCN",
+            "Tứ giác MIPE là hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.5đ): Chứng minh tứ giác MIPE là hình bình hành: Vì K là trung điểm của MP (gt) và K là trung điểm của IE (do E đối xứng với I qua K) => tứ giác MIPE có hai đường chéo cắt nhau tại trung điểm của mỗi đường nên là hình bình hành. Ý 2 (0.5đ): Chứng minh góc vuông: Tam giác MNP cân tại M có MI là đường trung tuyến nên đồng thời là đường cao => MI vuông góc với NP => góc MIP = 90 độ. Ý 3 (0.25đ): Kết luận: Hình bình hành MIPE có góc MIP = 90 độ nên MIPE là hình chữ nhật. LƯU Ý TRỪ ĐIỂM: Không chứng minh tam giác cân suy ra MI vuông góc NP trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "MNIE là hình bình hành",
+            "ME // NI và ME = NI => MNIE là hình bình hành",
+            "Tứ giác MNIE là hình bình hành"
+          ],
+          "description": "Ý 1 (0.5đ): Vì MIPE là hình chữ nhật => ME // IP và ME = IP. Ý 2 (0.5đ): Vì MI là trung tuyến của tam giác MNP nên I là trung điểm của NP => NI = IP. Do I thuộc NP nên ME // NI, kết hợp ME = IP suy ra ME = NI. Ý 3 (0.25đ): Kết luận: Tứ giác MNIE có một cặp cạnh đối song song và bằng nhau (ME // NI và ME = NI) nên MNIE là hình bình hành. CÁCH 2: Chứng minh NE // MI và NE = MI thông qua tam giác đối xứng hoặc đường trung bình đều cho trọn điểm. LƯU Ý TRỪ ĐIỂM: Thiếu chứng minh I là trung điểm NP trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "2026",
+            "GTLN = 2026 khi x = 4",
+            "max B = 2026 tại x = 4",
+            "max = 2026",
+            "B_max = 2026 khi x = 4"
+          ],
+          "description": "Ý 1 (0.5đ): Biến đổi đưa về hằng đẳng thức: B = -x^2 + 8x + 2010 = -(x^2 - 8x + 16) + 2026 = -(x - 4)^2 + 2026. Ý 2 (0.25đ): Đánh giá: Vì (x - 4)^2 >= 0 với mọi x nên -(x - 4)^2 <= 0 với mọi x, suy ra B <= 2026 với mọi x. Ý 3 (0.25đ): Dấu '=' xảy ra khi x - 4 = 0 <=> x = 4. Vậy giá trị lớn nhất của B là 2026 khi x = 4. LƯU Ý TRỪ ĐIỂM: Tách sai hệ số trừ 0.5đ; không tìm x tại dấu bằng trừ 0.25đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "8",
+          "2": "2",
+          "3": "21",
+          "4": "12",
+          "5": "9800",
+          "6": "(x + 6)^2",
+          "7": "2xy - 1",
+          "8": "90",
+          "9": "Hình vuông",
+          "10": "25"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-x^2 + 6x",
+            "6x - x^2",
+            "-x(x - 6)",
+            "x(6 - x)"
+          ],
+          "description": "Ý 1 (0.25đ): Nhân đơn thức với đa thức: 3x(x^2 - 3x + 2) - x^2(3x - 8) = 3x^3 - 9x^2 + 6x - 3x^3 + 8x^2. Ý 2 (0.25đ): Thu gọn các hạng tử đồng dạng: -x^2 + 6x. LƯU Ý TRỪ ĐIỂM: Sai dấu một hạng tử khi nhân phá ngoặc trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "8x + 5",
+            "5 + 8x"
+          ],
+          "description": "Ý 1 (0.25đ): Áp dụng hằng đẳng thức: (2x + 2)^2 = 4x^2 + 8x + 4 và (2x - 1)(2x + 1) = 4x^2 - 1. Ý 2 (0.25đ): Trừ hai biểu thức: 4x^2 + 8x + 4 - (4x^2 - 1) = 4x^2 + 8x + 4 - 4x^2 + 1 = 8x + 5. LƯU Ý TRỪ ĐIỂM: Quên đổi dấu khi trừ (viết - 4x^2 - 1 dẫn đến 8x + 3) trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "4x^2y^2 - 3xy + 1",
+            "4x^2 y^2 - 3xy + 1",
+            "1 - 3xy + 4x^2y^2"
+          ],
+          "description": "Ý 1 (0.25đ): Chia từng hạng tử của đa thức cho 7x^3y^2: (28x^5y^4 : 7x^3y^2) - (21x^4y^3 : 7x^3y^2) + (7x^3y^2 : 7x^3y^2). Ý 2 (0.25đ): Kết quả rút gọn đúng: 4x^2y^2 - 3xy + 1. LƯU Ý TRỪ ĐIỂM: Quên hạng tử tự do +1 trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-35"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển: (x - 5)(x + 7) = x^2 + 7x - 5x - 35 = x^2 + 2x - 35; và -x(x + 2) = -x^2 - 2x. Ý 2 (0.25đ): Rút gọn: x^2 + 2x - 35 - x^2 - 2x = -35. LƯU Ý TRỪ ĐIỂM: Nhầm dấu khi nhân nhị thức trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-2",
+            "x = -2",
+            "x=-2",
+            "S = {-2}"
+          ],
+          "description": "Ý 1 (0.25đ): Khai triển và thu gọn vế trái: 5x^2 - 15x - 5x^2 = 30 <=> -15x = 30. Ý 2 (0.25đ): Tìm được nghiệm x = 30 / (-15) = -2 và kết luận. LƯU Ý TRỪ ĐIỂM: Nhầm dấu thành x = 2 trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "1; -2/5",
+            "1; -0.4",
+            "-2/5; 1",
+            "-0.4; 1",
+            "x = 1; x = -2/5",
+            "x = 1 hoặc x = -2/5",
+            "x = 1; x = -0.4",
+            "x=1, x=-2/5",
+            "S = {1; -2/5}",
+            "S = {-0.4; 1}"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt nhân tử chung đưa về phương trình tích: (x - 1)(5x + 2) = 0 <=> x - 1 = 0 hoặc 5x + 2 = 0. Ý 2 (0.25đ): Giải ra nghiệm x = 1 hoặc x = -2/5 (-0.4) và kết luận. LƯU Ý TRỪ ĐIỂM: Thiếu nghiệm x = -2/5 trừ 0.25đ; sai dấu nghiệm x = 2/5 trừ 0.125đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "11; -3",
+            "-3; 11",
+            "x = 11; x = -3",
+            "x = 11 hoặc x = -3",
+            "x=11, x=-3",
+            "S = {11; -3}",
+            "S = {-3; 11}"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi phương trình: (x - 4)^2 = 49 <=> x - 4 = 7 hoặc x - 4 = -7 (hoặc (x - 4 - 7)(x - 4 + 7) = 0 <=> (x - 11)(x + 3) = 0). Ý 2 (0.25đ): Tìm được nghiệm x = 11 hoặc x = -3 và kết luận. LƯU Ý TRỪ ĐIỂM: Quên trường hợp âm dẫn đến thiếu nghiệm x = -3 trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "13; -3",
+            "-3; 13",
+            "x = 13; x = -3",
+            "x = 13 hoặc x = -3",
+            "x=13, x=-3",
+            "S = {13; -3}",
+            "S = {-3; 13}"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi vế trái về dạng bình phương: (x - 5)^2 = 64 <=> x - 5 = 8 hoặc x - 5 = -8 (hoặc x^2 - 10x - 39 = 0 <=> (x - 13)(x + 3) = 0). Ý 2 (0.25đ): Giải ra x = 13 hoặc x = -3 và kết luận. LƯU Ý TRỪ ĐIỂM: Bỏ sót trường hợp x = -3 trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "DHKF là hình chữ nhật",
+            "HBH DHKF có góc DHF = 90 độ nên là HCN",
+            "Tứ giác DHKF là hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.5đ): Chứng minh tứ giác DHKF là hình bình hành: Vì M là trung điểm của DF (gt) và M là trung điểm của HK (do K đối xứng với H qua M) => DHKF có hai đường chéo cắt nhau tại trung điểm mỗi đường nên DHKF là hình bình hành. Ý 2 (0.5đ): Chứng minh góc vuông: Vì DH là đường cao của tam giác DEF nên DH vuông góc với EF => góc DHF = 90 độ. Ý 3 (0.25đ): Kết luận: Hình bình hành DHKF có góc DHF = 90 độ nên DHKF là hình chữ nhật. LƯU Ý TRỪ ĐIỂM: Không nêu lí do M là trung điểm HK trừ 0.125đ; nhầm lẫn dấu hiệu nhận biết HCN trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DEHK là hình bình hành",
+            "DK // HE và DK = HE => DEHK là hình bình hành",
+            "Tứ giác DEHK là hình bình hành"
+          ],
+          "description": "Ý 1 (0.5đ): Tam giác DEF cân tại D có DH là đường cao nên đồng thời là đường trung tuyến => H là trung điểm của EF => HE = HF. Ý 2 (0.5đ): Vì DHKF là hình chữ nhật => DK // HF và DK = HF. Do H thuộc EF nên DK // HE, kết hợp HF = HE suy ra DK = HE. Ý 3 (0.25đ): Kết luận: Tứ giác DEHK có một cặp cạnh đối song song và bằng nhau (DK // HE và DK = HE) nên DEHK là hình bình hành. CÁCH 2: Chứng minh KF // DH và KF = DH, từ đó chứng minh DEHK có các cạnh đối bằng nhau hoặc hai tam giác bằng nhau vẫn cho trọn điểm. LƯU Ý TRỪ ĐIỂM: Không chứng minh H là trung điểm EF trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "2026",
+            "GTLN = 2026 khi x = 5",
+            "max B = 2026 tại x = 5",
+            "max = 2026",
+            "B_max = 2026 khi x = 5"
+          ],
+          "description": "Ý 1 (0.5đ): Biến đổi đưa về dạng bình phương: B = -x^2 + 10x + 2001 = -(x^2 - 10x + 25) + 2026 = -(x - 5)^2 + 2026. Ý 2 (0.25đ): Lập luận đánh giá: Vì (x - 5)^2 >= 0 với mọi x nên -(x - 5)^2 <= 0 với mọi x, suy ra B <= 2026 với mọi x. Ý 3 (0.25đ): Dấu '=' xảy ra khi x - 5 = 0 <=> x = 5. Vậy giá trị lớn nhất của B là 2026 khi x = 5. LƯU Ý TRỪ ĐIỂM: Khai triển sai hệ số tự do trừ 0.5đ; thiếu tìm x tại dấu bằng trừ 0.25đ."
+        }
+      }
+    }
+  }
+}

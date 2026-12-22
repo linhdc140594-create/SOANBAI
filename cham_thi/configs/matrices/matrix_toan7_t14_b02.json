@@ -1,0 +1,764 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "Tỉ lệ thức & Ứng dụng Tính chất Dãy tỉ số bằng nhau",
+    "period": "Tuần 14 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_14_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.89,
+        "x1": 20.86,
+        "y1": 5.51
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.67,
+        "x1": 20.86,
+        "y1": 6.29
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 6.71,
+        "x1": 20.86,
+        "y1": 7.33
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 7.8,
+        "x1": 20.86,
+        "y1": 8.42
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 8.65,
+        "x1": 20.86,
+        "y1": 9.27
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 9.44,
+        "x1": 20.86,
+        "y1": 10.06
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 10.22,
+        "x1": 20.86,
+        "y1": 10.84
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 11.0,
+        "x1": 20.86,
+        "y1": 11.62
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 11.79,
+        "x1": 20.86,
+        "y1": 12.41
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 12.61,
+        "x1": 20.86,
+        "y1": 13.23
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "3",
+          "2": "5",
+          "3": "-1",
+          "4": "5",
+          "5": "25%",
+          "6": "25°C",
+          "7": "4°C",
+          "8": "45°",
+          "9": "7 cm",
+          "10": "15"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 13",
+            "x=13",
+            "13",
+            "Vậy x = 13"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo hoặc quy đồng khử mẫu đúng: 2(x - 3) = 4.5 (hoặc x - 3 = 20/2 = 10). Ý 2 (0.25đ): Tính đúng x = 10 + 3 = 13 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Tính chất tỉ lệ thức): 2(x - 3) = 20 => x - 3 = 10 => x = 13. Cách 2 (Quy đồng mẫu chung 4): (x - 3)/4 = 10/4 => x - 3 = 10 => x = 13. Học sinh giải theo bất kỳ cách nào đúng đều được trọn điểm.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu câu kết luận 'Vậy x = 13' trừ 0.125đ; tính sai ở bước cuối nhưng biến đổi bước 1 đúng thì cho 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 8",
+            "x=8",
+            "8",
+            "Vậy x = 8"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng tính chất tỉ lệ thức nhân chéo và phá ngoặc đúng: 2(x + 1) = 3(x - 2) <=> 2x + 2 = 3x - 6. Ý 2 (0.25đ): Chuyển vế thu gọn đúng 3x - 2x = 2 + 6 => x = 8 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Nhân chéo): 2(x + 1) = 3(x - 2) => 2x + 2 = 3x - 6 => x = 8. Cách 2 (Quy đồng mẫu 6): 2(x + 1)/6 = 3(x - 2)/6 => 2x + 2 = 3x - 6 => x = 8.\nc) QUY TẮC TRỪ ĐIỂM: Sai dấu khi phá ngoặc hoặc chuyển vế trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {8; -8}",
+            "x = 8; x = -8",
+            "x = 8 hoặc x = -8",
+            "x = ±8",
+            "8; -8",
+            "-8; 8"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu điều kiện x ≠ 0 và nhân chéo đúng: x^2 = 4.16 = 64. Ý 2 (0.25đ): Tìm đủ hai giá trị x = 8 hoặc x = -8, đối chiếu điều kiện và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: ĐK x ≠ 0, x^2 = 64 => x^2 = 8^2 = (-8)^2 => x = 8 hoặc x = -8. Cách 2: x^2 - 64 = 0 => (x - 8)(x + 8) = 0 => x = 8 hoặc x = -8.\nc) QUY TẮC TRỪ ĐIỂM: Chỉ tìm ra một nghiệm dương x = 8 (thiếu nghiệm âm x = -8) chỉ cho tối đa 0.25đ; thiếu điều kiện x ≠ 0 trừ 0.125đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4",
+            "x=4",
+            "4",
+            "Vậy x = 4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo hoặc biến đổi đúng 2(3x - 2) = 4.5 (hoặc 3x - 2 = 10). Ý 2 (0.25đ): Tính đúng 3x = 12 => x = 4 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: 3x - 2 = (4.5)/2 = 10 => 3x = 12 => x = 4. Cách 2: 2(3x - 2) = 20 => 6x - 4 = 20 => 6x = 24 => x = 4.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế sai dấu (-2 thành -2 thay vì +2) trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12; y = 20",
+            "(12; 20)",
+            "x = 12, y = 20",
+            "12; 20"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Áp dụng tính chất dãy tỉ số bằng nhau lập đúng: x/3 = y/5 = (x + y)/(3 + 5) = 32/8 = 4. Ý 2 (0.25đ): Tìm đúng x = 3.4 = 12, y = 5.4 = 20 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/3 = y/5 = (x+y)/(3+5) = 32/8 = 4 => x = 12, y = 20. Cách 2 (Đặt k): Đặt x/3 = y/5 = k => x = 3k, y = 5k. Thay vào x + y = 32 => 8k = 32 => k = 4 => x = 12, y = 20.\nc) QUY TẮC TRỪ ĐIỂM: Tính đúng một ẩn, sai ẩn còn lại cho 0.25đ; viết nhầm vị trí x = 20, y = 12 trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = 35; y = 20",
+            "(35; 20)",
+            "x = 35, y = 20",
+            "35; 20"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng tính chất dãy tỉ số bằng nhau lập đúng: x/7 = y/4 = (x - y)/(7 - 4) = 15/3 = 5. Ý 2 (0.25đ): Tìm đúng x = 7.5 = 35, y = 4.5 = 20 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/7 = y/4 = (x-y)/(7-4) = 15/3 = 5 => x = 35, y = 20. Cách 2 (Đặt k): Đặt x/7 = y/4 = k => x = 7k, y = 4k => 7k - 4k = 15 => 3k = 15 => k = 5 => x = 35, y = 20.\nc) QUY TẮC TRỪ ĐIỂM: Cộng nhầm mẫu số (7 + 4 = 11) thay vì trừ (7 - 4 = 3) thì không cho điểm bước áp dụng dãy tỉ số; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 30; y = 18",
+            "(30; 18)",
+            "x = 30, y = 18",
+            "30; 18"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.125đ): Đưa đẳng thức 3x = 5y về tỉ lệ thức đúng x/5 = y/3. Ý 2 (0.125đ): Áp dụng TC dãy tỉ số bằng nhau: x/5 = y/3 = (x - y)/(5 - 3) = 12/2 = 6. Ý 3 (0.25đ): Tính đúng x = 5.6 = 30, y = 3.6 = 18 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Đưa về tỉ lệ thức): 3x = 5y => x/5 = y/3 = (x-y)/(5-3) = 12/2 = 6 => x = 30, y = 18. Cách 2 (Phương pháp thế): Từ x - y = 12 => x = y + 12, thế vào 3(y + 12) = 5y => 2y = 36 => y = 18 => x = 30.\nc) QUY TẮC TRỪ ĐIỂM: Lập nhầm tỉ lệ thức thành x/3 = y/5 thì bài giải sai bản chất (0 điểm); thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 9; y = 12",
+            "(9; 12)",
+            "x = 9, y = 12",
+            "9; 12"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Biến đổi được x/3 = 2x/6 và áp dụng đúng TC dãy tỉ số bằng nhau: x/3 = y/4 = 2x/6 = (2x + y)/(6 + 4) = 30/10 = 3. Ý 2 (0.25đ): Tìm đúng x = 3.3 = 9, y = 4.3 = 12 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/3 = y/4 = 2x/6 = (2x+y)/(6+4) = 30/10 = 3 => x = 9, y = 12. Cách 2 (Đặt k): Đặt x/3 = y/4 = k => x = 3k, y = 4k => 2(3k) + 4k = 30 => 10k = 30 => k = 3 => x = 9, y = 12.\nc) QUY TẮC TRỪ ĐIỂM: Nhầm mẫu số thành 3 + 4 = 7 khi tử là 2x + y trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 18; y = 24; z = 30",
+            "(18; 24; 30)",
+            "x = 18, y = 24, z = 30",
+            "18; 24; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau đúng: x/3 = y/4 = z/5 = (x + y - z)/(3 + 4 - 5) = 12/2 = 6. Ý 2 (0.25đ): Tính đúng x = 18, y = 24, z = 30 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/3 = y/4 = z/5 = (x+y-z)/(3+4-5) = 12/2 = 6 => x = 18, y = 24, z = 30. Cách 2 (Đặt k): Đặt x/3 = y/4 = z/5 = k => x = 3k, y = 4k, z = 5k => 3k + 4k - 5k = 12 => 2k = 12 => k = 6 => x = 18, y = 24, z = 30.\nc) QUY TẮC TRỪ ĐIỂM: Tính đúng 2/3 ẩn cho 0.375đ; tính đúng 1/3 ẩn cho 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 16; y = 24; z = 30",
+            "(16; 24; 30)",
+            "x = 16, y = 24, z = 30",
+            "16; 24; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng đưa về cùng dãy tỉ số bằng nhau: x/2 = y/3 => x/8 = y/12; y/4 = z/5 => y/12 = z/15 => x/8 = y/12 = z/15. Ý 2 (0.125đ): Áp dụng TC dãy tỉ số bằng nhau: x/8 = y/12 = z/15 = (x + y + z)/(8 + 12 + 15) = 70/35 = 2. Ý 3 (0.125đ): Tìm đúng x = 16, y = 24, z = 30 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Nhân mẫu với BCNN(3,4)=12): x/8 = y/12 = z/15 = 70/35 = 2 => x = 16, y = 24, z = 30. Cách 2 (Biểu diễn theo y): x = (2/3)y, z = (5/4)y => (2/3)y + y + (5/4)y = 70 => (35/12)y = 70 => y = 24 => x = 16, z = 30.\nc) QUY TẮC TRỪ ĐIỂM: Ghép sai dãy tỉ số (ví dụ x/2 = y/12 = z/5) không cho điểm; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "7A: 24 cây; 7B: 32 cây; 7C: 40 cây",
+            "x = 24; y = 32; z = 40",
+            "24 cây, 32 cây, 40 cây",
+            "24; 32; 40"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Gọi ẩn rõ ràng (gọi số cây của ba lớp 7A, 7B, 7C lần lượt là x, y, z) và nêu điều kiện x, y, z ∈ N* (hoặc x, y, z > 0). Ý 2 (0.25đ): Lập được dãy tỉ số bằng nhau x/3 = y/4 = z/5 và phương trình z - x = 16. Ý 3 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau: x/3 = y/4 = z/5 = (z - x)/(5 - 3) = 16/2 = 8. Ý 4 (0.5đ): Tính đúng x = 24, y = 32, z = 40 và kết luận đầy đủ kèm đơn vị 'cây'.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): Lập tỉ số x/3 = y/4 = z/5 = (z-x)/(5-3) = 16/2 = 8 => x = 24, y = 32, z = 40. Cách 2 (Đặt k): Đặt x/3 = y/4 = z/5 = k (k ∈ N*) => x = 3k, y = 4k, z = 5k => 5k - 3k = 16 => 2k = 16 => k = 8 => x = 24, y = 32, z = 40.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu điều kiện của ẩn (x, y, z ∈ N* hoặc x, y, z > 0) trừ 0.25đ; thiếu đơn vị 'cây' ở kết luận trừ 0.125đ; nhầm thứ tự số cây giữa các lớp trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 0.75,
+          "results": [
+            "Tổng số cây: 96 cây; Tổng kinh phí: 2 400 000 đồng",
+            "96 cây và 2400000 đồng",
+            "96; 2400000",
+            "96 cây; 2.400.000 đồng"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng tổng số cây cả ba lớp đã trồng: 24 + 32 + 40 = 96 (cây). Ý 2 (0.5đ): Tính đúng tổng kinh phí mua cây giống: 96 x 25 000 = 2 400 000 (đồng) và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: Tính tổng số cây 24 + 32 + 40 = 96 (cây), sau đó nhân 96 x 25 000 = 2 400 000 (đồng). Cách 2: Tính tiền từng lớp (7A: 600 000đ; 7B: 800 000đ; 7C: 1 000 000đ) rồi cộng lại được 2 400 000 đồng (vẫn phải tính tổng số cây 96 cây để đạt 0.25đ ý 1).\nc) QUY TẮC TRỪ ĐIỂM: Nếu ý 13a tính sai số cây nhưng học sinh dùng kết quả sai đó để tính tổng số cây và nhân đúng với 25 000 đồng ở 13b thì cho 0.25đ điểm phương pháp (cộng và nhân đúng quy tắc); thiếu đơn vị (cây, đồng) trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "(a^2 + c^2)/(b^2 + d^2) = ac/bd (đpcm)",
+            "VT = VP = k^2",
+            "Điều phải chứng minh"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt a/b = c/d = k => a = bk, c = dk. Ý 2 (0.25đ): Thay vào hai vế và rút gọn đúng: VT = (b^2k^2 + d^2k^2)/(b^2 + d^2) = k^2(b^2 + d^2)/(b^2 + d^2) = k^2; VP = (bk.dk)/(bd) = k^2 => VT = VP (đpcm).\nb) NHIỀU CÁCH GIẢI: Cách 1 (Đặt k): Đặt a/b = c/d = k => a = bk, c = dk, thay vào VT và VP cùng bằng k^2. Cách 2 (Biến đổi từ tỉ lệ thức): Từ a/b = c/d => a^2/b^2 = c^2/d^2 = (a/b).(c/d) = ac/bd. Áp dụng TC dãy tỉ số bằng nhau: a^2/b^2 = c^2/d^2 = (a^2 + c^2)/(b^2 + d^2). Suy ra (a^2 + c^2)/(b^2 + d^2) = ac/bd (đpcm). Học sinh làm theo cách nào đúng đều cho 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Biến đổi trực tiếp từ điều phải chứng minh ngược lên giả thiết mà không dùng dấu tương đương (hoặc ngộ nhận điều phải chứng minh) thì không cho điểm."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "3",
+          "2": "7",
+          "3": "2",
+          "4": "5",
+          "5": "20%",
+          "6": "26°C",
+          "7": "7°C",
+          "8": "45°",
+          "9": "9 cm",
+          "10": "20"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 13",
+            "x=13",
+            "13",
+            "Vậy x = 13"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo hoặc biến đổi đúng: 2(x - 4) = 6.3 (hoặc x - 4 = 18/2 = 9). Ý 2 (0.25đ): Tính đúng x = 9 + 4 = 13 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Tính chất tỉ lệ thức): 2(x - 4) = 18 => x - 4 = 9 => x = 13. Cách 2 (Quy đồng mẫu 6): (x - 4)/6 = 9/6 => x - 4 = 9 => x = 13.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu câu kết luận 'Vậy x = 13' trừ 0.125đ; tính sai ở bước cuối nhưng biến đổi bước 1 đúng cho 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 10",
+            "x=10",
+            "10",
+            "Vậy x = 10"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Nhân chéo và phá ngoặc đúng: 3(x + 2) = 4(x - 1) <=> 3x + 6 = 4x - 4. Ý 2 (0.25đ): Chuyển vế thu gọn đúng 4x - 3x = 6 + 4 => x = 10 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Nhân chéo): 3(x + 2) = 4(x - 1) => 3x + 6 = 4x - 4 => x = 10. Cách 2 (Quy đồng mẫu 12): 3(x + 2)/12 = 4(x - 1)/12 => 3x + 6 = 4x - 4 => x = 10.\nc) QUY TẮC TRỪ ĐIỂM: Sai dấu khi phá ngoặc hoặc chuyển vế trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {9; -9}",
+            "x = 9; x = -9",
+            "x = 9 hoặc x = -9",
+            "x = ±9",
+            "9; -9",
+            "-9; 9"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu điều kiện x ≠ 0 và nhân chéo đúng: x^2 = 3.27 = 81. Ý 2 (0.25đ): Tìm đủ hai giá trị x = 9 hoặc x = -9, đối chiếu điều kiện và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: ĐK x ≠ 0, x^2 = 81 => x^2 = 9^2 = (-9)^2 => x = 9 hoặc x = -9. Cách 2: x^2 - 81 = 0 => (x - 9)(x + 9) = 0 => x = 9 hoặc x = -9.\nc) QUY TẮC TRỪ ĐIỂM: Chỉ tìm ra một nghiệm dương x = 9 (thiếu nghiệm âm x = -9) chỉ cho tối đa 0.25đ; thiếu điều kiện x ≠ 0 trừ 0.125đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 6",
+            "x=6",
+            "6",
+            "Vậy x = 6"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Biến đổi đúng 2(2x + 3) = 6.5 (hoặc 2x + 3 = 15). Ý 2 (0.25đ): Tính đúng 2x = 12 => x = 6 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: 2x + 3 = (6.5)/2 = 15 => 2x = 12 => x = 6. Cách 2: 2(2x + 3) = 30 => 4x + 6 = 30 => 4x = 24 => x = 6.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế sai dấu (+3 thành +3 thay vì -3) trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 10; y = 35",
+            "(10; 35)",
+            "x = 10, y = 35",
+            "10; 35"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau lập đúng: x/2 = y/7 = (x + y)/(2 + 7) = 45/9 = 5. Ý 2 (0.25đ): Tìm đúng x = 2.5 = 10, y = 7.5 = 35 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/2 = y/7 = (x+y)/(2+7) = 45/9 = 5 => x = 10, y = 35. Cách 2 (Đặt k): Đặt x/2 = y/7 = k => x = 2k, y = 7k => 2k + 7k = 45 => 9k = 45 => k = 5 => x = 10, y = 35.\nc) QUY TẮC TRỪ ĐIỂM: Tính đúng một ẩn, sai ẩn còn lại cho 0.25đ; viết nhầm vị trí x = 35, y = 10 trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = 40; y = 15",
+            "(40; 15)",
+            "x = 40, y = 15",
+            "40; 15"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau lập đúng: x/8 = y/3 = (x - y)/(8 - 3) = 25/5 = 5. Ý 2 (0.25đ): Tìm đúng x = 8.5 = 40, y = 3.5 = 15 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/8 = y/3 = (x-y)/(8-3) = 25/5 = 5 => x = 40, y = 15. Cách 2 (Đặt k): Đặt x/8 = y/3 = k => x = 8k, y = 3k => 8k - 3k = 25 => 5k = 25 => k = 5 => x = 40, y = 15.\nc) QUY TẮC TRỪ ĐIỂM: Cộng nhầm mẫu số (8 + 3 = 11) thay vì trừ (8 - 3 = 5) không cho điểm bước dãy tỉ số; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 35; y = 20",
+            "(35; 20)",
+            "x = 35, y = 20",
+            "35; 20"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.125đ): Đưa đẳng thức 4x = 7y về tỉ lệ thức đúng x/7 = y/4. Ý 2 (0.125đ): Áp dụng TC dãy tỉ số bằng nhau: x/7 = y/4 = (x - y)/(7 - 4) = 15/3 = 5. Ý 3 (0.25đ): Tính đúng x = 7.5 = 35, y = 4.5 = 20 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Tỉ lệ thức): 4x = 7y => x/7 = y/4 = (x-y)/(7-4) = 15/3 = 5 => x = 35, y = 20. Cách 2 (Phương pháp thế): Từ x - y = 15 => x = y + 15, thế vào 4(y + 15) = 7y => 3y = 60 => y = 20 => x = 35.\nc) QUY TẮC TRỪ ĐIỂM: Lập nhầm tỉ lệ thức thành x/4 = y/7 không cho điểm; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 8; y = 20",
+            "(8; 20)",
+            "x = 8, y = 20",
+            "8; 20"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Biến đổi được x/2 = 3x/6 và áp dụng đúng TC dãy tỉ số bằng nhau: x/2 = y/5 = 3x/6 = (3x + y)/(6 + 5) = 44/11 = 4. Ý 2 (0.25đ): Tìm đúng x = 2.4 = 8, y = 5.4 = 20 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/2 = y/5 = 3x/6 = (3x+y)/(6+5) = 44/11 = 4 => x = 8, y = 20. Cách 2 (Đặt k): Đặt x/2 = y/5 = k => x = 2k, y = 5k => 3(2k) + 5k = 44 => 11k = 44 => k = 4 => x = 8, y = 20.\nc) QUY TẮC TRỪ ĐIỂM: Nhầm mẫu số thành 2 + 5 = 7 khi tử là 3x + y trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20; y = 25; z = 30",
+            "(20; 25; 30)",
+            "x = 20, y = 25, z = 30",
+            "20; 25; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau đúng: x/4 = y/5 = z/6 = (x + y - z)/(4 + 5 - 6) = 15/3 = 5. Ý 2 (0.25đ): Tính đúng x = 20, y = 25, z = 30 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/4 = y/5 = z/6 = (x+y-z)/(4+5-6) = 15/3 = 5 => x = 20, y = 25, z = 30. Cách 2 (Đặt k): Đặt x/4 = y/5 = z/6 = k => x = 4k, y = 5k, z = 6k => 4k + 5k - 6k = 15 => 3k = 15 => k = 5 => x = 20, y = 25, z = 30.\nc) QUY TẮC TRỪ ĐIỂM: Tính đúng 2/3 ẩn cho 0.375đ; tính đúng 1/3 ẩn cho 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 45; y = 30; z = 24",
+            "(45; 30; 24)",
+            "x = 45, y = 30, z = 24",
+            "45; 30; 24"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Quy đồng đưa về cùng dãy tỉ số bằng nhau: x/3 = y/2 => x/15 = y/10; y/5 = z/4 => y/10 = z/8 => x/15 = y/10 = z/8. Ý 2 (0.125đ): Áp dụng TC dãy tỉ số bằng nhau: x/15 = y/10 = z/8 = (x + y + z)/(15 + 10 + 8) = 99/33 = 3. Ý 3 (0.125đ): Tìm đúng x = 45, y = 30, z = 24 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Nhân mẫu với BCNN(2,5)=10): x/15 = y/10 = z/8 = 99/33 = 3 => x = 45, y = 30, z = 24. Cách 2 (Biểu diễn theo y): x = (3/2)y, z = (4/5)y => (3/2)y + y + (4/5)y = 99 => (33/10)y = 99 => y = 30 => x = 45, z = 24.\nc) QUY TẮC TRỪ ĐIỂM: Ghép sai dãy tỉ số không cho điểm; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "7A: 36 quyển; 7B: 45 quyển; 7C: 63 quyển",
+            "x = 36; y = 45; z = 63",
+            "36 quyển, 45 quyển, 63 quyển",
+            "36; 45; 63"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Gọi ẩn rõ ràng (gọi số quyển sách của ba lớp 7A, 7B, 7C lần lượt là x, y, z) và nêu điều kiện x, y, z ∈ N* (hoặc x, y, z > 0). Ý 2 (0.25đ): Lập được dãy tỉ số bằng nhau x/4 = y/5 = z/7 và phương trình z - x = 27. Ý 3 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau: x/4 = y/5 = z/7 = (z - x)/(7 - 4) = 27/3 = 9. Ý 4 (0.5đ): Tính đúng x = 36, y = 45, z = 63 và kết luận đầy đủ kèm đơn vị 'quyển'.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/4 = y/5 = z/7 = (z-x)/(7-4) = 27/3 = 9 => x = 36, y = 45, z = 63. Cách 2 (Đặt k): Đặt x/4 = y/5 = z/7 = k (k ∈ N*) => 7k - 4k = 27 => 3k = 27 => k = 9 => x = 36, y = 45, z = 63.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu điều kiện của ẩn trừ 0.25đ; thiếu đơn vị 'quyển' ở kết luận trừ 0.125đ; nhầm thứ tự số sách giữa các lớp trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 0.75,
+          "results": [
+            "Tổng số sách: 144 quyển; Số thùng cần dùng: 12 thùng",
+            "144 quyển và 12 thùng",
+            "144; 12",
+            "144 quyển; 12 thùng"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Tính đúng tổng số sách cả ba lớp quyên góp: 36 + 45 + 63 = 144 (quyển). Ý 2 (0.5đ): Tính đúng số thùng đựng sách cần dùng: 144 : 12 = 12 (thùng) và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: Tính tổng số sách 36 + 45 + 63 = 144 (quyển), sau đó chia 144 : 12 = 12 (thùng). Cách 2: Tính số thùng từng lớp (7A: 3 thùng; 7B: 3.75 thùng; 7C: 5.25 thùng) cộng lại được 12 thùng (vẫn phải tính tổng số sách 144 quyển để đạt 0.25đ ý 1).\nc) QUY TẮC TRỪ ĐIỂM: Nếu ý 13a tính sai số sách nhưng học sinh dùng kết quả sai đó để tính tổng số sách và chia đúng cho 12 ở 13b thì cho 0.25đ điểm phương pháp; thiếu đơn vị (quyển, thùng) trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "(a^2 - c^2)/(b^2 - d^2) = ac/bd (đpcm)",
+            "VT = VP = k^2",
+            "Điều phải chứng minh"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt a/b = c/d = k => a = bk, c = dk. Ý 2 (0.25đ): Thay vào hai vế (lưu ý b^2 - d^2 ≠ 0 do b ≠ ±d) và rút gọn đúng: VT = (b^2k^2 - d^2k^2)/(b^2 - d^2) = k^2(b^2 - d^2)/(b^2 - d^2) = k^2; VP = (bk.dk)/(bd) = k^2 => VT = VP (đpcm).\nb) NHIỀU CÁCH GIẢI: Cách 1 (Đặt k): Đặt a/b = c/d = k => a = bk, c = dk, thay vào VT và VP cùng bằng k^2. Cách 2 (Biến đổi từ tỉ lệ thức): Từ a/b = c/d => a^2/b^2 = c^2/d^2 = (a/b).(c/d) = ac/bd. Áp dụng TC dãy tỉ số bằng nhau: a^2/b^2 = c^2/d^2 = (a^2 - c^2)/(b^2 - d^2). Suy ra (a^2 - c^2)/(b^2 - d^2) = ac/bd (đpcm). Học sinh làm theo cách nào đúng đều cho 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Biến đổi trực tiếp từ điều phải chứng minh ngược lên giả thiết mà không dùng dấu tương đương thì không cho điểm."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "3",
+          "2": "9",
+          "3": "3",
+          "4": "8",
+          "5": "25%",
+          "6": "27°C",
+          "7": "9°C",
+          "8": "45°",
+          "9": "11 cm",
+          "10": "24"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 11",
+            "x=11",
+            "11",
+            "Vậy x = 11"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo hoặc biến đổi đúng: 4(x - 5) = 8.3 (hoặc x - 5 = 24/4 = 6). Ý 2 (0.25đ): Tính đúng x = 6 + 5 = 11 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Tính chất tỉ lệ thức): 4(x - 5) = 24 => x - 5 = 6 => x = 11. Cách 2 (Quy đồng mẫu 8): (x - 5)/8 = 6/8 => x - 5 = 6 => x = 11.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu câu kết luận 'Vậy x = 11' trừ 0.125đ; tính sai ở bước cuối nhưng biến đổi bước 1 đúng cho 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7",
+            "x=7",
+            "7",
+            "Vậy x = 7"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo và phá ngoặc đúng: 3(x + 3) = 5(x - 1) <=> 3x + 9 = 5x - 5. Ý 2 (0.25đ): Chuyển vế thu gọn đúng 5x - 3x = 9 + 5 => 2x = 14 => x = 7 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Nhân chéo): 3(x + 3) = 5(x - 1) => 3x + 9 = 5x - 5 => 2x = 14 => x = 7. Cách 2 (Quy đồng mẫu 15): 3(x + 3)/15 = 5(x - 1)/15 => 3x + 9 = 5x - 5 => x = 7.\nc) QUY TẮC TRỪ ĐIỂM: Sai dấu khi phá ngoặc hoặc chuyển vế trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {6; -6}",
+            "x = 6; x = -6",
+            "x = 6 hoặc x = -6",
+            "x = ±6",
+            "6; -6",
+            "-6; 6"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Nêu điều kiện x ≠ 0 và nhân chéo đúng: x^2 = 2.18 = 36. Ý 2 (0.25đ): Tìm đủ hai giá trị x = 6 hoặc x = -6, đối chiếu điều kiện và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: ĐK x ≠ 0, x^2 = 36 => x^2 = 6^2 = (-6)^2 => x = 6 hoặc x = -6. Cách 2: x^2 - 36 = 0 => (x - 6)(x + 6) = 0 => x = 6 hoặc x = -6.\nc) QUY TẮC TRỪ ĐIỂM: Chỉ tìm ra một nghiệm dương x = 6 (thiếu nghiệm âm x = -6) chỉ cho tối đa 0.25đ; thiếu điều kiện x ≠ 0 trừ 0.125đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5",
+            "x=5",
+            "5",
+            "Vậy x = 5"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Biến đổi đúng 4(3x - 1) = 8.7 (hoặc 3x - 1 = 14). Ý 2 (0.25đ): Tính đúng 3x = 15 => x = 5 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: 3x - 1 = (8.7)/4 = 14 => 3x = 15 => x = 5. Cách 2: 4(3x - 1) = 56 => 12x - 4 = 56 => 12x = 60 => x = 5.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế sai dấu (-1 thành -1 thay vì +1) trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 24; y = 30",
+            "(24; 30)",
+            "x = 24, y = 30",
+            "24; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau lập đúng: x/4 = y/5 = (x + y)/(4 + 5) = 54/9 = 6. Ý 2 (0.25đ): Tìm đúng x = 4.6 = 24, y = 5.6 = 30 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/4 = y/5 = (x+y)/(4+5) = 54/9 = 6 => x = 24, y = 30. Cách 2 (Đặt k): Đặt x/4 = y/5 = k => x = 4k, y = 5k => 4k + 5k = 54 => 9k = 54 => k = 6 => x = 24, y = 30.\nc) QUY TẮC TRỪ ĐIỂM: Tính đúng một ẩn, sai ẩn còn lại cho 0.25đ; viết nhầm vị trí x = 30, y = 24 trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = 54; y = 30",
+            "(54; 30)",
+            "x = 54, y = 30",
+            "54; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau lập đúng: x/9 = y/5 = (x - y)/(9 - 5) = 24/4 = 6. Ý 2 (0.25đ): Tìm đúng x = 9.6 = 54, y = 5.6 = 30 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/9 = y/5 = (x-y)/(9-5) = 24/4 = 6 => x = 54, y = 30. Cách 2 (Đặt k): Đặt x/9 = y/5 = k => x = 9k, y = 5k => 9k - 5k = 24 => 4k = 24 => k = 6 => x = 54, y = 30.\nc) QUY TẮC TRỪ ĐIỂM: Cộng nhầm mẫu số (9 + 5 = 14) thay vì trừ (9 - 5 = 4) không cho điểm bước dãy tỉ số; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20; y = 8",
+            "(20; 8)",
+            "x = 20, y = 8",
+            "20; 8"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.125đ): Đưa đẳng thức 2x = 5y về tỉ lệ thức đúng x/5 = y/2. Ý 2 (0.125đ): Áp dụng TC dãy tỉ số bằng nhau: x/5 = y/2 = (x + y)/(5 + 2) = 28/7 = 4. Ý 3 (0.25đ): Tính đúng x = 5.4 = 20, y = 2.4 = 8 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Tỉ lệ thức): 2x = 5y => x/5 = y/2 = (x+y)/(5+2) = 28/7 = 4 => x = 20, y = 8. Cách 2 (Phương pháp thế): Từ x + y = 28 => x = 28 - y, thế vào 2(28 - y) = 5y => 7y = 56 => y = 8 => x = 20.\nc) QUY TẮC TRỪ ĐIỂM: Lập nhầm tỉ lệ thức thành x/2 = y/5 không cho điểm; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 15; y = 9",
+            "(15; 9)",
+            "x = 15, y = 9",
+            "15; 9"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Biến đổi được x/5 = 2x/10 và áp dụng đúng TC dãy tỉ số bằng nhau: x/5 = y/3 = 2x/10 = (2x - y)/(10 - 3) = 21/7 = 3. Ý 2 (0.25đ): Tìm đúng x = 5.3 = 15, y = 3.3 = 9 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/5 = y/3 = 2x/10 = (2x-y)/(10-3) = 21/7 = 3 => x = 15, y = 9. Cách 2 (Đặt k): Đặt x/5 = y/3 = k => x = 5k, y = 3k => 2(5k) - 3k = 21 => 7k = 21 => k = 3 => x = 15, y = 9.\nc) QUY TẮC TRỪ ĐIỂM: Nhầm mẫu số thành 5 - 3 = 2 khi tử là 2x - y trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12; y = 30; z = 24",
+            "(12; 30; 24)",
+            "x = 12, y = 30, z = 24",
+            "12; 30; 24"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau đúng: x/2 = y/5 = z/4 = (x + y - z)/(2 + 5 - 4) = 18/3 = 6. Ý 2 (0.25đ): Tính đúng x = 12, y = 30, z = 24 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/2 = y/5 = z/4 = (x+y-z)/(2+5-4) = 18/3 = 6 => x = 12, y = 30, z = 24. Cách 2 (Đặt k): Đặt x/2 = y/5 = z/4 = k => x = 2k, y = 5k, z = 4k => 2k + 5k - 4k = 18 => 3k = 18 => k = 6 => x = 12, y = 30, z = 24.\nc) QUY TẮC TRỪ ĐIỂM: Tính đúng 2/3 ẩn cho 0.375đ; tính đúng 1/3 ẩn cho 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 8; y = 20; z = 30",
+            "(8; 20; 30)",
+            "x = 8, y = 20, z = 30",
+            "8; 20; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Quy đồng đưa về cùng dãy tỉ số bằng nhau: x/2 = y/5 => x/4 = y/10; y/2 = z/3 => y/10 = z/15 => x/4 = y/10 = z/15. Ý 2 (0.125đ): Áp dụng TC dãy tỉ số bằng nhau: x/4 = y/10 = z/15 = (x + y + z)/(4 + 10 + 15) = 58/29 = 2. Ý 3 (0.125đ): Tìm đúng x = 8, y = 20, z = 30 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Nhân mẫu với BCNN(5,2)=10): x/4 = y/10 = z/15 = 58/29 = 2 => x = 8, y = 20, z = 30. Cách 2 (Biểu diễn theo y): x = (2/5)y, z = (3/2)y => (2/5)y + y + (3/2)y = 58 => (29/10)y = 58 => y = 20 => x = 8, z = 30.\nc) QUY TẮC TRỪ ĐIỂM: Ghép sai dãy tỉ số không cho điểm; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "7A: 60 kg; 7B: 72 kg; 7C: 96 kg",
+            "x = 60; y = 72; z = 96",
+            "60 kg, 72 kg, 96 kg",
+            "60; 72; 96"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Gọi ẩn rõ ràng (gọi khối lượng giấy vụn của ba lớp 7A, 7B, 7C lần lượt là x, y, z) và nêu điều kiện x, y, z > 0. Ý 2 (0.25đ): Lập được dãy tỉ số bằng nhau x/5 = y/6 = z/8 và phương trình z - x = 36. Ý 3 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau: x/5 = y/6 = z/8 = (z - x)/(8 - 5) = 36/3 = 12. Ý 4 (0.5đ): Tính đúng x = 60, y = 72, z = 96 và kết luận đầy đủ kèm đơn vị 'kg'.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/5 = y/6 = z/8 = (z-x)/(8-5) = 36/3 = 12 => x = 60, y = 72, z = 96. Cách 2 (Đặt k): Đặt x/5 = y/6 = z/8 = k (k > 0) => 8k - 5k = 36 => 3k = 36 => k = 12 => x = 60, y = 72, z = 96.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu điều kiện của ẩn (x, y, z > 0) trừ 0.25đ; thiếu đơn vị 'kg' ở kết luận trừ 0.125đ; nhầm thứ tự khối lượng giữa các lớp trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 0.75,
+          "results": [
+            "Tổng khối lượng: 228 kg; Tổng số tiền: 1 140 000 đồng",
+            "228 kg và 1140000 đồng",
+            "228; 1140000",
+            "228 kg; 1.140.000 đồng"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Tính đúng tổng khối lượng giấy vụn cả ba lớp: 60 + 72 + 96 = 228 (kg). Ý 2 (0.5đ): Tính đúng tổng số tiền bán giấy: 228 x 5 000 = 1 140 000 (đồng) và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: Tính tổng khối lượng 60 + 72 + 96 = 228 (kg), sau đó nhân 228 x 5 000 = 1 140 000 (đồng). Cách 2: Tính tiền từng lớp (7A: 300 000đ; 7B: 360 000đ; 7C: 480 000đ) rồi cộng lại được 1 140 000 đồng (vẫn phải tính tổng khối lượng 228 kg để đạt 0.25đ ý 1).\nc) QUY TẮC TRỪ ĐIỂM: Nếu ý 13a tính sai khối lượng nhưng học sinh dùng kết quả sai đó để tính tổng và nhân đúng với 5 000 đồng ở 13b thì cho 0.25đ điểm phương pháp; thiếu đơn vị (kg, đồng) trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "(a + c)^2/(b + d)^2 = (a^2 + c^2)/(b^2 + d^2) (đpcm)",
+            "VT = VP = k^2",
+            "Điều phải chứng minh"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt a/b = c/d = k => a = bk, c = dk. Ý 2 (0.25đ): Thay vào hai vế (lưu ý b + d ≠ 0) và rút gọn đúng: VT = (bk + dk)^2/(b + d)^2 = k^2(b + d)^2/(b + d)^2 = k^2; VP = (b^2k^2 + d^2k^2)/(b^2 + d^2) = k^2(b^2 + d^2)/(b^2 + d^2) = k^2 => VT = VP (đpcm).\nb) NHIỀU CÁCH GIẢI: Cách 1 (Đặt k): Đặt a/b = c/d = k => a = bk, c = dk, thay vào VT và VP cùng bằng k^2. Cách 2 (TC dãy tỉ số bằng nhau): Từ a/b = c/d = (a + c)/(b + d) => a^2/b^2 = c^2/d^2 = (a + c)^2/(b + d)^2. Mặt khác a^2/b^2 = c^2/d^2 = (a^2 + c^2)/(b^2 + d^2) => (a + c)^2/(b + d)^2 = (a^2 + c^2)/(b^2 + d^2) (đpcm). Học sinh làm theo cách nào đúng đều cho 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Biến đổi trực tiếp từ điều phải chứng minh ngược lên giả thiết mà không dùng dấu tương đương thì không cho điểm."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "3",
+          "2": "8",
+          "3": "-1",
+          "4": "6",
+          "5": "30%",
+          "6": "29°C",
+          "7": "9°C",
+          "8": "45°",
+          "9": "13 cm",
+          "10": "25"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 14",
+            "x=14",
+            "14",
+            "Vậy x = 14"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo hoặc biến đổi đúng: 5(x - 6) = 10.4 (hoặc x - 6 = 40/5 = 8). Ý 2 (0.25đ): Tính đúng x = 8 + 6 = 14 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Tính chất tỉ lệ thức): 5(x - 6) = 40 => x - 6 = 8 => x = 14. Cách 2 (Quy đồng mẫu 10): (x - 6)/10 = 8/10 => x - 6 = 8 => x = 14.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu câu kết luận 'Vậy x = 14' trừ 0.125đ; tính sai ở bước cuối nhưng biến đổi bước 1 đúng cho 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 14",
+            "x=14",
+            "14",
+            "Vậy x = 14"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Nhân chéo và phá ngoặc đúng: 4(x + 4) = 6(x - 2) <=> 4x + 16 = 6x - 12. Ý 2 (0.25đ): Chuyển vế thu gọn đúng 6x - 4x = 16 + 12 => 2x = 28 => x = 14 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Nhân chéo): 4(x + 4) = 6(x - 2) => 4x + 16 = 6x - 12 => 2x = 28 => x = 14. Cách 2 (Rút gọn mẫu trước khi nhân chéo): (x + 4)/3 = (x - 2)/2 => 2(x + 4) = 3(x - 2) => 2x + 8 = 3x - 6 => x = 14.\nc) QUY TẮC TRỪ ĐIỂM: Sai dấu khi phá ngoặc hoặc chuyển vế trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {10; -10}",
+            "x = 10; x = -10",
+            "x = 10 hoặc x = -10",
+            "x = ±10",
+            "10; -10",
+            "-10; 10"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Nêu điều kiện x ≠ 0 và nhân chéo đúng: x^2 = 5.20 = 100. Ý 2 (0.25đ): Tìm đủ hai giá trị x = 10 hoặc x = -10, đối chiếu điều kiện và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: ĐK x ≠ 0, x^2 = 100 => x^2 = 10^2 = (-10)^2 => x = 10 hoặc x = -10. Cách 2: x^2 - 100 = 0 => (x - 10)(x + 10) = 0 => x = 10 hoặc x = -10.\nc) QUY TẮC TRỪ ĐIỂM: Chỉ tìm ra một nghiệm dương x = 10 (thiếu nghiệm âm x = -10) chỉ cho tối đa 0.25đ; thiếu điều kiện x ≠ 0 trừ 0.125đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7",
+            "x=7",
+            "7",
+            "Vậy x = 7"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Biến đổi đúng 3(2x + 1) = 9.5 (hoặc 2x + 1 = 15). Ý 2 (0.25đ): Tính đúng 2x = 14 => x = 7 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: 2x + 1 = (9.5)/3 = 15 => 2x = 14 => x = 7. Cách 2: 3(2x + 1) = 45 => 6x + 3 = 45 => 6x = 42 => x = 7.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế sai dấu (+1 thành +1 thay vì -1) trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 18; y = 24",
+            "(18; 24)",
+            "x = 18, y = 24",
+            "18; 24"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau lập đúng: x/3 = y/4 = (x + y)/(3 + 4) = 42/7 = 6. Ý 2 (0.25đ): Tìm đúng x = 3.6 = 18, y = 4.6 = 24 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/3 = y/4 = (x+y)/(3+4) = 42/7 = 6 => x = 18, y = 24. Cách 2 (Đặt k): Đặt x/3 = y/4 = k => x = 3k, y = 4k => 3k + 4k = 42 => 7k = 42 => k = 6 => x = 18, y = 24.\nc) QUY TẮC TRỪ ĐIỂM: Tính đúng một ẩn, sai ẩn còn lại cho 0.25đ; viết nhầm vị trí x = 24, y = 18 trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = 42; y = 12",
+            "(42; 12)",
+            "x = 42, y = 12",
+            "42; 12"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau lập đúng: x/7 = y/2 = (x - y)/(7 - 2) = 30/5 = 6. Ý 2 (0.25đ): Tìm đúng x = 7.6 = 42, y = 2.6 = 12 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/7 = y/2 = (x-y)/(7-2) = 30/5 = 6 => x = 42, y = 12. Cách 2 (Đặt k): Đặt x/7 = y/2 = k => x = 7k, y = 2k => 7k - 2k = 30 => 5k = 30 => k = 6 => x = 42, y = 12.\nc) QUY TẮC TRỪ ĐIỂM: Cộng nhầm mẫu số (7 + 2 = 9) thay vì trừ (7 - 2 = 5) không cho điểm bước dãy tỉ số; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20; y = 15",
+            "(20; 15)",
+            "x = 20, y = 15",
+            "20; 15"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.125đ): Đưa đẳng thức 3x = 4y về tỉ lệ thức đúng x/4 = y/3. Ý 2 (0.125đ): Áp dụng TC dãy tỉ số bằng nhau: x/4 = y/3 = (x + y)/(4 + 3) = 35/7 = 5. Ý 3 (0.25đ): Tính đúng x = 4.5 = 20, y = 3.5 = 15 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Tỉ lệ thức): 3x = 4y => x/4 = y/3 = (x+y)/(4+3) = 35/7 = 5 => x = 20, y = 15. Cách 2 (Phương pháp thế): Từ x + y = 35 => x = 35 - y, thế vào 3(35 - y) = 4y => 7y = 105 => y = 15 => x = 20.\nc) QUY TẮC TRỪ ĐIỂM: Lập nhầm tỉ lệ thức thành x/3 = y/4 không cho điểm; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 16; y = 12",
+            "(16; 12)",
+            "x = 16, y = 12",
+            "16; 12"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Biến đổi được x/4 = 3x/12 và y/3 = 2y/6, áp dụng đúng TC dãy tỉ số bằng nhau: x/4 = y/3 = 3x/12 = 2y/6 = (3x - 2y)/(12 - 6) = 24/6 = 4. Ý 2 (0.25đ): Tìm đúng x = 4.4 = 16, y = 3.4 = 12 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/4 = y/3 = 3x/12 = 2y/6 = (3x-2y)/(12-6) = 24/6 = 4 => x = 16, y = 12. Cách 2 (Đặt k): Đặt x/4 = y/3 = k => x = 4k, y = 3k => 3(4k) - 2(3k) = 24 => 6k = 24 => k = 4 => x = 16, y = 12.\nc) QUY TẮC TRỪ ĐIỂM: Nhầm mẫu số thành 4 - 3 = 1 khi tử là 3x - 2y trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 15; y = 30; z = 25",
+            "(15; 30; 25)",
+            "x = 15, y = 30, z = 25",
+            "15; 30; 25"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau đúng: x/3 = y/6 = z/5 = (x + y - z)/(3 + 6 - 5) = 20/4 = 5. Ý 2 (0.25đ): Tính đúng x = 15, y = 30, z = 25 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/3 = y/6 = z/5 = (x+y-z)/(3+6-5) = 20/4 = 5 => x = 15, y = 30, z = 25. Cách 2 (Đặt k): Đặt x/3 = y/6 = z/5 = k => x = 3k, y = 6k, z = 5k => 3k + 6k - 5k = 20 => 4k = 20 => k = 5 => x = 15, y = 30, z = 25.\nc) QUY TẮC TRỪ ĐIỂM: Tính đúng 2/3 ẩn cho 0.375đ; tính đúng 1/3 ẩn cho 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 24; y = 18; z = 45",
+            "(24; 18; 45)",
+            "x = 24, y = 18, z = 45",
+            "24; 18; 45"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Quy đồng đưa về cùng dãy tỉ số bằng nhau: x/4 = y/3 => x/8 = y/6; y/2 = z/5 => y/6 = z/15 => x/8 = y/6 = z/15. Ý 2 (0.125đ): Áp dụng TC dãy tỉ số bằng nhau: x/8 = y/6 = z/15 = (x + y + z)/(8 + 6 + 15) = 87/29 = 3. Ý 3 (0.125đ): Tìm đúng x = 24, y = 18, z = 45 và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Nhân mẫu với BCNN(3,2)=6): x/8 = y/6 = z/15 = 87/29 = 3 => x = 24, y = 18, z = 45. Cách 2 (Biểu diễn theo y): x = (4/3)y, z = (5/2)y => (4/3)y + y + (5/2)y = 87 => (29/6)y = 87 => y = 18 => x = 24, z = 45.\nc) QUY TẮC TRỪ ĐIỂM: Ghép sai dãy tỉ số không cho điểm; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "7A: 30 quyển; 7B: 50 quyển; 7C: 70 quyển",
+            "x = 30; y = 50; z = 70",
+            "30 quyển, 50 quyển, 70 quyển",
+            "30; 50; 70"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Gọi ẩn rõ ràng (gọi số quyển vở của ba lớp 7A, 7B, 7C lần lượt là x, y, z) và nêu điều kiện x, y, z ∈ N* (hoặc x, y, z > 0). Ý 2 (0.25đ): Lập được dãy tỉ số bằng nhau x/3 = y/5 = z/7 và phương trình z - x = 40. Ý 3 (0.25đ): Áp dụng TC dãy tỉ số bằng nhau: x/3 = y/5 = z/7 = (z - x)/(7 - 3) = 40/4 = 10. Ý 4 (0.5đ): Tính đúng x = 30, y = 50, z = 70 và kết luận đầy đủ kèm đơn vị 'quyển'.\nb) NHIỀU CÁCH GIẢI: Cách 1 (TC dãy tỉ số bằng nhau): x/3 = y/5 = z/7 = (z-x)/(7-3) = 40/4 = 10 => x = 30, y = 50, z = 70. Cách 2 (Đặt k): Đặt x/3 = y/5 = z/7 = k (k ∈ N*) => 7k - 3k = 40 => 4k = 40 => k = 10 => x = 30, y = 50, z = 70.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu điều kiện của ẩn trừ 0.25đ; thiếu đơn vị 'quyển' ở kết luận trừ 0.125đ; nhầm thứ tự số vở giữa các lớp trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 0.75,
+          "results": [
+            "Tổng số vở: 150 quyển; Tổng giá trị: 1 200 000 đồng",
+            "150 quyển và 1200000 đồng",
+            "150; 1200000",
+            "150 quyển; 1.200.000 đồng"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Tính đúng tổng số vở cả ba lớp quyên góp: 30 + 50 + 70 = 150 (quyển). Ý 2 (0.5đ): Tính đúng tổng giá trị phần quà: 150 x 8 000 = 1 200 000 (đồng) và kết luận.\nb) NHIỀU CÁCH GIẢI: Cách 1: Tính tổng số vở 30 + 50 + 70 = 150 (quyển), sau đó nhân 150 x 8 000 = 1 200 000 (đồng). Cách 2: Tính giá trị từng lớp (7A: 240 000đ; 7B: 400 000đ; 7C: 560 000đ) rồi cộng lại được 1 200 000 đồng (vẫn phải tính tổng số vở 150 quyển để đạt 0.25đ ý 1).\nc) QUY TẮC TRỪ ĐIỂM: Nếu ý 13a tính sai số vở nhưng học sinh dùng kết quả sai đó để tính tổng và nhân đúng với 8 000 đồng ở 13b thì cho 0.25đ điểm phương pháp; thiếu đơn vị (quyển, đồng) trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "(a - c)^2/(b - d)^2 = (a^2 + c^2)/(b^2 + d^2) (đpcm)",
+            "VT = VP = k^2",
+            "Điều phải chứng minh"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt a/b = c/d = k => a = bk, c = dk. Ý 2 (0.25đ): Thay vào hai vế (lưu ý b - d ≠ 0) và rút gọn đúng: VT = (bk - dk)^2/(b - d)^2 = k^2(b - d)^2/(b - d)^2 = k^2; VP = (b^2k^2 + d^2k^2)/(b^2 + d^2) = k^2(b^2 + d^2)/(b^2 + d^2) = k^2 => VT = VP (đpcm).\nb) NHIỀU CÁCH GIẢI: Cách 1 (Đặt k): Đặt a/b = c/d = k => a = bk, c = dk, thay vào VT và VP cùng bằng k^2. Cách 2 (TC dãy tỉ số bằng nhau): Từ a/b = c/d = (a - c)/(b - d) => a^2/b^2 = c^2/d^2 = (a - c)^2/(b - d)^2. Mặt khác a^2/b^2 = c^2/d^2 = (a^2 + c^2)/(b^2 + d^2) => (a - c)^2/(b - d)^2 = (a^2 + c^2)/(b^2 + d^2) (đpcm). Học sinh làm theo cách nào đúng đều cho 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Biến đổi trực tiếp từ điều phải chứng minh ngược lên giả thiết mà không dùng dấu tương đương thì không cho điểm."
+        }
+      }
+    }
+  }
+}

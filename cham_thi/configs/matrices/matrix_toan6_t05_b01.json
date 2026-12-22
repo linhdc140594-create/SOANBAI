@@ -1,0 +1,501 @@
+{
+  "exam_info": {
+    "subject": "Toán 6",
+    "topic": "Bài 18: Tam giác đều, hình vuông",
+    "period": "Tuần 05 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_05_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        103.0,
+        120.0,
+        157.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        122.0,
+        103.0,
+        577.0,
+        157.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "B",
+          "4": "B",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            18,
+            "18"
+          ],
+          "description": "Ý 1: Tính đúng lũy thừa và phép chia: 3^2 . 5 - 2^3 . 4 + 15 : 3 = 9 . 5 - 8 . 4 + 5 (0.25đ). Ý 2: Thực hiện phép nhân: = 45 - 32 + 5 (0.2đ). Ý 3: Thực hiện phép cộng trừ từ trái sang phải ra kết quả 18 (0.175đ). Lưu ý: Tính sai thứ tự ưu tiên trừ toàn bộ điểm."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            4000,
+            "4000"
+          ],
+          "description": "Ý 1: Áp dụng tính chất phân phối đặt thừa số chung: 45 . (73 + 27) - 500 (0.25đ). Ý 2: Tính trong ngoặc: 45 . 100 - 500 = 4500 - 500 (0.2đ). Ý 3: Ra kết quả đúng 4000 (0.175đ). Lưu ý: Nếu nhân trực tiếp đúng kết quả vẫn cho tối đa, nhưng khuyến khích tính hợp lý."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            5,
+            "5"
+          ],
+          "description": "Ý 1: Tính trong ngoặc tròn trước: 20 - 15 = 5 => 100 : [45 - 5^2] (0.25đ). Ý 2: Tính lũy thừa và trong ngoặc vuông: 45 - 25 = 20 (0.2đ). Ý 3: Thực hiện phép chia ngoài cùng: 100 : 20 = 5 (0.175đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            10,
+            "10"
+          ],
+          "description": "Ý 1: Tính ngoặc tròn và lũy thừa: (6 - 4)^3 = 2^3 = 8 (0.2đ). Ý 2: Tính ngoặc vuông: 12 + 8 = 20 (0.15đ). Ý 3: Tính ngoặc nhọn: 40 - 20 = 20 (0.15đ). Ý 4: Thực hiện phép chia 200 : 20 = 10 (0.125đ)."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            7,
+            "7",
+            "x = 7"
+          ],
+          "description": "Ý 1: Tìm số hạng chưa biết: 3 . (x - 2) = 30 - 15 = 15 (0.25đ). Ý 2: Tìm thừa số chưa biết: x - 2 = 15 : 3 = 5 (0.2đ). Ý 3: Tìm số bị trừ: x = 5 + 2 = 7 và kết luận (0.175đ)."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            25,
+            "25",
+            "x = 25"
+          ],
+          "description": "Ý 1: Tìm số trừ trong ngoặc vuông: 30 - (x - 5) = 50 - 40 = 10 (0.25đ). Ý 2: Tìm số trừ trong ngoặc tròn: x - 5 = 30 - 10 = 20 (0.2đ). Ý 3: Tìm x: x = 20 + 5 = 25 và kết luận (0.175đ)."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            3,
+            "3",
+            "x = 3"
+          ],
+          "description": "Ý 1: Chuyển vế: 2 . 3^x = 40 + 14 = 54 (0.25đ). Ý 2: Tìm 3^x = 54 : 2 = 27 (0.2đ). Ý 3: Đưa về cùng cơ số: 3^x = 3^3 => x = 3 (0.175đ)."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            7,
+            "7",
+            "x = 7",
+            "7 cm",
+            "7cm"
+          ],
+          "description": "Ý 1: Lập luận chu vi hình lục giác đều bằng 6 lần độ dài cạnh: 6 . x = 42 (0.3đ). Ý 2: Tính x = 42 : 6 = 7 (cm) và kết luận (0.325đ)."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            60,
+            "60",
+            "60 m",
+            "60m"
+          ],
+          "description": "Ý 1: Nêu lời giải đúng và công thức tính chu vi mảnh vườn hình vuông: 15 . 4 (0.75đ). Ý 2: Tính đúng kết quả 60 m và có đơn vị (0.5đ). Lưu ý: Thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "58 m và 2 610 000 đồng",
+            "58m và 2610000 đồng",
+            "58 và 2610000",
+            "58; 2610000",
+            "2610000",
+            "2 610 000",
+            "2610000 đồng",
+            58,
+            "58",
+            "58 m",
+            "58m",
+            2610000
+          ],
+          "description": "Ý 1: Tính chiều dài hàng rào lưới thép (đã trừ lối đi): 60 - 2 = 58 (m) (0.5đ). Ý 2: Nêu phép tính số tiền bác An cần trả: 58 . 45 000 (0.4đ). Ý 3: Tính đúng kết quả: 2 610 000 đồng và kết luận (0.35đ). Lưu ý: Nếu HS gộp bước tính (60 - 2) . 45 000 = 2 610 000 mà đúng cả 2 ý vẫn cho điểm tối đa."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "B",
+          "4": "C",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            28,
+            "28"
+          ],
+          "description": "Ý 1: Tính giá trị lũy thừa: 3^2 . 5 - 2^3 . 4 + 15 = 9 . 5 - 8 . 4 + 15 (0.25đ). Ý 2: Thực hiện phép nhân: = 45 - 32 + 15 (0.2đ). Ý 3: Thực hiện phép cộng trừ: 13 + 15 = 28 (0.175đ)."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            4000,
+            "4000"
+          ],
+          "description": "Ý 1: Đặt thừa số chung 45: 45 . (73 + 27) - 500 (0.25đ). Ý 2: Tính trong ngoặc: 45 . 100 - 500 = 4500 - 500 (0.2đ). Ý 3: Ra kết quả đúng 4000 (0.175đ)."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            4,
+            "4"
+          ],
+          "description": "Ý 1: Tính phép tính trong ngoặc tròn: 35 - 15 = 20 => 120 : [50 - 20] (0.25đ). Ý 2: Tính phép tính trong ngoặc vuông: 50 - 20 = 30 (0.2đ). Ý 3: Tính phép chia: 120 : 30 = 4 (0.175đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            10,
+            "10"
+          ],
+          "description": "Ý 1: Tính ngoặc tròn và lũy thừa: (7 - 2)^2 = 5^2 = 25 (0.2đ). Ý 2: Tính ngoặc vuông: 15 + 25 = 40 (0.15đ). Ý 3: Tính ngoặc nhọn: 60 - 40 = 20 (0.15đ). Ý 4: Thực hiện phép chia: 200 : 20 = 10 (0.125đ)."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            9,
+            "9",
+            "x = 9"
+          ],
+          "description": "Ý 1: Tìm số hạng chưa biết: 3 . (x - 4) = 30 - 15 = 15 (0.25đ). Ý 2: Tìm thừa số: x - 4 = 15 : 3 = 5 (0.2đ). Ý 3: Tìm số bị trừ: x = 5 + 4 = 9 và kết luận (0.175đ)."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            22,
+            "22",
+            "x = 22"
+          ],
+          "description": "Ý 1: Tìm số trừ trong ngoặc vuông: 30 - (x - 2) = 50 - 40 = 10 (0.25đ). Ý 2: Tìm x - 2 = 30 - 10 = 20 (0.2đ). Ý 3: Tìm x = 20 + 2 = 22 và kết luận (0.175đ)."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            2,
+            "2",
+            "x = 2"
+          ],
+          "description": "Ý 1: Chuyển vế: 2 . 3^x = 13 + 5 = 18 (0.25đ). Ý 2: Tìm 3^x = 18 : 2 = 9 (0.2đ). Ý 3: Đưa về lũy thừa: 3^x = 3^2 => x = 2 (0.175đ)."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            7,
+            "7",
+            "x = 7",
+            "7 cm",
+            "7cm"
+          ],
+          "description": "Ý 1: Nêu công thức chu vi lục giác đều cạnh x: 6 . x = 42 (0.3đ). Ý 2: Tìm x = 42 : 6 = 7 (cm) và kết luận (0.325đ)."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            60,
+            "60",
+            "60 m",
+            "60m"
+          ],
+          "description": "Ý 1: Nêu lời giải và phép tính chu vi mảnh vườn: 15 . 4 (0.75đ). Ý 2: Tính đúng kết quả: 60 (m) (0.5đ). Lưu ý: Thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "57 m và 1 425 000 đồng",
+            "57m và 1425000 đồng",
+            "57 và 1425000",
+            "57; 1425000",
+            "1425000",
+            "1 425 000",
+            "1425000 đồng",
+            57,
+            "57",
+            "57 m",
+            "57m",
+            1425000
+          ],
+          "description": "Ý 1: Tính chiều dài dây thép gai cần dùng (trừ cổng 3 m): 60 - 3 = 57 (m) (0.5đ). Ý 2: Nêu phép tính số tiền mua dây thép gai: 57 . 25 000 (0.4đ). Ý 3: Tính đúng kết quả: 1 425 000 đồng và kết luận (0.35đ)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "B",
+          "4": "B",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            32,
+            "32"
+          ],
+          "description": "Ý 1: Tính lũy thừa và chia: 3^3 . 2 - 5^2 + 12 : 4 = 27 . 2 - 25 + 3 (0.25đ). Ý 2: Thực hiện phép nhân: = 54 - 25 + 3 (0.2đ). Ý 3: Thực hiện phép tính cộng trừ từ trái sang phải: 29 + 3 = 32 (0.175đ)."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            4000,
+            "4000"
+          ],
+          "description": "Ý 1: Áp dụng tính chất phân phối: 45 . (63 + 37) - 500 (0.25đ). Ý 2: Thực hiện trong ngoặc: 45 . 100 - 500 = 4500 - 500 (0.2đ). Ý 3: Kết quả: 4000 (0.175đ)."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            4,
+            "4"
+          ],
+          "description": "Ý 1: Tính trong ngoặc tròn: 30 - 10 = 20 => 120 : [50 - 20] (0.25đ). Ý 2: Tính trong ngoặc vuông: 50 - 20 = 30 (0.2đ). Ý 3: Phép chia: 120 : 30 = 4 (0.175đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            5,
+            "5"
+          ],
+          "description": "Ý 1: Tính trong ngoặc tròn và lũy thừa: (5 - 2)^2 = 3^2 = 9 (0.2đ). Ý 2: Tính ngoặc vuông: 10 + 9 = 19 (0.15đ). Ý 3: Tính ngoặc nhọn: 39 - 19 = 20 (0.15đ). Ý 4: Phép chia 100 : 20 = 5 (0.125đ)."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            7,
+            "7",
+            "x = 7"
+          ],
+          "description": "Ý 1: Tìm 3(x - 2) = 30 - 15 = 15 (0.25đ). Ý 2: Tìm x - 2 = 15 : 3 = 5 (0.2đ). Ý 3: Tìm x = 5 + 2 = 7 và kết luận (0.175đ)."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            25,
+            "25",
+            "x = 25"
+          ],
+          "description": "Ý 1: Tìm 30 - (x - 5) = 50 - 40 = 10 (0.25đ). Ý 2: Tìm x - 5 = 30 - 10 = 20 (0.2đ). Ý 3: Tìm x = 20 + 5 = 25 và kết luận (0.175đ)."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            2,
+            "2",
+            "x = 2"
+          ],
+          "description": "Ý 1: Chuyển vế: 2 . 3^x = 14 + 4 = 18 (0.25đ). Ý 2: Tìm 3^x = 18 : 2 = 9 (0.2đ). Ý 3: Đưa về lũy thừa cùng cơ số: 3^x = 3^2 => x = 2 (0.175đ)."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            6,
+            "6",
+            "x = 6",
+            "6 cm",
+            "6cm"
+          ],
+          "description": "Ý 1: Nêu mối liên hệ chu vi hình vuông: x . 4 = 24 hoặc 4x = 24 (0.3đ). Ý 2: Tính x = 24 : 4 = 6 (cm) và kết luận (0.325đ)."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            12,
+            "12",
+            "12 m",
+            "12m"
+          ],
+          "description": "Ý 1: Lập luận cạnh lục giác đều bằng 2 m và chu vi bằng 6 lần cạnh: 2 . 6 (0.75đ). Ý 2: Tính đúng chu vi: 12 (m) (0.5đ). Lưu ý: Thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "11 m và 1 650 000 đồng",
+            "11m và 1650000 đồng",
+            "11 và 1650000",
+            "11; 1650000",
+            "1650000",
+            "1 650 000",
+            "1650000 đồng",
+            11,
+            "11",
+            "11 m",
+            "11m",
+            1650000
+          ],
+          "description": "Ý 1: Tính chiều dài viền gạch cần làm (trừ 1 m): 12 - 1 = 11 (m) (0.5đ). Ý 2: Nêu phép tính tổng số tiền: 11 . 150 000 (0.4đ). Ý 3: Tính đúng kết quả: 1 650 000 đồng và kết luận (0.35đ)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "B",
+          "4": "D",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            34,
+            "34"
+          ],
+          "description": "Ý 1: Tính lũy thừa và chia: 3^2 . 5 - 2^3 . 2 + 15 : 3 = 9 . 5 - 8 . 2 + 5 (0.25đ). Ý 2: Thực hiện phép nhân: = 45 - 16 + 5 (0.2đ). Ý 3: Cộng trừ từ trái sang phải: 29 + 5 = 34 (0.175đ)."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            4000,
+            "4000"
+          ],
+          "description": "Ý 1: Áp dụng tính chất phân phối: 45 . (63 + 37) - 500 (0.25đ). Ý 2: Tính trong ngoặc: 45 . 100 - 500 = 4500 - 500 (0.2đ). Ý 3: Ra kết quả: 4000 (0.175đ)."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            10,
+            "10"
+          ],
+          "description": "Ý 1: Tính lũy thừa và trong ngoặc tròn: 50 - 2^3 = 50 - 8 = 42 => 120 : [54 - 42] (0.25đ). Ý 2: Tính trong ngoặc vuông: 54 - 42 = 12 (0.2đ). Ý 3: Phép chia: 120 : 12 = 10 (0.175đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            10,
+            "10"
+          ],
+          "description": "Ý 1: Tính ngoặc tròn và lũy thừa: (5 - 1)^2 = 4^2 = 16 (0.2đ). Ý 2: Tính ngoặc vuông: 4 + 16 = 20 (0.15đ). Ý 3: Tính ngoặc nhọn: 40 - 20 = 20 (0.15đ). Ý 4: Phép chia: 200 : 20 = 10 (0.125đ)."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            7,
+            "7",
+            "x = 7"
+          ],
+          "description": "Ý 1: Tìm 3(x - 2) = 30 - 15 = 15 (0.25đ). Ý 2: Tìm x - 2 = 15 : 3 = 5 (0.2đ). Ý 3: Tìm x = 5 + 2 = 7 và kết luận (0.175đ)."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            25,
+            "25",
+            "x = 25"
+          ],
+          "description": "Ý 1: Tìm 30 - (x - 5) = 50 - 40 = 10 (0.25đ). Ý 2: Tìm x - 5 = 30 - 10 = 20 (0.2đ). Ý 3: Tìm x = 20 + 5 = 25 và kết luận (0.175đ)."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            3,
+            "3",
+            "x = 3"
+          ],
+          "description": "Ý 1: Chuyển vế: 2 . 3^x = 50 + 4 = 54 (0.25đ). Ý 2: Tìm 3^x = 54 : 2 = 27 (0.2đ). Ý 3: Đưa về lũy thừa: 3^x = 3^3 => x = 3 (0.175đ)."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            9,
+            "9",
+            "x = 9",
+            "9 cm",
+            "9cm"
+          ],
+          "description": "Ý 1: Nêu công thức chu vi hình vuông: 4 . x = 36 (0.3đ). Ý 2: Tìm x = 36 : 4 = 9 (cm) và kết luận (0.325đ)."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            24,
+            "24",
+            "24 m",
+            "24m"
+          ],
+          "description": "Ý 1: Nêu lời giải và phép tính chu vi khu vui chơi lục giác đều: 6 . 4 (hoặc 4 . 6) (0.75đ). Ý 2: Tính đúng kết quả: 24 (m) (0.5đ). Lưu ý: Thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "22 m và 1 100 000 đồng",
+            "22m và 1100000 đồng",
+            "22 và 1100000",
+            "22; 1100000",
+            "1100000",
+            "1 100 000",
+            "1100000 đồng",
+            22,
+            "22",
+            "22 m",
+            "22m",
+            1100000
+          ],
+          "description": "Ý 1: Tính chiều dài thanh xốp cần lắp (trừ lối vào 2 m): 24 - 2 = 22 (m) (0.5đ). Ý 2: Nêu phép tính tổng số tiền mua thanh xốp: 22 . 50 000 (0.4đ). Ý 3: Tính đúng kết quả: 1 100 000 đồng và kết luận (0.35đ)."
+        }
+      }
+    }
+  }
+}

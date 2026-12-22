@@ -1,0 +1,582 @@
+{
+  "exam_info": {
+    "subject": "Toán 6",
+    "topic": "ĐỀ ÔN TẬP KIỂM TRA GIỮA HỌC KỲ 1 (ĐỀ SỐ 02) - TỔNG HỢP SỐ HỌC & HÌNH PHẲNG THỰC TẾ",
+    "period": "Tuần 07 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_07_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.14,
+        "x1": 20.86,
+        "y1": 5.76
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 5.85,
+        "x1": 20.86,
+        "y1": 6.47
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 6.56,
+        "x1": 20.86,
+        "y1": 7.18
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 7.28,
+        "x1": 20.86,
+        "y1": 7.9
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 7.99,
+        "x1": 20.86,
+        "y1": 8.61
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 8.7,
+        "x1": 20.86,
+        "y1": 9.32
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 9.41,
+        "x1": 20.86,
+        "y1": 10.03
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 10.13,
+        "x1": 20.86,
+        "y1": 10.75
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 10.84,
+        "x1": 20.86,
+        "y1": 11.46
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "40",
+          "2": "19",
+          "3": "3^5",
+          "4": "23",
+          "5": "4",
+          "6": "1",
+          "7": "17",
+          "8": "3",
+          "9": "60 m",
+          "10": "72 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "179",
+            179
+          ],
+          "description": "Ý 1: Tính đúng lũy thừa: 3^2 = 9, 2^4 = 16, viết biểu thức = 135 - 9*4 + 16*5 (0.25đ). Ý 2: Thực hiện đúng thứ tự phép tính nhân chia trước cộng trừ sau: = 135 - 36 + 80 = 179 (0.25đ)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "3000",
+            3000
+          ],
+          "description": "Ý 1: Áp dụng tính chất phân phối rút 37 ra ngoài: = 37*(64 + 36) - 700 = 37*100 - 700 (0.25đ). Ý 2: Tính ra kết quả cuối cùng = 3700 - 700 = 3000 (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "4",
+            4
+          ],
+          "description": "Ý 1: Thực hiện phép tính trong ngoặc tròn trước: (19 - 15)^2 = 4^2 = 16, biểu thức = 200 : [66 - 16] (0.25đ). Ý 2: Tính trong ngoặc vuông và chia: 200 : 50 = 4 (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "4",
+            4
+          ],
+          "description": "Ý 1: Thực hiện trong ngoặc tròn và ngoặc vuông: 180 : {75 - [22 + 8]} = 180 : {75 - 30} (0.25đ). Ý 2: Thực hiện trong ngoặc nhọn và phép chia: 180 : 45 = 4 (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "16",
+            16,
+            "x = 16"
+          ],
+          "description": "Ý 1: Chuyển vế tính 3x = 34 + 14 = 48 (0.25đ). Ý 2: Tìm x = 48 : 3 = 16 và kết luận (0.25đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "10",
+            10,
+            "x = 10"
+          ],
+          "description": "Ý 1: Coi 4(x - 2) là số trừ: 4(x - 2) = 75 - 43 = 32 => x - 2 = 32 : 4 = 8 (0.25đ). Ý 2: Tìm x = 8 + 2 = 10 và kết luận (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3,
+            "x = 3"
+          ],
+          "description": "Ý 1: Biến đổi 4*3^(x-1) = 50 - 14 = 36 => 3^(x-1) = 36 : 4 = 9 = 3^2 (0.25đ). Ý 2: Cho hai số mũ bằng nhau: x - 1 = 2 => x = 3 và kết luận (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "18",
+            18,
+            "x = 18"
+          ],
+          "description": "Ý 1: Lập luận x = ƯCLN(36, 54) vì 36 chia hết cho x, 54 chia hết cho x và x lớn nhất (0.25đ). Ý 2: Phân tích 36 = 2^2*3^2, 54 = 2*3^3 => ƯCLN(36, 54) = 2*3^2 = 18. Kết luận x = 18 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "40 m và 96 m^2",
+            "40m, 96m2",
+            "40m và 96m2",
+            "40 m, 96 m2",
+            "P = 40m, S = 96m2"
+          ],
+          "description": "Ý 1: Tính chu vi căn phòng: (12 + 8) * 2 = 40 (m) (0.5đ). Ý 2: Tính diện tích căn phòng: 12 * 8 = 96 (m^2) (0.75đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "600 viên và 13200000 đồng",
+            "600 viên, 13200000 đồng",
+            "600 viên, 13.200.000 đồng",
+            "600 viên; 13200000đ",
+            "600; 13200000"
+          ],
+          "description": "Ý 1: Đổi 40 cm = 0.4 m. Tính diện tích một viên gạch: 0.4 * 0.4 = 0.16 (m^2) (0.5đ). Ý 2: Tính số viên gạch cần dùng: 96 : 0.16 = 600 (viên) (0.5đ). Ý 3: Tính tổng số tiền: 600 * 22000 = 13 200 000 (đồng) và kết luận (0.25đ)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "A chia hết cho 3",
+            "6*(1 + 2^2 + ... + 2^18)",
+            "Chứng minh thành công"
+          ],
+          "description": "Ý 1: Nhóm 2 số hạng liên tiếp: A = (2 + 2^2) + 2^2*(2 + 2^2) + ... + 2^18*(2 + 2^2) (0.5đ). Ý 2: Đặt thừa số chung 6 ra ngoài: A = 6*(1 + 2^2 + ... + 2^18) (0.25đ). Ý 3: Lập luận 6 chia hết cho 3 nên A chia hết cho 3 (0.25đ)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "50",
+          "2": "23",
+          "3": "5^3",
+          "4": "34",
+          "5": "5",
+          "6": "2",
+          "7": "23",
+          "8": "4",
+          "9": "72 m",
+          "10": "120 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "151",
+            151
+          ],
+          "description": "Ý 1: Tính lũy thừa = 145 - 16*3 + 27*2 (0.25đ). Ý 2: Thực hiện phép tính = 145 - 48 + 54 = 151 (0.25đ)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "4000",
+            4000
+          ],
+          "description": "Ý 1: Rút 43 ra ngoài = 43*(78 + 22) - 300 = 43*100 - 300 (0.25đ). Ý 2: Tính ra kết quả = 4300 - 300 = 4000 (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "4",
+            4
+          ],
+          "description": "Ý 1: Tính ngoặc tròn = 240 : [76 - 16] (0.25đ). Ý 2: Tính ngoặc vuông và phép chia = 240 : 60 = 4 (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "4",
+            4
+          ],
+          "description": "Ý 1: Tính trong các ngoặc = 220 : {85 - [22 + 8]} = 220 : {85 - 30} (0.25đ). Ý 2: Tính phép chia = 220 : 55 = 4 (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "14",
+            14,
+            "x = 14"
+          ],
+          "description": "Ý 1: Tính 4x = 39 + 17 = 56 (0.25đ). Ý 2: Tìm x = 56 : 4 = 14 (0.25đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "11",
+            11,
+            "x = 11"
+          ],
+          "description": "Ý 1: Tính 5(x - 3) = 85 - 45 = 40 => x - 3 = 8 (0.25đ). Ý 2: Tìm x = 8 + 3 = 11 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            2,
+            "x = 2"
+          ],
+          "description": "Ý 1: Biến đổi 3*2^(x+2) = 48 => 2^(x+2) = 16 = 2^4 (0.25đ). Ý 2: Cho x + 2 = 4 => x = 2 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "20",
+            20,
+            "x = 20"
+          ],
+          "description": "Ý 1: Lập luận x = ƯCLN(40, 60) (0.25đ). Ý 2: Phân tích 40 = 2^3*5; 60 = 2^2*3*5 => x = 2^2*5 = 20 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "46 m và 120 m^2",
+            "46m, 120m2",
+            "46 m, 120 m2",
+            "P = 46m, S = 120m2"
+          ],
+          "description": "Ý 1: Chu vi căn phòng: (15 + 8) * 2 = 46 (m) (0.5đ). Ý 2: Diện tích căn phòng: 15 * 8 = 120 (m^2) (0.75đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "480 viên và 15360000 đồng",
+            "480 viên, 15360000 đồng",
+            "480 viên, 15.360.000 đồng",
+            "480; 15360000"
+          ],
+          "description": "Ý 1: Đổi 50 cm = 0.5 m. Diện tích gạch: 0.5 * 0.5 = 0.25 (m^2) (0.5đ). Ý 2: Số viên gạch: 120 : 0.25 = 480 (viên) (0.5đ). Ý 3: Số tiền: 480 * 32000 = 15 360 000 (đồng) (0.25đ)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "B chia hết cho 4",
+            "12*(1 + 3^2 + ... + 3^18)",
+            "Chứng minh thành công"
+          ],
+          "description": "Ý 1: Ghép cặp B = (3 + 3^2) + 3^2*(3 + 3^2) + ... + 3^18*(3 + 3^2) (0.5đ). Ý 2: Biến đổi B = 12*(1 + 3^2 + ... + 3^18) (0.25đ). Ý 3: Lập luận 12 chia hết cho 4 nên B chia hết cho 4 (0.25đ)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "60",
+          "2": "28",
+          "3": "2^4",
+          "4": "48",
+          "5": "7",
+          "6": "3",
+          "7": "29",
+          "8": "3",
+          "9": "100 m",
+          "10": "70 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "181",
+            181
+          ],
+          "description": "Ý 1: Tính lũy thừa = 165 - 16*3 + 32*2 (0.25đ). Ý 2: Thực hiện phép tính = 165 - 48 + 64 = 181 (0.25đ)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "5000",
+            5000
+          ],
+          "description": "Ý 1: Rút 52 ra ngoài = 52*(83 + 17) - 200 = 52*100 - 200 (0.25đ). Ý 2: Tính ra kết quả = 5200 - 200 = 5000 (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "4",
+            4
+          ],
+          "description": "Ý 1: Tính ngoặc tròn = 280 : [86 - 16] (0.25đ). Ý 2: Tính ngoặc vuông và phép chia = 280 : 70 = 4 (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "4",
+            4
+          ],
+          "description": "Ý 1: Tính ngoặc tròn và vuông = 260 : {95 - [22 + 8]} = 260 : {95 - 30} (0.25đ). Ý 2: Tính phép chia = 260 : 65 = 4 (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "13",
+            13,
+            "x = 13"
+          ],
+          "description": "Ý 1: Tính 5x = 49 + 16 = 65 (0.25đ). Ý 2: Tìm x = 65 : 5 = 13 (0.25đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "9",
+            9,
+            "x = 9"
+          ],
+          "description": "Ý 1: Tính 6(x - 1) = 95 - 47 = 48 => x - 1 = 8 (0.25đ). Ý 2: Tìm x = 8 + 1 = 9 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3,
+            "x = 3"
+          ],
+          "description": "Ý 1: Biến đổi 5*2^(x+1) = 80 => 2^(x+1) = 16 = 2^4 (0.25đ). Ý 2: Cho x + 1 = 4 => x = 3 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "14",
+            14,
+            "x = 14"
+          ],
+          "description": "Ý 1: Lập luận x = ƯCLN(42, 70) (0.25đ). Ý 2: Phân tích 42 = 2*3*7; 70 = 2*5*7 => x = 2*7 = 14 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "50 m và 144 m^2",
+            "50m, 144m2",
+            "50 m, 144 m2",
+            "P = 50m, S = 144m2"
+          ],
+          "description": "Ý 1: Chu vi căn phòng: (16 + 9) * 2 = 50 (m) (0.5đ). Ý 2: Diện tích căn phòng: 16 * 9 = 144 (m^2) (0.75đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "900 viên và 21600000 đồng",
+            "900 viên, 21600000 đồng",
+            "900 viên, 21.600.000 đồng",
+            "900; 21600000"
+          ],
+          "description": "Ý 1: Đổi 40 cm = 0.4 m. Diện tích gạch: 0.4 * 0.4 = 0.16 (m^2) (0.5đ). Ý 2: Số viên gạch: 144 : 0.16 = 900 (viên) (0.5đ). Ý 3: Số tiền: 900 * 24000 = 21 600 000 (đồng) (0.25đ)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "C chia hết cho 5",
+            "20*(1 + 4^2 + ... + 4^18)",
+            "Chứng minh thành công"
+          ],
+          "description": "Ý 1: Ghép cặp C = (4 + 4^2) + 4^2*(4 + 4^2) + ... + 4^18*(4 + 4^2) (0.5đ). Ý 2: Biến đổi C = 20*(1 + 4^2 + ... + 4^18) (0.25đ). Ý 3: Lập luận 20 chia hết cho 5 nên C chia hết cho 5 (0.25đ)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "70",
+          "2": "16",
+          "3": "7^4",
+          "4": "42",
+          "5": "6",
+          "6": "4",
+          "7": "31",
+          "8": "4",
+          "9": "64 m",
+          "10": "112 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "189",
+            189
+          ],
+          "description": "Ý 1: Tính lũy thừa = 185 - 25*2 + 9*6 (0.25đ). Ý 2: Thực hiện phép tính = 185 - 50 + 54 = 189 (0.25đ)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "6000",
+            6000
+          ],
+          "description": "Ý 1: Rút 61 ra ngoài = 61*(74 + 26) - 100 = 61*100 - 100 (0.25đ). Ý 2: Tính ra kết quả = 6100 - 100 = 6000 (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "4",
+            4
+          ],
+          "description": "Ý 1: Tính ngoặc tròn = 320 : [96 - 16] (0.25đ). Ý 2: Tính ngoặc vuông và phép chia = 320 : 80 = 4 (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "4",
+            4
+          ],
+          "description": "Ý 1: Tính ngoặc tròn và vuông = 300 : {105 - [22 + 8]} = 300 : {105 - 30} (0.25đ). Ý 2: Tính phép chia = 300 : 75 = 4 (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "12",
+            12,
+            "x = 12"
+          ],
+          "description": "Ý 1: Tính 6x = 53 + 19 = 72 (0.25đ). Ý 2: Tìm x = 72 : 6 = 12 (0.25đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "9",
+            9,
+            "x = 9"
+          ],
+          "description": "Ý 1: Tính 7(x - 2) = 90 - 41 = 49 => x - 2 = 7 (0.25đ). Ý 2: Tìm x = 7 + 2 = 9 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3,
+            "x = 3"
+          ],
+          "description": "Ý 1: Biến đổi 2*5^(x-1) = 50 => 5^(x-1) = 25 = 5^2 (0.25đ). Ý 2: Cho x - 1 = 2 => x = 3 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "24",
+            24,
+            "x = 24"
+          ],
+          "description": "Ý 1: Lập luận x = ƯCLN(48, 72) (0.25đ). Ý 2: Phân tích 48 = 2^4*3; 72 = 2^3*3^2 => x = 2^3*3 = 24 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "58 m và 180 m^2",
+            "58m, 180m2",
+            "58 m, 180 m2",
+            "P = 58m, S = 180m2"
+          ],
+          "description": "Ý 1: Chu vi căn phòng: (20 + 9) * 2 = 58 (m) (0.5đ). Ý 2: Diện tích căn phòng: 20 * 9 = 180 (m^2) (0.75đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "720 viên và 25200000 đồng",
+            "720 viên, 25200000 đồng",
+            "720 viên, 25.200.000 đồng",
+            "720; 25200000"
+          ],
+          "description": "Ý 1: Đổi 50 cm = 0.5 m. Diện tích gạch: 0.5 * 0.5 = 0.25 (m^2) (0.5đ). Ý 2: Số viên gạch: 180 : 0.25 = 720 (viên) (0.5đ). Ý 3: Số tiền: 720 * 35000 = 25 200 000 (đồng) (0.25đ)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "D chia hết cho 6",
+            "30*(1 + 5^2 + ... + 5^18)",
+            "Chứng minh thành công"
+          ],
+          "description": "Ý 1: Ghép cặp D = (5 + 5^2) + 5^2*(5 + 5^2) + ... + 5^18*(5 + 5^2) (0.5đ). Ý 2: Biến đổi D = 30*(1 + 5^2 + ... + 5^18) (0.25đ). Ý 3: Lập luận 30 chia hết cho 6 nên D chia hết cho 6 (0.25đ)."
+        }
+      }
+    }
+  }
+}

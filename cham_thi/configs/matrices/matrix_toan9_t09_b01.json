@@ -1,0 +1,641 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "MỞ ĐẦU VỀ ĐƯỜNG TRÒN & RÚT GỌN CĂN THỨC",
+    "period": "Tuần 09 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_09_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.0,
+        "y0": 4.43,
+        "x1": 21.2,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 17.66,
+        "y0": 5.17,
+        "x1": 20.86,
+        "y1": 5.79
+      },
+      "3": {
+        "x0": 17.66,
+        "y0": 5.91,
+        "x1": 20.86,
+        "y1": 6.53
+      },
+      "4": {
+        "x0": 17.66,
+        "y0": 6.65,
+        "x1": 20.86,
+        "y1": 7.27
+      },
+      "5": {
+        "x0": 17.66,
+        "y0": 7.4,
+        "x1": 20.86,
+        "y1": 8.02
+      },
+      "6": {
+        "x0": 17.66,
+        "y0": 8.14,
+        "x1": 20.86,
+        "y1": 8.76
+      },
+      "7": {
+        "x0": 17.66,
+        "y0": 9.19,
+        "x1": 20.86,
+        "y1": 9.81
+      },
+      "8": {
+        "x0": 18.27,
+        "y0": 10.24,
+        "x1": 21.47,
+        "y1": 10.86
+      },
+      "9": {
+        "x0": 18.97,
+        "y0": 10.99,
+        "x1": 22.17,
+        "y1": 11.61
+      },
+      "10": {
+        "x0": 2.1,
+        "y0": 12.25,
+        "x1": 5.3,
+        "y1": 12.87
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "Nằm trong",
+            "Điểm M nằm trong đường tròn",
+            "ở trong",
+            "trong đường tròn",
+            "nằm phía trong"
+          ],
+          "2": [
+            "Trung điểm cạnh huyền",
+            "trung điểm của cạnh huyền",
+            "trung điểm cạnh huyền tam giác vuông"
+          ],
+          "3": [
+            "Đường kính",
+            "đường kính của đường tròn",
+            "đường kính"
+          ],
+          "4": [
+            "7"
+          ],
+          "5": [
+            "x >= 3",
+            "x \\ge 3",
+            "x >=3",
+            "x \\geq 3",
+            "[3; +\\infty)"
+          ],
+          "6": [
+            "2\\sqrt{2}",
+            "2 căn 2",
+            "2sqrt(2)",
+            "2*sqrt(2)"
+          ],
+          "7": [
+            "(3; 2)",
+            "x = 3, y = 2",
+            "x = 3; y = 2",
+            "3; 2",
+            "(3, 2)",
+            "x=3; y=2"
+          ],
+          "8": [
+            "3/5",
+            "\\dfrac{3}{5}",
+            "\\frac{3}{5}",
+            "0.6",
+            "0,6"
+          ],
+          "9": [
+            "5 cm",
+            "5cm",
+            "5"
+          ],
+          "10": [
+            "Có",
+            "Nhận được",
+            "Có nhận được sóng"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "(3, 2)",
+            "x = 3, y = 2",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "x=3; y=2",
+            "3; 2",
+            "x = 3 và y = 2"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Cộng từng vế của hai phương trình được 5x = 15 => x = 3 (hoặc dùng phương pháp thế rút y = 8 - 2x thế vào pt dưới được 3x - (8 - 2x) = 7 <=> 5x = 15 => x = 3).\n- Bước 2 (0.5đ): Thay x = 3 vào một trong hai phương trình tìm được y = 2.\n- Bước 3 (0.25đ): Kết luận nghiệm của hệ phương trình là (x; y) = (3; 2).\nCÁC CÁCH GIẢI HỢP LỆ:\n- Cách 1: Cộng đại số.\n- Cách 2: Phương pháp thế (rút y theo x hoặc x theo y).\n- Học sinh giải đúng theo cách nào cũng được trọn vẹn số điểm.\nLƯU Ý TRỪ ĐIỂM:\n- Quên không kết luận nghiệm: trừ 0.125đ.\n- Sai dấu khi chuyển vế dẫn tới nghiệm sai: không cho điểm bước đó và bước kết luận."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "P = \\sqrt{x}, P = 3",
+            "P = \\sqrt{x}; P(9) = 3",
+            "P = \\sqrt{x} và P = 3",
+            "\\sqrt{x}; 3",
+            "căn x; 3",
+            "P = 3",
+            "3"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Quy đồng mẫu thức trong ngoặc:\n  \\frac{\\sqrt{x}(\\sqrt{x}-2) + 4\\sqrt{x}}{x-4} = \\frac{x - 2\\sqrt{x} + 4\\sqrt{x}}{x-4} = \\frac{x + 2\\sqrt{x}}{x-4} = \\frac{\\sqrt{x}(\\sqrt{x}+2)}{x-4}.\n- Bước 2 (0.5đ): Thực hiện phép chia phân thức bằng cách nhân nghịch đảo:\n  P = \\frac{\\sqrt{x}(\\sqrt{x}+2)}{x-4} \\cdot \\frac{x-4}{\\sqrt{x}+2} = \\sqrt{x}.\n- Bước 3 (0.25đ): Thay x = 9 (ghi rõ thỏa mãn ĐKXĐ) tính được P = \\sqrt{9} = 3.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Có thể đặt t = \\sqrt{x} (t > 0, t khác 2) rồi rút gọn, sau đó thay lại x = 9.\nLƯU Ý TRỪ ĐIỂM:\n- Không đối chiếu điều kiện x = 9 với ĐKXĐ (x > 0, x khác 4): trừ 0.125đ.\n- Rút gọn sai dẫn tới tính giá trị P(9) sai: mất điểm cả hai bước tương ứng."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "300 và 300",
+            "300 sản phẩm và 300 sản phẩm",
+            "Tổ I: 300 sản phẩm, Tổ II: 300 sản phẩm",
+            "Tổ 1: 300, Tổ 2: 300",
+            "x = 300, y = 300",
+            "300; 300",
+            "mỗi tổ 300 sản phẩm",
+            "mỗi tổ 300"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Chọn ẩn và đặt điều kiện thích hợp: Gọi số sản phẩm tổ I và tổ II phải sản xuất theo kế hoạch lần lượt là x và y (sản phẩm; điều kiện: x, y nguyên dương và x, y < 600).\n- Bước 2 (0.5đ): Lập phương trình thứ nhất: Do tổng số sản phẩm theo kế hoạch là 600 nên có: x + y = 600 (1).\n- Bước 3 (0.5đ): Lập phương trình thứ hai: Số sản phẩm vượt mức là 705 - 600 = 105 sp (hoặc tổng sản phẩm thực tế là 705 sp), dẫn đến phương trình: 15%x + 20%y = 105 <=> 0.15x + 0.2y = 105 (hoặc 1.15x + 1.2y = 705) (2).\n- Bước 4 (0.5đ): Giải hệ phương trình gồm (1) và (2) tìm ra nghiệm x = 300, y = 300.\n- Bước 5 (0.5đ): Đối chiếu với điều kiện ban đầu (thỏa mãn) và kết luận: Theo kế hoạch tổ I phải làm 300 sản phẩm, tổ II phải làm 300 sản phẩm.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Cách 1: Lập hệ phương trình 2 ẩn như trên.\n- Cách 2: Lập phương trình 1 ẩn: Gọi số sản phẩm tổ I là x, tổ II là 600 - x. Lập phương trình 1.15x + 1.2(600 - x) = 705 (hoặc 0.15x + 0.2(600 - x) = 105), giải tìm x = 300, suy ra tổ II là 300.\nLƯU Ý TRỪ ĐIỂM:\n- Thiếu điều kiện của ẩn hoặc thiếu đơn vị ở bước gọi ẩn: trừ 0.25đ.\n- Quên đối chiếu điều kiện ở bước kết luận: trừ 0.25đ.\n- Thiếu đơn vị ở câu kết luận: trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "B, E, D, C cùng thuộc đường tròn đường kính BC",
+            "Tâm là trung điểm BC, bán kính R = BC/2",
+            "Đường tròn đường kính BC",
+            "Trung điểm BC, R = BC/2"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Chỉ ra tam giác BEC vuông tại E (do CE vuông góc AB tại E => góc BEC = 90 độ), nên tam giác BEC nội tiếp đường tròn đường kính BC (tâm là trung điểm M của BC, bán kính R = BC/2 <=> ME = MB = MC = BC/2).\n- Bước 2 (0.5đ): Chỉ ra tam giác BDC vuông tại D (do BD vuông góc AC tại D => góc BDC = 90 độ), nên tam giác BDC nội tiếp đường tròn đường kính BC (tâm là trung điểm M của BC, bán kính R = BC/2 <=> MD = MB = MC = BC/2).\n- Bước 3 (0.25đ): Từ đó suy ra 4 điểm B, E, D, C cùng cách đều trung điểm M của BC một khoảng bằng BC/2, tức là cùng thuộc đường tròn đường kính BC. Tâm là trung điểm BC, bán kính R = BC/2.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Dùng tính chất trung tuyến ứng với cạnh huyền của tam giác vuông (ME = BC/2 và MD = BC/2 => MB = MC = ME = MD).\n- Dùng định nghĩa tam giác vuông nội tiếp đường tròn nhận cạnh huyền làm đường kính.\nLƯU Ý TRỪ ĐIỂM:\n- Chỉ chứng minh 4 điểm cùng thuộc đường tròn nhưng quên xác định tâm và bán kính: trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "A, E, H, D cùng thuộc đường tròn đường kính AH",
+            "Tâm là trung điểm AH",
+            "Đường tròn đường kính AH",
+            "Trung điểm đoạn thẳng AH"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Xét tam giác AEH vuông tại E (do góc AEH = 90 độ) có cạnh huyền là AH, nên tam giác AEH nội tiếp đường tròn đường kính AH (tâm là trung điểm N của AH).\n- Bước 2 (0.5đ): Xét tam giác ADH vuông tại D (do góc ADH = 90 độ) có cạnh huyền là AH, nên tam giác ADH nội tiếp đường tròn đường kính AH (tâm là trung điểm N của AH).\n- Bước 3 (0.25đ): Kết luận 4 điểm A, E, H, D cùng thuộc đường tròn đường kính AH. Tâm là trung điểm của đoạn thẳng AH.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Dùng trung điểm N của AH, chứng minh NA = NH = NE = ND = AH/2 nhờ định lý đường trung tuyến trong hai tam giác vuông AEH và ADH.\n- Dùng tính chất hai tam giác vuông chung cạnh huyền AH.\nLƯU Ý TRỪ ĐIỂM:\n- Quên không xác định tâm: trừ 0.25đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "Nằm trên",
+            "Nằm trên đường tròn",
+            "thuộc đường tròn",
+            "trên đường tròn"
+          ],
+          "2": [
+            "5 cm",
+            "5cm",
+            "5"
+          ],
+          "3": [
+            "8 cm",
+            "8cm",
+            "8"
+          ],
+          "4": [
+            "8"
+          ],
+          "5": [
+            "x >= 4",
+            "x \\ge 4",
+            "x >=4",
+            "x \\geq 4",
+            "[4; +\\infty)"
+          ],
+          "6": [
+            "2\\sqrt{3}",
+            "2 căn 3",
+            "2sqrt(3)",
+            "2*sqrt(3)"
+          ],
+          "7": [
+            "(4; 2)",
+            "x = 4, y = 2",
+            "x = 4; y = 2",
+            "4; 2",
+            "(4, 2)",
+            "x=4; y=2"
+          ],
+          "8": [
+            "4/5",
+            "\\dfrac{4}{5}",
+            "\\frac{4}{5}",
+            "0.8",
+            "0,8"
+          ],
+          "9": [
+            "6.5 cm",
+            "6,5 cm",
+            "6.5cm",
+            "6,5cm",
+            "6.5",
+            "6,5",
+            "13/2 cm",
+            "13/2"
+          ],
+          "10": [
+            "Không",
+            "Không nhận được",
+            "Không nhận được sóng"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "(3, 2)",
+            "x = 3, y = 2",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "x=3; y=2",
+            "3; 2",
+            "x = 3 và y = 2"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Cộng từng vế của hai phương trình (3x + y = 11 và 2x - y = 4) được: 5x = 15 => x = 3 (hoặc dùng phương pháp thế rút y = 11 - 3x thế vào pt 2: 2x - (11 - 3x) = 4 <=> 5x = 15 => x = 3).\n- Bước 2 (0.5đ): Thay x = 3 vào phương trình y = 2x - 4 (hoặc y = 11 - 3x) tìm được y = 2.\n- Bước 3 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (3; 2).\nCÁC CÁCH GIẢI HỢP LỆ:\n- Phương pháp cộng đại số triệt tiêu y.\n- Phương pháp thế y = 11 - 3x hoặc y = 2x - 4.\nLƯU Ý TRỪ ĐIỂM:\n- Thiếu câu kết luận nghiệm: trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "P = \\sqrt{x}, P = 4",
+            "P = \\sqrt{x}; P(16) = 4",
+            "P = \\sqrt{x} và P = 4",
+            "\\sqrt{x}; 4",
+            "căn x; 4",
+            "P = 4",
+            "4"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Quy đồng mẫu thức biểu thức trong ngoặc:\n  \\frac{\\sqrt{x}}{\\sqrt{x}+3} + \\frac{6\\sqrt{x}}{x-9} = \\frac{\\sqrt{x}(\\sqrt{x}-3) + 6\\sqrt{x}}{x-9} = \\frac{x - 3\\sqrt{x} + 6\\sqrt{x}}{x-9} = \\frac{x + 3\\sqrt{x}}{x-9} = \\frac{\\sqrt{x}(\\sqrt{x}+3)}{x-9}.\n- Bước 2 (0.5đ): Thực hiện phép chia phân thức:\n  P = \\frac{\\sqrt{x}(\\sqrt{x}+3)}{x-9} \\cdot \\frac{x-9}{\\sqrt{x}+3} = \\sqrt{x}.\n- Bước 3 (0.25đ): Thay x = 16 (thỏa mãn ĐKXĐ: x > 0, x khác 9) vào P, ta được P = \\sqrt{16} = 4.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Học sinh có thể biến đổi chung một mẫu thức rồi chia hoặc đặt ẩn phụ.\nLƯU Ý TRỪ ĐIỂM:\n- Không kiểm tra đối chiếu điều kiện của x = 16: trừ 0.125đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "400 và 300",
+            "400 chiếc áo và 300 chiếc áo",
+            "Tổ I: 400 chiếc áo, Tổ II: 300 chiếc áo",
+            "Tổ 1: 400, Tổ 2: 300",
+            "x = 400, y = 300",
+            "400; 300",
+            "400 áo và 300 áo"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Gọi số áo len tổ I và tổ II dự định dệt theo kế hoạch lần lượt là x và y (chiếc áo; x, y thuộc N*, x, y < 700).\n- Bước 2 (0.5đ): Theo kế hoạch cả hai tổ dệt 700 áo nên ta có phương trình: x + y = 700 (1).\n- Bước 3 (0.5đ): Số áo vượt mức của hai tổ là 785 - 700 = 85 chiếc (hoặc tổng thực tế là 785 chiếc). Ta có phương trình: 10%x + 15%y = 85 <=> 0.1x + 0.15y = 85 (hoặc 1.1x + 1.15y = 785) (2).\n- Bước 4 (0.5đ): Từ (1) và (2) lập hệ phương trình, giải hệ tìm được: x = 400, y = 300.\n- Bước 5 (0.5đ): Đối chiếu điều kiện (thỏa mãn) và kết luận: Theo kế hoạch, tổ I dự định dệt 400 chiếc áo, tổ II dự định dệt 300 chiếc áo.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Lập hệ phương trình 2 ẩn.\n- Lập phương trình 1 ẩn: Gọi số áo tổ I là x, tổ II là 700 - x. Phương trình: 1.1x + 1.15(700 - x) = 785 (hoặc 0.1x + 0.15(700 - x) = 85).\nLƯU Ý TRỪ ĐIỂM:\n- Thiếu đơn vị hoặc điều kiện ban đầu của x, y: trừ 0.25đ.\n- Quên đối chiếu điều kiện ở kết luận: trừ 0.25đ.\n- Thiếu đơn vị ở kết luận: trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "B, E, D, C cùng thuộc đường tròn đường kính BC",
+            "Tâm là trung điểm BC, bán kính R = BC/2",
+            "Đường tròn đường kính BC",
+            "Trung điểm BC, R = BC/2"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): CE là đường cao nên góc BEC = 90 độ. Tam giác BEC vuông tại E có cạnh huyền BC nên nội tiếp đường tròn đường kính BC, tâm là trung điểm M của BC và bán kính R = BC/2 (hoặc ME = BC/2).\n- Bước 2 (0.5đ): BD là đường cao nên góc BDC = 90 độ. Tam giác BDC vuông tại D có cạnh huyền BC nên nội tiếp đường tròn đường kính BC, tâm là trung điểm M của BC và bán kính R = BC/2 (hoặc MD = BC/2).\n- Bước 3 (0.25đ): Suy ra 4 điểm B, E, D, C cùng thuộc đường tròn đường kính BC. Tâm là trung điểm BC, bán kính R = BC/2.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Dùng tính chất trung tuyến cạnh huyền tam giác vuông.\n- Dùng quỹ tích cung chứa góc 90 độ.\nLƯU Ý TRỪ ĐIỂM:\n- Không chỉ ra tâm và bán kính: trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "A, E, H, D cùng thuộc đường tròn đường kính AH",
+            "Tâm là trung điểm AH",
+            "Đường tròn đường kính AH",
+            "Trung điểm đoạn thẳng AH"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Xét tam giác AEH vuông tại E (góc AEH = 90 độ do CE vuông góc AB) có cạnh huyền AH nên nội tiếp đường tròn đường kính AH, tâm là trung điểm của AH.\n- Bước 2 (0.5đ): Xét tam giác ADH vuông tại D (góc ADH = 90 độ do BD vuông góc AC) có cạnh huyền AH nên nội tiếp đường tròn đường kính AH, tâm là trung điểm của AH.\n- Bước 3 (0.25đ): Kết luận 4 điểm A, E, H, D cùng thuộc đường tròn đường kính AH, tâm là trung điểm của đoạn thẳng AH.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Gọi N là trung điểm AH, chứng minh NA = NE = NH = ND = AH/2.\nLƯU Ý TRỪ ĐIỂM:\n- Không nêu tâm đường tròn: trừ 0.25đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "Nằm ngoài",
+            "Nằm ngoài đường tròn",
+            "ở ngoài",
+            "ngoài đường tròn"
+          ],
+          "2": [
+            "6 cm",
+            "6cm",
+            "6"
+          ],
+          "3": [
+            "12 cm",
+            "12cm",
+            "12"
+          ],
+          "4": [
+            "9"
+          ],
+          "5": [
+            "x >= 2",
+            "x \\ge 2",
+            "x >=2",
+            "x \\geq 2",
+            "[2; +\\infty)"
+          ],
+          "6": [
+            "3\\sqrt{2}",
+            "3 căn 2",
+            "3sqrt(2)",
+            "3*sqrt(2)"
+          ],
+          "7": [
+            "(5; 2)",
+            "x = 5, y = 2",
+            "x = 5; y = 2",
+            "5; 2",
+            "(5, 2)",
+            "x=5; y=2"
+          ],
+          "8": [
+            "5/13",
+            "\\dfrac{5}{13}",
+            "\\frac{5}{13}"
+          ],
+          "9": [
+            "8.5 cm",
+            "8,5 cm",
+            "8.5cm",
+            "8,5cm",
+            "8.5",
+            "8,5",
+            "17/2 cm",
+            "17/2"
+          ],
+          "10": [
+            "0.6 m",
+            "0,6 m",
+            "0.6m",
+            "0,6m",
+            "0.6",
+            "0,6",
+            "60 cm",
+            "60cm"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 3)",
+            "(3, 3)",
+            "x = 3, y = 3",
+            "x = 3; y = 3",
+            "x=3, y=3",
+            "x=3; y=3",
+            "3; 3",
+            "x = 3 và y = 3"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Cộng từng vế hai phương trình (2x - y = 3 và 3x + y = 12) ta được: 5x = 15 => x = 3 (hoặc rút y = 2x - 3 thế vào pt 2: 3x + (2x - 3) = 12 <=> 5x = 15 => x = 3).\n- Bước 2 (0.5đ): Thay x = 3 vào phương trình y = 2x - 3 (hoặc y = 12 - 3x) tìm được y = 2(3) - 3 = 3.\n- Bước 3 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (3; 3).\nCÁC CÁCH GIẢI HỢP LỆ:\n- Cộng đại số hoặc phương pháp thế.\nLƯU Ý TRỪ ĐIỂM:\n- Không kết luận nghiệm: trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "P = \\sqrt{x}, P = 5",
+            "P = \\sqrt{x}; P(25) = 5",
+            "P = \\sqrt{x} và P = 5",
+            "\\sqrt{x}; 5",
+            "căn x; 5",
+            "P = 5",
+            "5"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Quy đồng mẫu thức trong ngoặc:\n  \\frac{\\sqrt{x}}{\\sqrt{x}+1} + \\frac{2\\sqrt{x}}{x-1} = \\frac{\\sqrt{x}(\\sqrt{x}-1) + 2\\sqrt{x}}{x-1} = \\frac{x - \\sqrt{x} + 2\\sqrt{x}}{x-1} = \\frac{x + \\sqrt{x}}{x-1} = \\frac{\\sqrt{x}(\\sqrt{x}+1)}{x-1}.\n- Bước 2 (0.5đ): Thực hiện phép chia phân thức:\n  P = \\frac{\\sqrt{x}(\\sqrt{x}+1)}{x-1} \\cdot \\frac{x-1}{\\sqrt{x}+1} = \\sqrt{x}.\n- Bước 3 (0.25đ): Thay x = 25 (thỏa mãn ĐKXĐ: x > 0, x khác 1) vào P, ta được P = \\sqrt{25} = 5.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Biến đổi tương đương chuẩn SGK hoặc đặt biến phụ.\nLƯU Ý TRỪ ĐIỂM:\n- Không kiểm tra đối chiếu ĐKXĐ với giá trị x = 25: trừ 0.125đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "400 và 400",
+            "400 bộ và 400 bộ",
+            "Tổ I: 400 bộ, Tổ II: 400 bộ",
+            "Tổ 1: 400, Tổ 2: 400",
+            "x = 400, y = 400",
+            "400; 400",
+            "mỗi tổ 400 bộ",
+            "mỗi tổ 400"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Gọi số bộ quần áo tổ I và tổ II phải may theo kế hoạch lần lượt là x và y (bộ quần áo; điều kiện: x, y thuộc N*, x, y < 800).\n- Bước 2 (0.5đ): Theo kế hoạch cả hai tổ may 800 bộ quần áo nên ta có phương trình: x + y = 800 (1).\n- Bước 3 (0.5đ): Số bộ quần áo làm vượt mức là 940 - 800 = 140 bộ (hoặc tổng thực tế là 940 bộ), nên ta có phương trình: 20%x + 15%y = 140 <=> 0.2x + 0.15y = 140 (hoặc 1.2x + 1.15y = 940) (2).\n- Bước 4 (0.5đ): Lập hệ từ (1) và (2), giải hệ tìm được x = 400, y = 400.\n- Bước 5 (0.5đ): Đối chiếu điều kiện (thỏa mãn) và kết luận: Theo kế hoạch, tổ I phải may 400 bộ quần áo, tổ II phải may 400 bộ quần áo.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Lập hệ phương trình 2 ẩn hoặc lập phương trình 1 ẩn theo x: 1.2x + 1.15(800 - x) = 940.\nLƯU Ý TRỪ ĐIỂM:\n- Thiếu đơn vị hoặc điều kiện ban đầu: trừ 0.25đ.\n- Không đối chiếu điều kiện ở kết luận: trừ 0.25đ.\n- Thiếu đơn vị ở kết luận: trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "B, E, D, C cùng thuộc đường tròn đường kính BC",
+            "Tâm là trung điểm BC, bán kính R = BC/2",
+            "Đường tròn đường kính BC",
+            "Trung điểm BC, R = BC/2"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Vì CE là đường cao của tam giác ABC => góc BEC = 90 độ. Tam giác BEC vuông tại E có cạnh huyền BC nên nội tiếp đường tròn đường kính BC, tâm là trung điểm M của BC, bán kính R = BC/2.\n- Bước 2 (0.5đ): Vì BD là đường cao của tam giác ABC => góc BDC = 90 độ. Tam giác BDC vuông tại D có cạnh huyền BC nên nội tiếp đường tròn đường kính BC, tâm là trung điểm M của BC, bán kính R = BC/2.\n- Bước 3 (0.25đ): Kết luận 4 điểm B, E, D, C cùng thuộc một đường tròn đường kính BC. Tâm là trung điểm đoạn thẳng BC, bán kính R = BC/2.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Sử dụng tính chất đường trung tuyến ứng với cạnh huyền của tam giác vuông: ME = MD = BC/2 = MB = MC.\nLƯU Ý TRỪ ĐIỂM:\n- Thiếu kết luận tâm và bán kính: trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "A, E, H, D cùng thuộc đường tròn đường kính AH",
+            "Tâm là trung điểm AH",
+            "Đường tròn đường kính AH",
+            "Trung điểm đoạn thẳng AH"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Tam giác AEH vuông tại E (góc AEH = 90 độ) có cạnh huyền AH nên nội tiếp đường tròn đường kính AH, tâm là trung điểm N của AH.\n- Bước 2 (0.5đ): Tam giác ADH vuông tại D (góc ADH = 90 độ) có cạnh huyền AH nên nội tiếp đường tròn đường kính AH, tâm là trung điểm N của AH.\n- Bước 3 (0.25đ): Suy ra 4 điểm A, E, H, D cùng thuộc đường tròn đường kính AH, tâm là trung điểm của đoạn thẳng AH.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Dùng trung điểm cạnh huyền AH hoặc quỹ tích góc vuông.\nLƯU Ý TRỪ ĐIỂM:\n- Quên không xác định tâm: trừ 0.25đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "Nằm trong",
+            "Điểm M nằm trong đường tròn",
+            "ở trong",
+            "trong đường tròn"
+          ],
+          "2": [
+            "8 cm",
+            "8cm",
+            "8"
+          ],
+          "3": [
+            "10 cm",
+            "10cm",
+            "10"
+          ],
+          "4": [
+            "10"
+          ],
+          "5": [
+            "x >= 5",
+            "x \\ge 5",
+            "x >=5",
+            "x \\geq 5",
+            "[5; +\\infty)"
+          ],
+          "6": [
+            "2\\sqrt{3}",
+            "2 căn 3",
+            "2sqrt(3)",
+            "2*sqrt(3)"
+          ],
+          "7": [
+            "(6; 2)",
+            "x = 6, y = 2",
+            "x = 6; y = 2",
+            "6; 2",
+            "(6, 2)",
+            "x=6; y=2"
+          ],
+          "8": [
+            "12/13",
+            "\\dfrac{12}{13}",
+            "\\frac{12}{13}"
+          ],
+          "9": [
+            "7.5 cm",
+            "7,5 cm",
+            "7.5cm",
+            "7,5cm",
+            "7.5",
+            "7,5",
+            "15/2 cm",
+            "15/2"
+          ],
+          "10": [
+            "35 cm",
+            "35cm",
+            "35",
+            "0.35 m",
+            "0,35 m"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "(3, 2)",
+            "x = 3, y = 2",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "x=3; y=2",
+            "3; 2",
+            "x = 3 và y = 2"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Cộng từng vế hai phương trình (3x - y = 7 và 2x + y = 8) được 5x = 15 => x = 3 (hoặc rút y = 3x - 7 thế vào pt 2: 2x + (3x - 7) = 8 <=> 5x = 15 => x = 3).\n- Bước 2 (0.5đ): Thay x = 3 vào phương trình y = 3x - 7 (hoặc y = 8 - 2x) tìm được y = 8 - 2(3) = 2.\n- Bước 3 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (3; 2).\nCÁC CÁCH GIẢI HỢP LỆ:\n- Cộng đại số khử y hoặc thế y theo x.\nLƯU Ý TRỪ ĐIỂM:\n- Quên không kết luận nghiệm: trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "P = \\sqrt{x}, P = 3",
+            "P = \\sqrt{x}; P(9) = 3",
+            "P = \\sqrt{x} và P = 3",
+            "\\sqrt{x}; 3",
+            "căn x; 3",
+            "P = 3",
+            "3"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Quy đồng mẫu thức biểu thức trong ngoặc:\n  \\frac{\\sqrt{x}}{\\sqrt{x}+4} + \\frac{8\\sqrt{x}}{x-16} = \\frac{\\sqrt{x}(\\sqrt{x}-4) + 8\\sqrt{x}}{x-16} = \\frac{x - 4\\sqrt{x} + 8\\sqrt{x}}{x-16} = \\frac{x + 4\\sqrt{x}}{x-16} = \\frac{\\sqrt{x}(\\sqrt{x}+4)}{x-16}.\n- Bước 2 (0.5đ): Thực hiện phép chia phân thức bằng phép nhân với phân thức nghịch đảo:\n  P = \\frac{\\sqrt{x}(\\sqrt{x}+4)}{x-16} \\cdot \\frac{x-16}{\\sqrt{x}+4} = \\sqrt{x}.\n- Bước 3 (0.25đ): Thay x = 9 (ghi rõ thỏa mãn ĐKXĐ: x > 0, x khác 16) vào P tìm được: P = \\sqrt{9} = 3.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Thực hiện tuần tự hoặc rút gọn trực tiếp.\nLƯU Ý TRỪ ĐIỂM:\n- Không kiểm tra đối chiếu ĐKXĐ khi thay x = 9: trừ 0.125đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "300 và 200",
+            "300 chi tiết và 200 chi tiết",
+            "Xưởng I: 300 chi tiết, Xưởng II: 200 chi tiết",
+            "Xưởng 1: 300, Xưởng 2: 200",
+            "x = 300, y = 200",
+            "300; 200",
+            "300 chi tiết máy và 200 chi tiết máy"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Gọi số chi tiết máy phân xưởng I và phân xưởng II phải đúc theo kế hoạch lần lượt là x và y (chi tiết máy; điều kiện: x, y thuộc N*, x, y < 500).\n- Bước 2 (0.5đ): Theo kế hoạch cả hai xưởng phải đúc 500 chi tiết máy nên ta có phương trình: x + y = 500 (1).\n- Bước 3 (0.5đ): Số chi tiết máy vượt mức là 565 - 500 = 65 chi tiết (hoặc tổng thực tế là 565), nên ta có phương trình: 15%x + 10%y = 65 <=> 0.15x + 0.1y = 65 (hoặc 1.15x + 1.1y = 565) (2).\n- Bước 4 (0.5đ): Lập hệ từ (1) và (2), giải hệ phương trình tìm được nghiệm x = 300, y = 200.\n- Bước 5 (0.5đ): Đối chiếu điều kiện (thỏa mãn) và kết luận: Theo kế hoạch, xưởng I phải đúc 300 chi tiết máy, xưởng II phải đúc 200 chi tiết máy.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Lập hệ 2 phương trình hoặc lập phương trình 1 ẩn theo x: 1.15x + 1.1(500 - x) = 565.\nLƯU Ý TRỪ ĐIỂM:\n- Thiếu đơn vị hoặc điều kiện ban đầu của x, y: trừ 0.25đ.\n- Quên đối chiếu điều kiện ở kết luận: trừ 0.25đ.\n- Thiếu đơn vị ở kết luận: trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "B, E, D, C cùng thuộc đường tròn đường kính BC",
+            "Tâm là trung điểm BC, bán kính R = BC/2",
+            "Đường tròn đường kính BC",
+            "Trung điểm BC, R = BC/2"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Vì CE là đường cao của tam giác ABC nên CE vuông góc AB => góc BEC = 90 độ. Tam giác BEC vuông tại E có cạnh huyền BC nên nội tiếp đường tròn đường kính BC, tâm là trung điểm M của BC, bán kính R = BC/2.\n- Bước 2 (0.5đ): Vì BD là đường cao của tam giác ABC nên BD vuông góc AC => góc BDC = 90 độ. Tam giác BDC vuông tại D có cạnh huyền BC nên nội tiếp đường tròn đường kính BC, tâm là trung điểm M của BC, bán kính R = BC/2.\n- Bước 3 (0.25đ): Suy ra 4 điểm B, E, D, C cùng thuộc một đường tròn đường kính BC. Tâm là trung điểm đoạn thẳng BC, bán kính R = BC/2.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Gọi M là trung điểm BC, chứng minh MB = MC = ME = MD = BC/2 theo tính chất trung tuyến tam giác vuông.\nLƯU Ý TRỪ ĐIỂM:\n- Không nêu rõ tâm và bán kính: trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "A, E, H, D cùng thuộc đường tròn đường kính AH",
+            "Tâm là trung điểm AH",
+            "Đường tròn đường kính AH",
+            "Trung điểm đoạn thẳng AH"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM:\n- Bước 1 (0.5đ): Tam giác AEH vuông tại E (do CE vuông góc AB => góc AEH = 90 độ) có cạnh huyền AH nên nội tiếp đường tròn đường kính AH, tâm là trung điểm N của AH.\n- Bước 2 (0.5đ): Tam giác ADH vuông tại D (do BD vuông góc AC => góc ADH = 90 độ) có cạnh huyền AH nên nội tiếp đường tròn đường kính AH, tâm là trung điểm N của AH.\n- Bước 3 (0.25đ): Suy ra 4 điểm A, E, H, D cùng thuộc đường tròn đường kính AH, tâm là trung điểm của đoạn thẳng AH.\nCÁC CÁCH GIẢI HỢP LỆ:\n- Gọi N là trung điểm AH, chứng minh NA = NH = NE = ND = AH/2.\nLƯU Ý TRỪ ĐIỂM:\n- Không nêu tâm đường tròn: trừ 0.25đ."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,652 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "Tỉ lệ thức, Tính chất dãy tỉ số bằng nhau & Tam giác vuông - Đường trung trực",
+    "period": "Tuần 15 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_15_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.89,
+        "x1": 20.86,
+        "y1": 5.51
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.65,
+        "x1": 20.86,
+        "y1": 6.27
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 6.42,
+        "x1": 20.86,
+        "y1": 7.04
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 7.18,
+        "x1": 20.86,
+        "y1": 7.8
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 7.94,
+        "x1": 20.86,
+        "y1": 8.56
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 8.7,
+        "x1": 20.86,
+        "y1": 9.32
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 9.47,
+        "x1": 20.86,
+        "y1": 10.09
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 10.23,
+        "x1": 20.86,
+        "y1": 10.85
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 10.99,
+        "x1": 20.86,
+        "y1": 11.61
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 11.76,
+        "x1": 20.86,
+        "y1": 12.38
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "7/3 | \\frac{7}{3} | 7:3",
+          "2": "-6",
+          "3": "-12",
+          "4": "6 | +6",
+          "5": "16",
+          "6": "65° | 65^\\circ | 65 | 65 độ",
+          "7": "70° | 70^\\circ | 70 | 70 độ",
+          "8": "70° | 70^\\circ | 70 | 70 độ",
+          "9": "70° | 70^\\circ | 70 | 70 độ",
+          "10": "8 cm | 8cm | 8"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -12",
+            "-12"
+          ],
+          "description": "x/16 = -3/4 => x = (-3)*16/4 = -12 (0.25đ bước trung gian, 0.25đ kết quả)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -15",
+            "-15"
+          ],
+          "description": "21/x = -7/5 => x = 21*5/(-7) = -15 (0.25đ bước trung gian, 0.25đ kết quả)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 6",
+            "6"
+          ],
+          "description": "(x+4)/6 = 5/3 => x+4 = 10 => x = 6 (0.25đ bước trung gian, 0.25đ kết quả)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7",
+            "7"
+          ],
+          "description": "(3x-1)/5 = 8/2 => 3x-1 = 20 => x = 7 (0.25đ bước trung gian, 0.25đ kết quả)."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 21",
+            "21"
+          ],
+          "description": "(2x-3)/3 = (x+5)/2 => 4x-6 = 3x+15 => x = 21 (0.25đ nhân chéo, 0.25đ kết quả)."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7 hoặc x = -5",
+            "x ∈ {7; -5}",
+            "7; -5"
+          ],
+          "description": "(x-1)/4 = 9/(x-1) => (x-1)^2 = 36 => x-1 = 6 hoặc x-1 = -6 => x = 7 hoặc x = -5 (mỗi TH 0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 21; y = 35",
+            "x = 21, y = 35"
+          ],
+          "description": "5x = 3y => x/3 = y/5 = (y-x)/(5-3) = 14/2 = 7 => x = 21, y = 35."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20; y = 12",
+            "x = 20, y = 12"
+          ],
+          "description": "x/5 = y/3 = (2x-y)/(10-3) = 28/7 = 4 => x = 20, y = 12."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 16; y = 24; z = 30",
+            "16; 24; 30"
+          ],
+          "description": "x/8 = y/12 = z/15 = (x+y+z)/35 = 70/35 = 2 => x = 16, y = 24, z = 30."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 15; y = 20; z = 25",
+            "15; 20; 25"
+          ],
+          "description": "x/3 = y/4 = z/5 = (2x+y-z)/(6+4-5) = 25/5 = 5 => x = 15, y = 20, z = 25."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "ΔABD = ΔEBD (ch-gn) => BA = BE"
+          ],
+          "description": "Xét ΔABD vuông tại A và ΔEBD vuông tại E có BD chung, góc ABD = góc EBD => ΔABD = ΔEBD (ch-gn) (0.75đ) => BA = BE (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "BD là trung trực AE; DK = DC"
+          ],
+          "description": "BA = BE và DA = DE => BD là đường trung trực của AE (0.5đ). Chứng minh ΔDAK = ΔDEC (g.c.g) hoặc ΔCDB = ΔKDB (g.c.g) => DK = DC (0.5đ)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "x = 11; y = 17; z = 23",
+            "11; 17; 23"
+          ],
+          "description": "Đặt (x-1)/2 = (y-2)/3 = (z-3)/4 = k => x=2k+1, y=3k+2, z=4k+3. Thay vào 2x+3y-z=50 => 9k+5=50 => k=5 => x=11, y=17, z=23 (hoặc áp dụng tính chất dãy tỉ số bằng nhau)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "9/4 | \\frac{9}{4} | 2,25 | 2.25 | 9:4",
+          "2": "-10",
+          "3": "-15",
+          "4": "6 | +6",
+          "5": "15",
+          "6": "72° | 72^\\circ | 72 | 72 độ",
+          "7": "55° | 55^\\circ | 55 | 55 độ",
+          "8": "65° | 65^\\circ | 65 | 65 độ",
+          "9": "50° | 50^\\circ | 50 | 50 độ",
+          "10": "9 cm | 9cm | 9"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -8",
+            "-8"
+          ],
+          "description": "x/18 = -4/9 => x = 18*(-4)/9 = -8."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -9",
+            "-9"
+          ],
+          "description": "24/x = -8/3 => x = 24*3/(-8) = -9."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 11",
+            "11"
+          ],
+          "description": "(x-5)/8 = 3/4 => x-5 = 6 => x = 11."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 9",
+            "9"
+          ],
+          "description": "(2x+3)/7 = 9/3 => 2x+3 = 21 => x = 9."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 23",
+            "23"
+          ],
+          "description": "(3x-1)/4 = (2x+5)/3 => 9x-3 = 8x+20 => x = 23."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4 hoặc x = -8",
+            "x ∈ {4; -8}",
+            "4; -8"
+          ],
+          "description": "(x+2)/3 = 12/(x+2) => (x+2)^2 = 36 => x = 4 hoặc x = -8 (mỗi TH 0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20; y = 35",
+            "x = 20, y = 35"
+          ],
+          "description": "7x = 4y => x/4 = y/7 = (y-x)/(7-4) = 15/3 = 5 => x = 20, y = 35."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 24; y = 20",
+            "x = 24, y = 20"
+          ],
+          "description": "x/6 = y/5 = (2x-y)/(12-5) = 28/7 = 4 => x = 24, y = 20."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12; y = 16; z = 24",
+            "12; 16; 24"
+          ],
+          "description": "x/3 = y/4 = z/6 = (x+y+z)/13 = 52/13 = 4 (hoặc x/6 = y/8 = z/12 = 2) => x = 12, y = 16, z = 24."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 10; y = 25; z = 15",
+            "10; 25; 15"
+          ],
+          "description": "x/2 = y/5 = z/3 = (2x+y-z)/(4+5-3) = 30/6 = 5 => x = 10, y = 25, z = 15."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "ΔMND = ΔEND (ch-gn) => NM = NE"
+          ],
+          "description": "Xét ΔMND vuông tại M và ΔEND vuông tại E có ND chung, góc MND = góc END => ΔMND = ΔEND (ch-gn) (0.75đ) => NM = NE (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "ND là trung trực ME; DK = DP"
+          ],
+          "description": "NM = NE và DM = DE => ND là đường trung trực của ME (0.5đ). Chứng minh ΔDMK = ΔDEP (g.c.g) hoặc ΔNPD = ΔNKD (g.c.g) => DK = DP (0.5đ)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "x = 14; y = 19; z = 24",
+            "14; 19; 24"
+          ],
+          "description": "Đặt (x-2)/3 = (y-3)/4 = (z-4)/5 = k => x=3k+2, y=4k+3, z=5k+4. Thay vào 2x+y-z=23 => 5k+3=23 => k=4 => x=14, y=19, z=24."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "8/5 | \\frac{8}{5} | 1,6 | 1.6 | 8:5",
+          "2": "-6",
+          "3": "-15",
+          "4": "8 | +8",
+          "5": "25",
+          "6": "58° | 58^\\circ | 58 | 58 độ",
+          "7": "75° | 75^\\circ | 75 | 75 độ",
+          "8": "60° | 60^\\circ | 60 | 60 độ",
+          "9": "40° | 40^\\circ | 40 | 40 độ",
+          "10": "11 cm | 11cm | 11"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -6",
+            "-6"
+          ],
+          "description": "x/21 = -2/7 => x = 21*(-2)/7 = -6."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -16",
+            "-16"
+          ],
+          "description": "28/x = -7/4 => x = 28*4/(-7) = -16."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 6",
+            "6"
+          ],
+          "description": "(x+6)/9 = 4/3 => x+6 = 12 => x = 6."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4",
+            "4"
+          ],
+          "description": "(4x-1)/5 = 12/4 => 4x-1 = 15 => x = 4."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 26",
+            "26"
+          ],
+          "description": "(2x+3)/5 = (x+7)/3 => 6x+9 = 5x+35 => x = 26."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7 hoặc x = -1",
+            "x ∈ {7; -1}",
+            "7; -1"
+          ],
+          "description": "(x-3)/2 = 8/(x-3) => (x-3)^2 = 16 => x = 7 hoặc x = -1 (mỗi TH 0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 40; y = 48",
+            "x = 40, y = 48"
+          ],
+          "description": "6x = 5y => x/5 = y/6 = (y-x)/(6-5) = 8/1 = 8 => x = 40, y = 48."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20; y = 15",
+            "x = 20, y = 15"
+          ],
+          "description": "x/4 = y/3 = (2x-y)/(8-3) = 25/5 = 5 => x = 20, y = 15."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12; y = 30; z = 20",
+            "12; 30; 20"
+          ],
+          "description": "x/6 = y/15 = z/10 = (x+y+z)/31 = 62/31 = 2 => x = 12, y = 30, z = 20."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 16; y = 12; z = 20",
+            "16; 12; 20"
+          ],
+          "description": "x/4 = y/3 = z/5 = (2x+y-z)/(8+3-5) = 24/6 = 4 => x = 16, y = 12, z = 20."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "ΔDEK = ΔHEK (ch-gn) => ED = EH"
+          ],
+          "description": "Xét ΔDEK vuông tại D và ΔHEK vuông tại H có EK chung, góc DEK = góc HEK => ΔDEK = ΔHEK (ch-gn) (0.75đ) => ED = EH (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "EK là trung trực DH; KI = KF"
+          ],
+          "description": "ED = EH và KD = KH => EK là đường trung trực của DH (0.5đ). Chứng minh ΔKDI = ΔKHF (g.c.g) hoặc ΔFKE = ΔIKE (g.c.g) => KI = KF (0.5đ)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "x = 11; y = 16; z = 21",
+            "11; 16; 21"
+          ],
+          "description": "Đặt (x+1)/2 = (y+2)/3 = (z+3)/4 = k => x=2k-1, y=3k-2, z=4k-3. Thay vào 3x-y+2z=59 => 11k-7=59 => k=6 => x=11, y=16, z=21."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "5/6 | \\frac{5}{6} | 5:6",
+          "2": "-12",
+          "3": "-12",
+          "4": "10 | +10",
+          "5": "12",
+          "6": "84° | 84^\\circ | 84 | 84 độ",
+          "7": "45° | 45^\\circ | 45 | 45 độ",
+          "8": "50° | 50^\\circ | 50 | 50 độ",
+          "9": "60° | 60^\\circ | 60 | 60 độ",
+          "10": "12 cm | 12cm | 12"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -15",
+            "-15"
+          ],
+          "description": "x/24 = -5/8 => x = 24*(-5)/8 = -15."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -25",
+            "-25"
+          ],
+          "description": "30/x = -6/5 => x = 30*5/(-6) = -25."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 22",
+            "22"
+          ],
+          "description": "(x-7)/6 = 5/2 => x-7 = 15 => x = 22."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4",
+            "4"
+          ],
+          "description": "(3x+2)/7 = 10/5 => 3x+2 = 14 => x = 4."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 8",
+            "8"
+          ],
+          "description": "(3x+1)/5 = (2x+4)/4 => 12x+4 = 10x+20 => x = 8."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4 hoặc x = -6",
+            "x ∈ {4; -6}",
+            "4; -6"
+          ],
+          "description": "(x+1)/5 = 5/(x+1) => (x+1)^2 = 25 => x = 4 hoặc x = -6 (mỗi TH 0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20; y = 32",
+            "x = 20, y = 32"
+          ],
+          "description": "8x = 5y => x/5 = y/8 = (y-x)/(8-5) = 12/3 = 4 => x = 20, y = 32."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 30; y = 24",
+            "x = 30, y = 24"
+          ],
+          "description": "x/5 = y/4 = (2x-y)/(10-4) = 36/6 = 6 => x = 30, y = 24."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 16; y = 12; z = 30",
+            "16; 12; 30"
+          ],
+          "description": "x/8 = y/6 = z/15 = (x+y+z)/29 = 58/29 = 2 => x = 16, y = 12, z = 30."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 15; y = 9; z = 12",
+            "15; 9; 12"
+          ],
+          "description": "x/5 = y/3 = z/4 = (2x+y-z)/(10+3-4) = 27/9 = 3 => x = 15, y = 9, z = 12."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "ΔPQM = ΔNQM (ch-gn) => QP = QN"
+          ],
+          "description": "Xét ΔPQM vuông tại P và ΔNQM vuông tại N có QM chung, góc PQM = góc NQM => ΔPQM = ΔNQM (ch-gn) (0.75đ) => QP = QN (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "QM là trung trực PN; MI = MR"
+          ],
+          "description": "QP = QN và MP = MN => QM là đường trung trực của PN (0.5đ). Chứng minh ΔMPI = ΔMNR (g.c.g) hoặc ΔRMQ = ΔIMQ (g.c.g) => MI = MR (0.5đ)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "x = 19; y = 22; z = 33",
+            "19; 22; 33"
+          ],
+          "description": "Đặt (x-1)/3 = (y+2)/4 = (z-3)/5 = k => x=3k+1, y=4k-2, z=5k+3. Thay vào 2x+y-z=27 => 5k-3=27 => k=6 => x=19, y=22, z=33."
+        }
+      }
+    }
+  }
+}

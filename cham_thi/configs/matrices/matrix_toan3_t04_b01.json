@@ -1,0 +1,486 @@
+{
+  "exam_info": {
+    "subject": "Toán 3",
+    "topic": "Giảm đi một số lần",
+    "period": "Tuần 04 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_04_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.0,
+    "essay_max_score": 8.0
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "B",
+          "3": "C",
+          "4": "B",
+          "5": "C"
+        },
+        "score_per_question": 0.4
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.5,
+          "results": [
+            6,
+            "6"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 4 lần: 24 : 4 = 6 (0.3đ). Ý 2: Ghi đúng kết quả là 6 (0.2đ). Lưu ý: Học sinh dễ nhầm lẫn giảm đi một số lần (chia) với giảm đi một số đơn vị (trừ)."
+        },
+        "câu_1b": {
+          "max_score": 0.5,
+          "results": [
+            9,
+            "9",
+            "9 kg",
+            "9kg"
+          ],
+          "description": "Ý 1: Thực hiện phép tính: 45 : 5 = 9 (0.3đ). Ý 2: Ghi đúng kết quả kèm đơn vị kg (0.2đ). Chấp nhận kết quả chỉ ghi số 9."
+        },
+        "câu_1c": {
+          "max_score": 0.5,
+          "results": [
+            21,
+            "21"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 3 lần rồi cộng thêm 15: 18 : 3 + 15 = 6 + 15 = 21 (0.3đ). Ý 2: Ghi đúng kết quả 21 (0.2đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.5,
+          "results": [
+            20,
+            "20",
+            "20 m",
+            "20m"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 5 lần rồi gấp lên 2 lần: 50 : 5 * 2 = 10 * 2 = 20 (0.3đ). Ý 2: Ghi đúng kết quả 20 kèm đơn vị m (0.2đ)."
+        },
+        "câu_2a": {
+          "max_score": 1.0,
+          "results": [
+            12,
+            "12"
+          ],
+          "description": "Ý 1: Thực hiện phương pháp giải ngược từ cuối: Kết quả trước khi giảm đi 4 lần là: 9 * 4 = 36 (0.3đ). Ý 2: Kết quả trước khi cộng thêm 12 là: 36 - 12 = 24 (0.3đ). Ý 3: Số ban đầu cần tìm là: 24 : 2 = 12 (0.4đ). Học sinh có thể viết gộp phép tính: (9 * 4 - 12) : 2 = 12 vẫn cho điểm tối đa."
+        },
+        "câu_2b": {
+          "max_score": 1.0,
+          "results": [
+            24,
+            "24",
+            "24 lít",
+            "24l"
+          ],
+          "description": "Ý 1: Tính số dầu ở thùng 2: 64 : 4 = 16 (lít) (0.3đ). Ý 2: Tính hiệu số dầu giữa hai thùng: 64 - 16 = 48 (lít) (0.3đ). Ý 3: Tính số dầu cần chuyển để hai thùng bằng nhau: 48 : 2 = 24 (lít) (0.4đ). Hoặc tính tổng số dầu: 64 + 16 = 80 (lít), khi bằng nhau mỗi thùng có: 80 : 2 = 40 (lít), số dầu cần chuyển: 64 - 40 = 24 (lít) vẫn cho điểm tối đa."
+        },
+        "câu_3a": {
+          "max_score": 1.0,
+          "results": [
+            "32 và 50",
+            "32; 50",
+            "32, 50",
+            "Khu B: 32 con, Khu C: 50 con",
+            "32 con gà và 50 con gà"
+          ],
+          "description": "Ý 1: Tính số gà ở Khu B: 96 : 3 = 32 (con) (0.5đ). Ý 2: Tính số gà ở Khu C: 32 + 18 = 50 (con) (0.5đ). Yêu cầu có lời giải và phép tính rõ ràng."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            178,
+            "178",
+            "178 con",
+            "178 con gà"
+          ],
+          "description": "Ý 1: Tính tổng số gà của cả ba khu: 96 + 32 + 50 = 178 (con) (0.8đ). Ý 2: Đáp số đúng kèm đơn vị (0.2đ)."
+        },
+        "câu_4a": {
+          "max_score": 1.0,
+          "results": [
+            90,
+            "90",
+            "90 m",
+            "90 mét"
+          ],
+          "description": "Ý 1: Tính chiều rộng mảnh đất: 36 : 4 = 9 (m) (0.4đ). Ý 2: Tính chu vi mảnh đất: (36 + 9) * 2 = 90 (m) (0.5đ). Ý 3: Đáp số đúng (0.1đ). Lưu ý lỗi sai học sinh hay quên đóng mở ngoặc khi tính chu vi."
+        },
+        "câu_4b": {
+          "max_score": 1.0,
+          "results": [
+            87,
+            "87",
+            "87 m",
+            "87 mét"
+          ],
+          "description": "Ý 1: Tính chiều dài hàng rào bằng cách lấy chu vi trừ đi chiều rộng của cổng: 90 - 3 = 87 (m) (0.8đ). Ý 2: Đáp số đúng kèm đơn vị (0.2đ)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "C",
+          "5": "A"
+        },
+        "score_per_question": 0.4
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.5,
+          "results": [
+            9,
+            "9"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 3 lần: 27 : 3 = 9 (0.3đ). Ý 2: Ghi đúng kết quả là 9 (0.2đ)."
+        },
+        "câu_1b": {
+          "max_score": 0.5,
+          "results": [
+            10,
+            "10",
+            "10 lít",
+            "10l"
+          ],
+          "description": "Ý 1: Thực hiện phép tính: 40 : 4 = 10 (0.3đ). Ý 2: Ghi đúng kết quả kèm đơn vị lít (0.2đ)."
+        },
+        "câu_1c": {
+          "max_score": 0.5,
+          "results": [
+            20,
+            "20"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 4 lần rồi cộng thêm 12: 32 : 4 + 12 = 8 + 12 = 20 (0.3đ). Ý 2: Ghi đúng kết quả 20 (0.2đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.5,
+          "results": [
+            21,
+            "21",
+            "21 kg",
+            "21kg"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 5 lần rồi gấp lên 3 lần: 35 : 5 * 3 = 7 * 3 = 21 (0.3đ). Ý 2: Ghi đúng kết quả 21 kèm đơn vị kg (0.2đ)."
+        },
+        "câu_2a": {
+          "max_score": 1.0,
+          "results": [
+            15,
+            "15"
+          ],
+          "description": "Ý 1: Kết quả trước khi giảm đi 5 lần là: 6 * 5 = 30 (0.3đ). Ý 2: Kết quả trước khi trừ đi 15 là: 30 + 15 = 45 (0.3đ). Ý 3: Số ban đầu cần tìm là: 45 : 3 = 15 (0.4đ)."
+        },
+        "câu_2b": {
+          "max_score": 1.0,
+          "results": [
+            30,
+            "30",
+            "30 lít",
+            "30l"
+          ],
+          "description": "Ý 1: Tính số nước mắm ở thùng 2: 72 : 6 = 12 (lít) (0.3đ). Ý 2: Tính hiệu số nước mắm giữa hai thùng: 72 - 12 = 60 (lít) (0.3đ). Ý 3: Tính số nước mắm cần chuyển để hai thùng bằng nhau: 60 : 2 = 30 (lít) (0.4đ)."
+        },
+        "câu_3a": {
+          "max_score": 1.0,
+          "results": [
+            "21 và 36",
+            "21; 36",
+            "21, 36",
+            "Thùng 2: 21 quả, Thùng 3: 36 quả",
+            "21 quả và 36 quả"
+          ],
+          "description": "Ý 1: Tính số táo ở thùng thứ hai: 84 : 4 = 21 (quả) (0.5đ). Ý 2: Tính số táo ở thùng thứ ba: 21 + 15 = 36 (quả) (0.5đ)."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            141,
+            "141",
+            "141 quả"
+          ],
+          "description": "Ý 1: Tính tổng số táo của cả ba thùng: 84 + 21 + 36 = 141 (quả) (0.8đ). Ý 2: Đáp số đúng kèm đơn vị (0.2đ)."
+        },
+        "câu_4a": {
+          "max_score": 1.0,
+          "results": [
+            96,
+            "96",
+            "96 m",
+            "96 mét"
+          ],
+          "description": "Ý 1: Tính chiều rộng khu vườn: 40 : 5 = 8 (m) (0.4đ). Ý 2: Tính chu vi khu vườn: (40 + 8) * 2 = 96 (m) (0.5đ). Ý 3: Đáp số đúng (0.1đ)."
+        },
+        "câu_4b": {
+          "max_score": 1.0,
+          "results": [
+            92,
+            "92",
+            "92 m",
+            "92 mét"
+          ],
+          "description": "Ý 1: Tính chiều dài hàng rào bằng cách lấy chu vi trừ đi chiều rộng của cổng: 96 - 4 = 92 (m) (0.8đ). Ý 2: Đáp số đúng kèm đơn vị (0.2đ)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "B",
+          "3": "A",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.4
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.5,
+          "results": [
+            9,
+            "9"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 4 lần: 36 : 4 = 9 (0.3đ). Ý 2: Ghi đúng kết quả là 9 (0.2đ)."
+        },
+        "câu_1b": {
+          "max_score": 0.5,
+          "results": [
+            8,
+            "8",
+            "8 cm",
+            "8cm"
+          ],
+          "description": "Ý 1: Thực hiện phép tính: 48 : 6 = 8 (0.3đ). Ý 2: Ghi đúng kết quả kèm đơn vị cm (0.2đ)."
+        },
+        "câu_1c": {
+          "max_score": 0.5,
+          "results": [
+            23,
+            "23"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 5 lần rồi cộng thêm 18: 25 : 5 + 18 = 5 + 18 = 23 (0.3đ). Ý 2: Ghi đúng kết quả 23 (0.2đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.5,
+          "results": [
+            18,
+            "18",
+            "18 kg",
+            "18kg"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 4 lần rồi gấp lên 3 lần: 24 : 4 * 3 = 6 * 3 = 18 (0.3đ). Ý 2: Ghi đúng kết quả 18 kèm đơn vị kg (0.2đ)."
+        },
+        "câu_2a": {
+          "max_score": 1.0,
+          "results": [
+            7,
+            "7"
+          ],
+          "description": "Ý 1: Kết quả trước khi giảm đi 6 lần là: 7 * 6 = 42 (0.3đ). Ý 2: Kết quả trước khi cộng thêm 14 là: 42 - 14 = 28 (0.3đ). Ý 3: Số ban đầu cần tìm là: 28 : 4 = 7 (0.4đ)."
+        },
+        "câu_2b": {
+          "max_score": 1.0,
+          "results": [
+            24,
+            "24",
+            "24 kg",
+            "24kg"
+          ],
+          "description": "Ý 1: Tính số gạo ở bao 2: 60 : 5 = 12 (kg) (0.3đ). Ý 2: Tính hiệu số gạo giữa hai bao: 60 - 12 = 48 (kg) (0.3đ). Ý 3: Tính số gạo cần chuyển để hai bao bằng nhau: 48 : 2 = 24 (kg) (0.4đ)."
+        },
+        "câu_3a": {
+          "max_score": 1.0,
+          "results": [
+            "25 và 51",
+            "25; 51",
+            "25, 51",
+            "Khối 4: 25 quyển, Khối 5: 51 quyển",
+            "25 quyển và 51 quyển"
+          ],
+          "description": "Ý 1: Tính số truyện Khối 4 quyên góp: 75 : 3 = 25 (quyển) (0.5đ). Ý 2: Tính số truyện Khối 5 quyên góp: 25 + 26 = 51 (quyển) (0.5đ)."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            151,
+            "151",
+            "151 quyển"
+          ],
+          "description": "Ý 1: Tính tổng số truyện của cả ba khối: 75 + 25 + 51 = 151 (quyển) (0.8đ). Ý 2: Đáp số đúng kèm đơn vị (0.2đ)."
+        },
+        "câu_4a": {
+          "max_score": 1.0,
+          "results": [
+            98,
+            "98",
+            "98 m",
+            "98 mét"
+          ],
+          "description": "Ý 1: Tính chiều rộng sân chơi: 42 : 6 = 7 (m) (0.4đ). Ý 2: Tính chu vi sân chơi: (42 + 7) * 2 = 98 (m) (0.5đ). Ý 3: Đáp số đúng (0.1đ)."
+        },
+        "câu_4b": {
+          "max_score": 1.0,
+          "results": [
+            93,
+            "93",
+            "93 m",
+            "93 mét"
+          ],
+          "description": "Ý 1: Tính chiều dài dây cờ bằng cách lấy chu vi trừ đi chiều rộng lối đi: 98 - 5 = 93 (m) (0.8đ). Ý 2: Đáp số đúng kèm đơn vị (0.2đ)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "D",
+          "3": "B",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.4
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.5,
+          "results": [
+            8,
+            "8"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 4 lần: 32 : 4 = 8 (0.3đ). Ý 2: Ghi đúng kết quả là 8 (0.2đ)."
+        },
+        "câu_1b": {
+          "max_score": 0.5,
+          "results": [
+            9,
+            "9",
+            "9 lít",
+            "9l"
+          ],
+          "description": "Ý 1: Thực hiện phép tính: 45 : 5 = 9 (0.3đ). Ý 2: Ghi đúng kết quả kèm đơn vị lít (0.2đ)."
+        },
+        "câu_1c": {
+          "max_score": 0.5,
+          "results": [
+            22,
+            "22"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 6 lần rồi cộng thêm 17: 30 : 6 + 17 = 5 + 17 = 22 (0.3đ). Ý 2: Ghi đúng kết quả 22 (0.2đ)."
+        },
+        "câu_1d": {
+          "max_score": 0.5,
+          "results": [
+            14,
+            "14",
+            "14 m",
+            "14m"
+          ],
+          "description": "Ý 1: Thực hiện phép tính giảm đi 3 lần rồi gấp lên 2 lần: 21 : 3 * 2 = 7 * 2 = 14 (0.3đ). Ý 2: Ghi đúng kết quả 14 kèm đơn vị m (0.2đ)."
+        },
+        "câu_2a": {
+          "max_score": 1.0,
+          "results": [
+            21,
+            "21"
+          ],
+          "description": "Ý 1: Kết quả trước khi giảm đi 3 lần là: 8 * 3 = 24 (0.3đ). Ý 2: Kết quả trước khi trừ đi 18 là: 24 + 18 = 42 (0.3đ). Ý 3: Số ban đầu cần tìm là: 42 : 2 = 21 (0.4đ)."
+        },
+        "câu_2b": {
+          "max_score": 1.0,
+          "results": [
+            24,
+            "24",
+            "24 m",
+            "24m"
+          ],
+          "description": "Ý 1: Tính chiều dài cuộn dây 2: 56 : 7 = 8 (m) (0.3đ). Ý 2: Tính hiệu chiều dài giữa hai cuộn dây: 56 - 8 = 48 (m) (0.3đ). Ý 3: Tính số mét dây cần chuyển để hai cuộn bằng nhau: 48 : 2 = 24 (m) (0.4đ)."
+        },
+        "câu_3a": {
+          "max_score": 1.0,
+          "results": [
+            "18 và 42",
+            "18; 42",
+            "18, 42",
+            "Tổ Hai: 18 chiếc, Tổ Ba: 42 chiếc",
+            "18 chiếc áo và 42 chiếc áo"
+          ],
+          "description": "Ý 1: Tính số áo Tổ Hai may được: 90 : 5 = 18 (chiếc) (0.5đ). Ý 2: Tính số áo Tổ Ba may được: 18 + 24 = 42 (chiếc) (0.5đ)."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            150,
+            "150",
+            "150 chiếc"
+          ],
+          "description": "Ý 1: Tính tổng số áo của cả ba tổ: 90 + 18 + 42 = 150 (chiếc) (0.8đ). Ý 2: Đáp số đúng kèm đơn vị (0.2đ)."
+        },
+        "câu_4a": {
+          "max_score": 1.0,
+          "results": [
+            112,
+            "112",
+            "112 m",
+            "112 mét"
+          ],
+          "description": "Ý 1: Tính chiều rộng thửa ruộng: 48 : 6 = 8 (m) (0.4đ). Ý 2: Tính chu vi thửa ruộng: (48 + 8) * 2 = 112 (m) (0.5đ). Ý 3: Đáp số đúng (0.1đ)."
+        },
+        "câu_4b": {
+          "max_score": 1.0,
+          "results": [
+            108,
+            "108",
+            "108 m",
+            "108 mét"
+          ],
+          "description": "Ý 1: Tính chiều dài hàng rào bằng cách lấy chu vi trừ đi chiều rộng của cửa: 112 - 4 = 108 (m) (0.8đ). Ý 2: Đáp số đúng kèm đơn vị (0.2đ)."
+        }
+      }
+    }
+  }
+}

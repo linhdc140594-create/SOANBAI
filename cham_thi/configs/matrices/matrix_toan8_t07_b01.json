@@ -1,0 +1,543 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "Kiểm tra định kỳ",
+    "period": "Tuần 07 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_07_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.26,
+        "y0": 4.33,
+        "x1": 20.86,
+        "y1": 4.95
+      },
+      "2": {
+        "x0": 18.26,
+        "y0": 5.04,
+        "x1": 20.86,
+        "y1": 5.66
+      },
+      "3": {
+        "x0": 18.26,
+        "y0": 5.75,
+        "x1": 20.86,
+        "y1": 6.37
+      },
+      "4": {
+        "x0": 18.26,
+        "y0": 6.47,
+        "x1": 20.86,
+        "y1": 7.09
+      },
+      "5": {
+        "x0": 18.26,
+        "y0": 7.18,
+        "x1": 20.86,
+        "y1": 7.8
+      },
+      "6": {
+        "x0": 18.26,
+        "y0": 7.89,
+        "x1": 20.86,
+        "y1": 8.51
+      },
+      "7": {
+        "x0": 18.26,
+        "y0": 8.61,
+        "x1": 20.86,
+        "y1": 9.23
+      },
+      "8": {
+        "x0": 18.26,
+        "y0": 9.32,
+        "x1": 20.86,
+        "y1": 9.94
+      },
+      "9": {
+        "x0": 2.1,
+        "y0": 10.56,
+        "x1": 4.7,
+        "y1": 11.18
+      },
+      "10": {
+        "x0": 18.26,
+        "y0": 11.79,
+        "x1": 20.86,
+        "y1": 12.41
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "8x^2 y",
+          "2": "4",
+          "3": "12",
+          "4": "6x",
+          "5": "(x-5)(x+5)",
+          "6": "5x(x-2)",
+          "7": "hình thang",
+          "8": "70^\\circ",
+          "9": "8\\text{ cm}",
+          "10": "60\\text{ m}^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-2x^2 + 8x"
+          ],
+          "description": "Khai triển $2x(3x^2 - x + 4) - 6x^3 = 6x^3 - 2x^2 + 8x - 6x^3$ (0.25đ). Thu gọn bằng $-2x^2 + 8x$ (0.25đ)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "12x + 1"
+          ],
+          "description": "Khai triển $(2x + 1)^2 - 4x(x - 2) = 4x^2 + 4x + 1 - 4x^2 + 8x$ (0.25đ). Thu gọn bằng $12x + 1$ (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2 y - 2x + 1"
+          ],
+          "description": "Chia từng hạng tử: $(15x^3 y^2 : 5xy) - (10x^2 y : 5xy) + (5xy : 5xy)$ (0.25đ). Kết quả $3x^2 y - 2x + 1$ (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "3x + 1"
+          ],
+          "description": "Khai triển $(x^2 - 9) - (x^2 - 3x - 10) = x^2 - 9 - x^2 + 3x + 10$ (0.25đ). Thu gọn bằng $3x + 1$ (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-2",
+            -2
+          ],
+          "description": "Phá ngoặc $3x^2 - 6x - 3x^2 = 12 \\iff -6x = 12$ (0.25đ). Tìm được $x = -2$ (0.25đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "3 hoặc -4",
+            "3; -4",
+            "{3; -4}",
+            "x=3, x=-4"
+          ],
+          "description": "Phân tích $(x - 3)(x + 4) = 0$ (0.25đ). Tìm được $x = 3$ hoặc $x = -4$ (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "4 hoặc -4",
+            "4; -4",
+            "{4; -4}",
+            "x=4, x=-4",
+            "\\pm 4"
+          ],
+          "description": "Đưa về dạng $(x - 4)(x + 4) = 0$ hoặc $x^2 = 16$ (0.25đ). Tìm được $x = 4$ hoặc $x = -4$ (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "3 hoặc -1",
+            "3; -1",
+            "{3; -1}",
+            "x=3, x=-1"
+          ],
+          "description": "Phân tích $(x - 1 - 2)(x - 1 + 2) = 0 \\iff (x - 3)(x + 1) = 0$ (0.25đ). Tìm được $x = 3$ hoặc $x = -1$ (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chứng minh đúng"
+          ],
+          "description": "Xét tam giác vuông AHD và BKC: $AD = BC$ (0.25đ), $\\widehat{D} = \\widehat{C}$ (0.25đ). Suy ra $\\Delta AHD = \\Delta BKC$ (0.5đ). Kết luận $DH = CK$ (0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DH=4cm, HC=10cm",
+            "4; 10"
+          ],
+          "description": "Chứng minh ABKH là hình chữ nhật $\\implies HK = 6\\text{ cm}$ (0.5đ). Lập biểu thức $2DH + HK = CD$ (0.25đ). Tính $DH = 4\\text{ cm}$ (0.25đ). Tính $HC = HK + KC = 10\\text{ cm}$ (0.25đ)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "35",
+            35
+          ],
+          "description": "Biến đổi $P = (a + b)^3 - 3ab(a + b)$ (0.5đ). Thay số và tính đúng kết quả 35 (0.5đ)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "10x^3 y",
+          "2": "4",
+          "3": "8",
+          "4": "8x",
+          "5": "(x-6)(x+6)",
+          "6": "6x(x-2)",
+          "7": "song song",
+          "8": "65^\\circ",
+          "9": "10\\text{ cm}",
+          "10": "60\\text{ m}^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-3x^2 + 9x"
+          ],
+          "description": "Khai triển và thu gọn đúng (0.5đ)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "16x + 9"
+          ],
+          "description": "Khai triển và thu gọn đúng (0.5đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2 y - 2x + 1"
+          ],
+          "description": "Thực hiện phép chia đúng (0.5đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "5x - 10"
+          ],
+          "description": "Khai triển và thu gọn đúng (0.5đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-2",
+            -2
+          ],
+          "description": "Phá ngoặc và tìm x đúng (0.5đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "4 hoặc -3",
+            "4; -3",
+            "{4; -3}"
+          ],
+          "description": "Phân tích và tìm x đúng (0.5đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "5 hoặc -5",
+            "5; -5",
+            "{5; -5}",
+            "\\pm 5"
+          ],
+          "description": "Giải pt và tìm x đúng (0.5đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "5 hoặc -1",
+            "5; -1",
+            "{5; -1}"
+          ],
+          "description": "Giải pt và tìm x đúng (0.5đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chứng minh đúng"
+          ],
+          "description": "Chứng minh hai tam giác bằng nhau và suy ra các cạnh bằng nhau (1.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DH=5cm, HC=13cm",
+            "5; 13"
+          ],
+          "description": "Tính đúng HK, DH, HC (1.25đ)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "72",
+            72
+          ],
+          "description": "Biến đổi và tính đúng giá trị (1.0đ)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "9x y^2",
+          "2": "4",
+          "3": "8",
+          "4": "10x",
+          "5": "(x-7)(x+7)",
+          "6": "7x(x-2)",
+          "7": "hình thang",
+          "8": "80^\\circ",
+          "9": "12\\text{ cm}",
+          "10": "70\\text{ m}^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-4x^2 + 8x"
+          ],
+          "description": "Khai triển và thu gọn đúng (0.5đ)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "20x + 4"
+          ],
+          "description": "Khai triển và thu gọn đúng (0.5đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2 y - 2x + 1"
+          ],
+          "description": "Thực hiện phép chia đúng (0.5đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x - 13"
+          ],
+          "description": "Khai triển và thu gọn đúng (0.5đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-2",
+            -2
+          ],
+          "description": "Phá ngoặc và tìm x đúng (0.5đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "5 hoặc -2",
+            "5; -2",
+            "{5; -2}"
+          ],
+          "description": "Phân tích và tìm x đúng (0.5đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "6 hoặc -6",
+            "6; -6",
+            "{6; -6}",
+            "\\pm 6"
+          ],
+          "description": "Giải pt và tìm x đúng (0.5đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "7 hoặc -1",
+            "7; -1",
+            "{7; -1}"
+          ],
+          "description": "Giải pt và tìm x đúng (0.5đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chứng minh đúng"
+          ],
+          "description": "Chứng minh hai tam giác bằng nhau và suy ra các cạnh bằng nhau (1.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DH=6cm, HC=10cm",
+            "6; 10"
+          ],
+          "description": "Tính đúng HK, DH, HC (1.25đ)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "133",
+            133
+          ],
+          "description": "Biến đổi và tính đúng giá trị (1.0đ)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "8x^2 y^2",
+          "2": "5",
+          "3": "11",
+          "4": "12x",
+          "5": "(x-8)(x+8)",
+          "6": "8x(x-2)",
+          "7": "hai đáy",
+          "8": "75^\\circ",
+          "9": "15\\text{ cm}",
+          "10": "70\\text{ m}^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "-4x^2 + 6x"
+          ],
+          "description": "Khai triển và thu gọn đúng (0.5đ)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "24x + 16"
+          ],
+          "description": "Khai triển và thu gọn đúng (0.5đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3x^2 y - 2x + 1"
+          ],
+          "description": "Thực hiện phép chia đúng (0.5đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "-x + 8"
+          ],
+          "description": "Khai triển và thu gọn đúng (0.5đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-2",
+            -2
+          ],
+          "description": "Phá ngoặc và tìm x đúng (0.5đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "6 hoặc -5",
+            "6; -5",
+            "{6; -5}"
+          ],
+          "description": "Phân tích và tìm x đúng (0.5đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "7 hoặc -7",
+            "7; -7",
+            "{7; -7}",
+            "\\pm 7"
+          ],
+          "description": "Giải pt và tìm x đúng (0.5đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "9 hoặc -1",
+            "9; -1",
+            "{9; -1}"
+          ],
+          "description": "Giải pt và tìm x đúng (0.5đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chứng minh đúng"
+          ],
+          "description": "Chứng minh hai tam giác bằng nhau và suy ra các cạnh bằng nhau (1.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DH=6cm, HC=16cm",
+            "6; 16"
+          ],
+          "description": "Tính đúng HK, DH, HC (1.25đ)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "28",
+            28
+          ],
+          "description": "Biến đổi và tính đúng giá trị (1.0đ)."
+        }
+      }
+    }
+  }
+}

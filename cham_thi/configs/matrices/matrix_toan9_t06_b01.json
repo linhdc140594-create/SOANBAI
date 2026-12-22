@@ -1,0 +1,444 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "ĐỀ ÔN THI GIỮA HỌC KỲ 1 (CHUẨN CẤU TRÚC ĐỔI MỚI)",
+    "period": "Tuần 06 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_06_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 17.66,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 17.66,
+        "y0": 5.19,
+        "x1": 20.86,
+        "y1": 5.81
+      },
+      "3": {
+        "x0": 17.66,
+        "y0": 5.95,
+        "x1": 20.86,
+        "y1": 6.57
+      },
+      "4": {
+        "x0": 2.1,
+        "y0": 7.24,
+        "x1": 5.3,
+        "y1": 7.86
+      },
+      "5": {
+        "x0": 2.1,
+        "y0": 8.53,
+        "x1": 5.3,
+        "y1": 9.15
+      },
+      "6": {
+        "x0": 17.66,
+        "y0": 9.29,
+        "x1": 20.86,
+        "y1": 9.91
+      },
+      "7": {
+        "x0": 17.66,
+        "y0": 10.05,
+        "x1": 20.86,
+        "y1": 10.67
+      },
+      "8": {
+        "x0": 17.66,
+        "y0": 10.81,
+        "x1": 20.86,
+        "y1": 11.43
+      },
+      "9": {
+        "x0": 17.66,
+        "y0": 11.58,
+        "x1": 20.86,
+        "y1": 12.2
+      },
+      "10": {
+        "x0": 17.66,
+        "y0": 12.34,
+        "x1": 20.86,
+        "y1": 12.96
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "4/5",
+          "2": "3/5",
+          "3": "3/4",
+          "4": "6",
+          "5": "45°",
+          "6": "3",
+          "7": "3",
+          "8": "25",
+          "9": "3",
+          "10": "4"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "x = 3; y = 1",
+            "x = 3, y = 1",
+            "(3, 1)",
+            "3; 1",
+            "3, 1",
+            "x=3; y=1",
+            "x=3, y=1"
+          ],
+          "description": "Ý 1: Cộng từng vế của hai phương trình được 3x = 9 hoặc rút y = x - 2 thay vào phương trình thứ nhất (0.5đ). Ý 2: Tìm được x = 3 (0.25đ). Ý 3: Thay x = 3 tìm được y = 1 và kết luận nghiệm của hệ là (x; y) = (3; 1) (0.5đ). Chấp nhận phương pháp thế hoặc phương pháp cộng đại số. Lưu ý lỗi sai: Cộng nhầm dấu vế phải hoặc vế trái, quên kết luận nghiệm."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 2)",
+            "x = 2; y = 2",
+            "x = 2, y = 2",
+            "(2, 2)",
+            "2; 2",
+            "2, 2",
+            "x=2; y=2",
+            "x=2, y=2"
+          ],
+          "description": "Ý 1: Khai triển ngoặc và thu gọn phương trình thứ nhất về dạng 2x + y = 6 (0.5đ). Ý 2: Nhân hệ số hoặc dùng phương pháp thế đưa về phương trình 1 ẩn bậc nhất (ví dụ: 7x = 14 hoặc 3x - 2(6 - 2x) = 2) và giải ra x = 2 (0.5đ). Ý 3: Thay x = 2 tìm được y = 2 và kết luận nghiệm (0.25đ). Lưu ý lỗi sai: Khai triển ngoặc sai dấu 2(x - 1) = 2x - 2, quên chuyển vế đổi dấu."
+        },
+        "câu_12a": {
+          "max_score": 1.25,
+          "results": [
+            "(sqrt(x)+3)/sqrt(x)",
+            "(căn(x)+3)/căn(x)",
+            "(sqrt(x) + 3)/sqrt(x)",
+            "(\\sqrt{x}+3)/\\sqrt{x}",
+            "1 + 3/sqrt(x)",
+            "1 + 3/\\sqrt{x}",
+            "(x+3sqrt(x))/x"
+          ],
+          "description": "Ý 1: Phân tích mẫu thức x - 3√x = √x(√x - 3) và xác định mẫu thức chung là √x(√x - 3) (0.25đ). Ý 2: Quy đồng và thực hiện phép trừ tử thức: [√x.√x - 9]/[√x(√x - 3)] = (x - 9)/[√x(√x - 3)] (0.5đ). Ý 3: Phân tích tử thành (√x - 3)(√x + 3), rút gọn với mẫu ra kết quả (√x + 3)/√x hoặc 1 + 3/√x (0.5đ). Lưu ý lỗi sai: Quên giữ nguyên dấu ngoặc dẫn tới sai dấu ở tử thức; rút gọn sai khi chưa phân tích nhân tử."
+        },
+        "câu_12b": {
+          "max_score": 1.25,
+          "results": [
+            "1",
+            1
+          ],
+          "description": "Ý 1: Quy đồng mẫu thức trong ngoặc: [√x + 2 + √x - 2]/[(√x - 2)(√x + 2)] = 2√x/(x - 4) (0.5đ). Ý 2: Nhân với (x - 4)/(2√x): B = [2√x/(x - 4)] . [(x - 4)/(2√x)] (0.5đ). Ý 3: Triệt tiêu các thừa số chung và kết luận B = 1 (0.25đ). Lưu ý lỗi sai: Áp dụng sai hằng đẳng thức hiệu hai bình phương (√x - 2)(√x + 2) = x - 4; tính nhầm tử số √x + 2 + √x - 2."
+        },
+        "câu_13": {
+          "max_score": 2.5,
+          "results": [
+            "8000 và 5000",
+            "8000; 5000",
+            "8000 đồng và 5000 đồng",
+            "8000đ và 5000đ",
+            "vở: 8000, bút: 5000",
+            "x = 8000, y = 5000",
+            "x = 8000; y = 5000",
+            "8000, 5000"
+          ],
+          "description": "Ý 1: Chọn ẩn, đơn vị và đặt điều kiện thích hợp: Gọi giá tiền 1 quyển vở là x (đồng), giá tiền 1 chiếc bút bi là y (đồng) (x, y > 0 hoặc x, y thuộc N*) (0.5đ). Ý 2: Biểu thị số tiền An mua: 3x + 2y = 34 000 (0.5đ). Ý 3: Biểu thị số tiền Bình mua: 2x + 4y = 36 000 (0.5đ). Ý 4: Lập hệ phương trình, giải hệ tìm được x = 8 000 và y = 5 000 (0.75đ). Ý 5: Đối chiếu điều kiện và kết luận giá một quyển vở là 8 000 đồng, giá một chiếc bút bi là 5 000 đồng (0.25đ). Lỗi sai cần trừ điểm: Thiếu đơn vị hoặc điều kiện của ẩn (-0.25đ), không đối chiếu điều kiện hoặc thiếu câu kết luận (-0.25đ)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "4/5",
+          "2": "3/5",
+          "3": "3/4",
+          "4": "2",
+          "5": "45°",
+          "6": "2",
+          "7": "3",
+          "8": "36",
+          "9": "5",
+          "10": "5"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 2)",
+            "x = 2; y = 2",
+            "x = 2, y = 2",
+            "(2, 2)",
+            "2; 2",
+            "2, 2",
+            "x=2; y=2",
+            "x=2, y=2"
+          ],
+          "description": "Ý 1: Cộng hai phương trình vế theo vế được 4x = 8 hoặc thế y = x vào phương trình thứ nhất (0.5đ). Ý 2: Giải ra x = 2 (0.25đ). Ý 3: Thay x = 2 tìm được y = 2 và kết luận nghiệm (x; y) = (2; 2) (0.5đ). Lưu ý lỗi sai: Dấu trừ ở phương trình x - y = 0 khi biến đổi chuyển vế nhầm thành y = -x."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "(1; 2)",
+            "x = 1; y = 2",
+            "x = 1, y = 2",
+            "(1, 2)",
+            "1; 2",
+            "1, 2",
+            "x=1; y=2",
+            "x=1, y=2"
+          ],
+          "description": "Ý 1: Khai triển và rút gọn phương trình thứ nhất: 3x + 3y - 2x = 7 <=> x + 3y = 7 (0.5đ). Ý 2: Dùng phương pháp thế (y = 2x) hoặc cộng đại số đưa về phương trình bậc nhất một ẩn (x + 3(2x) = 7 <=> 7x = 7) và giải ra x = 1 (0.5đ). Ý 3: Thay x = 1 tính được y = 2 và kết luận nghiệm (0.25đ). Lưu ý: Nhầm dấu khi rút gọn phương trình thứ nhất."
+        },
+        "câu_12a": {
+          "max_score": 1.25,
+          "results": [
+            "(sqrt(x)+2)/sqrt(x)",
+            "(căn(x)+2)/căn(x)",
+            "(sqrt(x) + 2)/sqrt(x)",
+            "(\\sqrt{x}+2)/\\sqrt{x}",
+            "1 + 2/sqrt(x)",
+            "1 + 2/\\sqrt{x}",
+            "(x+2sqrt(x))/x"
+          ],
+          "description": "Ý 1: Phân tích mẫu x - 2√x = √x(√x - 2) (0.25đ). Ý 2: Quy đồng tử thức: [√x.√x - 4]/[√x(√x - 2)] = (x - 4)/[√x(√x - 2)] (0.5đ). Ý 3: Phân tích x - 4 = (√x - 2)(√x + 2), rút gọn được kết quả (√x + 2)/√x hoặc 1 + 2/√x (0.5đ)."
+        },
+        "câu_12b": {
+          "max_score": 1.25,
+          "results": [
+            "1",
+            1
+          ],
+          "description": "Ý 1: Quy đồng biểu thức trong ngoặc: [√x + 3 + √x - 3]/[(√x - 3)(√x + 3)] = 2√x/(x - 9) (0.5đ). Ý 2: Nhân với (x - 9)/(2√x): B = [2√x/(x - 9)] . [(x - 9)/(2√x)] (0.5đ). Ý 3: Rút gọn hoàn toàn ra B = 1 (0.25đ)."
+        },
+        "câu_13": {
+          "max_score": 2.5,
+          "results": [
+            "8000 và 5000",
+            "8000; 5000",
+            "8000 đồng và 5000 đồng",
+            "8000đ và 5000đ",
+            "vở: 8000, bút: 5000",
+            "x = 8000, y = 5000",
+            "x = 8000; y = 5000",
+            "8000, 5000"
+          ],
+          "description": "Ý 1: Gọi giá tiền 1 quyển vở là x (đồng), 1 bút bi là y (đồng) (x, y > 0) (0.5đ). Ý 2: Lập phương trình số tiền An mua: 4x + 2y = 42 000 (0.5đ). Ý 3: Lập phương trình số tiền Bình mua: 3x + 5y = 49 000 (0.5đ). Ý 4: Lập và giải hệ phương trình tìm được x = 8 000, y = 5 000 (0.75đ). Ý 5: Đối chiếu điều kiện và kết luận giá vở là 8 000 đồng, giá bút bi là 5 000 đồng (0.25đ). Lỗi sai: Quên điều kiện, tính toán nhầm hệ số hoặc quên kết luận."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "12/13",
+          "2": "5/13",
+          "3": "5/12",
+          "4": "4",
+          "5": "45°",
+          "6": "3",
+          "7": "4",
+          "8": "49",
+          "9": "4",
+          "10": "10"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "x = 3; y = 2",
+            "x = 3, y = 2",
+            "(3, 2)",
+            "3; 2",
+            "3, 2",
+            "x=3; y=2",
+            "x=3, y=2"
+          ],
+          "description": "Ý 1: Cộng đại số hai phương trình được 3x = 9 hoặc rút y = x - 1 thế vào phương trình thứ nhất (0.5đ). Ý 2: Giải ra x = 3 (0.25đ). Ý 3: Thay x = 3 tính được y = 2 và kết luận nghiệm (x; y) = (3; 2) (0.5đ)."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "x = 3; y = 1",
+            "x = 3, y = 1",
+            "(3, 1)",
+            "3; 1",
+            "3, 1",
+            "x=3; y=1",
+            "x=3, y=1"
+          ],
+          "description": "Ý 1: Khai triển và thu gọn phương trình thứ nhất: 2x - 2y + 3y = 7 <=> 2x + y = 7 (0.5đ). Ý 2: Giải hệ gồm 2x + y = 7 và 3x + 2y = 11 bằng phương pháp cộng (nhân 2 phương trình đầu) hoặc thế (y = 7 - 2x) tìm ra x = 3 (0.5đ). Ý 3: Thay x = 3 tìm được y = 1 và kết luận nghiệm (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 1.25,
+          "results": [
+            "(sqrt(x)+4)/sqrt(x)",
+            "(căn(x)+4)/căn(x)",
+            "(sqrt(x) + 4)/sqrt(x)",
+            "(\\sqrt{x}+4)/\\sqrt{x}",
+            "1 + 4/sqrt(x)",
+            "1 + 4/\\sqrt{x}",
+            "(x+4sqrt(x))/x"
+          ],
+          "description": "Ý 1: Phân tích mẫu x - 4√x = √x(√x - 4) (0.25đ). Ý 2: Quy đồng tử thức: (x - 16)/[√x(√x - 4)] (0.5đ). Ý 3: Rút gọn tử và mẫu: [(√x - 4)(√x + 4)]/[√x(√x - 4)] = (√x + 4)/√x hoặc 1 + 4/√x (0.5đ)."
+        },
+        "câu_12b": {
+          "max_score": 1.25,
+          "results": [
+            "1",
+            1
+          ],
+          "description": "Ý 1: Quy đồng phân thức trong ngoặc: [√x + 1 + √x - 1]/[(√x - 1)(√x + 1)] = 2√x/(x - 1) (0.5đ). Ý 2: Thực hiện phép nhân với (x - 1)/(2√x) (0.5đ). Ý 3: Rút gọn được B = 1 (0.25đ)."
+        },
+        "câu_13": {
+          "max_score": 2.5,
+          "results": [
+            "8000 và 5000",
+            "8000; 5000",
+            "8000 đồng và 5000 đồng",
+            "8000đ và 5000đ",
+            "vở: 8000, bút: 5000",
+            "x = 8000, y = 5000",
+            "x = 8000; y = 5000",
+            "8000, 5000"
+          ],
+          "description": "Ý 1: Đặt ẩn và điều kiện: Gọi giá tiền 1 quyển vở là x (đồng), 1 bút bi là y (đồng) (x, y > 0) (0.5đ). Ý 2: Thiết lập phương trình mua hàng của An: 2x + 3y = 31 000 (0.5đ). Ý 3: Thiết lập phương trình mua hàng của Bình: 5x + 2y = 50 000 (0.5đ). Ý 4: Giải hệ phương trình tìm được x = 8 000 và y = 5 000 (0.75đ). Ý 5: Đối chiếu điều kiện và kết luận giá một quyển vở là 8 000 đồng, một chiếc bút bi là 5 000 đồng (0.25đ)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "3/5",
+          "2": "4/5",
+          "3": "4/3",
+          "4": "6",
+          "5": "45°",
+          "6": "2",
+          "7": "2",
+          "8": "16",
+          "9": "6",
+          "10": "4"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "x = 3; y = 1",
+            "x = 3, y = 1",
+            "(3, 1)",
+            "3; 1",
+            "3, 1",
+            "x=3; y=1",
+            "x=3, y=1"
+          ],
+          "description": "Ý 1: Cộng hai phương trình từng vế: 4x = 12 hoặc thế y = x - 2 vào phương trình thứ nhất (0.5đ). Ý 2: Giải ra x = 3 (0.25đ). Ý 3: Thay x = 3 tính được y = 1 và kết luận nghiệm (x; y) = (3; 1) (0.5đ)."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 2)",
+            "x = 2; y = 2",
+            "x = 2, y = 2",
+            "(2, 2)",
+            "2; 2",
+            "2, 2",
+            "x=2; y=2",
+            "x=2, y=2"
+          ],
+          "description": "Ý 1: Khai triển và đưa phương trình đầu về 3x + 2y = 10 (0.5đ). Ý 2: Kết hợp với 2x + y = 6, nhân 2 phương trình sau rồi trừ vế với vế tìm được x = 2 (0.5đ). Ý 3: Thay x = 2 tìm được y = 2 và kết luận nghiệm (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 1.25,
+          "results": [
+            "(sqrt(x)+5)/sqrt(x)",
+            "(căn(x)+5)/căn(x)",
+            "(sqrt(x) + 5)/sqrt(x)",
+            "(\\sqrt{x}+5)/\\sqrt{x}",
+            "1 + 5/sqrt(x)",
+            "1 + 5/\\sqrt{x}",
+            "(x+5sqrt(x))/x"
+          ],
+          "description": "Ý 1: Phân tích mẫu x - 5√x = √x(√x - 5) (0.25đ). Ý 2: Quy đồng và trừ hai phân thức: (x - 25)/[√x(√x - 5)] (0.5đ). Ý 3: Tách hằng đẳng thức ở tử và rút gọn thành (√x + 5)/√x hoặc 1 + 5/√x (0.5đ)."
+        },
+        "câu_12b": {
+          "max_score": 1.25,
+          "results": [
+            "1",
+            1
+          ],
+          "description": "Ý 1: Quy đồng mẫu trong ngoặc: [√x + 4 + √x - 4]/[(√x - 4)(√x + 4)] = 2√x/(x - 16) (0.5đ). Ý 2: Nhân với (x - 16)/(2√x) (0.5đ). Ý 3: Rút gọn hoàn toàn được B = 1 (0.25đ)."
+        },
+        "câu_13": {
+          "max_score": 2.5,
+          "results": [
+            "8000 và 5000",
+            "8000; 5000",
+            "8000 đồng và 5000 đồng",
+            "8000đ và 5000đ",
+            "vở: 8000, bút: 5000",
+            "x = 8000, y = 5000",
+            "x = 8000; y = 5000",
+            "8000, 5000"
+          ],
+          "description": "Ý 1: Đặt ẩn x, y lần lượt là giá tiền một quyển vở và một chiếc bút bi (đồng) với điều kiện x, y > 0 (0.5đ). Ý 2: Lập phương trình biểu diễn số tiền An trả: 3x + 4y = 44 000 (0.5đ). Ý 3: Lập phương trình biểu diễn số tiền Bình trả: 4x + 2y = 42 000 (0.5đ). Ý 4: Giải hệ hai phương trình trên tìm ra x = 8 000, y = 5 000 (0.75đ). Ý 5: So sánh điều kiện và kết luận giá một quyển vở là 8 000 đồng, một chiếc bút bi là 5 000 đồng (0.25đ)."
+        }
+      }
+    }
+  }
+}

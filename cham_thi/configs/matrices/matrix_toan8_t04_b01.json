@@ -1,0 +1,369 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "HIỆU HAI BÌNH PHƯƠNG. BÌNH PHƯƠNG CỦA MỘT TỔNG HOẶC MỘT HIỆU",
+    "period": "Tuần 04 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_04_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "C",
+          "3": "C",
+          "4": "A",
+          "5": "D"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2x^2 + 18"
+          ],
+          "description": "Phương pháp giải: Khai triển từng hằng đẳng thức bình phương của một tổng/hiệu, sau đó thu gọn các hạng tử đồng dạng.\n*   Khai triển $(x + 3)^2 = x^2 + 6x + 9$ và $(x - 3)^2 = x^2 - 6x + 9$ (0,375 đ).\n*   Thu gọn biểu thức: $A = (x^2 + 6x + 9) + (x^2 - 6x + 9) = 2x^2 + 18$ (0,25 đ).\n*   Đáp số chuẩn: $2x^2 + 18$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng dạng hằng đẳng thức.\n    *   Khai triển đúng một hằng đẳng thức được 0,125đ. Khai triển đúng cả hai được 0,25đ.\n    *   Thu gọn đúng các hạng tử đồng dạng được 0,25đ.\n    *   Lỗi sai thường gặp: Sai dấu khi khai triển hằng đẳng thức (đặc biệt là $2AB$), sai khi cộng/trừ các hạng tử đồng dạng (ví dụ: $6x - 6x$ bị nhầm thành $12x$ hoặc $0$ bị nhầm thành $1$)."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "24xy"
+          ],
+          "description": "Phương pháp giải 1 (Khai triển trực tiếp): Khai triển từng hằng đẳng thức bình phương của một tổng/hiệu, sau đó phá ngoặc và thu gọn.\n*   Khai triển $(2x + 3y)^2 = 4x^2 + 12xy + 9y^2$ và $(2x - 3y)^2 = 4x^2 - 12xy + 9y^2$ (0,375 đ).\n*   Phá ngoặc và thu gọn: $B = (4x^2 + 12xy + 9y^2) - (4x^2 - 12xy + 9y^2) = 4x^2 + 12xy + 9y^2 - 4x^2 + 12xy - 9y^2 = 24xy$ (0,25 đ).\n*   Phương pháp giải 2 (Áp dụng hiệu hai bình phương): Sử dụng hằng đẳng thức $M^2 - N^2 = (M - N)(M + N)$.\n    *   Áp dụng hằng đẳng thức hiệu hai bình phương với $M = (2x + 3y)$ và $N = (2x - 3y)$: $B = ((2x + 3y) - (2x - 3y))((2x + 3y) + (2x - 3y))$ (0,25 đ).\n    *   Thu gọn từng ngoặc và nhân kết quả: $B = (2x + 3y - 2x + 3y)(2x + 3y + 2x - 3y) = (6y)(4x) = 24xy$ (0,375 đ).\n*   Đáp số chuẩn: $24xy$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng dạng hằng đẳng thức.\n    *   Khai triển đúng các hằng đẳng thức hoặc áp dụng đúng công thức hiệu hai bình phương.\n    *   Đặc biệt chú ý dấu khi phá ngoặc có dấu trừ phía trước: $-(...)$ phải đổi dấu tất cả các hạng tử bên trong. Đây là lỗi sai rất phổ biến.\n    *   Thu gọn đúng các hạng tử đồng dạng."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "4x + 1"
+          ],
+          "description": "Phương pháp giải: Khai triển hằng đẳng thức bình phương của một hiệu, sau đó nhân phân phối đơn thức với đa thức, rồi phá ngoặc và thu gọn.\n*   Khai triển $(2x - 1)^2 = 4x^2 - 4x + 1$ và nhân phân phối $4x(x - 2) = 4x^2 - 8x$ (0,375 đ).\n*   Thu gọn: $C = (4x^2 - 4x + 1) - (4x^2 - 8x) = 4x^2 - 4x + 1 - 4x^2 + 8x = 4x + 1$ (0,25 đ).\n*   Đáp số chuẩn: $4x + 1$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần thực hiện đúng thứ tự phép tính (ưu tiên khai triển hằng đẳng thức và nhân phân phối trước).\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Thu gọn chính xác các hạng tử đồng dạng."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "12x - 5"
+          ],
+          "description": "Phương pháp giải: Khai triển hằng đẳng thức hiệu hai bình phương và bình phương của một hiệu, sau đó phá ngoặc và thu gọn.\n*   Khai triển $(3x - 2)(3x + 2) = 9x^2 - 4$ (hằng đẳng thức hiệu hai bình phương) và $(3x - 1)^2 = 9x^2 - 6x + 1$ (0,375 đ).\n*   Thu gọn: $D = (9x^2 - 4) - (9x^2 - 6x + 1) + 6x = 9x^2 - 4 - 9x^2 + 6x - 1 + 6x = 12x - 5$ (0,25 đ).\n*   Đáp số chuẩn: $12x - 5$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng các hằng đẳng thức.\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Thu gọn chính xác các hạng tử đồng dạng."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            10000,
+            "10000"
+          ],
+          "description": "Phương pháp giải: Rút gọn biểu thức bằng cách đưa về dạng bình phương của một hiệu, sau đó thay giá trị của $x$ vào biểu thức đã rút gọn để tính giá trị.\n*   Rút gọn biểu thức: $P = x^2 - 10x + 25 = (x - 5)^2$ (0,75 đ).\n*   Thay giá trị $x = 105$ vào biểu thức đã rút gọn: $P = (105 - 5)^2 = 100^2 = 10000$ (0,5 đ).\n*   Đáp số chuẩn: $10000$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng hằng đẳng thức để rút gọn.\n    *   Nếu học sinh không rút gọn mà thay số trực tiếp vào biểu thức ban đầu và tính đúng, vẫn được điểm tối đa. Tuy nhiên, khuyến khích rút gọn để tính toán nhanh và ít sai sót hơn.\n    *   Kiểm tra kỹ các phép tính số học khi thay số."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            2,
+            "2",
+            "x = 2"
+          ],
+          "description": "Phương pháp giải: Khai triển các hằng đẳng thức, phá ngoặc, thu gọn phương trình về dạng $ax + b = c$, sau đó giải phương trình tìm $x$.\n*   Khai triển $(x + 4)^2 = x^2 + 8x + 16$ và $(x - 2)(x + 2) = x^2 - 4$ (0,5 đ).\n*   Thu gọn phương trình: $(x^2 + 8x + 16) - (x^2 - 4) = 36 \\implies x^2 + 8x + 16 - x^2 + 4 = 36 \\implies 8x + 20 = 36$ (0,5 đ).\n*   Giải phương trình bậc nhất: $8x = 16 \\implies x = 2$ (0,25 đ).\n*   Đáp số chuẩn: $x = 2$.\n*   Lưu ý sư phạm:\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Chuyển vế đổi dấu chính xác.\n    *   Giải phương trình bậc nhất đúng.\n    *   Quên kết luận nghiệm hoặc kết luận sai sẽ bị trừ điểm (0,25đ).\n    *   Nghiệm có thể là số nguyên, phân số hoặc thập phân. Chấp nhận các dạng tương đương."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            8,
+            "8",
+            "8m",
+            "8 m"
+          ],
+          "description": "Phương pháp giải:\n1) Biểu diễn diện tích ban đầu và diện tích sau khi mở rộng dưới dạng biểu thức theo $x$. Sau đó, tính diện tích tăng thêm bằng cách lấy diện tích mới trừ đi diện tích ban đầu.\n2) Lập phương trình với diện tích tăng thêm đã biết và giải phương trình để tìm $x$.\n*   1) Viết biểu thức biểu thị diện tích tăng thêm $\\Delta S$:\n    *   Diện tích sân ban đầu là $x^2$ ($\\text{m}^2$).\n    *   Cạnh sân mới là $x + 3$ ($\\text{m}$). \n    *   Diện tích sân mới là $(x + 3)^2 = x^2 + 6x + 9$ ($\\text{m}^2$).\n    *   Diện tích tăng thêm là $\\Delta S = (x + 3)^2 - x^2 = (x^2 + 6x + 9) - x^2 = 6x + 9$ ($\\text{m}^2$) (1,0 đ).\n*   2) Tính độ dài cạnh ban đầu $x$:\n    *   Lập phương trình: $6x + 9 = 57$ (0,25 đ).\n    *   Giải phương trình: $6x = 48 \\implies x = 8$ (0,25 đ).\n*   Đáp số chuẩn: $8\\text{ m}$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần hiểu rõ cách tính diện tích hình vuông và diện tích tăng thêm.\n    *   Khai triển hằng đẳng thức đúng.\n    *   Giải phương trình bậc nhất đúng.\n    *   Bắt buộc phải có đơn vị 'm' trong kết quả cuối cùng. Thiếu đơn vị sẽ bị trừ điểm (0,25đ).\n    *   Giá trị $x$ phải là số dương (độ dài cạnh)."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            2,
+            "2",
+            "GTNN là 2",
+            "giá trị nhỏ nhất là 2"
+          ],
+          "description": "Phương pháp giải: Biến đổi biểu thức về dạng bình phương của một hiệu cộng với một số dương (dạng $A = (x - a)^2 + k$ với $k > 0$). Từ đó lập luận để chứng minh biểu thức luôn dương và tìm giá trị nhỏ nhất.\n*   Biến đổi biểu thức $A = x^2 - 6x + 11$ thành dạng $(x^2 - 6x + 9) + 2 = (x - 3)^2 + 2$ (0,5 đ).\n*   Lập luận: Vì $(x - 3)^2 \\ge 0$ với mọi $x \\in \\mathbb{R}$, nên $(x - 3)^2 + 2 \\ge 2$.\n*   Kết luận: Vậy $A \\ge 2$. Do đó, $A$ luôn nhận giá trị dương với mọi $x$. Giá trị nhỏ nhất của $A$ là $2$ khi $(x - 3)^2 = 0 \\implies x = 3$ (0,5 đ).\n*   Đáp số chuẩn: Giá trị nhỏ nhất là $2$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần thành thạo kỹ năng thêm bớt hạng tử để đưa về dạng bình phương.\n    *   Lập luận logic về tính chất của bình phương một số ($\\ge 0$).\n    *   Xác định đúng giá trị nhỏ nhất và điều kiện để đạt được giá trị đó.\n    *   Thiếu lập luận hoặc kết luận sẽ bị trừ điểm."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2x^2 + 32"
+          ],
+          "description": "Phương pháp giải: Khai triển từng hằng đẳng thức bình phương của một tổng/hiệu, sau đó thu gọn các hạng tử đồng dạng.\n*   Khai triển $(x + 4)^2 = x^2 + 8x + 16$ và $(x - 4)^2 = x^2 - 8x + 16$ (0,375 đ).\n*   Thu gọn biểu thức: $A = (x^2 + 8x + 16) + (x^2 - 8x + 16) = 2x^2 + 32$ (0,25 đ).\n*   Đáp số chuẩn: $2x^2 + 32$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng dạng hằng đẳng thức.\n    *   Khai triển đúng một hằng đẳng thức được 0,125đ. Khai triển đúng cả hai được 0,25đ.\n    *   Thu gọn đúng các hạng tử đồng dạng được 0,25đ.\n    *   Lỗi sai thường gặp: Sai dấu khi khai triển hằng đẳng thức (đặc biệt là $2AB$), sai khi cộng/trừ các hạng tử đồng dạng (ví dụ: $8x - 8x$ bị nhầm thành $16x$ hoặc $0$ bị nhầm thành $1$)."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "24xy"
+          ],
+          "description": "Phương pháp giải 1 (Khai triển trực tiếp): Khai triển từng hằng đẳng thức bình phương của một tổng/hiệu, sau đó phá ngoặc và thu gọn.\n*   Khai triển $(3x + 2y)^2 = 9x^2 + 12xy + 4y^2$ và $(3x - 2y)^2 = 9x^2 - 12xy + 4y^2$ (0,375 đ).\n*   Phá ngoặc và thu gọn: $B = (9x^2 + 12xy + 4y^2) - (9x^2 - 12xy + 4y^2) = 9x^2 + 12xy + 4y^2 - 9x^2 + 12xy - 4y^2 = 24xy$ (0,25 đ).\n*   Phương pháp giải 2 (Áp dụng hiệu hai bình phương): Sử dụng hằng đẳng thức $M^2 - N^2 = (M - N)(M + N)$.\n    *   Áp dụng hằng đẳng thức hiệu hai bình phương với $M = (3x + 2y)$ và $N = (3x - 2y)$: $B = ((3x + 2y) - (3x - 2y))((3x + 2y) + (3x - 2y))$ (0,25 đ).\n    *   Thu gọn từng ngoặc và nhân kết quả: $B = (3x + 2y - 3x + 2y)(3x + 2y + 3x - 2y) = (4y)(6x) = 24xy$ (0,375 đ).\n*   Đáp số chuẩn: $24xy$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng dạng hằng đẳng thức.\n    *   Khai triển đúng các hằng đẳng thức hoặc áp dụng đúng công thức hiệu hai bình phương.\n    *   Đặc biệt chú ý dấu khi phá ngoặc có dấu trừ phía trước: $-(...)$ phải đổi dấu tất cả các hạng tử bên trong. Đây là lỗi sai rất phổ biến.\n    *   Thu gọn đúng các hạng tử đồng dạng."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "3x + 1"
+          ],
+          "description": "Phương pháp giải: Khai triển hằng đẳng thức bình phương của một hiệu, sau đó nhân phân phối đơn thức với đa thức, rồi phá ngoặc và thu gọn.\n*   Khai triển $(3x - 1)^2 = 9x^2 - 6x + 1$ và nhân phân phối $9x(x - 1) = 9x^2 - 9x$ (0,375 đ).\n*   Thu gọn: $C = (9x^2 - 6x + 1) - (9x^2 - 9x) = 9x^2 - 6x + 1 - 9x^2 + 9x = 3x + 1$ (0,25 đ).\n*   Đáp số chuẩn: $3x + 1$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần thực hiện đúng thứ tự phép tính (ưu tiên khai triển hằng đẳng thức và nhân phân phối trước).\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Thu gọn chính xác các hạng tử đồng dạng."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "8x - 10"
+          ],
+          "description": "Phương pháp giải: Khai triển hằng đẳng thức hiệu hai bình phương và bình phương của một hiệu, sau đó phá ngoặc và thu gọn.\n*   Khai triển $(2x - 3)(2x + 3) = 4x^2 - 9$ (hằng đẳng thức hiệu hai bình phương) và $(2x - 1)^2 = 4x^2 - 4x + 1$ (0,375 đ).\n*   Thu gọn: $D = (4x^2 - 9) - (4x^2 - 4x + 1) + 4x = 4x^2 - 9 - 4x^2 + 4x - 1 + 4x = 8x - 10$ (0,25 đ).\n*   Đáp số chuẩn: $8x - 10$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng các hằng đẳng thức.\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Thu gọn chính xác các hạng tử đồng dạng."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            10000,
+            "10000"
+          ],
+          "description": "Phương pháp giải: Rút gọn biểu thức bằng cách đưa về dạng bình phương của một hiệu, sau đó thay giá trị của $x$ vào biểu thức đã rút gọn để tính giá trị.\n*   Rút gọn biểu thức: $P = x^2 - 8x + 16 = (x - 4)^2$ (0,75 đ).\n*   Thay giá trị $x = 104$ vào biểu thức đã rút gọn: $P = (104 - 4)^2 = 100^2 = 10000$ (0,5 đ).\n*   Đáp số chuẩn: $10000$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng hằng đẳng thức để rút gọn.\n    *   Nếu học sinh không rút gọn mà thay số trực tiếp vào biểu thức ban đầu và tính đúng, vẫn được điểm tối đa. Tuy nhiên, khuyến khích rút gọn để tính toán nhanh và ít sai sót hơn.\n    *   Kiểm tra kỹ các phép tính số học khi thay số."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            3,
+            "3",
+            "x = 3"
+          ],
+          "description": "Phương pháp giải: Khai triển các hằng đẳng thức, phá ngoặc, thu gọn phương trình về dạng $ax + b = c$, sau đó giải phương trình tìm $x$.\n*   Khai triển $(x + 3)^2 = x^2 + 6x + 9$ và $(x - 4)(x + 4) = x^2 - 16$ (0,5 đ).\n*   Thu gọn phương trình: $(x^2 + 6x + 9) - (x^2 - 16) = 43 \\implies x^2 + 6x + 9 - x^2 + 16 = 43 \\implies 6x + 25 = 43$ (0,5 đ).\n*   Giải phương trình bậc nhất: $6x = 18 \\implies x = 3$ (0,25 đ).\n*   Đáp số chuẩn: $x = 3$.\n*   Lưu ý sư phạm:\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Chuyển vế đổi dấu chính xác.\n    *   Giải phương trình bậc nhất đúng.\n    *   Quên kết luận nghiệm hoặc kết luận sai sẽ bị trừ điểm (0,25đ).\n    *   Nghiệm có thể là số nguyên, phân số hoặc thập phân. Chấp nhận các dạng tương đương."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            10,
+            "10",
+            "10m",
+            "10 m"
+          ],
+          "description": "Phương pháp giải:\n1) Biểu diễn diện tích ban đầu và diện tích sau khi mở rộng dưới dạng biểu thức theo $x$. Sau đó, tính diện tích tăng thêm bằng cách lấy diện tích mới trừ đi diện tích ban đầu.\n2) Lập phương trình với diện tích tăng thêm đã biết và giải phương trình để tìm $x$.\n*   1) Viết biểu thức biểu thị diện tích tăng thêm $\\Delta S$:\n    *   Diện tích sân ban đầu là $x^2$ ($\\text{m}^2$).\n    *   Cạnh sân mới là $x + 2$ ($\\text{m}$). \n    *   Diện tích sân mới là $(x + 2)^2 = x^2 + 4x + 4$ ($\\text{m}^2$).\n    *   Diện tích tăng thêm là $\\Delta S = (x + 2)^2 - x^2 = (x^2 + 4x + 4) - x^2 = 4x + 4$ ($\\text{m}^2$) (1,0 đ).\n*   2) Tính độ dài cạnh ban đầu $x$:\n    *   Lập phương trình: $4x + 4 = 44$ (0,25 đ).\n    *   Giải phương trình: $4x = 40 \\implies x = 10$ (0,25 đ).\n*   Đáp số chuẩn: $10\\text{ m}$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần hiểu rõ cách tính diện tích hình vuông và diện tích tăng thêm.\n    *   Khai triển hằng đẳng thức đúng.\n    *   Giải phương trình bậc nhất đúng.\n    *   Bắt buộc phải có đơn vị 'm' trong kết quả cuối cùng. Thiếu đơn vị sẽ bị trừ điểm (0,25đ).\n    *   Giá trị $x$ phải là số dương (độ dài cạnh)."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            4,
+            "4",
+            "GTNN là 4",
+            "giá trị nhỏ nhất là 4"
+          ],
+          "description": "Phương pháp giải: Biến đổi biểu thức về dạng bình phương của một hiệu cộng với một số dương (dạng $A = (x - a)^2 + k$ với $k > 0$). Từ đó lập luận để chứng minh biểu thức luôn dương và tìm giá trị nhỏ nhất.\n*   Biến đổi biểu thức $A = x^2 - 8x + 20$ thành dạng $(x^2 - 8x + 16) + 4 = (x - 4)^2 + 4$ (0,5 đ).\n*   Lập luận: Vì $(x - 4)^2 \\ge 0$ với mọi $x \\in \\mathbb{R}$, nên $(x - 4)^2 + 4 \\ge 4$.\n*   Kết luận: Vậy $A \\ge 4$. Do đó, $A$ luôn nhận giá trị dương với mọi $x$. Giá trị nhỏ nhất của $A$ là $4$ khi $(x - 4)^2 = 0 \\implies x = 4$ (0,5 đ).\n*   Đáp số chuẩn: Giá trị nhỏ nhất là $4$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần thành thạo kỹ năng thêm bớt hạng tử để đưa về dạng bình phương.\n    *   Lập luận logic về tính chất của bình phương một số ($\\ge 0$).\n    *   Xác định đúng giá trị nhỏ nhất và điều kiện để đạt được giá trị đó.\n    *   Thiếu lập luận hoặc kết luận sẽ bị trừ điểm."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "C",
+          "3": "C",
+          "4": "A",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2x^2 + 50"
+          ],
+          "description": "Phương pháp giải: Khai triển từng hằng đẳng thức bình phương của một tổng/hiệu, sau đó thu gọn các hạng tử đồng dạng.\n*   Khai triển $(x + 5)^2 = x^2 + 10x + 25$ và $(x - 5)^2 = x^2 - 10x + 25$ (0,375 đ).\n*   Thu gọn biểu thức: $A = (x^2 + 10x + 25) + (x^2 - 10x + 25) = 2x^2 + 50$ (0,25 đ).\n*   Đáp số chuẩn: $2x^2 + 50$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng dạng hằng đẳng thức.\n    *   Khai triển đúng một hằng đẳng thức được 0,125đ. Khai triển đúng cả hai được 0,25đ.\n    *   Thu gọn đúng các hạng tử đồng dạng được 0,25đ.\n    *   Lỗi sai thường gặp: Sai dấu khi khai triển hằng đẳng thức (đặc biệt là $2AB$), sai khi cộng/trừ các hạng tử đồng dạng (ví dụ: $10x - 10x$ bị nhầm thành $20x$ hoặc $0$ bị nhầm thành $1$)."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "40xy"
+          ],
+          "description": "Phương pháp giải 1 (Khai triển trực tiếp): Khai triển từng hằng đẳng thức bình phương của một tổng/hiệu, sau đó phá ngoặc và thu gọn.\n*   Khai triển $(2x + 5y)^2 = 4x^2 + 20xy + 25y^2$ và $(2x - 5y)^2 = 4x^2 - 20xy + 25y^2$ (0,375 đ).\n*   Phá ngoặc và thu gọn: $B = (4x^2 + 20xy + 25y^2) - (4x^2 - 20xy + 25y^2) = 4x^2 + 20xy + 25y^2 - 4x^2 + 20xy - 25y^2 = 40xy$ (0,25 đ).\n*   Phương pháp giải 2 (Áp dụng hiệu hai bình phương): Sử dụng hằng đẳng thức $M^2 - N^2 = (M - N)(M + N)$.\n    *   Áp dụng hằng đẳng thức hiệu hai bình phương với $M = (2x + 5y)$ và $N = (2x - 5y)$: $B = ((2x + 5y) - (2x - 5y))((2x + 5y) + (2x - 5y))$ (0,25 đ).\n    *   Thu gọn từng ngoặc và nhân kết quả: $B = (2x + 5y - 2x + 5y)(2x + 5y + 2x - 5y) = (10y)(4x) = 40xy$ (0,375 đ).\n*   Đáp số chuẩn: $40xy$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng dạng hằng đẳng thức.\n    *   Khai triển đúng các hằng đẳng thức hoặc áp dụng đúng công thức hiệu hai bình phương.\n    *   Đặc biệt chú ý dấu khi phá ngoặc có dấu trừ phía trước: $-(...)$ phải đổi dấu tất cả các hạng tử bên trong. Đây là lỗi sai rất phổ biến.\n    *   Thu gọn đúng các hạng tử đồng dạng."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "9"
+          ],
+          "description": "Phương pháp giải: Khai triển hằng đẳng thức bình phương của một hiệu, sau đó nhân phân phối đơn thức với đa thức, rồi phá ngoặc và thu gọn.\n*   Khai triển $(2x - 3)^2 = 4x^2 - 12x + 9$ và nhân phân phối $4x(x - 3) = 4x^2 - 12x$ (0,375 đ).\n*   Thu gọn: $C = (4x^2 - 12x + 9) - (4x^2 - 12x) = 4x^2 - 12x + 9 - 4x^2 + 12x = 9$ (0,25 đ).\n*   Đáp số chuẩn: $9$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần thực hiện đúng thứ tự phép tính (ưu tiên khai triển hằng đẳng thức và nhân phân phối trước).\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Thu gọn chính xác các hạng tử đồng dạng."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "24x - 5"
+          ],
+          "description": "Phương pháp giải: Khai triển hằng đẳng thức hiệu hai bình phương và bình phương của một hiệu, sau đó phá ngoặc và thu gọn.\n*   Khai triển $(4x - 1)(4x + 1) = 16x^2 - 1$ (hằng đẳng thức hiệu hai bình phương) và $(4x - 2)^2 = 16x^2 - 16x + 4$ (0,375 đ).\n*   Thu gọn: $D = (16x^2 - 1) - (16x^2 - 16x + 4) + 8x = 16x^2 - 1 - 16x^2 + 16x - 4 + 8x = 24x - 5$ (0,25 đ).\n*   Đáp số chuẩn: $24x - 5$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng các hằng đẳng thức.\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Thu gọn chính xác các hạng tử đồng dạng."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            10000,
+            "10000"
+          ],
+          "description": "Phương pháp giải: Rút gọn biểu thức bằng cách đưa về dạng bình phương của một hiệu, sau đó thay giá trị của $x$ vào biểu thức đã rút gọn để tính giá trị.\n*   Rút gọn biểu thức: $P = x^2 - 12x + 36 = (x - 6)^2$ (0,75 đ).\n*   Thay giá trị $x = 106$ vào biểu thức đã rút gọn: $P = (106 - 6)^2 = 100^2 = 10000$ (0,5 đ).\n*   Đáp số chuẩn: $10000$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng hằng đẳng thức để rút gọn.\n    *   Nếu học sinh không rút gọn mà thay số trực tiếp vào biểu thức ban đầu và tính đúng, vẫn được điểm tối đa. Tuy nhiên, khuyến khích rút gọn để tính toán nhanh và ít sai sót hơn.\n    *   Kiểm tra kỹ các phép tính số học khi thay số."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            3,
+            "3",
+            "x = 3"
+          ],
+          "description": "Phương pháp giải: Khai triển các hằng đẳng thức, phá ngoặc, thu gọn phương trình về dạng $ax + b = c$, sau đó giải phương trình tìm $x$.\n*   Khai triển $(x + 5)^2 = x^2 + 10x + 25$ và $(x - 1)(x + 1) = x^2 - 1$ (0,5 đ).\n*   Thu gọn phương trình: $(x^2 + 10x + 25) - (x^2 - 1) = 56 \\implies x^2 + 10x + 25 - x^2 + 1 = 56 \\implies 10x + 26 = 56$ (0,5 đ).\n*   Giải phương trình bậc nhất: $10x = 30 \\implies x = 3$ (0,25 đ).\n*   Đáp số chuẩn: $x = 3$.\n*   Lưu ý sư phạm:\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Chuyển vế đổi dấu chính xác.\n    *   Giải phương trình bậc nhất đúng.\n    *   Quên kết luận nghiệm hoặc kết luận sai sẽ bị trừ điểm (0,25đ).\n    *   Nghiệm có thể là số nguyên, phân số hoặc thập phân. Chấp nhận các dạng tương đương."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            8,
+            "8",
+            "8m",
+            "8 m"
+          ],
+          "description": "Phương pháp giải:\n1) Biểu diễn diện tích ban đầu và diện tích sau khi mở rộng dưới dạng biểu thức theo $x$. Sau đó, tính diện tích tăng thêm bằng cách lấy diện tích mới trừ đi diện tích ban đầu.\n2) Lập phương trình với diện tích tăng thêm đã biết và giải phương trình để tìm $x$.\n*   1) Viết biểu thức biểu thị diện tích tăng thêm $\\Delta S$:\n    *   Diện tích vườn ban đầu là $x^2$ ($\\text{m}^2$).\n    *   Cạnh vườn mới là $x + 4$ ($\\text{m}$). \n    *   Diện tích vườn mới là $(x + 4)^2 = x^2 + 8x + 16$ ($\\text{m}^2$).\n    *   Diện tích tăng thêm là $\\Delta S = (x + 4)^2 - x^2 = (x^2 + 8x + 16) - x^2 = 8x + 16$ ($\\text{m}^2$) (1,0 đ).\n*   2) Tính độ dài cạnh ban đầu $x$:\n    *   Lập phương trình: $8x + 16 = 80$ (0,25 đ).\n    *   Giải phương trình: $8x = 64 \\implies x = 8$ (0,25 đ).\n*   Đáp số chuẩn: $8\\text{ m}$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần hiểu rõ cách tính diện tích hình vuông và diện tích tăng thêm.\n    *   Khai triển hằng đẳng thức đúng.\n    *   Giải phương trình bậc nhất đúng.\n    *   Bắt buộc phải có đơn vị 'm' trong kết quả cuối cùng. Thiếu đơn vị sẽ bị trừ điểm (0,25đ).\n    *   Giá trị $x$ phải là số dương (độ dài cạnh)."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            4,
+            "4",
+            "GTNN là 4",
+            "giá trị nhỏ nhất là 4"
+          ],
+          "description": "Phương pháp giải: Biến đổi biểu thức về dạng bình phương của một hiệu cộng với một số dương (dạng $A = (x - a)^2 + k$ với $k > 0$). Từ đó lập luận để chứng minh biểu thức luôn dương và tìm giá trị nhỏ nhất.\n*   Biến đổi biểu thức $A = x^2 - 10x + 29$ thành dạng $(x^2 - 10x + 25) + 4 = (x - 5)^2 + 4$ (0,5 đ).\n*   Lập luận: Vì $(x - 5)^2 \\ge 0$ với mọi $x \\in \\mathbb{R}$, nên $(x - 5)^2 + 4 \\ge 4$.\n*   Kết luận: Vậy $A \\ge 4$. Do đó, $A$ luôn nhận giá trị dương với mọi $x$. Giá trị nhỏ nhất của $A$ là $4$ khi $(x - 5)^2 = 0 \\implies x = 5$ (0,5 đ).\n*   Đáp số chuẩn: Giá trị nhỏ nhất là $4$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần thành thạo kỹ năng thêm bớt hạng tử để đưa về dạng bình phương.\n    *   Lập luận logic về tính chất của bình phương một số ($\\ge 0$).\n    *   Xác định đúng giá trị nhỏ nhất và điều kiện để đạt được giá trị đó.\n    *   Thiếu lập luận hoặc kết luận sẽ bị trừ điểm."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "B",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2x^2 + 8"
+          ],
+          "description": "Phương pháp giải: Khai triển từng hằng đẳng thức bình phương của một tổng/hiệu, sau đó thu gọn các hạng tử đồng dạng.\n*   Khai triển $(x + 2)^2 = x^2 + 4x + 4$ và $(x - 2)^2 = x^2 - 4x + 4$ (0,375 đ).\n*   Thu gọn biểu thức: $A = (x^2 + 4x + 4) + (x^2 - 4x + 4) = 2x^2 + 8$ (0,25 đ).\n*   Đáp số chuẩn: $2x^2 + 8$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng dạng hằng đẳng thức.\n    *   Khai triển đúng một hằng đẳng thức được 0,125đ. Khai triển đúng cả hai được 0,25đ.\n    *   Thu gọn đúng các hạng tử đồng dạng được 0,25đ.\n    *   Lỗi sai thường gặp: Sai dấu khi khai triển hằng đẳng thức (đặc biệt là $2AB$), sai khi cộng/trừ các hạng tử đồng dạng (ví dụ: $4x - 4x$ bị nhầm thành $8x$ hoặc $0$ bị nhầm thành $1$)."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "48xy"
+          ],
+          "description": "Phương pháp giải 1 (Khai triển trực tiếp): Khai triển từng hằng đẳng thức bình phương của một tổng/hiệu, sau đó phá ngoặc và thu gọn.\n*   Khai triển $(3x + 4y)^2 = 9x^2 + 24xy + 16y^2$ và $(3x - 4y)^2 = 9x^2 - 24xy + 16y^2$ (0,375 đ).\n*   Phá ngoặc và thu gọn: $B = (9x^2 + 24xy + 16y^2) - (9x^2 - 24xy + 16y^2) = 9x^2 + 24xy + 16y^2 - 9x^2 + 24xy - 16y^2 = 48xy$ (0,25 đ).\n*   Phương pháp giải 2 (Áp dụng hiệu hai bình phương): Sử dụng hằng đẳng thức $M^2 - N^2 = (M - N)(M + N)$.\n    *   Áp dụng hằng đẳng thức hiệu hai bình phương với $M = (3x + 4y)$ và $N = (3x - 4y)$: $B = ((3x + 4y) - (3x - 4y))((3x + 4y) + (3x - 4y))$ (0,25 đ).\n    *   Thu gọn từng ngoặc và nhân kết quả: $B = (3x + 4y - 3x + 4y)(3x + 4y + 3x - 4y) = (8y)(6x) = 48xy$ (0,375 đ).\n*   Đáp số chuẩn: $48xy$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng dạng hằng đẳng thức.\n    *   Khai triển đúng các hằng đẳng thức hoặc áp dụng đúng công thức hiệu hai bình phương.\n    *   Đặc biệt chú ý dấu khi phá ngoặc có dấu trừ phía trước: $-(...)$ phải đổi dấu tất cả các hạng tử bên trong. Đây là lỗi sai rất phổ biến.\n    *   Thu gọn đúng các hạng tử đồng dạng."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "6x + 4"
+          ],
+          "description": "Phương pháp giải: Khai triển hằng đẳng thức bình phương của một hiệu, sau đó nhân phân phối đơn thức với đa thức, rồi phá ngoặc và thu gọn.\n*   Khai triển $(3x - 2)^2 = 9x^2 - 12x + 4$ và nhân phân phối $9x(x - 2) = 9x^2 - 18x$ (0,375 đ).\n*   Thu gọn: $C = (9x^2 - 12x + 4) - (9x^2 - 18x) = 9x^2 - 12x + 4 - 9x^2 + 18x = 6x + 4$ (0,25 đ).\n*   Đáp số chuẩn: $6x + 4$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần thực hiện đúng thứ tự phép tính (ưu tiên khai triển hằng đẳng thức và nhân phân phối trước).\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Thu gọn chính xác các hạng tử đồng dạng."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "16x - 10"
+          ],
+          "description": "Phương pháp giải: Khai triển hằng đẳng thức hiệu hai bình phương và bình phương của một hiệu, sau đó phá ngoặc và thu gọn.\n*   Khai triển $(2x - 1)(2x + 1) = 4x^2 - 1$ (hằng đẳng thức hiệu hai bình phương) và $(2x - 3)^2 = 4x^2 - 12x + 9$ (0,375 đ).\n*   Thu gọn: $D = (4x^2 - 1) - (4x^2 - 12x + 9) + 4x = 4x^2 - 1 - 4x^2 + 12x - 9 + 4x = 16x - 10$ (0,25 đ).\n*   Đáp số chuẩn: $16x - 10$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng các hằng đẳng thức.\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Thu gọn chính xác các hạng tử đồng dạng."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            10000,
+            "10000"
+          ],
+          "description": "Phương pháp giải: Rút gọn biểu thức bằng cách đưa về dạng bình phương của một hiệu, sau đó thay giá trị của $x$ vào biểu thức đã rút gọn để tính giá trị.\n*   Rút gọn biểu thức: $P = x^2 - 6x + 9 = (x - 3)^2$ (0,75 đ).\n*   Thay giá trị $x = 103$ vào biểu thức đã rút gọn: $P = (103 - 3)^2 = 100^2 = 10000$ (0,5 đ).\n*   Đáp số chuẩn: $10000$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần nhận diện đúng hằng đẳng thức để rút gọn.\n    *   Nếu học sinh không rút gọn mà thay số trực tiếp vào biểu thức ban đầu và tính đúng, vẫn được điểm tối đa. Tuy nhiên, khuyến khích rút gọn để tính toán nhanh và ít sai sót hơn.\n    *   Kiểm tra kỹ các phép tính số học khi thay số."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            3,
+            "3",
+            "x = 3"
+          ],
+          "description": "Phương pháp giải: Khai triển các hằng đẳng thức, phá ngoặc, thu gọn phương trình về dạng $ax + b = c$, sau đó giải phương trình tìm $x$.\n*   Khai triển $(x + 2)^2 = x^2 + 4x + 4$ và $(x - 3)(x + 3) = x^2 - 9$ (0,5 đ).\n*   Thu gọn phương trình: $(x^2 + 4x + 4) - (x^2 - 9) = 25 \\implies x^2 + 4x + 4 - x^2 + 9 = 25 \\implies 4x + 13 = 25$ (0,5 đ).\n*   Giải phương trình bậc nhất: $4x = 12 \\implies x = 3$ (0,25 đ).\n*   Đáp số chuẩn: $x = 3$.\n*   Lưu ý sư phạm:\n    *   Cẩn thận với dấu trừ trước ngoặc khi phá ngoặc.\n    *   Chuyển vế đổi dấu chính xác.\n    *   Giải phương trình bậc nhất đúng.\n    *   Quên kết luận nghiệm hoặc kết luận sai sẽ bị trừ điểm (0,25đ).\n    *   Nghiệm có thể là số nguyên, phân số hoặc thập phân. Chấp nhận các dạng tương đương."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            10,
+            "10",
+            "10m",
+            "10 m"
+          ],
+          "description": "Phương pháp giải:\n1) Biểu diễn diện tích ban đầu và diện tích sau khi mở rộng dưới dạng biểu thức theo $x$. Sau đó, tính diện tích tăng thêm bằng cách lấy diện tích mới trừ đi diện tích ban đầu.\n2) Lập phương trình với diện tích tăng thêm đã biết và giải phương trình để tìm $x$.\n*   1) Viết biểu thức biểu thị diện tích tăng thêm $\\Delta S$:\n    *   Diện tích sân ban đầu là $x^2$ ($\\text{m}^2$).\n    *   Cạnh sân mới là $x + 3$ ($\\text{m}$). \n    *   Diện tích sân mới là $(x + 3)^2 = x^2 + 6x + 9$ ($\\text{m}^2$).\n    *   Diện tích tăng thêm là $\\Delta S = (x + 3)^2 - x^2 = (x^2 + 6x + 9) - x^2 = 6x + 9$ ($\\text{m}^2$) (1,0 đ).\n*   2) Tính độ dài cạnh ban đầu $x$:\n    *   Lập phương trình: $6x + 9 = 69$ (0,25 đ).\n    *   Giải phương trình: $6x = 60 \\implies x = 10$ (0,25 đ).\n*   Đáp số chuẩn: $10\\text{ m}$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần hiểu rõ cách tính diện tích hình vuông và diện tích tăng thêm.\n    *   Khai triển hằng đẳng thức đúng.\n    *   Giải phương trình bậc nhất đúng.\n    *   Bắt buộc phải có đơn vị 'm' trong kết quả cuối cùng. Thiếu đơn vị sẽ bị trừ điểm (0,25đ).\n    *   Giá trị $x$ phải là số dương (độ dài cạnh)."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            5,
+            "5",
+            "GTNN là 5",
+            "giá trị nhỏ nhất là 5"
+          ],
+          "description": "Phương pháp giải: Biến đổi biểu thức về dạng bình phương của một hiệu cộng với một số dương (dạng $A = (x - a)^2 + k$ với $k > 0$). Từ đó lập luận để chứng minh biểu thức luôn dương và tìm giá trị nhỏ nhất.\n*   Biến đổi biểu thức $A = x^2 - 4x + 9$ thành dạng $(x^2 - 4x + 4) + 5 = (x - 2)^2 + 5$ (0,5 đ).\n*   Lập luận: Vì $(x - 2)^2 \\ge 0$ với mọi $x \\in \\mathbb{R}$, nên $(x - 2)^2 + 5 \\ge 5$.\n*   Kết luận: Vậy $A \\ge 5$. Do đó, $A$ luôn nhận giá trị dương với mọi $x$. Giá trị nhỏ nhất của $A$ là $5$ khi $(x - 2)^2 = 0 \\implies x = 2$ (0,5 đ).\n*   Đáp số chuẩn: Giá trị nhỏ nhất là $5$.\n*   Lưu ý sư phạm:\n    *   Học sinh cần thành thạo kỹ năng thêm bớt hạng tử để đưa về dạng bình phương.\n    *   Lập luận logic về tính chất của bình phương một số ($\\ge 0$).\n    *   Xác định đúng giá trị nhỏ nhất và điều kiện để đạt được giá trị đó.\n    *   Thiếu lập luận hoặc kết luận sẽ bị trừ điểm."
+        }
+      }
+    }
+  }
+}

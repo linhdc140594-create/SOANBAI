@@ -1,0 +1,623 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "HÌNH BÌNH HÀNH - HÌNH CHỮ NHẬT & RÚT GỌN BIỂU THỨC - TÌM X",
+    "period": "Tuần 05 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_05_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "1": {
+        "A": [
+          1.23,
+          7.46
+        ],
+        "B": [
+          11.12,
+          7.46
+        ],
+        "C": [
+          1.22,
+          8.01
+        ],
+        "D": [
+          11.13,
+          8.01
+        ]
+      },
+      "2": {
+        "A": [
+          1.23,
+          9.17
+        ],
+        "B": [
+          11.12,
+          9.17
+        ],
+        "C": [
+          1.22,
+          9.72
+        ],
+        "D": [
+          11.13,
+          9.72
+        ]
+      },
+      "3": {
+        "A": [
+          1.23,
+          10.88
+        ],
+        "B": [
+          11.13,
+          10.88
+        ],
+        "C": [
+          1.22,
+          11.43
+        ],
+        "D": [
+          11.13,
+          11.43
+        ]
+      },
+      "4": {
+        "A": [
+          1.23,
+          12.59
+        ],
+        "B": [
+          11.12,
+          12.59
+        ],
+        "C": [
+          1.22,
+          13.14
+        ],
+        "D": [
+          11.13,
+          13.14
+        ]
+      },
+      "5": {
+        "A": [
+          1.23,
+          14.3
+        ],
+        "B": [
+          6.17,
+          14.3
+        ],
+        "C": [
+          11.12,
+          14.3
+        ],
+        "D": [
+          16.08,
+          14.3
+        ]
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "C",
+          "3": "B",
+          "4": "C",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "6x - 13",
+            "-13 + 6x",
+            "6*x - 13"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển đúng các hằng đẳng thức A = (x^2 - 4) - (x^2 - 6x + 9). Ý 2 (0.25đ): Bỏ dấu ngoặc đổi dấu chính xác và thu gọn ra đáp số 6x - 13. Chấp nhận các cách viết tương đương như -13 + 6x. Lưu ý: Lỗi sai dấu khi bỏ ngoặc có dấu trừ đằng trước trừ 0.25đ."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "8x + 1",
+            "1 + 8x",
+            "8*x + 1"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển đúng bình phương của một tổng và nhân đơn thức với đa thức B = (4x^2 + 4x + 1) - (4x^2 - 4x). Ý 2 (0.25đ): Bỏ ngoặc, rút gọn đúng các hạng tử đồng dạng ra 8x + 1. Lưu ý: Học sinh quên nhân dấu trừ vào -4x dẫn đến -4x thay vì +4x bị trừ 0.25đ."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "13",
+            13,
+            "C = 13"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển hằng đẳng thức C = (x^2 + 6x + 9) - (x^2 - 4) - 6x. Ý 2 (0.25đ): Phá ngoặc và triệt tiêu các hạng tử chứa x để thu gọn thành 13. Lưu ý: Sai dấu -(-4) thành -4 trừ 0.25đ."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "0",
+            0,
+            "D = 0",
+            "hằng số",
+            "không phụ thuộc vào x"
+          ],
+          "description": "Ý 1 (0.375đ): Áp dụng hằng đẳng thức hiệu và tổng hai lập phương: (x - 1)(x^2 + x + 1) = x^3 - 1 và (x + 2)(x^2 - 2x + 4) = x^3 + 8, biểu thức thành D = (x^3 - 1) - (x^3 + 8) + 9. Ý 2 (0.25đ): Phá ngoặc thu gọn ra D = 0 và kết luận giá trị của D không phụ thuộc vào x (đpcm)."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2",
+            "S = {2}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển hằng đẳng thức và rút gọn vế trái: (x^2 - 6x + 9) - (x^2 - 4) = 1 <=> -6x + 13 = 1. Ý 2 (0.25đ): Chuyển vế tìm ra -6x = -12 <=> x = 2 và kết luận. Lưu ý: Sai dấu khi chuyển vế trừ 0.25đ."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2",
+            "S = {2}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển và thu gọn vế trái: (4x^2 + 4x + 1) - (4x^2 + 8x) = -7 <=> -4x + 1 = -7. Ý 2 (0.25đ): Giải phương trình bậc nhất -4x = -8 <=> x = 2 và kết luận."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "1",
+            1,
+            "x = 1",
+            "x=1",
+            "S = {1}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển hai bình phương: (x^2 + 4x + 4) - (x^2 - 2x + 1) = 9 <=> 6x + 3 = 9 (hoặc dùng hiệu hai bình phương [(x + 2) - (x - 1)][(x + 2) + (x - 1)] = 3(2x + 1) = 9). Ý 2 (0.25đ): Giải ra 6x = 6 <=> x = 1 và kết luận."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2",
+            "S = {2}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (4x^2 - 1) - (4x^2 - 4x) = 7 <=> 4x - 1 = 7. Ý 2 (0.25đ): Chuyển vế giải ra 4x = 8 <=> x = 2 và kết luận."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "ADME là hình chữ nhật",
+            "tứ giác có 3 góc vuông",
+            "hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.25đ): Vẽ hình chính xác phục vụ chứng minh (tam giác vuông ABC, điểm M, các đoạn vuông góc MD, ME). Ý 2 (0.25đ): Nêu được góc DAE = 90 độ (do tam giác ABC vuông tại A). Ý 3 (0.25đ): Nêu được góc ADM = 90 độ (do MD vuông góc AB). Ý 4 (0.25đ): Nêu được góc AEM = 90 độ (do ME vuông góc AC). Ý 5 (0.25đ): Lập luận tứ giác ADME có 3 góc vuông nên là hình chữ nhật theo dấu hiệu nhận biết."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "5",
+            5,
+            "5 cm",
+            "5cm",
+            "DE = 5 cm",
+            "DE = 5cm",
+            "DE = 5"
+          ],
+          "description": "Ý 1 (0.25đ): Chứng minh DE = AM vì ADME là hình chữ nhật (hai đường chéo bằng nhau). Ý 2 (0.5đ): Áp dụng định lí Pythagore trong tam giác vuông ABC tính cạnh huyền BC: BC^2 = AB^2 + AC^2 = 6^2 + 8^2 = 100 => BC = 10 cm. Ý 3 (0.25đ): Áp dụng tính chất đường trung tuyến ứng với cạnh huyền: AM = BC / 2 = 10 / 2 = 5 cm. Ý 4 (0.25đ): Kết luận DE = AM = 5 cm. Lưu ý: Thiếu đơn vị cm trừ 0.25đ toàn bài nếu không sửa."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "B",
+          "3": "C",
+          "4": "A",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "4x - 13",
+            "-13 + 4x",
+            "4*x - 13"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển đúng hằng đẳng thức A = (x^2 - 9) - (x^2 - 4x + 4). Ý 2 (0.25đ): Bỏ ngoặc x^2 - 9 - x^2 + 4x - 4 và thu gọn ra 4x - 13."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "1 - 8x",
+            "-8x + 1",
+            "1 - 8*x"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển đúng hằng đẳng thức và phép nhân: B = (4x^2 - 4x + 1) - (4x^2 + 4x). Ý 2 (0.25đ): Bỏ ngoặc thu gọn ra 1 - 8x (hoặc -8x + 1)."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "13",
+            13,
+            "C = 13"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển C = (x^2 + 4x + 4) - (x^2 - 9) - 4x. Ý 2 (0.25đ): Bỏ ngoặc x^2 + 4x + 4 - x^2 + 9 - 4x và rút gọn ra kết quả 13."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "0",
+            0,
+            "D = 0",
+            "hằng số",
+            "không phụ thuộc vào x"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển hằng đẳng thức tổng hai lập phương và hiệu hai lập phương: D = (x^3 + 1) - (x^3 - 8) - 9. Ý 2 (0.25đ): Phá ngoặc thu gọn D = x^3 + 1 - x^3 + 8 - 9 = 0 và kết luận D không phụ thuộc vào x (đpcm)."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "3",
+            3,
+            "x = 3",
+            "x=3",
+            "S = {3}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (x^2 - 8x + 16) - (x^2 - 9) = 1 <=> -8x + 25 = 1. Ý 2 (0.25đ): Chuyển vế tìm được -8x = -24 <=> x = 3 và kết luận."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "4",
+            4,
+            "x = 4",
+            "x=4",
+            "S = {4}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (4x^2 - 4x + 1) - (4x^2 - 8x) = 17 <=> 4x + 1 = 17. Ý 2 (0.25đ): Giải ra 4x = 16 <=> x = 4 và kết luận."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "1",
+            1,
+            "x = 1",
+            "x=1",
+            "S = {1}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (x^2 + 6x + 9) - (x^2 - 4x + 4) = 15 <=> 10x + 5 = 15. Ý 2 (0.25đ): Giải phương trình 10x = 10 <=> x = 1 và kết luận."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2",
+            "S = {2}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (4x^2 - 9) - (4x^2 - 8x) = 7 <=> 8x - 9 = 7. Ý 2 (0.25đ): Giải ra 8x = 16 <=> x = 2 và kết luận."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "ADME là hình chữ nhật",
+            "tứ giác có 3 góc vuông",
+            "hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.25đ): Vẽ hình đúng phục vụ chứng minh. Ý 2 (0.25đ): Chỉ ra góc DAE = 90 độ (do tam giác ABC vuông tại A). Ý 3 (0.25đ): Chỉ ra góc ADM = 90 độ (do MD vuông góc AB). Ý 4 (0.25đ): Chỉ ra góc AEM = 90 độ (do ME vuông góc AC). Ý 5 (0.25đ): Kết luận tứ giác ADME là hình chữ nhật vì có 3 góc vuông."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "6.5",
+            "6,5",
+            "13/2",
+            6.5,
+            "6.5 cm",
+            "6,5 cm",
+            "6.5cm",
+            "DE = 6.5 cm",
+            "DE = 6,5 cm"
+          ],
+          "description": "Ý 1 (0.25đ): Chỉ ra DE = AM vì ADME là hình chữ nhật (hai đường chéo bằng nhau). Ý 2 (0.5đ): Dùng định lí Pythagore tính BC: BC^2 = AB^2 + AC^2 = 5^2 + 12^2 = 25 + 144 = 169 => BC = 13 cm. Ý 3 (0.25đ): Nêu AM là đường trung tuyến ứng với cạnh huyền nên AM = BC / 2 = 13 / 2 = 6.5 cm. Ý 4 (0.25đ): Kết luận DE = AM = 6.5 cm (hoặc 13/2 cm)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "C",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "2x - 17",
+            "-17 + 2x",
+            "2*x - 17"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển đúng hằng đẳng thức A = (x^2 - 16) - (x^2 - 2x + 1). Ý 2 (0.25đ): Phá ngoặc thu gọn ra 2x - 17."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "15x + 1",
+            "1 + 15x",
+            "15*x + 1"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển đúng biểu thức B = (9x^2 + 6x + 1) - (9x^2 - 9x). Ý 2 (0.25đ): Phá ngoặc 9x^2 + 6x + 1 - 9x^2 + 9x và thu gọn thành 15x + 1."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "17",
+            17,
+            "C = 17"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển đúng C = (x^2 + 8x + 16) - (x^2 - 1) - 8x. Ý 2 (0.25đ): Thu gọn x^2 + 8x + 16 - x^2 + 1 - 8x ra kết quả 17."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "0",
+            0,
+            "D = 0",
+            "hằng số",
+            "không phụ thuộc vào x"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển hằng đẳng thức hiệu hai lập phương và tổng hai lập phương: D = (x^3 - 8) - (x^3 + 1) + 9. Ý 2 (0.25đ): Thu gọn D = x^3 - 8 - x^3 - 1 + 9 = 0 và kết luận D không phụ thuộc vào x (đpcm)."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2",
+            "S = {2}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (x^2 - 4x + 4) - (x^2 - 1) = -3 <=> -4x + 5 = -3. Ý 2 (0.25đ): Chuyển vế giải ra -4x = -8 <=> x = 2 và kết luận."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2",
+            "S = {2}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (9x^2 + 6x + 1) - (9x^2 + 9x) = -5 <=> -3x + 1 = -5. Ý 2 (0.25đ): Giải phương trình -3x = -6 <=> x = 2 và kết luận."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "1",
+            1,
+            "x = 1",
+            "x=1",
+            "S = {1}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (x^2 + 8x + 16) - (x^2 - 2x + 1) = 25 <=> 10x + 15 = 25. Ý 2 (0.25đ): Giải ra 10x = 10 <=> x = 1 và kết luận."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "1",
+            1,
+            "x = 1",
+            "x=1",
+            "S = {1}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (9x^2 - 1) - (9x^2 - 9x) = 8 <=> 9x - 1 = 8. Ý 2 (0.25đ): Giải ra 9x = 9 <=> x = 1 và kết luận."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "ADME là hình chữ nhật",
+            "tứ giác có 3 góc vuông",
+            "hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.25đ): Vẽ hình đúng phục vụ chứng minh. Ý 2 (0.25đ): Chỉ ra góc DAE = 90 độ (do tam giác ABC vuông tại A). Ý 3 (0.25đ): Chỉ ra góc ADM = 90 độ (do MD vuông góc AB). Ý 4 (0.25đ): Chỉ ra góc AEM = 90 độ (do ME vuông góc AC). Ý 5 (0.25đ): Kết luận tứ giác ADME là hình chữ nhật vì có 3 góc vuông."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "7.5",
+            "7,5",
+            "15/2",
+            7.5,
+            "7.5 cm",
+            "7,5 cm",
+            "7.5cm",
+            "DE = 7.5 cm",
+            "DE = 7,5 cm"
+          ],
+          "description": "Ý 1 (0.25đ): Chứng minh DE = AM vì ADME là hình chữ nhật (hai đường chéo bằng nhau). Ý 2 (0.5đ): Dùng định lí Pythagore trong tam giác vuông ABC: BC^2 = AB^2 + AC^2 = 9^2 + 12^2 = 81 + 144 = 225 => BC = 15 cm. Ý 3 (0.25đ): Tính AM = BC / 2 = 15 / 2 = 7.5 cm (đường trung tuyến ứng với cạnh huyền). Ý 4 (0.25đ): Kết luận DE = AM = 7.5 cm (hoặc 15/2 cm)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "C",
+          "3": "D",
+          "4": "C",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.625,
+          "results": [
+            "4x - 29",
+            "-29 + 4x",
+            "4*x - 29"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển đúng hằng đẳng thức A = (x^2 - 25) - (x^2 - 4x + 4). Ý 2 (0.25đ): Phá ngoặc x^2 - 25 - x^2 + 4x - 4 và thu gọn thành 4x - 29."
+        },
+        "câu_1b": {
+          "max_score": 0.625,
+          "results": [
+            "1 - 15x",
+            "-15x + 1",
+            "1 - 15*x"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển đúng biểu thức B = (9x^2 - 6x + 1) - (9x^2 + 9x). Ý 2 (0.25đ): Bỏ ngoặc thu gọn ra 1 - 15x (hoặc -15x + 1)."
+        },
+        "câu_1c": {
+          "max_score": 0.625,
+          "results": [
+            "29",
+            29,
+            "C = 29"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển C = (x^2 + 10x + 25) - (x^2 - 4) - 10x. Ý 2 (0.25đ): Bỏ ngoặc x^2 + 10x + 25 - x^2 + 4 - 10x và thu gọn thành 29."
+        },
+        "câu_1d": {
+          "max_score": 0.625,
+          "results": [
+            "0",
+            0,
+            "D = 0",
+            "hằng số",
+            "không phụ thuộc vào x"
+          ],
+          "description": "Ý 1 (0.375đ): Áp dụng hằng đẳng thức D = (x^3 + 8) - (x^3 - 1) - 9. Ý 2 (0.25đ): Phá ngoặc thu gọn D = x^3 + 8 - x^3 + 1 - 9 = 0 và kết luận D không phụ thuộc vào x (đpcm)."
+        },
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "4",
+            4,
+            "x = 4",
+            "x=4",
+            "S = {4}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (x^2 - 10x + 25) - (x^2 - 16) = 1 <=> -10x + 41 = 1. Ý 2 (0.25đ): Chuyển vế giải ra -10x = -40 <=> x = 4 và kết luận."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "2",
+            2,
+            "x = 2",
+            "x=2",
+            "S = {2}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (9x^2 - 6x + 1) - (9x^2 - 9x) = 7 <=> 3x + 1 = 7. Ý 2 (0.25đ): Giải ra 3x = 6 <=> x = 2 và kết luận."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "1",
+            1,
+            "x = 1",
+            "x=1",
+            "S = {1}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (x^2 + 10x + 25) - (x^2 - 4x + 4) = 35 <=> 14x + 21 = 35. Ý 2 (0.25đ): Giải phương trình 14x = 14 <=> x = 1 và kết luận."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "1",
+            1,
+            "x = 1",
+            "x=1",
+            "S = {1}"
+          ],
+          "description": "Ý 1 (0.375đ): Khai triển (9x^2 - 4) - (9x^2 - 9x) = 5 <=> 9x - 4 = 5. Ý 2 (0.25đ): Giải ra 9x = 9 <=> x = 1 và kết luận."
+        },
+        "câu_3a": {
+          "max_score": 1.25,
+          "results": [
+            "ADME là hình chữ nhật",
+            "tứ giác có 3 góc vuông",
+            "hình chữ nhật"
+          ],
+          "description": "Ý 1 (0.25đ): Vẽ hình chính xác phục vụ chứng minh. Ý 2 (0.25đ): Nêu được góc DAE = 90 độ (do tam giác ABC vuông tại A). Ý 3 (0.25đ): Nêu được góc ADM = 90 độ (do MD vuông góc AB). Ý 4 (0.25đ): Nêu được góc AEM = 90 độ (do ME vuông góc AC). Ý 5 (0.25đ): Lập luận tứ giác ADME có 3 góc vuông nên là hình chữ nhật theo dấu hiệu nhận biết."
+        },
+        "câu_3b": {
+          "max_score": 1.25,
+          "results": [
+            "8.5",
+            "8,5",
+            "17/2",
+            8.5,
+            "8.5 cm",
+            "8,5 cm",
+            "8.5cm",
+            "DE = 8.5 cm",
+            "DE = 8,5 cm"
+          ],
+          "description": "Ý 1 (0.25đ): Nêu DE = AM vì ADME là hình chữ nhật (hai đường chéo bằng nhau). Ý 2 (0.5đ): Áp dụng định lí Pythagore trong tam giác vuông ABC tính cạnh huyền BC: BC^2 = AB^2 + AC^2 = 8^2 + 15^2 = 64 + 225 = 289 => BC = 17 cm. Ý 3 (0.25đ): Áp dụng tính chất trung tuyến ứng với cạnh huyền: AM = BC / 2 = 17 / 2 = 8.5 cm. Ý 4 (0.25đ): Kết luận DE = AM = 8.5 cm (hoặc 17/2 cm)."
+        }
+      }
+    }
+  }
+}

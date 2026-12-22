@@ -1,0 +1,541 @@
+{
+  "exam_info": {
+    "subject": "Toán 6",
+    "topic": "ĐỀ ÔN TẬP KIỂM TRA GIỮA HỌC KỲ 1 (ĐỀ SỐ 01) - TỔNG HỢP SỐ HỌC & HÌNH PHẲNG THỰC TẾ",
+    "period": "Tuần 07 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_07_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.14,
+        "x1": 20.86,
+        "y1": 5.76
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 5.85,
+        "x1": 20.86,
+        "y1": 6.47
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 6.56,
+        "x1": 20.86,
+        "y1": 7.18
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 7.28,
+        "x1": 20.86,
+        "y1": 7.9
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 7.99,
+        "x1": 20.86,
+        "y1": 8.61
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 8.7,
+        "x1": 20.86,
+        "y1": 9.32
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 9.41,
+        "x1": 20.86,
+        "y1": 10.03
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 10.13,
+        "x1": 20.86,
+        "y1": 10.75
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 10.84,
+        "x1": 20.86,
+        "y1": 11.46
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "34",
+          "2": "24",
+          "3": "2^8",
+          "4": "12",
+          "5": "3",
+          "6": "7",
+          "7": "11",
+          "8": "3",
+          "9": "46 m",
+          "10": "40 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "141",
+            141
+          ],
+          "description": "Ý 1: 145 - 8 * 5 + 9 * 4 (0.25đ). Ý 2: 145 - 40 + 36 = 105 + 36 = 141 (0.25đ)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "4000",
+            4000
+          ],
+          "description": "Ý 1: 48 * (67 + 33) - 800 = 48 * 100 - 800 (0.25đ). Ý 2: 4800 - 800 = 4000 (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "5",
+            5
+          ],
+          "description": "Ý 1: 180 : [45 - 3^2] = 180 : [45 - 9] (0.25đ). Ý 2: 180 : 36 = 5 (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "5",
+            5
+          ],
+          "description": "Ý 1: 250 : { 90 - [32 + 2^3] } = 250 : { 90 - [32 + 8] } (0.25đ). Ý 2: 250 : { 90 - 40 } = 250 : 50 = 5 (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "8",
+            8
+          ],
+          "description": "Ý 1: 4x = 47 - 15 = 32 (0.25đ). Ý 2: x = 32 : 4 = 8 (0.25đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "11",
+            11
+          ],
+          "description": "Ý 1: 3(x + 4) = 85 - 40 = 45 => x + 4 = 15 (0.25đ). Ý 2: x = 15 - 4 = 11 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3
+          ],
+          "description": "Ý 1: 3 * 2^{x+1} = 48 => 2^{x+1} = 16 = 2^4 (0.25đ). Ý 2: x + 1 = 4 => x = 3 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "12",
+            12
+          ],
+          "description": "Ý 1: Lập luận x = ƯCLN(24, 36) (0.25đ). Ý 2: Tìm được ƯCLN(24, 36) = 12 => x = 12 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chu vi 52 m, Diện tích 160 m^2",
+            "52 và 160",
+            "52m; 160m^2"
+          ],
+          "description": "Ý 1: Chu vi: (16 + 10) * 2 = 52 (m) (0.5đ). Ý 2: Diện tích: 16 * 10 = 160 (m^2) (0.75đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "1000 viên, 25.000.000 đồng",
+            "1000; 25000000"
+          ],
+          "description": "Ý 1: Diện tích 1 viên gạch: 0,4 * 0,4 = 0,16 m^2 (0.5đ). Ý 2: Số viên gạch: 160 : 0,16 = 1000 viên (0.5đ). Ý 3: Tiền: 1000 * 25.000 = 25.000.000 đồng (0.25đ)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "Chia hết cho 4"
+          ],
+          "description": "Ý 1: Nhóm A = (1 + 3) + 3^2(1 + 3) + ... + 3^{20}(1 + 3) (0.5đ). Ý 2: A = 4 * (1 + 3^2 + ... + 3^{20}) (0.25đ). Ý 3: Lập luận chia hết cho 4 (0.25đ)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "44",
+          "2": "27",
+          "3": "3^6",
+          "4": "16",
+          "5": "4",
+          "6": "8",
+          "7": "13",
+          "8": "6",
+          "9": "46 m",
+          "10": "36 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "139",
+            139
+          ],
+          "description": "Thực hiện phép tính đúng quy tắc: 155 - 48 + 32 = 139."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "5000",
+            5000
+          ],
+          "description": "Tính hợp lý: 56 * 100 - 600 = 5000."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "5",
+            5
+          ],
+          "description": "210 : [58 - 16] = 210 : 42 = 5."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "5",
+            5
+          ],
+          "description": "300 : { 100 - 40 } = 300 : 60 = 5."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            7
+          ],
+          "description": "5x = 35 => x = 7."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "9",
+            9
+          ],
+          "description": "4(x + 3) = 48 => x + 3 = 12 => x = 9."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            2
+          ],
+          "description": "2 * 3^{x+1} = 54 => 3^{x+1} = 27 = 3^3 => x = 2."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "15",
+            15
+          ],
+          "description": "x = ƯCLN(30, 45) = 15."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chu vi 56 m, Diện tích 180 m^2",
+            "56; 180"
+          ],
+          "description": "Chu vi: (18 + 10) * 2 = 56 m. Diện tích: 18 * 10 = 180 m^2."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "720 viên, 25.200.000 đồng",
+            "720; 25200000"
+          ],
+          "description": "Diện tích 1 viên gạch: 0,25 m^2. Số gạch: 720 viên. Số tiền: 25.200.000 đồng."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "Chia hết cho 5"
+          ],
+          "description": "Nhóm B = 5 * (1 + 4^2 + ... + 4^{20}). Lập luận chia hết cho 5."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "45",
+          "2": "29",
+          "3": "5^5",
+          "4": "18",
+          "5": "2",
+          "6": "9",
+          "7": "17",
+          "8": "6",
+          "9": "48 m",
+          "10": "56 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "186",
+            186
+          ],
+          "description": "165 - 54 + 75 = 186."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "6000",
+            6000
+          ],
+          "description": "64 * 100 - 400 = 6000."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "5",
+            5
+          ],
+          "description": "220 : [69 - 25] = 220 : 44 = 5."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "5",
+            5
+          ],
+          "description": "350 : { 110 - 40 } = 350 : 70 = 5."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            7
+          ],
+          "description": "6x = 42 => x = 7."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            7
+          ],
+          "description": "5(x + 2) = 45 => x + 2 = 9 => x = 7."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            2
+          ],
+          "description": "4 * 2^{x+2} = 64 => 2^{x+2} = 16 = 2^4 => x = 2."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "14",
+            14
+          ],
+          "description": "x = ƯCLN(28, 42) = 14."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chu vi 64 m, Diện tích 240 m^2",
+            "64; 240"
+          ],
+          "description": "Chu vi: (20 + 12) * 2 = 64 m. Diện tích: 20 * 12 = 240 m^2."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "1500 viên, 30.000.000 đồng",
+            "1500; 30000000"
+          ],
+          "description": "Diện tích 1 viên gạch: 0,16 m^2. Số gạch: 1500 viên. Số tiền: 30.000.000 đồng."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "Chia hết cho 6"
+          ],
+          "description": "Nhóm C = 6 * (1 + 5^2 + ... + 5^{20}). Lập luận chia hết cho 6."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "56",
+          "2": "26",
+          "3": "2^7",
+          "4": "20",
+          "5": "1",
+          "6": "8",
+          "7": "19",
+          "8": "2",
+          "9": "54 m",
+          "10": "60 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "192",
+            192
+          ],
+          "description": "175 - 64 + 81 = 192."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "7000",
+            7000
+          ],
+          "description": "72 * 100 - 200 = 7000."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "5",
+            5
+          ],
+          "description": "240 : [84 - 36] = 240 : 48 = 5."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "5",
+            5
+          ],
+          "description": "400 : { 120 - 40 } = 400 : 80 = 5."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            7
+          ],
+          "description": "7x = 49 => x = 7."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            7
+          ],
+          "description": "6(x + 1) = 48 => x + 1 = 8 => x = 7."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            3
+          ],
+          "description": "5 * 3^{x-1} = 45 => 3^{x-1} = 9 = 3^2 => x = 3."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "16",
+            16
+          ],
+          "description": "x = ƯCLN(32, 48) = 16."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "Chu vi 70 m, Diện tích 250 m^2",
+            "70; 250"
+          ],
+          "description": "Chu vi: (25 + 10) * 2 = 70 m. Diện tích: 25 * 10 = 250 m^2."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "1000 viên, 30.000.000 đồng",
+            "1000; 30000000"
+          ],
+          "description": "Diện tích 1 viên gạch: 0,25 m^2. Số gạch: 1000 viên. Số tiền: 30.000.000 đồng."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "Chia hết cho 3"
+          ],
+          "description": "Nhóm D = 3 * (1 + 2^2 + ... + 2^{20}). Lập luận chia hết cho 3."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,670 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "BÀI 12: TỔNG CÁC GÓC TRONG MỘT TAM GIÁC",
+    "period": "Tuần 09 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_09_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.26,
+        "y0": 4.6,
+        "x1": 20.86,
+        "y1": 5.22
+      },
+      "2": {
+        "x0": 18.26,
+        "y0": 5.59,
+        "x1": 20.86,
+        "y1": 6.21
+      },
+      "3": {
+        "x0": 18.26,
+        "y0": 6.5,
+        "x1": 20.86,
+        "y1": 7.12
+      },
+      "4": {
+        "x0": 18.26,
+        "y0": 7.41,
+        "x1": 20.86,
+        "y1": 8.03
+      },
+      "5": {
+        "x0": 18.26,
+        "y0": 8.33,
+        "x1": 20.86,
+        "y1": 8.95
+      },
+      "6": {
+        "x0": 18.26,
+        "y0": 9.24,
+        "x1": 20.86,
+        "y1": 9.86
+      },
+      "7": {
+        "x0": 18.26,
+        "y0": 10.15,
+        "x1": 20.86,
+        "y1": 10.77
+      },
+      "8": {
+        "x0": 18.26,
+        "y0": 11.06,
+        "x1": 20.86,
+        "y1": 11.68
+      },
+      "9": {
+        "x0": 2.1,
+        "y0": 12.56,
+        "x1": 4.7,
+        "y1": 13.18
+      },
+      "10": {
+        "x0": 2.1,
+        "y0": 14.0,
+        "x1": 4.7,
+        "y1": 14.62
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": "3/5",
+          "2": "8",
+          "3": "4,75",
+          "4": "180^\\circ",
+          "5": "60^\\circ",
+          "6": "48^\\circ",
+          "7": "90^\\circ",
+          "8": "Tam giác tù",
+          "9": "50^\\circ",
+          "10": "20^\\circ"
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "2/7",
+            "4/14"
+          ],
+          "description": "Ý 1 (0.25đ): Quy đồng mẫu số chung là 14: 6/14 + 5/14 - 7/14. Ý 2 (0.25đ): Thực hiện phép cộng trừ tử số được 4/14 và rút gọn ra kết quả 2/7. LƯU Ý: Học sinh không rút gọn (để 4/14) vẫn cho đủ điểm tối đa."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-4/9",
+            "-(4/9)",
+            "- 4/9"
+          ],
+          "description": "Ý 1 (0.25đ): Áp dụng tính chất phân phối đặt 4/9 làm thừa số chung: 4/9 * [(-5/7) + (-2/7)]. Ý 2 (0.25đ): Tính trong ngoặc được -7/7 = -1, kết quả là 4/9 * (-1) = -4/9. CÁCH 2: Tính riêng từng tích rồi cộng lại (-20/63 + -8/63 = -28/63 = -4/9) vẫn đạt điểm tối đa."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Ý 1 (0.25đ): Tính lũy thừa và phép chia: (-1/2)^3 = -1/8; (-1/8) : (1/4) = (-1/8) * 4 = -1/2. Ý 2 (0.25đ): Tính phép nhân (3/4) * 2 = 3/2, sau đó cộng hai kết quả: -1/2 + 3/2 = 2/2 = 1."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Ý 1 (0.25đ): Tính căn bậc hai và giá trị tuyệt đối: \\sqrt{25/16} = 5/4 và |-3/4| = 3/4. Ý 2 (0.25đ): Thực hiện phép tính: 5/4 - 3/4 + 1/2 = 2/4 + 1/2 = 1/2 + 1/2 = 1."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "3/2",
+            "1.5",
+            "1 1/2"
+          ],
+          "description": "Ý 1 (0.25đ): Tính trong ngoặc vuông: (1/2)^2 = 1/4; 3/4 + 1/4 = 1. Ý 2 (0.25đ): Lấy 5/2 - 1 = 3/2 (hoặc 1.5). CÁCH 2: Phá ngoặc đổi dấu rồi nhóm hợp lý được hưởng trọn số điểm."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "4/3",
+            "1 1/3"
+          ],
+          "description": "Ý 1 (0.25đ): Đưa về các lũy thừa cơ số nguyên tố 2 và 3: 9^3 = (3^2)^3 = 3^6; 4^4 = (2^2)^4 = 2^8. Ý 2 (0.25đ): Rút gọn biểu thức (2^10 * 3^6) / (2^8 * 3^7) = 2^(10-8) / 3^(7-6) = 2^2 / 3 = 4/3."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 13/10",
+            "13/10",
+            "x = 1.3",
+            "1.3"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế đổi dấu: x = 7/10 + 3/5. Ý 2 (0.25đ): Quy đồng tính ra x = 7/10 + 6/10 = 13/10 (hoặc 1.3) và kết luận. LƯU Ý: Quên ghi câu kết luận nhưng có dòng x = 13/10 không trừ điểm."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1/2",
+            "1/2",
+            "x = 0.5",
+            "0.5"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: (2/3)x = 5/6 - 1/2 = 2/6 = 1/3. Ý 2 (0.25đ): Thực hiện phép chia tìm x: x = (1/3) : (2/3) = (1/3) * (3/2) = 1/2 (hoặc 0.5) và kết luận."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1; x = -1/3",
+            "x = 1 hoặc x = -1/3",
+            "{1; -1/3}",
+            "1 và -1/3",
+            "x = -1/3; x = 1"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp vì 4/9 = (2/3)^2: TH1: x - 1/3 = 2/3; TH2: x - 1/3 = -2/3. Ý 2 (0.25đ): Giải từng trường hợp tìm được x = 1 và x = -1/3, kết luận. LƯU Ý: Nếu chỉ giải đúng 1 trường hợp (quên trường hợp âm) trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1; x = -1/2",
+            "x = 1 hoặc x = -1/2",
+            "{1; -1/2}",
+            "1 và -1/2",
+            "x = 1; x = -0.5"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp: TH1: 2x - 1/2 = 3/2; TH2: 2x - 1/2 = -3/2. Ý 2 (0.25đ): Giải ra TH1 được 2x = 2 => x = 1; TH2 được 2x = -1 => x = -1/2 (hoặc -0.5) và kết luận. LƯU Ý: Thiếu 1 trường hợp trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "góc C = 30°; góc HAB = 30°",
+            "C = 30; HAB = 30",
+            "30° và 30°",
+            "C = 30°",
+            "HAB = 30°"
+          ],
+          "description": "Ý 1 (0.5đ): Xét tam giác ABC vuông tại A, áp dụng tính chất tam giác vuông tính được: góc C = 90° - góc B = 90° - 60° = 30°. Ý 2 (0.5đ): Xét tam giác ABH vuông tại H, tính được góc HAB = 90° - góc B = 90° - 60° = 30° (hoặc giải thích cùng phụ góc B). CÁCH KHÁC: Áp dụng định lý tổng ba góc trong tam giác ABC và tam giác ABH đều được trọn điểm."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "BAD = BDA = 60°",
+            "BAD = BDA",
+            "tam giác ABD đều",
+            "góc BAD = góc BDA = 60°"
+          ],
+          "description": "Ý 1 (0.25đ): Tính góc HAC: góc HAC = 90° - góc HAB = 90° - 30° = 60° (hoặc trong tam giác AHC vuông tại H có góc HAC = 90° - góc C = 60°). Ý 2 (0.25đ): Do AD là tia phân giác góc HAC nên góc HAD = góc DAC = 60° / 2 = 30°. Ý 3 (0.25đ): Tính góc BAD = góc HAB + góc HAD = 30° + 30° = 60°. Ý 4 (0.25đ): Tính góc BDA: Trong tam giác AHD vuông tại H có góc BDA = 90° - góc HAD = 90° - 30° = 60° (hoặc tính góc ngoài BDA = góc C + góc DAC = 30° + 30° = 60°, hoặc xét tổng góc trong tam giác ABD). Suy ra góc BAD = góc BDA (= 60°)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTNN = 2024 khi 2 <= x <= 2026",
+            "2024",
+            "min A = 2024",
+            "A nhỏ nhất bằng 2024"
+          ],
+          "description": "Ý 1 (0.25đ): Áp dụng bất đẳng thức |a| + |b| >= |a + b|: A = |2026 - x| + |x - 2| >= |2026 - x + x - 2| = |2024| = 2024. Ý 2 (0.25đ): Tìm điều kiện dấu bằng xảy ra: (2026 - x)(x - 2) >= 0 <=> 2 <= x <= 2026 và kết luận GTNN của A là 2024. LƯU Ý: Tìm đúng GTNN nhưng không chỉ ra dấu bằng xảy ra khi nào trừ 0.125đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": "4/9",
+          "2": "7",
+          "3": "5,25",
+          "4": "180^\\circ",
+          "5": "65^\\circ",
+          "6": "55^\\circ",
+          "7": "40^\\circ",
+          "8": "Tam giác tù",
+          "9": "55^\\circ",
+          "10": "25^\\circ"
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "3/5",
+            "6/10",
+            "0.6"
+          ],
+          "description": "Ý 1 (0.25đ): Quy đồng mẫu chung 10: 4/10 + 7/10 - 5/10. Ý 2 (0.25đ): Tính tử số (4 + 7 - 5)/10 = 6/10 = 3/5 (hoặc 0.6)."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-5/8",
+            "-(5/8)",
+            "- 5/8"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt thừa số chung 5/8: 5/8 * [(-4/9) + (-5/9)]. Ý 2 (0.25đ): Tính trong ngoặc được -9/9 = -1, kết quả là 5/8 * (-1) = -5/8."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "1/2",
+            "0.5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính lũy thừa và tích: (-1/3)^2 * 9 = (1/9) * 9 = 1; tính thương (5/6) : (5/3) = (5/6) * (3/5) = 1/2. Ý 2 (0.25đ): Thực hiện phép trừ: 1 - 1/2 = 1/2 (hoặc 0.5)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Ý 1 (0.25đ): Tính căn bậc hai và giá trị tuyệt đối: \\sqrt{36/25} = 6/5; |-4/5| = 4/5. Ý 2 (0.25đ): Thực hiện phép tính: 6/5 - 4/5 + 3/5 = 5/5 = 1."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Ý 1 (0.25đ): Tính trong ngoặc: (1/2)^2 = 1/4; 5/4 + 1/4 = 6/4 = 3/2. Ý 2 (0.25đ): Tính 7/2 - 3/2 = 4/2 = 2."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "9/2",
+            "4.5",
+            "4 1/2"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi về cơ số 2 và 3: 4^3 = (2^2)^3 = 2^6; 9^4 = (3^2)^4 = 3^8. Ý 2 (0.25đ): Rút gọn biểu thức: (3^10 * 2^6) / (3^8 * 2^7) = 3^(10-8) / 2^(7-6) = 3^2 / 2 = 9/2 (hoặc 4.5)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3/2",
+            "3/2",
+            "x = 1.5",
+            "1.5",
+            "9/6"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: x = 5/6 + 2/3. Ý 2 (0.25đ): Quy đồng mẫu số tính được x = 5/6 + 4/6 = 9/6 = 3/2 (hoặc 1.5) và kết luận."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1/3",
+            "1/3"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: (3/4)x = 7/12 - 1/3 = 7/12 - 4/12 = 3/12 = 1/4. Ý 2 (0.25đ): Tìm x: x = (1/4) : (3/4) = 1/3 và kết luận."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5/4; x = -1/4",
+            "x = 5/4 hoặc x = -1/4",
+            "{5/4; -1/4}",
+            "5/4 và -1/4",
+            "x = 1.25; x = -0.25"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp: TH1: x - 1/2 = 3/4; TH2: x - 1/2 = -3/4. Ý 2 (0.25đ): Giải TH1 ra x = 5/4 (hoặc 1.25); TH2 ra x = -1/4 (hoặc -0.25) và kết luận. LƯU Ý: Thiếu 1 trường hợp trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2/3; x = -4/9",
+            "x = 2/3 hoặc x = -4/9",
+            "{2/3; -4/9}",
+            "2/3 và -4/9"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp: TH1: 3x - 1/3 = 5/3; TH2: 3x - 1/3 = -5/3. Ý 2 (0.25đ): Giải TH1 được 3x = 6/3 = 2 => x = 2/3; TH2 được 3x = -4/3 => x = -4/9 và kết luận. LƯU Ý: Thiếu 1 trường hợp trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "góc C = 40°; góc HAB = 40°",
+            "C = 40; HAB = 40",
+            "40° và 40°",
+            "C = 40°",
+            "HAB = 40°"
+          ],
+          "description": "Ý 1 (0.5đ): Xét tam giác ABC vuông tại A: góc C = 90° - góc B = 90° - 50° = 40°. Ý 2 (0.5đ): Xét tam giác ABH vuông tại H: góc HAB = 90° - góc B = 90° - 50° = 40° (hoặc lập luận góc HAB và góc B phụ nhau)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "BAD = BDA = 65°",
+            "BAD = BDA",
+            "tam giác ABD cân tại B",
+            "góc BAD = góc BDA = 65°"
+          ],
+          "description": "Ý 1 (0.25đ): Tính góc HAC: góc HAC = 90° - góc HAB = 90° - 40° = 50° (hoặc góc HAC = góc B = 50° vì cùng phụ góc C). Ý 2 (0.25đ): Do AD là tia phân giác góc HAC nên góc HAD = góc DAC = 50° / 2 = 25°. Ý 3 (0.25đ): Tính góc BAD = góc HAB + góc HAD = 40° + 25° = 65°. Ý 4 (0.25đ): Tính góc BDA: Trong tam giác AHD vuông tại H có góc BDA = 90° - góc HAD = 90° - 25° = 65° (hoặc góc ngoài BDA = góc C + góc DAC = 40° + 25° = 65°). Suy ra góc BAD = góc BDA (= 65°)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTNN = 2022 khi 3 <= x <= 2025",
+            "2022",
+            "min A = 2022",
+            "A nhỏ nhất bằng 2022"
+          ],
+          "description": "Ý 1 (0.25đ): Áp dụng BĐT |a| + |b| >= |a + b|: A = |2025 - x| + |x - 3| >= |2025 - x + x - 3| = |2022| = 2022. Ý 2 (0.25đ): Dấu bằng xảy ra khi (2025 - x)(x - 3) >= 0 <=> 3 <= x <= 2025. Kết luận GTNN của A là 2022."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": "5/8",
+          "2": "10",
+          "3": "3,85",
+          "4": "180^\\circ",
+          "5": "60^\\circ",
+          "6": "38^\\circ",
+          "7": "100^\\circ",
+          "8": "Tam giác tù",
+          "9": "40^\\circ",
+          "10": "15^\\circ"
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "7/18"
+          ],
+          "description": "Ý 1 (0.25đ): Quy đồng mẫu số chung 18: 8/18 + 5/18 - 6/18. Ý 2 (0.25đ): Thực hiện phép tính tử số: (8 + 5 - 6)/18 = 7/18."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-3/7",
+            "-(3/7)",
+            "- 3/7"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt thừa số chung 3/7: 3/7 * [(-5/11) + (-6/11)]. Ý 2 (0.25đ): Tính trong ngoặc (-11/11) = -1, kết quả là 3/7 * (-1) = -3/7."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "5/2",
+            "2.5",
+            "2 1/2"
+          ],
+          "description": "Ý 1 (0.25đ): Tính (-1/2)^4 * 16 = (1/16) * 16 = 1; tính thương (2/3) : (4/9) = (2/3) * (9/4) = 3/2. Ý 2 (0.25đ): Tính tổng: 1 + 3/2 = 5/2 (hoặc 2.5)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Ý 1 (0.25đ): Khai căn và tính giá trị tuyệt đối: \\sqrt{49/36} = 7/6; |-5/6| = 5/6. Ý 2 (0.25đ): Thực hiện phép tính: 7/6 - 5/6 + 2/3 = 2/6 + 4/6 = 6/6 = 1."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "5/2",
+            "2.5",
+            "2 1/2"
+          ],
+          "description": "Ý 1 (0.25đ): Tính biểu thức trong ngoặc: (1/2)^2 = 1/4; 7/4 + 1/4 = 8/4 = 2. Ý 2 (0.25đ): Thực hiện phép trừ: 9/2 - 2 = 5/2 (hoặc 2.5)."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "8",
+            "2^3"
+          ],
+          "description": "Ý 1 (0.25đ): Đưa về lũy thừa cơ số 2 và 5: 25^2 = 5^4; 10^4 = 2^4 * 5^4; 4 = 2^2; mẫu số = 2^6 * 5^4. Ý 2 (0.25đ): Rút gọn biểu thức: (2^9 * 5^4) / (2^6 * 5^4) = 2^(9-6) = 2^3 = 8."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 11/10",
+            "11/10",
+            "x = 1.1",
+            "1.1"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: x = 3/10 + 4/5. Ý 2 (0.25đ): Quy đồng tính x = 3/10 + 8/10 = 11/10 (hoặc 1.1) và kết luận."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1/2",
+            "1/2",
+            "x = 0.5",
+            "0.5"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: (4/5)x = 9/10 - 1/2 = 9/10 - 5/10 = 4/10 = 2/5. Ý 2 (0.25đ): Tìm x: x = (2/5) : (4/5) = 2/4 = 1/2 (hoặc 0.5) và kết luận."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1; x = -1/2",
+            "x = 1 hoặc x = -1/2",
+            "{1; -1/2}",
+            "1 và -1/2",
+            "x = 1; x = -0.5"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp: TH1: x - 1/4 = 3/4; TH2: x - 1/4 = -3/4. Ý 2 (0.25đ): Giải TH1 ra x = 4/4 = 1; TH2 ra x = -2/4 = -1/2 (hoặc -0.5) và kết luận. LƯU Ý: Thiếu 1 trường hợp trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1; x = -2/3",
+            "x = 1 hoặc x = -2/3",
+            "{1; -2/3}",
+            "1 và -2/3"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp: TH1: 2x - 1/3 = 5/3; TH2: 2x - 1/3 = -5/3. Ý 2 (0.25đ): Giải TH1 ra 2x = 6/3 = 2 => x = 1; TH2 ra 2x = -4/3 => x = -2/3 và kết luận. LƯU Ý: Thiếu 1 trường hợp trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "góc C = 36°; góc HAB = 36°",
+            "C = 36; HAB = 36",
+            "36° và 36°",
+            "C = 36°",
+            "HAB = 36°"
+          ],
+          "description": "Ý 1 (0.5đ): Xét tam giác ABC vuông tại A có góc C = 90° - góc B = 90° - 54° = 36°. Ý 2 (0.5đ): Xét tam giác ABH vuông tại H có góc HAB = 90° - góc B = 90° - 54° = 36° (hoặc lập luận cùng phụ góc B)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "BAD = BDA = 63°",
+            "BAD = BDA",
+            "tam giác ABD cân tại B",
+            "góc BAD = góc BDA = 63°"
+          ],
+          "description": "Ý 1 (0.25đ): Tính góc HAC = 90° - góc HAB = 90° - 36° = 54° (hoặc góc HAC = góc B = 54°). Ý 2 (0.25đ): Vì AD là tia phân giác góc HAC nên góc HAD = góc DAC = 54° / 2 = 27°. Ý 3 (0.25đ): Tính góc BAD = góc HAB + góc HAD = 36° + 27° = 63°. Ý 4 (0.25đ): Tính góc BDA = 90° - góc HAD = 90° - 27° = 63° (hoặc góc ngoài BDA = góc C + góc DAC = 36° + 27° = 63°). Kết luận góc BAD = góc BDA (= 63°)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTNN = 2020 khi 4 <= x <= 2024",
+            "2020",
+            "min A = 2020",
+            "A nhỏ nhất bằng 2020"
+          ],
+          "description": "Ý 1 (0.25đ): Áp dụng BĐT |a| + |b| >= |a + b|: A = |2024 - x| + |x - 4| >= |2024 - x + x - 4| = |2020| = 2020. Ý 2 (0.25đ): Dấu bằng xảy ra khi (2024 - x)(x - 4) >= 0 <=> 4 <= x <= 2024. Kết luận GTNN của A là 2020."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": "5/6",
+          "2": "11",
+          "3": "7,15",
+          "4": "180^\\circ",
+          "5": "70^\\circ",
+          "6": "42^\\circ",
+          "7": "90^\\circ",
+          "8": "Tam giác tù",
+          "9": "65^\\circ",
+          "10": "30^\\circ"
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "11/24"
+          ],
+          "description": "Ý 1 (0.25đ): Quy đồng mẫu số chung 24: 10/24 + 7/24 - 6/24. Ý 2 (0.25đ): Thực hiện phép tính tử số: (10 + 7 - 6)/24 = 11/24."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "-6/11",
+            "-(6/11)",
+            "- 6/11"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt thừa số chung 6/11: 6/11 * [(-7/13) + (-6/13)]. Ý 2 (0.25đ): Tính trong ngoặc (-13/13) = -1, được kết quả 6/11 * (-1) = -6/11."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Ý 1 (0.25đ): Tính (-1/3)^3 * 27 = (-1/27) * 27 = -1; tính thương (3/5) : (3/10) = (3/5) * (10/3) = 2. Ý 2 (0.25đ): Thực hiện phép cộng: -1 + 2 = 1."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Ý 1 (0.25đ): Khai căn và tính giá trị tuyệt đối: \\sqrt{81/49} = 9/7; |-5/7| = 5/7. Ý 2 (0.25đ): Thực hiện phép tính: 9/7 - 5/7 + 3/7 = 7/7 = 1."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "3"
+          ],
+          "description": "Ý 1 (0.25đ): Tính biểu thức trong ngoặc: (1/2)^2 = 1/4; 9/4 + 1/4 = 10/4 = 5/2. Ý 2 (0.25đ): Thực hiện phép trừ: 11/2 - 5/2 = 6/2 = 3."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "40"
+          ],
+          "description": "Ý 1 (0.25đ): Phân tích ra thừa số nguyên tố 2, 3, 5: 6^3 = 2^3 * 3^3; 15^3 = 3^3 * 5^3; 25^2 = 5^4; mẫu số = 3^3 * 5^7. Ý 2 (0.25đ): Rút gọn biểu thức: (5^8 * 2^3 * 3^3) / (3^3 * 5^7) = 5^(8-7) * 2^3 = 5 * 8 = 40."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 17/12",
+            "17/12",
+            "1 5/12"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: x = 7/12 + 5/6. Ý 2 (0.25đ): Quy đồng tính x = 7/12 + 10/12 = 17/12 và kết luận."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3/5",
+            "3/5",
+            "x = 0.6",
+            "0.6",
+            "6/10"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: (5/6)x = 3/4 - 1/4 = 2/4 = 1/2. Ý 2 (0.25đ): Tìm x: x = (1/2) : (5/6) = (1/2) * (6/5) = 3/5 (hoặc 0.6) và kết luận."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3/5; x = -1/5",
+            "x = 3/5 hoặc x = -1/5",
+            "{3/5; -1/5}",
+            "3/5 và -1/5",
+            "x = 0.6; x = -0.2"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp: TH1: x - 1/5 = 2/5; TH2: x - 1/5 = -2/5. Ý 2 (0.25đ): Giải TH1 ra x = 3/5 (hoặc 0.6); TH2 ra x = -1/5 (hoặc -0.2) và kết luận. LƯU Ý: Thiếu 1 trường hợp trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 1; x = -2/3",
+            "x = 1 hoặc x = -2/3",
+            "{1; -2/3}",
+            "1 và -2/3"
+          ],
+          "description": "Ý 1 (0.25đ): Chia 2 trường hợp: TH1: 3x - 1/2 = 5/2; TH2: 3x - 1/2 = -5/2. Ý 2 (0.25đ): Giải TH1 ra 3x = 6/2 = 3 => x = 1; TH2 ra 3x = -4/2 = -2 => x = -2/3 và kết luận. LƯU Ý: Thiếu 1 trường hợp trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "góc C = 26°; góc HAB = 26°",
+            "C = 26; HAB = 26",
+            "26° và 26°",
+            "C = 26°",
+            "HAB = 26°"
+          ],
+          "description": "Ý 1 (0.5đ): Xét tam giác ABC vuông tại A có góc C = 90° - góc B = 90° - 64° = 26°. Ý 2 (0.5đ): Xét tam giác ABH vuông tại H có góc HAB = 90° - góc B = 90° - 64° = 26° (hoặc lập luận cùng phụ góc B)."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "BAD = BDA = 58°",
+            "BAD = BDA",
+            "tam giác ABD cân tại B",
+            "góc BAD = góc BDA = 58°"
+          ],
+          "description": "Ý 1 (0.25đ): Tính góc HAC = 90° - góc HAB = 90° - 26° = 64° (hoặc góc HAC = góc B = 64°). Ý 2 (0.25đ): Do AD là tia phân giác góc HAC nên góc HAD = góc DAC = 64° / 2 = 32°. Ý 3 (0.25đ): Tính góc BAD = góc HAB + góc HAD = 26° + 32° = 58°. Ý 4 (0.25đ): Tính góc BDA = 90° - góc HAD = 90° - 32° = 58° (hoặc góc ngoài BDA = góc C + góc DAC = 26° + 32° = 58°). Kết luận góc BAD = góc BDA (= 58°)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "GTNN = 2018 khi 5 <= x <= 2023",
+            "2018",
+            "min A = 2018",
+            "A nhỏ nhất bằng 2018"
+          ],
+          "description": "Ý 1 (0.25đ): Áp dụng BĐT |a| + |b| >= |a + b|: A = |2023 - x| + |x - 5| >= |2023 - x + x - 5| = |2018| = 2018. Ý 2 (0.25đ): Dấu bằng xảy ra khi (2023 - x)(x - 5) >= 0 <=> 5 <= x <= 2023. Kết luận GTNN của A là 2018."
+        }
+      }
+    }
+  }
+}

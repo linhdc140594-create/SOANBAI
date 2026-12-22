@@ -1,0 +1,636 @@
+{
+  "exam_info": {
+    "subject": "Toán 6",
+    "topic": "ĐỀ ÔN TẬP KIỂM TRA GIỮA HỌC KỲ 1 (ĐỀ SỐ 03)",
+    "period": "Tuần 08 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_08_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.14,
+        "x1": 20.86,
+        "y1": 5.76
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 5.85,
+        "x1": 20.86,
+        "y1": 6.47
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 6.56,
+        "x1": 20.86,
+        "y1": 7.18
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 7.28,
+        "x1": 20.86,
+        "y1": 7.9
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 7.99,
+        "x1": 20.86,
+        "y1": 8.61
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 8.7,
+        "x1": 20.86,
+        "y1": 9.32
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 9.41,
+        "x1": 20.86,
+        "y1": 10.03
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 10.13,
+        "x1": 20.86,
+        "y1": 10.75
+      },
+      "10": {
+        "x0": 18.43,
+        "y0": 10.84,
+        "x1": 21.23,
+        "y1": 11.46
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "36",
+          "2": "28",
+          "3": "3^7",
+          "4": "26",
+          "5": "3",
+          "6": "9",
+          "7": "13",
+          "8": "3",
+          "9": "48 m",
+          "10": "70 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "141"
+          ],
+          "description": "Ý 1 (0.25đ): Tính đúng giá trị các lũy thừa: 2^3 = 8, 3^2 = 9; viết lại biểu thức thành 145 - 8 * 5 + 9 * 4. Ý 2 (0.25đ): Thực hiện phép nhân rồi cộng trừ theo thứ tự từ trái qua phải: 145 - 40 + 36 = 105 + 36 = 141. CÁCH KHÁC: Tính gộp nhanh ra 145 - 40 + 36 = 141 vẫn cho trọn 0.5đ. LƯU Ý: Sai lũy thừa bước 1 nhưng bước sau thực hiện đúng thứ tự chỉ trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "300"
+          ],
+          "description": "Ý 1 (0.25đ): Nhóm hợp lý các số tròn trăm: (38 + 62) + (147 + 53). Ý 2 (0.25đ): Tính ra từng tổng trong ngoặc và kết quả cuối cùng: 100 + 200 = 300. CÁCH KHÁC: Nếu học sinh cộng tuần tự từ trái qua phải ra 300 mà không nhóm hợp lý: chỉ cho 0.25đ do đề bài yêu cầu 'hợp lý nếu có thể'."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "4000"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt thừa số chung 48 ra ngoài: 48 * (67 + 33) - 800. Ý 2 (0.25đ): Tính trong ngoặc và hoàn thành phép tính: 48 * 100 - 800 = 4800 - 800 = 4000. CÁCH KHÁC: Nếu nhân rời từng tích 3216 + 1584 - 800 = 4000 không dùng tính chất phân phối chỉ được 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "55"
+          ],
+          "description": "Ý 1 (0.25đ): Thực hiện phép tính trong ngoặc và lũy thừa: (25 - 7) = 18; 3^2 = 9; biểu thức thành 180 : 18 + 9 * 5. Ý 2 (0.25đ): Thực hiện nhân chia trước, cộng sau: 10 + 45 = 55. LƯU Ý: Làm tắt đúng vẫn cho trọn 0.5đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính trong ngoặc tròn trước rồi nâng lên lũy thừa: (18 - 15)^2 = 3^2 = 9; trong ngoặc vuông [45 - 9] = 36. Ý 2 (0.25đ): Thực hiện phép chia ngoài cùng: 180 : 36 = 5. LƯU Ý: Thứ tự ưu tiên đúng () -> [] -> ngoài ngoặc."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính ngoặc tròn và lũy thừa: (14 - 12)^3 = 2^3 = 8; tính ngoặc vuông: 32 + 8 = 40; tính ngoặc nhọn: 90 - 40 = 50. Ý 2 (0.25đ): Thực hiện phép chia ngoài cùng: 250 : 50 = 5. LƯU Ý: Thứ tự thực hiện () -> [] -> {}."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "8",
+            "x = 8",
+            "x=8"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế tìm 4x: 4x = 47 - 15 = 32. Ý 2 (0.25đ): Tìm x: x = 32 : 4 = 8. CÁCH KHÁC: Học sinh tính nhẩm x = (47 - 15) : 4 = 8 cho trọn 0.5đ. LƯU Ý: Thiếu kết luận 'Vậy x = 8' không trừ điểm."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "11",
+            "x = 11",
+            "x=11"
+          ],
+          "description": "Ý 1 (0.25đ): Tìm số trừ: 3(x + 4) = 85 - 40 = 45 => x + 4 = 45 : 3 = 15. Ý 2 (0.25đ): Tìm x: x = 15 - 4 = 11. CÁCH KHÁC: Nhân phân phối: 85 - 3x - 12 = 40 => 73 - 3x = 40 => 3x = 33 => x = 11: đúng hoàn toàn được 0.5đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế và tìm lũy thừa: 3 * 2^(x+1) = 36 + 12 = 48 => 2^(x+1) = 48 : 3 = 16 = 2^4. Ý 2 (0.25đ): Cho hai số mũ bằng nhau: x + 1 = 4 => x = 3. CÁCH KHÁC: 3 * 2^x * 2 - 12 = 36 => 6 * 2^x = 48 => 2^x = 8 = 2^3 => x = 3: được 0.5đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "12",
+            "x = 12",
+            "x=12"
+          ],
+          "description": "Ý 1 (0.25đ): Lập luận theo đề bài: Vì 24 chia hết cho x, 36 chia hết cho x và x lớn nhất nên x = ƯCLN(24, 36). Ý 2 (0.25đ): Phân tích ra thừa số nguyên tố: 24 = 2^3 * 3, 36 = 2^2 * 3^2 => ƯCLN(24, 36) = 2^2 * 3 = 12. Vậy x = 12. CÁCH KHÁC: Liệt kê Ư(24) và Ư(36), tìm ƯC rồi chọn số lớn nhất vẫn được trọn 0.5đ."
+        },
+        "câu_13a": {
+          "max_score": 0.75,
+          "results": [
+            "Chu vi: 46 m, Diện tích: 120 m^2",
+            "P = 46 m, S = 120 m^2",
+            "46 m và 120 m^2",
+            "46 và 120",
+            "Chu vi: 46m",
+            "Diện tích: 120m^2",
+            "46 m",
+            "120 m^2"
+          ],
+          "description": "Ý 1 (0.375đ): Tính đúng chu vi mảnh vườn: (15 + 8) * 2 = 46 (m). Ý 2 (0.375đ): Tính đúng diện tích mảnh vườn: 15 * 8 = 120 (m^2). LƯU Ý TRỪ ĐIỂM: Sai hoặc thiếu toàn bộ đơn vị đo ở cả hai ý trừ 0.25đ một lần cho cả câu."
+        },
+        "câu_13b": {
+          "max_score": 0.75,
+          "results": [
+            "5280000",
+            "5.280.000 đồng",
+            "5 280 000 đồng",
+            "5.280.000",
+            "5280000 đồng"
+          ],
+          "description": "Ý 1 (0.375đ): Tính chiều dài hàng rào lưới thép (trừ đi phần cổng): 46 - 2 = 44 (m). Ý 2 (0.375đ): Tính số tiền làm hàng rào: 44 * 120000 = 5.280.000 (đồng). CÁCH KHÁC: Làm gộp một phép tính (46 - 2) * 120000 = 5.280.000 đồng vẫn được trọn 0.75đ. LƯU Ý: Nếu không trừ cổng mà lấy 46 * 120.000 = 5.520.000 đồng thì chỉ cho tối đa 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "A chia hết cho 4",
+            "đpcm"
+          ],
+          "description": "Ý 1 (0.25đ): Xác định tổng A có (21 - 0) + 1 = 22 số hạng. Do 22 chia hết cho 2 nên chia tổng thành 11 cặp nhóm. Ý 2 (0.25đ): Nhóm 2 số hạng liên tiếp và đặt nhân tử chung: A = (1 + 3) + 3^2(1 + 3) + 3^4(1 + 3) + ... + 3^20(1 + 3). Ý 3 (0.25đ): Biến đổi thành dạng tích: A = 4 + 3^2 * 4 + ... + 3^20 * 4 = 4 * (1 + 3^2 + 3^4 + ... + 3^20). Ý 4 (0.25đ): Lập luận vì 4 chia hết cho 4 và (1 + 3^2 + ... + 3^20) là số tự nhiên nên A chia hết cho 4 (đpcm)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "44",
+          "2": "24",
+          "3": "2^9",
+          "4": "24",
+          "5": "4",
+          "6": "7",
+          "7": "17",
+          "8": "6",
+          "9": "60 m",
+          "10": "90 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "139"
+          ],
+          "description": "Ý 1 (0.25đ): Tính đúng giá trị các lũy thừa: 2^4 = 16, 4^2 = 16; viết lại biểu thức thành 155 - 16 * 3 + 16 * 2. Ý 2 (0.25đ): Thực hiện phép tính nhân rồi cộng trừ: 155 - 48 + 32 = 107 + 32 = 139. CÁCH KHÁC: Nhóm 16 * 3 - 16 * 2 = 16(3 - 2) = 16, rồi lấy 155 - 16 = 139 cho trọn 0.5đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "300"
+          ],
+          "description": "Ý 1 (0.25đ): Nhóm hợp lý: (46 + 54) + (138 + 62). Ý 2 (0.25đ): Tính từng tổng và kết quả: 100 + 200 = 300. CÁCH KHÁC: Cộng từ trái qua phải không tính nhanh được 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "5000"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt thừa số chung 56: 56 * (72 + 28) - 600. Ý 2 (0.25đ): Tính ra: 56 * 100 - 600 = 5600 - 600 = 5000. CÁCH KHÁC: Nhân trực tiếp từng số hạng chỉ được 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "58"
+          ],
+          "description": "Ý 1 (0.25đ): Tính ngoặc và lũy thừa: (24 - 8) = 16; 4^2 = 16; viết lại: 160 : 16 + 16 * 3. Ý 2 (0.25đ): Thực hiện phép chia và nhân trước: 10 + 48 = 58."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính ngoặc tròn và lũy thừa: (19 - 15)^2 = 4^2 = 16; tính ngoặc vuông: 58 - 16 = 42. Ý 2 (0.25đ): Chia: 210 : 42 = 5."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính ngoặc tròn: (15 - 13)^3 = 2^3 = 8; tính ngoặc vuông: 32 + 8 = 40; tính ngoặc nhọn: 100 - 40 = 60. Ý 2 (0.25đ): Chia ngoài cùng: 300 : 60 = 5."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            "x = 7",
+            "x=7"
+          ],
+          "description": "Ý 1 (0.25đ): Tìm 5x: 5x = 53 - 18 = 35. Ý 2 (0.25đ): Tìm x: x = 35 : 5 = 7."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "9",
+            "x = 9",
+            "x=9"
+          ],
+          "description": "Ý 1 (0.25đ): Tìm biểu thức chứa x: 4(x + 3) = 95 - 47 = 48 => x + 3 = 48 : 4 = 12. Ý 2 (0.25đ): Tìm x: x = 12 - 3 = 9."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            "x = 2",
+            "x=2"
+          ],
+          "description": "Ý 1 (0.25đ): Tìm lũy thừa: 2 * 3^(x+1) = 39 + 15 = 54 => 3^(x+1) = 54 : 2 = 27 = 3^3. Ý 2 (0.25đ): Cho hai số mũ bằng nhau: x + 1 = 3 => x = 2."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "15",
+            "x = 15",
+            "x=15"
+          ],
+          "description": "Ý 1 (0.25đ): Lập luận: 30 chia hết cho x, 45 chia hết cho x và x lớn nhất => x = ƯCLN(30, 45). Ý 2 (0.25đ): Phân tích ra thừa số nguyên tố: 30 = 2 * 3 * 5; 45 = 3^2 * 5 => ƯCLN(30, 45) = 3 * 5 = 15. Vậy x = 15."
+        },
+        "câu_13a": {
+          "max_score": 0.75,
+          "results": [
+            "Chu vi: 50 m, Diện tích: 144 m^2",
+            "P = 50 m, S = 144 m^2",
+            "50 m và 144 m^2",
+            "50 và 144",
+            "Chu vi: 50m",
+            "Diện tích: 144m^2",
+            "50 m",
+            "144 m^2"
+          ],
+          "description": "Ý 1 (0.375đ): Tính chu vi: (16 + 9) * 2 = 50 (m). Ý 2 (0.375đ): Tính diện tích: 16 * 9 = 144 (m^2). LƯU Ý TRỪ ĐIỂM: Sai/thiếu đơn vị đo trừ 0.25đ một lần."
+        },
+        "câu_13b": {
+          "max_score": 0.75,
+          "results": [
+            "7200000",
+            "7.200.000 đồng",
+            "7 200 000 đồng",
+            "7.200.000",
+            "7200000 đồng"
+          ],
+          "description": "Ý 1 (0.375đ): Chiều dài hàng rào: 50 - 2 = 48 (m). Ý 2 (0.375đ): Chi phí làm hàng rào: 48 * 150000 = 7.200.000 (đồng). CÁCH KHÁC: Gộp (50 - 2) * 150000 = 7.200.000 đồng được trọn 0.75đ."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "B chia hết cho 5",
+            "đpcm"
+          ],
+          "description": "Ý 1 (0.25đ): Tổng B có 22 số hạng, nhóm 2 số hạng liên tiếp thành 11 cặp. Ý 2 (0.25đ): B = (1 + 4) + 4^2(1 + 4) + 4^4(1 + 4) + ... + 4^20(1 + 4). Ý 3 (0.25đ): B = 5 * (1 + 4^2 + 4^4 + ... + 4^20). Ý 4 (0.25đ): Vì 5 chia hết cho 5 nên B chia hết cho 5 (đpcm)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "49",
+          "2": "29",
+          "3": "5^7",
+          "4": "38",
+          "5": "2",
+          "6": "9",
+          "7": "19",
+          "8": "6",
+          "9": "56 m",
+          "10": "64 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "186"
+          ],
+          "description": "Ý 1 (0.25đ): Tính đúng lũy thừa: 3^3 = 27, 5^2 = 25; viết lại biểu thức: 165 - 27 * 2 + 25 * 3. Ý 2 (0.25đ): Nhân rồi cộng trừ: 165 - 54 + 75 = 111 + 75 = 186."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "300"
+          ],
+          "description": "Ý 1 (0.25đ): Nhóm hợp lý: (29 + 71) + (154 + 46). Ý 2 (0.25đ): Tính từng tổng và kết quả: 100 + 200 = 300. CÁCH KHÁC: Cộng từ trái sang phải không tính nhanh được 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "6000"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt thừa số chung 64: 64 * (75 + 25) - 400. Ý 2 (0.25đ): Tính ra: 64 * 100 - 400 = 6400 - 400 = 6000."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "60"
+          ],
+          "description": "Ý 1 (0.25đ): Tính ngoặc và lũy thừa: (27 - 6) = 21; 5^2 = 25; viết lại: 210 : 21 + 25 * 2. Ý 2 (0.25đ): Nhân chia trước cộng sau: 10 + 50 = 60."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính trong ngoặc: (21 - 16)^2 = 5^2 = 25; ngoặc vuông: 69 - 25 = 44. Ý 2 (0.25đ): Phép chia: 220 : 44 = 5."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính ngoặc tròn: (16 - 14)^3 = 2^3 = 8; ngoặc vuông: 32 + 8 = 40; ngoặc nhọn: 110 - 40 = 70. Ý 2 (0.25đ): Phép chia: 350 : 70 = 5."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            "x = 7",
+            "x=7"
+          ],
+          "description": "Ý 1 (0.25đ): Tìm 6x: 6x = 56 - 14 = 42. Ý 2 (0.25đ): Tìm x: x = 42 : 6 = 7."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            "x = 7",
+            "x=7"
+          ],
+          "description": "Ý 1 (0.25đ): Tìm biểu thức chứa x: 5(x + 2) = 90 - 45 = 45 => x + 2 = 45 : 5 = 9. Ý 2 (0.25đ): Tìm x: x = 9 - 2 = 7."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            "x = 2",
+            "x=2"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: 4 * 2^(x+2) = 46 + 18 = 64 => 2^(x+2) = 64 : 4 = 16 = 2^4. Ý 2 (0.25đ): So sánh số mũ: x + 2 = 4 => x = 2."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "14",
+            "x = 14",
+            "x=14"
+          ],
+          "description": "Ý 1 (0.25đ): Lập luận: 28 chia hết cho x, 42 chia hết cho x và x lớn nhất => x = ƯCLN(28, 42). Ý 2 (0.25đ): Phân tích: 28 = 2^2 * 7; 42 = 2 * 3 * 7 => ƯCLN(28, 42) = 2 * 7 = 14. Vậy x = 14."
+        },
+        "câu_13a": {
+          "max_score": 0.75,
+          "results": [
+            "Chu vi: 56 m, Diện tích: 180 m^2",
+            "P = 56 m, S = 180 m^2",
+            "56 m và 180 m^2",
+            "56 và 180",
+            "Chu vi: 56m",
+            "Diện tích: 180m^2",
+            "56 m",
+            "180 m^2"
+          ],
+          "description": "Ý 1 (0.375đ): Chu vi mảnh vườn: (18 + 10) * 2 = 56 (m). Ý 2 (0.375đ): Diện tích mảnh vườn: 18 * 10 = 180 (m^2). LƯU Ý TRỪ ĐIỂM: Sai hoặc thiếu đơn vị đo ở cả hai ý trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 0.75,
+          "results": [
+            "7560000",
+            "7.560.000 đồng",
+            "7 560 000 đồng",
+            "7.560.000",
+            "7560000 đồng"
+          ],
+          "description": "Ý 1 (0.375đ): Chiều dài hàng rào lưới thép: 56 - 2 = 54 (m). Ý 2 (0.375đ): Chi phí làm hàng rào: 54 * 140000 = 7.560.000 (đồng). CÁCH KHÁC: Gộp (56 - 2) * 140000 = 7.560.000 đồng được 0.75đ."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "C chia hết cho 6",
+            "đpcm"
+          ],
+          "description": "Ý 1 (0.25đ): Tổng C có 22 số hạng, nhóm 2 số hạng liên tiếp thành 11 cặp. Ý 2 (0.25đ): C = (1 + 5) + 5^2(1 + 5) + 5^4(1 + 5) + ... + 5^20(1 + 5). Ý 3 (0.25đ): C = 6 * (1 + 5^2 + 5^4 + ... + 5^20). Ý 4 (0.25đ): Vì 6 chia hết cho 6 nên C chia hết cho 6 (đpcm)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "55",
+          "2": "27",
+          "3": "7^7",
+          "4": "40",
+          "5": "1",
+          "6": "9",
+          "7": "23",
+          "8": "4",
+          "9": "64 m",
+          "10": "126 cm^2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "192"
+          ],
+          "description": "Ý 1 (0.25đ): Tính đúng lũy thừa: 2^5 = 32, 3^3 = 27; viết lại biểu thức: 175 - 32 * 2 + 27 * 3. Ý 2 (0.25đ): Nhân rồi cộng trừ: 175 - 64 + 81 = 111 + 81 = 192."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "300"
+          ],
+          "description": "Ý 1 (0.25đ): Nhóm hợp lý: (37 + 63) + (165 + 35). Ý 2 (0.25đ): Tính từng tổng và kết quả: 100 + 200 = 300. CÁCH KHÁC: Cộng từ trái qua phải không tính nhanh được 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "7000"
+          ],
+          "description": "Ý 1 (0.25đ): Đặt thừa số chung 72: 72 * (81 + 19) - 200. Ý 2 (0.25đ): Tính ra: 72 * 100 - 200 = 7200 - 200 = 7000."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "82"
+          ],
+          "description": "Ý 1 (0.25đ): Tính ngoặc và lũy thừa: (29 - 5) = 24; 6^2 = 36; viết lại: 240 : 24 + 36 * 2. Ý 2 (0.25đ): Nhân chia trước cộng sau: 10 + 72 = 82."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính trong ngoặc: (23 - 17)^2 = 6^2 = 36; ngoặc vuông: 84 - 36 = 48. Ý 2 (0.25đ): Phép chia: 240 : 48 = 5."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Ý 1 (0.25đ): Tính ngoặc tròn: (17 - 15)^3 = 2^3 = 8; ngoặc vuông: 32 + 8 = 40; ngoặc nhọn: 120 - 40 = 80. Ý 2 (0.25đ): Phép chia: 400 : 80 = 5."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            "x = 7",
+            "x=7"
+          ],
+          "description": "Ý 1 (0.25đ): Tìm 7x: 7x = 65 - 16 = 49. Ý 2 (0.25đ): Tìm x: x = 49 : 7 = 7."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            "x = 7",
+            "x=7"
+          ],
+          "description": "Ý 1 (0.25đ): Tìm biểu thức chứa x: 6(x + 1) = 100 - 52 = 48 => x + 1 = 48 : 6 = 8. Ý 2 (0.25đ): Tìm x: x = 8 - 1 = 7."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "3",
+            "x = 3",
+            "x=3"
+          ],
+          "description": "Ý 1 (0.25đ): Chuyển vế: 5 * 3^(x-1) = 60 - 15 = 45 => 3^(x-1) = 45 : 5 = 9 = 3^2. Ý 2 (0.25đ): So sánh số mũ: x - 1 = 2 => x = 3."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "16",
+            "x = 16",
+            "x=16"
+          ],
+          "description": "Ý 1 (0.25đ): Lập luận: 32 chia hết cho x, 48 chia hết cho x và x lớn nhất => x = ƯCLN(32, 48). Ý 2 (0.25đ): Phân tích: 32 = 2^5; 48 = 2^4 * 3 => ƯCLN(32, 48) = 2^4 = 16. Vậy x = 16."
+        },
+        "câu_13a": {
+          "max_score": 0.75,
+          "results": [
+            "Chu vi: 62 m, Diện tích: 220 m^2",
+            "P = 62 m, S = 220 m^2",
+            "62 m và 220 m^2",
+            "62 và 220",
+            "Chu vi: 62m",
+            "Diện tích: 220m^2",
+            "62 m",
+            "220 m^2"
+          ],
+          "description": "Ý 1 (0.375đ): Chu vi mảnh vườn: (20 + 11) * 2 = 62 (m). Ý 2 (0.375đ): Diện tích mảnh vườn: 20 * 11 = 220 (m^2). LƯU Ý TRỪ ĐIỂM: Sai hoặc thiếu đơn vị đo ở cả hai ý trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 0.75,
+          "results": [
+            "7800000",
+            "7.800.000 đồng",
+            "7 800 000 đồng",
+            "7.800.000",
+            "7800000 đồng"
+          ],
+          "description": "Ý 1 (0.375đ): Chiều dài hàng rào lưới thép: 62 - 2 = 60 (m). Ý 2 (0.375đ): Chi phí làm hàng rào: 60 * 130000 = 7.800.000 (đồng). CÁCH KHÁC: Gộp (62 - 2) * 130000 = 7.800.000 đồng được 0.75đ."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "D chia hết cho 3",
+            "đpcm"
+          ],
+          "description": "Ý 1 (0.25đ): Tổng D có 24 số hạng, nhóm 2 số hạng liên tiếp thành 12 cặp. Ý 2 (0.25đ): D = (1 + 2) + 2^2(1 + 2) + 2^4(1 + 2) + ... + 2^22(1 + 2). Ý 3 (0.25đ): D = 3 * (1 + 2^2 + 2^4 + ... + 2^22). Ý 4 (0.25đ): Vì 3 chia hết cho 3 nên D chia hết cho 3 (đpcm)."
+        }
+      }
+    }
+  }
+}

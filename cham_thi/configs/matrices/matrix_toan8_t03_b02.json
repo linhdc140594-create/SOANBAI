@@ -1,0 +1,268 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "Ôn tập Chương 1 - Đa thức",
+    "period": "Tuần 03 - Buổi 02",
+    "template_file": "8_Phieu_Kiem_Tra_Tuan_03_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [595.28, 841.89],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [18.0, 101.0, 120.0, 141.0],
+      "fontsize": 24,
+      "color": [0.85, 0.0, 0.0],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [128.0, 101.0, 573.0, 141.0],
+      "fontsize": 9.5,
+      "color": [0.0, 0.18, 0.65],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "C",
+          "3": "A",
+          "4": "D",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.75,
+          "result": "5x^2y + 2xy + 3",
+          "description": "Tính tổng C = A + B = 5x^2y + 2xy + 3"
+        },
+        "câu_1b": {
+          "max_score": 0.75,
+          "result": "x^2y - 4xy^2 + 8xy - 5",
+          "description": "Tính hiệu D = A - B = x^2y - 4xy^2 + 8xy - 5"
+        },
+        "câu_1c": {
+          "max_score": 0.5,
+          "result": "3",
+          "description": "Bậc của đa thức C là 3 (hạng tử 5x^2y có bậc 2 + 1 = 3)"
+        },
+        "câu_1d": {
+          "max_score": 0.5,
+          "result": "-4",
+          "description": "Thay x = 1, y = -1 vào C ta được giá trị -4"
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "result": "4",
+          "description": "Rút gọn M = 4 là hằng số, chứng tỏ không phụ thuộc vào giá trị biến x"
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "result": "2",
+          "description": "Khai triển và rút gọn: 13x - 1 = 25 => x = 2"
+        },
+        "câu_3a1": {
+          "max_score": 0.75,
+          "result": "6x^2 + 11x + 4",
+          "description": "Diện tích mảnh vườn ban đầu: (3x + 4)(2x + 1) = 6x^2 + 11x + 4 (m^2)"
+        },
+        "câu_3a2": {
+          "max_score": 0.75,
+          "result": "6x^2 + x - 2",
+          "description": "Kích thước bên trong: (3x + 2) và (2x - 1). Diện tích: 6x^2 + x - 2 (m^2)"
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "result": "28",
+          "description": "T = x^3 + y^3 = (x + y)^3 - 3xy(x + y) = 4^3 - 3*3*4 = 28"
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "A",
+          "3": "D",
+          "4": "A",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.75,
+          "result": "7x^2y + 2xy + 3",
+          "description": "Tính tổng C = A + B = 7x^2y + 2xy + 3"
+        },
+        "câu_1b": {
+          "max_score": 0.75,
+          "result": "x^2y - 6xy^2 + 6xy - 7",
+          "description": "Tính hiệu D = A - B = x^2y - 6xy^2 + 6xy - 7"
+        },
+        "câu_1c": {
+          "max_score": 0.5,
+          "result": "3",
+          "description": "Bậc của đa thức C là 3"
+        },
+        "câu_1d": {
+          "max_score": 0.5,
+          "result": "-6",
+          "description": "Thay x = 1, y = -1 vào C ta được giá trị -6"
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "result": "3",
+          "description": "Rút gọn N = 3 là hằng số, chứng tỏ không phụ thuộc vào biến x"
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "result": "3",
+          "description": "Khai triển: 7x - 2 = 19 => x = 3"
+        },
+        "câu_3a1": {
+          "max_score": 0.75,
+          "result": "8x^2 + 18x + 9",
+          "description": "Diện tích ban đầu: (4x + 3)(2x + 3) = 8x^2 + 18x + 9 (m^2)"
+        },
+        "câu_3a2": {
+          "max_score": 0.75,
+          "result": "8x^2 + 6x + 1",
+          "description": "Kích thước bên trong: (4x + 1) và (2x + 1). Diện tích: 8x^2 + 6x + 1 (m^2)"
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "result": "65",
+          "description": "M = x^3 + y^3 = (x + y)^3 - 3xy(x + y) = 5^3 - 3*4*5 = 65"
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "A",
+          "3": "A",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.75,
+          "result": "7x^2y + 2xy + 2",
+          "description": "Tính tổng C = A + B = 7x^2y + 2xy + 2"
+        },
+        "câu_1b": {
+          "max_score": 0.75,
+          "result": "3x^2y - 6xy^2 + 10xy - 8",
+          "description": "Tính hiệu D = A - B = 3x^2y - 6xy^2 + 10xy - 8"
+        },
+        "câu_1c": {
+          "max_score": 0.5,
+          "result": "3",
+          "description": "Bậc của đa thức C là 3"
+        },
+        "câu_1d": {
+          "max_score": 0.5,
+          "result": "-7",
+          "description": "Thay x = 1, y = -1 vào C ta được giá trị -7"
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "result": "2",
+          "description": "Rút gọn P = 2 là hằng số, chứng tỏ không phụ thuộc vào biến x"
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "result": "5",
+          "description": "Khai triển: 5x - 2 = 23 => x = 5"
+        },
+        "câu_3a1": {
+          "max_score": 0.75,
+          "result": "6x^2 + 16x + 10",
+          "description": "Diện tích ban đầu: (3x + 5)(2x + 2) = 6x^2 + 16x + 10 (m^2)"
+        },
+        "câu_3a2": {
+          "max_score": 0.75,
+          "result": "6x^2 + 6x",
+          "description": "Kích thước bên trong: (3x + 3) và 2x. Diện tích: (3x + 3)(2x) = 6x^2 + 6x (m^2)"
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "result": "126",
+          "description": "T = x^3 + y^3 = (x + y)^3 - 3xy(x + y) = 6^3 - 3*5*6 = 126"
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "A",
+          "3": "B",
+          "4": "A",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 0.75,
+          "result": "8x^2y + xy + 5",
+          "description": "Tính tổng C = A + B = 8x^2y + xy + 5"
+        },
+        "câu_1b": {
+          "max_score": 0.75,
+          "result": "2x^2y - 8xy^2 + 5xy - 7",
+          "description": "Tính hiệu D = A - B = 2x^2y - 8xy^2 + 5xy - 7"
+        },
+        "câu_1c": {
+          "max_score": 0.5,
+          "result": "3",
+          "description": "Bậc của đa thức C là 3"
+        },
+        "câu_1d": {
+          "max_score": 0.5,
+          "result": "-4",
+          "description": "Thay x = 1, y = -1 vào C ta được giá trị -4"
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "result": "7",
+          "description": "Rút gọn N = 7 là hằng số, chứng tỏ không phụ thuộc vào biến x"
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "result": "16/5",
+          "description": "Khai triển: 10x - 3 = 29 => x = 32/10 = 16/5 (hoặc 3.2)"
+        },
+        "câu_3a1": {
+          "max_score": 0.75,
+          "result": "8x^2 + 26x + 20",
+          "description": "Diện tích ban đầu: (4x + 5)(2x + 4) = 8x^2 + 26x + 20 (m^2)"
+        },
+        "câu_3a2": {
+          "max_score": 0.75,
+          "result": "8x^2 + 14x + 6",
+          "description": "Kích thước bên trong: (4x + 3) và (2x + 2). Diện tích: 8x^2 + 14x + 6 (m^2)"
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "result": "72",
+          "description": "M = x^3 + y^3 = (x + y)^3 - 3xy(x + y) = 6^3 - 3*8*6 = 72"
+        }
+      }
+    }
+  }
+}

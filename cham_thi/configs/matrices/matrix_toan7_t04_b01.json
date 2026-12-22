@@ -1,0 +1,467 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "SỐ THẬP PHÂN HỮU HẠN VÀ VÔ HẠN TUẦN HOÀN",
+    "period": "Tuần 04 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_04_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "B",
+          "4": "A",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "1/4",
+            "0.25"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân thành phân số, quy đồng mẫu số rồi thực hiện phép tính. Đáp số: 1/4.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,45 = 9/20.\n- Ý 2 (0.25đ): Thực hiện đúng phép cộng trừ phân số: 9/20 + 11/20 - 15/20 = 5/20.\n- Ý 3 (0.125đ): Rút gọn và ra kết quả cuối cùng đúng: 1/4.\n*Lưu ý: HS có thể tính 0.45 + 0.55 - 0.75 = 0.25 vẫn cho điểm tối đa."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "1"
+          ],
+          "description": "Phương pháp: Áp dụng tính chất phân phối của phép nhân đối với phép cộng, chuyển số thập phân tuần hoàn sang phân số. Đáp số: 1.\nBiểu điểm:\n- Ý 1 (0.25đ): Áp dụng tính chất phân phối: (7/12 + 5/12) * 1,(3) - 1/3.\n- Ý 2 (0.25đ): Chuyển đúng 1,(3) = 4/3 và tính được trong ngoặc là 1.\n- Ý 3 (0.125đ): Thực hiện phép tính cuối cùng 1 * 4/3 - 1/3 = 1 và ra kết quả đúng."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "0"
+          ],
+          "description": "Phương pháp: Chuyển các số thập phân sang phân số, ưu tiên tính trong ngoặc trước. Đáp số: 0.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(7) = 7/9 và 0,25 = 1/4.\n- Ý 2 (0.25đ): Tính đúng kết quả của hai nhóm: 7/9 + 2/9 = 1 và 1/4 + 3/4 = 1.\n- Ý 3 (0.125đ): Thực hiện phép trừ cuối cùng 1 - 1 = 0."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "10/7"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân sang phân số, thực hiện phép tính theo đúng thứ tự ưu tiên (ngoặc tròn -> ngoặc vuông -> phép chia). Đáp số: 10/7.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,75 = 3/4, 0,(3) = 1/3 và tính đúng ngoặc tròn (1/2 - 1/3) = 1/6.\n- Ý 2 (0.25đ): Tính đúng ngoặc vuông [3/4 - 1/6] = 7/12.\n- Ý 3 (0.125đ): Thực hiện phép chia 5/6 : 7/12 = 10/7 và ra kết quả đúng."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "5/4",
+            "1.25"
+          ],
+          "description": "Phương pháp: Chuyển vế, đổi dấu và tính toán. Đáp số: x = 5/4.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển vế đúng: x = 1/2 + 0,75.\n- Ý 2 (0.25đ): Chuyển 0,75 = 3/4 và thực hiện phép cộng đúng.\n- Ý 3 (0.125đ): Tìm ra kết quả cuối cùng x = 5/4.\n*Lưu ý lỗi sai: Chuyển vế không đổi dấu."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "1"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, chuyển vế rồi tìm x. Đáp số: x = 1.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(6) = 6/9 = 2/3.\n- Ý 2 (0.25đ): Chuyển vế và tính đúng (2/3)x = 4/3 - 2/3 = 2/3.\n- Ý 3 (0.125đ): Tìm ra kết quả cuối cùng x = 1."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "1"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, tìm số trừ (x - 1/3), sau đó tìm x. Đáp số: x = 1.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 1,(2) = 11/9 và tìm được (x - 1/3) = 11/9 - 5/9 = 6/9 = 2/3.\n- Ý 2 (0.25đ): Tìm x từ x - 1/3 = 2/3 => x = 2/3 + 1/3.\n- Ý 3 (0.125đ): Ra kết quả cuối cùng x = 1.\n*Lưu ý lỗi sai: Phá ngoặc không đổi dấu."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "1",
+            "-1",
+            "±1",
+            "1; -1",
+            "-1; 1"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, tìm x², sau đó tìm x. Đáp số: x = 1 hoặc x = -1.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(3) = 1/3 và tìm được (1/3)x² = 1/4 + 1/12 = 1/3.\n- Ý 2 (0.25đ): Tìm được x² = 1.\n- Ý 3 (0.125đ): Tìm đủ 2 nghiệm x = 1 và x = -1.\n*Lưu ý lỗi sai: Thiếu nghiệm x = -1. Nếu chỉ có x=1 thì trừ 0.125đ."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            165000,
+            "165000",
+            "165.000",
+            "165 000",
+            "165000 đồng",
+            "165.000 đồng",
+            "165.000 đ",
+            "165000đ"
+          ],
+          "description": "Phương pháp: Áp dụng quy tắc làm tròn số đến hàng nghìn. Đáp số: 165 000 đồng.\nBiểu điểm:\n- Ý 1 (0.5đ): Xác định đúng chữ số hàng làm tròn (hàng nghìn, là số 4) và chữ số để xét (hàng trăm, là số 8).\n- Ý 2 (0.5đ): Áp dụng đúng quy tắc: vì 8 ≥ 5 nên tăng chữ số hàng nghìn lên 1 đơn vị.\n- Ý 3 (0.25đ): Viết đúng kết quả làm tròn và có đơn vị: 165 000 đồng.\n*Lưu ý lỗi sai: Làm tròn sai hàng hoặc áp dụng sai quy tắc."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            17000,
+            "17000",
+            "17.000",
+            "17 000",
+            "17000 đồng",
+            "17.000 đồng",
+            "17.000 đ",
+            "17000đ"
+          ],
+          "description": "Phương pháp: Tính số tiền sau khi giảm 10%, làm tròn kết quả, sau đó so sánh và tính số tiền tiết kiệm được. Đáp số: Tiết kiệm 17 000 đồng.\nBiểu điểm:\n- Ý 1 (0.5đ): Tính đúng số tiền phải trả qua ví điện tử trước khi làm tròn: 164800 * (1 - 0.1) = 148320 đồng.\n- Ý 2 (0.25đ): Làm tròn đúng số tiền này đến hàng nghìn: 148 000 đồng (vì chữ số hàng trăm là 3 < 5).\n- Ý 3 (0.25đ): Tính đúng số tiền tiết kiệm được: 165000 - 148000 = 17000 đồng.\n- Ý 4 (0.25đ): Có kết luận nên chọn cách thanh toán nào và tiết kiệm được bao nhiêu."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "C",
+          "3": "B",
+          "4": "C",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "1/2",
+            "0.5"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân thành phân số, quy đồng mẫu số rồi thực hiện phép tính. Đáp số: 1/2.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,35 = 7/20.\n- Ý 2 (0.25đ): Thực hiện đúng phép cộng trừ phân số: 7/20 + 13/20 - 10/20 = 10/20.\n- Ý 3 (0.125đ): Rút gọn và ra kết quả cuối cùng đúng: 1/2.\n*Lưu ý: HS có thể tính 0.35 + 0.65 - 0.5 = 0.5 vẫn cho điểm tối đa."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "1"
+          ],
+          "description": "Phương pháp: Áp dụng tính chất phân phối của phép nhân đối với phép cộng, chuyển số thập phân tuần hoàn sang phân số. Đáp số: 1.\nBiểu điểm:\n- Ý 1 (0.25đ): Áp dụng tính chất phân phối: (8/15 + 7/15) * 1,(6) - 2/3.\n- Ý 2 (0.25đ): Chuyển đúng 1,(6) = 5/3 và tính được trong ngoặc là 1.\n- Ý 3 (0.125đ): Thực hiện phép tính cuối cùng 1 * 5/3 - 2/3 = 1 và ra kết quả đúng."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "0"
+          ],
+          "description": "Phương pháp: Chuyển các số thập phân sang phân số, ưu tiên tính trong ngoặc trước. Đáp số: 0.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(8) = 8/9 và 0,4 = 2/5.\n- Ý 2 (0.25đ): Tính đúng kết quả của hai nhóm: 8/9 + 1/9 = 1 và 2/5 + 3/5 = 1.\n- Ý 3 (0.125đ): Thực hiện phép trừ cuối cùng 1 - 1 = 0."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "21/10",
+            "2.1"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân sang phân số, thực hiện phép tính theo đúng thứ tự ưu tiên (ngoặc tròn -> ngoặc vuông -> phép chia). Đáp số: 21/10.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,5 = 1/2, 0,(1) = 1/9 và tính đúng ngoặc tròn (1/3 - 1/9) = 2/9.\n- Ý 2 (0.25đ): Tính đúng ngoặc vuông [1/2 - 2/9] = 5/18.\n- Ý 3 (0.125đ): Thực hiện phép chia 7/12 : 5/18 = 21/10 và ra kết quả đúng."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "1"
+          ],
+          "description": "Phương pháp: Chuyển vế, đổi dấu và tính toán. Đáp số: x = 1.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển vế đúng: x = 3/4 + 0,25.\n- Ý 2 (0.25đ): Chuyển 0,25 = 1/4 và thực hiện phép cộng đúng.\n- Ý 3 (0.125đ): Tìm ra kết quả cuối cùng x = 1.\n*Lưu ý lỗi sai: Chuyển vế không đổi dấu."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "1"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, chuyển vế rồi tìm x. Đáp số: x = 1.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(3) = 1/3.\n- Ý 2 (0.25đ): Chuyển vế và tính đúng (3/4)x = 13/12 - 1/3 = 9/12 = 3/4.\n- Ý 3 (0.125đ): Tìm ra kết quả cuối cùng x = 1."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "4/3"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, tìm số trừ (x - 2/3), sau đó tìm x. Đáp số: x = 4/3.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 1,(4) = 13/9 và tìm được (x - 2/3) = 13/9 - 7/9 = 6/9 = 2/3.\n- Ý 2 (0.25đ): Tìm x từ x - 2/3 = 2/3 => x = 2/3 + 2/3.\n- Ý 3 (0.125đ): Ra kết quả cuối cùng x = 4/3.\n*Lưu ý lỗi sai: Phá ngoặc không đổi dấu."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "1",
+            "-1",
+            "±1",
+            "1; -1",
+            "-1; 1"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, tìm x², sau đó tìm x. Đáp số: x = 1 hoặc x = -1.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(6) = 2/3 và tìm được (2/3)x² = 1/2 + 1/6 = 4/6 = 2/3.\n- Ý 2 (0.25đ): Tìm được x² = 1.\n- Ý 3 (0.125đ): Tìm đủ 2 nghiệm x = 1 và x = -1.\n*Lưu ý lỗi sai: Thiếu nghiệm x = -1. Nếu chỉ có x=1 thì trừ 0.125đ."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            186000,
+            "186000",
+            "186.000",
+            "186 000",
+            "186000 đồng",
+            "186.000 đồng",
+            "186.000 đ",
+            "186000đ"
+          ],
+          "description": "Phương pháp: Áp dụng quy tắc làm tròn số đến hàng nghìn. Đáp số: 186 000 đồng.\nBiểu điểm:\n- Ý 1 (0.5đ): Xác định đúng chữ số hàng làm tròn (hàng nghìn, là số 6) và chữ số để xét (hàng trăm, là số 4).\n- Ý 2 (0.5đ): Áp dụng đúng quy tắc: vì 4 < 5 nên giữ nguyên chữ số hàng nghìn.\n- Ý 3 (0.25đ): Viết đúng kết quả làm tròn và có đơn vị: 186 000 đồng.\n*Lưu ý lỗi sai: Làm tròn sai hàng hoặc áp dụng sai quy tắc."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            18000,
+            "18000",
+            "18.000",
+            "18 000",
+            "18000 đồng",
+            "18.000 đồng",
+            "18.000 đ",
+            "18000đ"
+          ],
+          "description": "Phương pháp: Tính số tiền sau khi giảm 10%, làm tròn kết quả, sau đó so sánh và tính số tiền tiết kiệm được. Đáp số: Tiết kiệm 18 000 đồng.\nBiểu điểm:\n- Ý 1 (0.5đ): Tính đúng số tiền phải trả qua thẻ trước khi làm tròn: 186400 * 0.9 = 167760 đồng.\n- Ý 2 (0.25đ): Làm tròn đúng số tiền này đến hàng nghìn: 168 000 đồng (vì chữ số hàng trăm là 7 ≥ 5).\n- Ý 3 (0.25đ): Tính đúng số tiền tiết kiệm được: 186000 - 168000 = 18000 đồng.\n- Ý 4 (0.25đ): Có kết luận nên chọn cách thanh toán nào và tiết kiệm được bao nhiêu."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "C",
+          "3": "B",
+          "4": "B",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "3/5",
+            "0.6"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân thành phân số, quy đồng mẫu số rồi thực hiện phép tính. Đáp số: 3/5.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,65 = 13/20.\n- Ý 2 (0.25đ): Thực hiện đúng phép cộng trừ phân số: 13/20 + 7/20 - 8/20 = 12/20.\n- Ý 3 (0.125đ): Rút gọn và ra kết quả cuối cùng đúng: 3/5.\n*Lưu ý: HS có thể tính 0.65 + 0.35 - 0.4 = 0.6 vẫn cho điểm tối đa."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "2"
+          ],
+          "description": "Phương pháp: Áp dụng tính chất phân phối của phép nhân đối với phép cộng, chuyển số thập phân tuần hoàn sang phân số. Đáp số: 2.\nBiểu điểm:\n- Ý 1 (0.25đ): Áp dụng tính chất phân phối: (9/14 + 5/14) * 2,(3) - 1/3.\n- Ý 2 (0.25đ): Chuyển đúng 2,(3) = 7/3 và tính được trong ngoặc là 1.\n- Ý 3 (0.125đ): Thực hiện phép tính cuối cùng 1 * 7/3 - 1/3 = 6/3 = 2 và ra kết quả đúng."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "0"
+          ],
+          "description": "Phương pháp: Chuyển các số thập phân sang phân số, ưu tiên tính trong ngoặc trước. Đáp số: 0.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(5) = 5/9 và 0,125 = 1/8.\n- Ý 2 (0.25đ): Tính đúng kết quả của hai nhóm: 5/9 + 4/9 = 1 và 1/8 + 7/8 = 1.\n- Ý 3 (0.125đ): Thực hiện phép trừ cuối cùng 1 - 1 = 0."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "135/112"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân sang phân số, thực hiện phép tính theo đúng thứ tự ưu tiên (ngoặc tròn -> ngoặc vuông -> phép chia). Đáp số: 135/112.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,8 = 4/5, 0,(2) = 2/9 và tính đúng ngoặc tròn (2/5 - 2/9) = 8/45.\n- Ý 2 (0.25đ): Tính đúng ngoặc vuông [4/5 - 8/45] = 28/45.\n- Ý 3 (0.125đ): Thực hiện phép chia 3/4 : 28/45 = 135/112 và ra kết quả đúng."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "1"
+          ],
+          "description": "Phương pháp: Chuyển vế, đổi dấu và tính toán. Đáp số: x = 1.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển vế đúng: x = 2/5 + 0,6.\n- Ý 2 (0.25đ): Chuyển 0,6 = 3/5 và thực hiện phép cộng đúng.\n- Ý 3 (0.125đ): Tìm ra kết quả cuối cùng x = 1.\n*Lưu ý lỗi sai: Chuyển vế không đổi dấu."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "7/9"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, chuyển vế rồi tìm x. Đáp số: x = 7/9.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(4) = 4/9.\n- Ý 2 (0.25đ): Chuyển vế và tính đúng (4/5)x = 16/15 - 4/9 = 28/45.\n- Ý 3 (0.125đ): Tìm ra kết quả cuối cùng x = 7/9."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "10/9"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, tìm số trừ (x - 4/9), sau đó tìm x. Đáp số: x = 10/9.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 1,(5) = 14/9 và tìm được (x - 4/9) = 14/9 - 8/9 = 6/9 = 2/3.\n- Ý 2 (0.25đ): Tìm x từ x - 4/9 = 6/9 => x = 6/9 + 4/9.\n- Ý 3 (0.125đ): Ra kết quả cuối cùng x = 10/9.\n*Lưu ý lỗi sai: Phá ngoặc không đổi dấu."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "1",
+            "-1",
+            "±1",
+            "1; -1",
+            "-1; 1"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, tìm x², sau đó tìm x. Đáp số: x = 1 hoặc x = -1.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(2) = 2/9 và tìm được (2/9)x² = 1/6 + 1/18 = 4/18 = 2/9.\n- Ý 2 (0.25đ): Tìm được x² = 1.\n- Ý 3 (0.125đ): Tìm đủ 2 nghiệm x = 1 và x = -1.\n*Lưu ý lỗi sai: Thiếu nghiệm x = -1. Nếu chỉ có x=1 thì trừ 0.125đ."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            236000,
+            "236000",
+            "236.000",
+            "236 000",
+            "236000 đồng",
+            "236.000 đồng",
+            "236.000 đ",
+            "236000đ"
+          ],
+          "description": "Phương pháp: Áp dụng quy tắc làm tròn số đến hàng nghìn. Đáp số: 236 000 đồng.\nBiểu điểm:\n- Ý 1 (0.5đ): Xác định đúng chữ số hàng làm tròn (hàng nghìn, là số 5) và chữ số để xét (hàng trăm, là số 6).\n- Ý 2 (0.5đ): Áp dụng đúng quy tắc: vì 6 ≥ 5 nên tăng chữ số hàng nghìn lên 1 đơn vị.\n- Ý 3 (0.25đ): Viết đúng kết quả làm tròn và có đơn vị: 236 000 đồng.\n*Lưu ý: Số liệu trong đáp án (235.600) khác với đề (215.700). Chấm theo đáp án."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            24000,
+            "24000",
+            "24.000",
+            "24 000",
+            "24000 đồng",
+            "24.000 đồng",
+            "24.000 đ",
+            "24000đ"
+          ],
+          "description": "Phương pháp: Tính số tiền sau khi giảm 10%, làm tròn kết quả, sau đó so sánh và tính số tiền tiết kiệm được. Đáp số: Tiết kiệm 24 000 đồng.\nBiểu điểm:\n- Ý 1 (0.5đ): Tính đúng số tiền phải trả trước khi làm tròn: 235600 * 0.9 = 212040 đồng.\n- Ý 2 (0.25đ): Làm tròn đúng số tiền này đến hàng nghìn: 212 000 đồng (vì chữ số hàng trăm là 0 < 5).\n- Ý 3 (0.25đ): Tính đúng số tiền tiết kiệm được: 236000 - 212000 = 24000 đồng.\n- Ý 4 (0.25đ): Có kết luận nên chọn cách thanh toán nào và tiết kiệm được bao nhiêu."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "B",
+          "3": "B",
+          "4": "B",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_2a": {
+          "max_score": 0.625,
+          "results": [
+            "2/5",
+            "0.4"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân thành phân số, quy đồng mẫu số rồi thực hiện phép tính. Đáp số: 2/5.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,55 = 11/20.\n- Ý 2 (0.25đ): Thực hiện đúng phép cộng trừ phân số: 11/20 + 9/20 - 12/20 = 8/20.\n- Ý 3 (0.125đ): Rút gọn và ra kết quả cuối cùng đúng: 2/5.\n*Lưu ý: HS có thể tính 0.55 + 0.45 - 0.6 = 0.4 vẫn cho điểm tối đa."
+        },
+        "câu_2b": {
+          "max_score": 0.625,
+          "results": [
+            "4/3"
+          ],
+          "description": "Phương pháp: Áp dụng tính chất phân phối của phép nhân đối với phép cộng, chuyển số thập phân tuần hoàn sang phân số. Đáp số: 4/3.\nBiểu điểm:\n- Ý 1 (0.25đ): Áp dụng tính chất phân phối: (11/18 + 7/18) * 1,(6) - 1/3.\n- Ý 2 (0.25đ): Chuyển đúng 1,(6) = 5/3 và tính được trong ngoặc là 1.\n- Ý 3 (0.125đ): Thực hiện phép tính cuối cùng 1 * 5/3 - 1/3 = 4/3 và ra kết quả đúng."
+        },
+        "câu_2c": {
+          "max_score": 0.625,
+          "results": [
+            "0"
+          ],
+          "description": "Phương pháp: Chuyển các số thập phân sang phân số, ưu tiên tính trong ngoặc trước. Đáp số: 0.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(4) = 4/9 và 0,375 = 3/8.\n- Ý 2 (0.25đ): Tính đúng kết quả của hai nhóm: 4/9 + 5/9 = 1 và 3/8 + 5/8 = 1.\n- Ý 3 (0.125đ): Thực hiện phép trừ cuối cùng 1 - 1 = 0."
+        },
+        "câu_2d": {
+          "max_score": 0.625,
+          "results": [
+            "225/76"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân sang phân số, thực hiện phép tính theo đúng thứ tự ưu tiên (ngoặc tròn -> ngoặc vuông -> phép chia). Đáp số: 225/76.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,6 = 3/5, 0,(1) = 1/9 và tính đúng ngoặc tròn (1/2 - 1/9) = 7/18.\n- Ý 2 (0.25đ): Tính đúng ngoặc vuông [3/5 - 7/18] = 19/90.\n- Ý 3 (0.125đ): Thực hiện phép chia 5/8 : 19/90 = 225/76 và ra kết quả đúng."
+        },
+        "câu_3a": {
+          "max_score": 0.625,
+          "results": [
+            "1"
+          ],
+          "description": "Phương pháp: Chuyển vế, đổi dấu và tính toán. Đáp số: x = 1.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển vế đúng: x = 3/5 + 0,4.\n- Ý 2 (0.25đ): Chuyển 0,4 = 2/5 và thực hiện phép cộng đúng.\n- Ý 3 (0.125đ): Tìm ra kết quả cuối cùng x = 1.\n*Lưu ý lỗi sai: Chuyển vế không đổi dấu."
+        },
+        "câu_3b": {
+          "max_score": 0.625,
+          "results": [
+            "1"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, chuyển vế rồi tìm x. Đáp số: x = 1.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(5) = 5/9.\n- Ý 2 (0.25đ): Chuyển vế và tính đúng (5/6)x = 25/18 - 5/9 = 15/18 = 5/6.\n- Ý 3 (0.125đ): Tìm ra kết quả cuối cùng x = 1."
+        },
+        "câu_3c": {
+          "max_score": 0.625,
+          "results": [
+            "14/9"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, tìm số trừ (x - 5/9), sau đó tìm x. Đáp số: x = 14/9.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 1,(7) = 16/9 và tìm được (x - 5/9) = 16/9 - 7/9 = 9/9 = 1.\n- Ý 2 (0.25đ): Tìm x từ x - 5/9 = 1 => x = 1 + 5/9.\n- Ý 3 (0.125đ): Ra kết quả cuối cùng x = 14/9.\n*Lưu ý lỗi sai: Phá ngoặc không đổi dấu."
+        },
+        "câu_3d": {
+          "max_score": 0.625,
+          "results": [
+            "1",
+            "-1",
+            "±1",
+            "1; -1",
+            "-1; 1"
+          ],
+          "description": "Phương pháp: Chuyển số thập phân tuần hoàn sang phân số, tìm x², sau đó tìm x. Đáp số: x = 1 hoặc x = -1.\nBiểu điểm:\n- Ý 1 (0.25đ): Chuyển đúng 0,(5) = 5/9 và tìm được (5/9)x² = 4/9 + 1/9 = 5/9.\n- Ý 2 (0.25đ): Tìm được x² = 1.\n- Ý 3 (0.125đ): Tìm đủ 2 nghiệm x = 1 và x = -1.\n*Lưu ý lỗi sai: Thiếu nghiệm x = -1. Nếu chỉ có x=1 thì trừ 0.125đ."
+        },
+        "câu_4a": {
+          "max_score": 1.25,
+          "results": [
+            279000,
+            "279000",
+            "279.000",
+            "279 000",
+            "279000 đồng",
+            "279.000 đồng",
+            "279.000 đ",
+            "279000đ"
+          ],
+          "description": "Phương pháp: Áp dụng quy tắc làm tròn số đến hàng nghìn. Đáp số: 279 000 đồng.\nBiểu điểm:\n- Ý 1 (0.5đ): Xác định đúng chữ số hàng làm tròn (hàng nghìn, là số 8) và chữ số để xét (hàng trăm, là số 5).\n- Ý 2 (0.5đ): Áp dụng đúng quy tắc: vì 5 ≥ 5 nên tăng chữ số hàng nghìn lên 1 đơn vị.\n- Ý 3 (0.25đ): Viết đúng kết quả làm tròn và có đơn vị: 279 000 đồng.\n*Lưu ý: Số liệu trong đáp án (278.500) khác với đề (173.600). Chấm theo đáp án."
+        },
+        "câu_4b": {
+          "max_score": 1.25,
+          "results": [
+            28000,
+            "28000",
+            "28.000",
+            "28 000",
+            "28000 đồng",
+            "28.000 đồng",
+            "28.000 đ",
+            "28000đ"
+          ],
+          "description": "Phương pháp: Tính số tiền sau khi giảm 10%, làm tròn kết quả, sau đó so sánh và tính số tiền tiết kiệm được. Đáp số: Tiết kiệm 28 000 đồng.\nBiểu điểm:\n- Ý 1 (0.5đ): Tính đúng số tiền phải trả trước khi làm tròn: 278500 * 0.9 = 250650 đồng.\n- Ý 2 (0.25đ): Làm tròn đúng số tiền này đến hàng nghìn: 251 000 đồng (vì chữ số hàng trăm là 6 ≥ 5).\n- Ý 3 (0.25đ): Tính đúng số tiền tiết kiệm được: 279000 - 251000 = 28000 đồng.\n- Ý 4 (0.25đ): Có kết luận nên chọn cách thanh toán nào và tiết kiệm được bao nhiêu."
+        }
+      }
+    }
+  }
+}

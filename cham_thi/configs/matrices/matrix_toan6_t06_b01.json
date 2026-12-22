@@ -1,0 +1,608 @@
+{
+  "exam_info": {
+    "subject": "Toán 6",
+    "topic": "BÀI 20 - CHU VI VÀ DIỆN TÍCH CÁC TỨ GIÁC ĐÃ HỌC",
+    "period": "Tuần 06 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_06_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 2.1,
+        "y0": 4.95,
+        "x1": 5.3,
+        "y1": 5.57
+      },
+      "2": {
+        "x0": 17.66,
+        "y0": 6.19,
+        "x1": 20.86,
+        "y1": 6.81
+      },
+      "3": {
+        "x0": 17.66,
+        "y0": 7.43,
+        "x1": 20.86,
+        "y1": 8.05
+      },
+      "4": {
+        "x0": 17.66,
+        "y0": 8.66,
+        "x1": 20.86,
+        "y1": 9.28
+      },
+      "5": {
+        "x0": 17.66,
+        "y0": 9.38,
+        "x1": 20.86,
+        "y1": 10.0
+      },
+      "6": {
+        "x0": 17.66,
+        "y0": 10.61,
+        "x1": 20.86,
+        "y1": 11.23
+      },
+      "7": {
+        "x0": 17.66,
+        "y0": 11.85,
+        "x1": 20.86,
+        "y1": 12.47
+      },
+      "8": {
+        "x0": 2.1,
+        "y0": 13.09,
+        "x1": 5.3,
+        "y1": 13.71
+      },
+      "9": {
+        "x0": 17.66,
+        "y0": 14.33,
+        "x1": 20.86,
+        "y1": 14.95
+      },
+      "10": {
+        "x0": 17.66,
+        "y0": 15.04,
+        "x1": 20.86,
+        "y1": 15.66
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "36 cm",
+          "2": "60 m^2",
+          "3": "40 cm^2",
+          "4": "72 cm^2",
+          "5": "44",
+          "6": "8 cm",
+          "7": "46 cm",
+          "8": "9 cm",
+          "9": "6 cm",
+          "10": "13"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            85,
+            "85"
+          ],
+          "description": "Ý 1: Tính đúng các lũy thừa: 3^2 = 9 và 2^3 = 8, viết lại 135 - 9 . 10 + 8 . 5 (0.25đ). Ý 2: Thực hiện phép nhân rồi cộng trừ: 135 - 90 + 40 = 45 + 40 = 85 (0.25đ). Chấp nhận: Thực hiện gộp đúng ra 85. Lỗi sai: Nhầm thứ tự thực hiện phép tính (lấy 135 - 9 rồi nhân 10), tính sai lũy thừa."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            4000,
+            "4000"
+          ],
+          "description": "Ý 1: Áp dụng tính chất phân phối đặt thừa số chung: 47 . (68 + 32) - 700 = 47 . 100 - 700 (0.25đ). Ý 2: Tính 4700 - 700 = 4000 (0.25đ). Chấp nhận: Nhân trực tiếp từng tích rồi cộng trừ đúng kết quả (47.68 = 3196, 47.32 = 1504, 3196 + 1504 - 700 = 4000) vẫn cho điểm tối đa. Lỗi sai: Tính sai 68 + 32, nhầm dấu."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            10,
+            "10"
+          ],
+          "description": "Ý 1: Thực hiện trong ngoặc tròn và lũy thừa: 18 - 11 = 7 => 7^2 = 49; biểu thức trong ngoặc vuông: 65 - 49 = 16 (0.25đ). Ý 2: Thực hiện phép chia: 160 : 16 = 10 (0.25đ). Chấp nhận: Viết gộp 160 : (65 - 49) = 160 : 16 = 10. Lỗi sai: Lấy 65 - 18 trước hoặc tính sai 7^2."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            4,
+            "4"
+          ],
+          "description": "Ý 1: Tính trong ngoặc tròn và lũy thừa: 9 - 7 = 2 => 2^3 = 8; tính ngoặc vuông: 22 + 8 = 30 (0.25đ). Ý 2: Tính ngoặc nhọn 80 - 30 = 50; chia: 200 : 50 = 4 (0.25đ). Chấp nhận: Làm gộp đúng thứ tự ngoặc. Lỗi sai: Tính 2^3 = 6 thay vì 8."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            9,
+            "9",
+            "x = 9"
+          ],
+          "description": "Ý 1: Chuyển vế tìm cụm chứa x: 5(x - 3) = 75 - 45 = 30 => x - 3 = 30 : 5 = 6 (0.25đ). Ý 2: Tìm x: x = 6 + 3 = 9, kết luận x = 9 (0.25đ). Chấp nhận: Nhân phá ngoặc 45 + 5x - 15 = 75 => 5x + 30 = 75 => 5x = 45 => x = 9. Lỗi sai: Lấy (45 + 5) . (x - 3) = 50(x - 3)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            12,
+            "12",
+            "x = 12"
+          ],
+          "description": "Ý 1: Tìm số trừ: 3x + 14 = 95 - 45 = 50 => 3x = 50 - 14 = 36 (0.25đ). Ý 2: Tìm x: x = 36 : 3 = 12, kết luận x = 12 (0.25đ). Chấp nhận: Bỏ ngoặc đổi dấu 95 - 3x - 14 = 45 => 81 - 3x = 45 => 3x = 36 => x = 12. Lỗi sai: Bỏ ngoặc không đổi dấu thành 95 - 3x + 14."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            2,
+            "2",
+            "x = 2"
+          ],
+          "description": "Ý 1: Chuyển vế đưa về cùng cơ số: 2 . 3^(x+1) = 39 + 15 = 54 => 3^(x+1) = 54 : 2 = 27 = 3^3 (0.25đ). Ý 2: So sánh số mũ: x + 1 = 3 => x = 2, kết luận x = 2 (0.25đ). Chấp nhận: Tách 2 . 3^x . 3 = 6 . 3^x = 54 => 3^x = 9 => x = 2. Lỗi sai: Nhầm 3^(x+1) = 27 => x + 1 = 9."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            8,
+            "8",
+            "8 cm",
+            "8cm",
+            "x = 8",
+            "x = 8 cm"
+          ],
+          "description": "Ý 1: Nửa chu vi hình chữ nhật là: 40 : 2 = 20 (cm) (hoặc lập phương trình (x + 12) . 2 = 40) (0.25đ). Ý 2: Chiều rộng là: x = 20 - 12 = 8 (cm). Kết luận x = 8 (0.25đ). Chấp nhận: Lấy thẳng x = 40 : 2 - 12 = 8 (cm). Lỗi sai: Quên chia đôi chu vi lấy x = 40 - 12 = 28."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "64 m và 240 m^2",
+            "64m và 240m2",
+            "CV = 64 m, S = 240 m^2",
+            "64 và 240",
+            "64; 240"
+          ],
+          "description": "Ý 1: Chu vi mảnh vườn hình chữ nhật: (20 + 12) . 2 = 64 (m) (0.75đ: nêu đúng phép tính 0.5đ, kết quả kèm đơn vị 0.25đ). Ý 2: Diện tích mảnh vườn hình chữ nhật: 20 . 12 = 240 (m^2) (0.5đ: phép tính 0.25đ, kết quả kèm đơn vị 0.25đ). Lỗi sai: Quên nhân 2 ở chu vi, nhầm lẫn đơn vị giữa m và m^2."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "62 m và 3 720 000 đồng",
+            "62m và 3720000 đồng",
+            "62; 3720000",
+            "62 và 3720000",
+            "3 720 000 đồng",
+            "3720000 đồng",
+            "3720000"
+          ],
+          "description": "Ý 1: Chiều dài hàng rào lưới thép là: 64 - 2 = 62 (m) (0.75đ: phép trừ trừ cổng 0.5đ, kết quả 0.25đ). Ý 2: Số tiền bác An phải trả là: 62 . 60 000 = 3 720 000 (đồng) (0.5đ: phép nhân 0.25đ, kết quả kèm đơn vị 0.25đ). Chấp nhận: Tính gộp (64 - 2) . 60 000 = 3 720 000 đồng. Lỗi sai: Không trừ cửa ra vào (lấy 64 . 60 000 = 3 840 000 đồng trừ 0.75đ của ý 1)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "3^101",
+            "3^{101}",
+            "đpcm"
+          ],
+          "description": "Ý 1: Nhân cả 2 vế với 3: 3A = 3 + 3^2 + 3^3 + ... + 3^101 (0.25đ). Ý 2: Lấy 3A - A triệt tiêu các hạng tử trung gian để được 2A = 3^101 - 1 (0.5đ). Ý 3: Suy ra 2A + 1 = 3^101. Kết luận 3^101 là một lũy thừa của 3 nên 2A + 1 là lũy thừa của 3 (0.25đ). Lỗi sai: Nhân sai bậc của số hạng cuối thành 3^100 hoặc trừ sai vế trái."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "32 cm",
+          "2": "60 m^2",
+          "3": "36 cm^2",
+          "4": "60 cm^2",
+          "5": "6",
+          "6": "9 cm",
+          "7": "46 cm",
+          "8": "12 cm",
+          "9": "6 cm",
+          "10": "20"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            110,
+            "110"
+          ],
+          "description": "Ý 1: Tính đúng lũy thừa: 2^3 = 8, 3^2 = 9 => biểu thức = 145 - 8 . 10 + 9 . 5 (0.25đ). Ý 2: Thực hiện phép tính: 145 - 80 + 45 = 65 + 45 = 110 (0.25đ). Lỗi sai: Nhầm thứ tự ưu tiên các phép tính."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            4500,
+            "4500"
+          ],
+          "description": "Ý 1: Đặt thừa số chung 53 . (74 + 26) - 800 = 53 . 100 - 800 (0.25đ). Ý 2: Tính 5300 - 800 = 4500 (0.25đ). Chấp nhận: Tính trực tiếp tích từng phần rồi cộng trừ đúng kết quả."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            10,
+            "10"
+          ],
+          "description": "Ý 1: Tính trong ngoặc: 16 - 10 = 6 => 6^2 = 36; ngoặc vuông: 54 - 36 = 18 (0.25đ). Ý 2: Chia: 180 : 18 = 10 (0.25đ). Lỗi sai: Tính sai 6^2 hoặc trừ nhầm trong ngoặc vuông."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            5,
+            "5"
+          ],
+          "description": "Ý 1: Tính 8 - 6 = 2 => 2^3 = 8; tính ngoặc vuông: 22 + 8 = 30 (0.25đ). Ý 2: Tính ngoặc nhọn 90 - 30 = 60; chia: 300 : 60 = 5 (0.25đ). Lỗi sai: Nhầm 2^3 = 6."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            8,
+            "8",
+            "x = 8"
+          ],
+          "description": "Ý 1: Chuyển vế: 4(x - 2) = 62 - 38 = 24 => x - 2 = 24 : 4 = 6 (0.25đ). Ý 2: Tìm x = 6 + 2 = 8, kết luận x = 8 (0.25đ). Chấp nhận: Nhân phá ngoặc 38 + 4x - 8 = 62 => 4x = 32 => x = 8."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            8,
+            "8",
+            "x = 8"
+          ],
+          "description": "Ý 1: Chuyển vế: 4x + 10 = 86 - 44 = 42 => 4x = 42 - 10 = 32 (0.25đ). Ý 2: Tìm x = 32 : 4 = 8, kết luận x = 8 (0.25đ). Lỗi sai: Nhầm dấu khi chuyển vế."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            3,
+            "3",
+            "x = 3"
+          ],
+          "description": "Ý 1: Chuyển vế: 3 . 2^(x+1) = 36 + 12 = 48 => 2^(x+1) = 48 : 3 = 16 = 2^4 (0.25đ). Ý 2: So sánh số mũ: x + 1 = 4 => x = 3, kết luận x = 3 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            13,
+            "13",
+            "13 cm",
+            "13cm",
+            "x = 13",
+            "x = 13 cm"
+          ],
+          "description": "Ý 1: Nêu công thức chu vi hình thoi C = 4 . a => a = C : 4 (hoặc lập 4x = 52) (0.25đ). Ý 2: Tính x = 52 : 4 = 13 (cm), kết luận x = 13 (0.25đ). Lỗi sai: Nhầm sang công thức hình vuông chia 2 hoặc nhân 4."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "70 m và 250 m^2",
+            "70m và 250m2",
+            "CV = 70 m, S = 250 m^2",
+            "70 và 250",
+            "70; 250"
+          ],
+          "description": "Ý 1: Chu vi mảnh vườn: (25 + 10) . 2 = 70 (m) (0.75đ: phép tính 0.5đ, kết quả kèm đơn vị 0.25đ). Ý 2: Diện tích mảnh vườn: 25 . 10 = 250 (m^2) (0.5đ: phép tính 0.25đ, kết quả kèm đơn vị 0.25đ). Lỗi sai: Quên nhân 2 ở chu vi hoặc thiếu đơn vị."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "67 m và 3 685 000 đồng",
+            "67m và 3685000 đồng",
+            "67; 3685000",
+            "67 và 3685000",
+            "3 685 000 đồng",
+            "3685000 đồng",
+            "3685000"
+          ],
+          "description": "Ý 1: Chiều dài hàng rào lưới thép là: 70 - 3 = 67 (m) (0.75đ: phép trừ cổng 0.5đ, kết quả 0.25đ). Ý 2: Số tiền bác Bình phải trả là: 67 . 55 000 = 3 685 000 (đồng) (0.5đ: phép nhân 0.25đ, kết quả kèm đơn vị 0.25đ). Chấp nhận: Tính gộp một phép tính."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "2^101",
+            "2^{101}",
+            "đpcm"
+          ],
+          "description": "Ý 1: Nhân hai vế với 2: 2B = 2 + 2^2 + 2^3 + ... + 2^101 (0.25đ). Ý 2: Trừ vế theo vế: 2B - B = 2^101 - 1 => B = 2^101 - 1 (0.5đ). Ý 3: Suy ra B + 1 = 2^101. Kết luận 2^101 là một lũy thừa của 2 nên B + 1 là một lũy thừa của 2 (0.25đ)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "28 cm",
+          "2": "70 m^2",
+          "3": "56 cm^2",
+          "4": "70 cm^2",
+          "5": "46",
+          "6": "7 cm",
+          "7": "48 cm",
+          "8": "11 cm",
+          "9": "9 cm",
+          "10": "32"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            118,
+            "118"
+          ],
+          "description": "Ý 1: Tính lũy thừa: 4^2 = 16, 2^4 = 16 => biểu thức = 150 - 16 . 5 + 16 . 3 (0.25đ). Ý 2: Tính toán: 150 - 80 + 48 = 70 + 48 = 118 (0.25đ). Chấp nhận: Đặt 16 ra ngoài 150 - 16 . (5 - 3) = 150 - 32 = 118."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            3000,
+            "3000"
+          ],
+          "description": "Ý 1: Đặt thừa số chung 36 . (83 + 17) - 600 = 36 . 100 - 600 (0.25đ). Ý 2: Tính 3600 - 600 = 3000 (0.25đ). Chấp nhận: Tính trực tiếp các tích rồi trừ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            14,
+            "14"
+          ],
+          "description": "Ý 1: Tính trong ngoặc: 15 - 9 = 6 => 6^2 = 36; ngoặc vuông: 51 - 36 = 15 (0.25đ). Ý 2: Thực hiện phép chia: 210 : 15 = 14 (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            6,
+            "6"
+          ],
+          "description": "Ý 1: Tính 7 - 5 = 2 => 2^3 = 8; ngoặc vuông: 37 + 8 = 45 (0.25đ). Ý 2: Tính ngoặc nhọn 85 - 45 = 40; chia: 240 : 40 = 6 (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            10,
+            "10",
+            "x = 10"
+          ],
+          "description": "Ý 1: Chuyển vế: 6(x - 4) = 88 - 52 = 36 => x - 4 = 36 : 6 = 6 (0.25đ). Ý 2: Tìm x = 6 + 4 = 10, kết luận x = 10 (0.25đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            8,
+            "8",
+            "x = 8"
+          ],
+          "description": "Ý 1: Chuyển vế: 5x + 13 = 98 - 45 = 53 => 5x = 53 - 13 = 40 (0.25đ). Ý 2: Tìm x = 40 : 5 = 8, kết luận x = 8 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            3,
+            "3",
+            "x = 3"
+          ],
+          "description": "Ý 1: Chuyển vế: 4 . 3^(x-1) = 26 + 10 = 36 => 3^(x-1) = 36 : 4 = 9 = 3^2 (0.25đ). Ý 2: So sánh số mũ: x - 1 = 2 => x = 3, kết luận x = 3 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            12,
+            "12",
+            "12 cm",
+            "12cm",
+            "x = 12",
+            "x = 12 cm"
+          ],
+          "description": "Ý 1: Nêu công thức diện tích hình bình hành S = a . h => a = S : h (hoặc lập 7 . x = 84) (0.25đ). Ý 2: Cạnh đáy là: x = 84 : 7 = 12 (cm). Kết luận x = 12 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "60 m và 216 m^2",
+            "60m và 216m2",
+            "CV = 60 m, S = 216 m^2",
+            "60 và 216",
+            "60; 216"
+          ],
+          "description": "Ý 1: Chu vi mảnh vườn: (18 + 12) . 2 = 60 (m) (0.75đ: phép tính 0.5đ, kết quả kèm đơn vị 0.25đ). Ý 2: Diện tích mảnh vườn: 18 . 12 = 216 (m^2) (0.5đ: phép tính 0.25đ, kết quả kèm đơn vị 0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "58 m và 3 770 000 đồng",
+            "58m và 3770000 đồng",
+            "58; 3770000",
+            "58 và 3770000",
+            "3 770 000 đồng",
+            "3770000 đồng",
+            "3770000"
+          ],
+          "description": "Ý 1: Chiều dài hàng rào lưới thép là: 60 - 2 = 58 (m) (0.75đ: phép trừ cổng 0.5đ, kết quả 0.25đ). Ý 2: Số tiền bác Cường phải trả: 58 . 65 000 = 3 770 000 (đồng) (0.5đ: phép nhân 0.25đ, kết quả kèm đơn vị 0.25đ)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "4^51",
+            "4^{51}",
+            "đpcm"
+          ],
+          "description": "Ý 1: Nhân cả 2 vế với 4: 4C = 4 + 4^2 + 4^3 + ... + 4^51 (0.25đ). Ý 2: Trừ vế theo vế: 4C - C = 4^51 - 1 => 3C = 4^51 - 1 (0.5đ). Ý 3: Suy ra 3C + 1 = 4^51. Kết luận 4^51 là một lũy thừa của 4 nên 3C + 1 là một lũy thừa của 4 (0.25đ)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "44 cm",
+          "2": "80 m^2",
+          "3": "60 cm^2",
+          "4": "90 cm^2",
+          "5": "50",
+          "6": "10 cm",
+          "7": "52 cm",
+          "8": "14 cm",
+          "9": "9 cm",
+          "10": "31"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            114,
+            "114"
+          ],
+          "description": "Ý 1: Tính lũy thừa: 5^2 = 25, 3^3 = 27 => biểu thức = 160 - 25 . 4 + 27 . 2 (0.25đ). Ý 2: Tính toán: 160 - 100 + 54 = 60 + 54 = 114 (0.25đ). Lỗi sai: Nhầm 3^3 = 9 thay vì 27."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            5500,
+            "5500"
+          ],
+          "description": "Ý 1: Đặt thừa số chung: 64 . (69 + 31) - 900 = 64 . 100 - 900 (0.25đ). Ý 2: Tính 6400 - 900 = 5500 (0.25đ)."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            15,
+            "15"
+          ],
+          "description": "Ý 1: Tính trong ngoặc: 18 - 12 = 6 => 6^2 = 36; ngoặc vuông: 52 - 36 = 16 (0.25đ). Ý 2: Thực hiện phép chia: 240 : 16 = 15 (0.25đ)."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            7,
+            "7"
+          ],
+          "description": "Ý 1: Tính 6 - 4 = 2 => 2^3 = 8; ngoặc vuông: 47 + 8 = 55 (0.25đ). Ý 2: Tính ngoặc nhọn 95 - 55 = 40; chia: 280 : 40 = 7 (0.25đ)."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            8,
+            "8",
+            "x = 8"
+          ],
+          "description": "Ý 1: Chuyển vế: 7(x - 3) = 76 - 41 = 35 => x - 3 = 35 : 7 = 5 (0.25đ). Ý 2: Tìm x = 5 + 3 = 8, kết luận x = 8 (0.25đ)."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            8,
+            "8",
+            "x = 8"
+          ],
+          "description": "Ý 1: Chuyển vế: 6x + 15 = 105 - 42 = 63 => 6x = 63 - 15 = 48 (0.25đ). Ý 2: Tìm x = 48 : 6 = 8, kết luận x = 8 (0.25đ)."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            4,
+            "4",
+            "x = 4"
+          ],
+          "description": "Ý 1: Chuyển vế: 5 . 2^(x-1) = 26 + 14 = 40 => 2^(x-1) = 40 : 5 = 8 = 2^3 (0.25đ). Ý 2: So sánh số mũ: x - 1 = 3 => x = 4, kết luận x = 4 (0.25đ)."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            12,
+            "12",
+            "12 cm",
+            "12cm",
+            "x = 12",
+            "x = 12 cm"
+          ],
+          "description": "Ý 1: Nêu công thức diện tích hình chữ nhật S = a . b => chiều dài x = S : b (hoặc lập 8 . x = 96) (0.25đ). Ý 2: Chiều dài là: x = 96 : 8 = 12 (cm). Kết luận x = 12 (0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "64 m và 220 m^2",
+            "64m và 220m2",
+            "CV = 64 m, S = 220 m^2",
+            "64 và 220",
+            "64; 220"
+          ],
+          "description": "Ý 1: Chu vi mảnh vườn: (22 + 10) . 2 = 64 (m) (0.75đ: phép tính 0.5đ, kết quả kèm đơn vị 0.25đ). Ý 2: Diện tích mảnh vườn: 22 . 10 = 220 (m^2) (0.5đ: phép tính 0.25đ, kết quả kèm đơn vị 0.25đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "62 m và 3 100 000 đồng",
+            "62m và 3100000 đồng",
+            "62; 3100000",
+            "62 và 3100000",
+            "3 100 000 đồng",
+            "3100000 đồng",
+            "3100000"
+          ],
+          "description": "Ý 1: Chiều dài hàng rào lưới thép là: 64 - 2 = 62 (m) (0.75đ: phép trừ cổng 0.5đ, kết quả 0.25đ). Ý 2: Số tiền bác Dũng phải trả: 62 . 50 000 = 3 100 000 (đồng) (0.5đ: phép nhân 0.25đ, kết quả kèm đơn vị 0.25đ)."
+        },
+        "câu_14": {
+          "max_score": 1.0,
+          "results": [
+            "5^51",
+            "5^{51}",
+            "đpcm"
+          ],
+          "description": "Ý 1: Nhân cả 2 vế với 5: 5D = 5 + 5^2 + 5^3 + ... + 5^51 (0.25đ). Ý 2: Trừ vế theo vế: 5D - D = 5^51 - 1 => 4D = 5^51 - 1 (0.5đ). Ý 3: Suy ra 4D + 1 = 5^51. Kết luận 5^51 là một lũy thừa của 5 nên 4D + 1 là một lũy thừa của 5 (0.25đ)."
+        }
+      }
+    }
+  }
+}

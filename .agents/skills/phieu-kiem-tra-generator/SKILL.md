@@ -127,7 +127,7 @@ Mọi yêu cầu biên soạn phiếu kiểm tra cho bất kỳ tuần hay khố
 
 ### 📌 BƯỚC 1: TẠO KẾ HOẠCH BUỔI / TUẦN (PLANNING & APPROVAL)
 1. **Quản lý thư mục:**
-   - Tạo thư mục tuần: `LOP<K>/PHIEU_KIEM_TRA/1_GHK_1/TUAN_<X>/`.
+   - Tạo thư mục tuần: `soan_de/LOP<K>/1_GHK_1/TUAN_<X>/` (hoặc kỳ tương ứng).
    - Chia 2 thư mục con: `buoi_1/` và `buoi_2/`.
    - Copy `ex_test.sty` vào từng thư mục con để phục vụ biên dịch.
 2. **Soạn file kế hoạch (`KE_HOACH_TUAN_<X>_BUOI_<Y>.md`):**

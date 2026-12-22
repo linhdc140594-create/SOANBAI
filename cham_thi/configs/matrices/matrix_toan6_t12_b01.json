@@ -1,0 +1,604 @@
+{
+  "exam_info": {
+    "subject": "Toán 6",
+    "topic": "BÀI 15: QUY TẮC DẤU NGOẶC & THỨ TỰ PHÉP TÍNH TRONG TẬP HỢP SỐ NGUYÊN",
+    "period": "Tuần 12 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_12_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.29,
+        "x1": 20.86,
+        "y1": 4.91
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.0,
+        "x1": 20.86,
+        "y1": 5.62
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 5.7,
+        "x1": 20.86,
+        "y1": 6.32
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 6.41,
+        "x1": 20.86,
+        "y1": 7.03
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 7.12,
+        "x1": 20.86,
+        "y1": 7.74
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 7.83,
+        "x1": 20.86,
+        "y1": 8.45
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 8.54,
+        "x1": 20.86,
+        "y1": 9.16
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 9.24,
+        "x1": 20.86,
+        "y1": 9.86
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 9.95,
+        "x1": 20.86,
+        "y1": 10.57
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 10.66,
+        "x1": 20.86,
+        "y1": 11.28
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "-x + 8 | 8 - x",
+          "2": "-15 + x | x - 15",
+          "3": "18",
+          "4": "-a + b - 7 | b - a - 7",
+          "5": "x + y",
+          "6": "<",
+          "7": "3",
+          "8": "S",
+          "9": "60 cm^2 | 60 cm2 | 60",
+          "10": "8°C | 8 độ C | 8"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "205"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đổi dấu đúng: 125 - (45 - 125) = 125 - 45 + 125. Ý 2 (0.25đ): Nhóm và tính đúng: (125 + 125) - 45 = 250 - 45 = 205.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc - tính hợp lý): Phá ngoặc trước dấu trừ rồi nhóm 125 + 125 = 250, trừ 45 ra 205. Cách 2 (Tính trong ngoặc trước): 45 - 125 = -80, sau đó 125 - (-80) = 125 + 80 = 205. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu (-125 thay vì +125) cho 0đ toàn ý. Viết đúng 125 - 45 + 125 nhưng tính nhầm kết quả cuối chỉ cho 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "80"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đúng: (-75) - (25 - 180) = -75 - 25 + 180. Ý 2 (0.25đ): Nhóm và tính đúng: (-75 - 25) + 180 = -100 + 180 = 80.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc - nhóm số tròn trăm): -75 - 25 + 180 = -100 + 180 = 80. Cách 2 (Tính trong ngoặc trước): 25 - 180 = -155, sau đó -75 - (-155) = -75 + 155 = 80. Cả hai cách đúng đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu (-180) trừ toàn bộ điểm ý (0đ). Tính đúng bước 1 nhưng cộng trừ sai ra kết quả khác 80 chỉ được 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "100"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Bỏ dấu ngoặc đúng: (345 - 67) - (345 - 167) = 345 - 67 - 345 + 167. Ý 2 (0.25đ): Nhóm hai số đối nhau và tính đúng: (345 - 345) + (167 - 67) = 0 + 100 = 100.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Bỏ ngoặc hợp lý): Triệt tiêu 345 - 345 = 0 và 167 - 67 = 100. Cách 2 (Tính trong từng ngoặc): 278 - 178 = 100. Cả hai cách đúng đều hưởng 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Bỏ ngoặc thứ hai sai dấu (-167) cho 0đ. Đúng bước phá ngoặc nhưng tính sai bước sau cho 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "30"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng trong ngoặc tròn: 15 - 50 = -35, đưa về 150 - [85 - (-35)] hoặc phá ngoặc lần lượt 150 - 85 + 15 - 50. Ý 2 (0.25đ): Tính đúng ngoặc vuông 85 + 35 = 120 và kết quả cuối 150 - 120 = 30.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Thứ tự ngoặc tròn -> vuông): 150 - [85 - (-35)] = 150 - 120 = 30. Cách 2 (Phá ngoặc từ ngoài vào trong): 150 - 85 + (15 - 50) = 65 - 35 = 30. Đều đạt tối đa 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Sai dấu khi trừ số âm 85 - (-35) = 50 chỉ cho tối đa 0.125đ nếu đúng bước 15 - 50 = -35."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "88"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng lũy thừa (-2)^3 = -8, viết được 48 - 5 . (-8). Ý 2 (0.25đ): Nhân trước trừ sau đúng: 48 - (-40) = 48 + 40 = 88.\nb) NHIỀU CÁCH GIẢI: Cách 1: 48 - 5 . (-8) = 48 - (-40) = 88. Cách 2: Coi (-5) . (-8) = +40 nên viết 48 + 40 = 88. Đều đạt trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Tính sai (-2)^3 = 8 hoặc -6 cho 0đ. Tính đúng (-2)^3 = -8 nhưng lấy 48 - 40 = 8 chỉ cho 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "100"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đúng: 15 - 28 + 49 - 15 + 28 + 51. Ý 2 (0.25đ): Nhóm các cặp số đối nhau và số tròn trăm: (15 - 15) + (-28 + 28) + (49 + 51) = 0 + 0 + 100 = 100.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc nhóm hợp lý): Triệt tiêu 15, 28 và cộng 49 + 51 = 100. Cách 2 (Tính giá trị từng ngoặc): 36 - (-64) = 36 + 64 = 100. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Đổi dấu sai khi phá ngoặc thứ hai cho 0đ. Phá ngoặc đúng nhưng tính sai kết quả cuối chỉ cho 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-13",
+            "x = -13"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chuyển vế đổi dấu đúng: x = -28 + 15. Ý 2 (0.25đ): Tính đúng kết quả x = -13.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Quy tắc chuyển vế): x = -28 + 15 = -13. Cách 2 (Tìm số bị trừ): Lấy hiệu cộng số trừ x = -28 + 15 = -13. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế không đổi dấu (x = -28 - 15) cho 0đ. Chuyển vế đúng nhưng tính nhầm ra x = 13 hoặc -43 chỉ cho 0.25đ. Thiếu chữ 'x =' ở bước cuối trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "-31",
+            "x = -31"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Tìm được x + 10 = 24 - 45 = -21 (hoặc phá ngoặc 24 - x - 10 = 45 <=> 14 - x = 45). Ý 2 (0.25đ): Tính đúng x = -21 - 10 = -31.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Coi x + 10 là số trừ): x + 10 = 24 - 45 = -21 => x = -31. Cách 2 (Bỏ ngoặc trước): 24 - x - 10 = 45 => 14 - x = 45 => x = 14 - 45 = -31. Đều hưởng trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Sai dấu khi phá ngoặc (24 - x + 10) hoặc tìm sai x + 10 = 45 - 24 cho 0đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "-21",
+            "x = -21"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Bỏ ngoặc hoặc tìm số trừ đúng: 18 - 12 + x = -15 <=> 6 + x = -15 (hoặc 12 - x = 18 - (-15) = 33). Ý 2 (0.25đ): Tìm đúng x = -15 - 6 = -21.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Bỏ ngoặc): 18 - 12 + x = -15 => 6 + x = -15 => x = -21. Cách 2 (Tìm số trừ): 12 - x = 18 - (-15) = 33 => x = 12 - 33 = -21. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Bỏ ngoặc sai dấu (18 - 12 - x = -15) cho 0đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "0",
+            "Tổng = 0",
+            "x thuộc {-3; -2; -1; 0; 1; 2; 3}, tổng = 0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Liệt kê đầy đủ và chính xác các số nguyên x thỏa mãn -4 < x <= 3 là: x thuộc {-3; -2; -1; 0; 1; 2; 3}. Ý 2 (0.25đ): Tính đúng tổng: (-3 + 3) + (-2 + 2) + (-1 + 1) + 0 = 0.\nb) NHIỀU CÁCH GIẢI: Học sinh có thể nhóm các cặp số đối nhau để tính nhanh hoặc cộng lần lượt từ trái sang phải ra 0 đều được trọn điểm.\nc) QUY TẮC TRỪ ĐIỂM: Liệt kê thiếu số 3 (do nhầm dấu <=) hoặc thừa số -4 thì trừ 0.25đ phần liệt kê; nếu tính tổng đúng theo danh sách đã liệt kê thì vẫn cho 0.25đ phần tính tổng (tổng ý được 0.25đ)."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "75 triệu đồng",
+            "75",
+            "75 triệu"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Viết câu lời giải phù hợp (Tổng lợi nhuận của công ty trong nửa đầu năm là). Ý 2 (0.25đ): Lập đúng phép tính: (-45) + 120. Ý 3 (0.5đ): Tính đúng kết quả bằng 75 (triệu đồng).\nb) NHIỀU CÁCH GIẢI: Học sinh có thể viết (-45) + 120 = 75 hoặc 120 + (-45) = 75 đều đạt tối đa 1.0đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu đơn vị 'triệu đồng' ở kết quả cuối trừ 0.25đ. Lập đúng phép tính (-45) + 120 nhưng tính sai kết quả chỉ cho tối đa 0.5đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "160 triệu đồng",
+            "lãi 160 triệu đồng",
+            "160",
+            "cả năm công ty lãi 160 triệu đồng"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Lập đúng phép tính tổng lợi nhuận cả năm: (-45) + 120 + (-65) + 150 (hoặc lấy kết quả câu a: 75 + (-65) + 150). Ý 2 (0.25đ): Tính đúng tổng bằng 160 (triệu đồng). Ý 3 (0.5đ): Kết luận rõ ràng: Vì 160 > 0 nên cả năm công ty lãi 160 triệu đồng.\nb) NHIỀU CÁCH GIẢI: Cách 1: Cộng 4 quý (-45 + 120 - 65 + 150 = 160). Cách 2: Lấy nửa đầu năm (75) cộng nửa cuối năm (-65 + 150 = 85) được 75 + 85 = 160. Đều đạt trọn 1.0đ.\nc) QUY TẮC TRỪ ĐIỂM: Tính ra 160 nhưng không kết luận rõ công ty 'lãi' hay 'lỗ' trừ 0.25đ - 0.5đ. Thiếu đơn vị 'triệu đồng' trừ 0.25đ (tối đa trừ 0.25đ lỗi đơn vị cho cả bài 13)."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "{-5; -2; -1; 0; 2; 3; 4; 7}",
+            "x thuộc {-5; -2; -1; 0; 2; 3; 4; 7}",
+            "-5; -2; -1; 0; 2; 3; 4; 7"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập luận được điều kiện: Để phân số A = 6/(x - 1) nhận giá trị nguyên (với x nguyên, x != 1) thì 6 chia hết cho (x - 1), suy ra (x - 1) thuộc Ư(6) = {-6; -3; -2; -1; 1; 2; 3; 6}. Ý 2 (0.25đ): Lập bảng hoặc xét từng trường hợp tìm đúng đủ 8 giá trị của x và kết luận: x thuộc {-5; -2; -1; 0; 2; 3; 4; 7}.\nb) NHIỀU CÁCH GIẢI: Cách 1: Lập bảng giá trị của x - 1 và x. Cách 2: Giải lần lượt 8 phương trình bậc nhất (x - 1 = -6 => x = -5, ...). Đều đạt trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Chỉ tìm được các ước dương của 6 (thiếu các ước âm) chỉ cho tối đa 0.25đ. Tìm thiếu 1-2 giá trị x trong 8 giá trị trừ 0.125đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "-y + 5 | 5 - y",
+          "2": "-20 + y | y - 20",
+          "3": "27",
+          "4": "-x + y - 9 | y - x - 9",
+          "5": "a + b",
+          "6": ">",
+          "7": "Vô số | vo so",
+          "8": "O",
+          "9": "90 cm^2 | 90 cm2 | 90",
+          "10": "7°C | 7 độ C | 7"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "215"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đổi dấu đúng: 135 - (55 - 135) = 135 - 55 + 135. Ý 2 (0.25đ): Nhóm và tính đúng: (135 + 135) - 55 = 270 - 55 = 215.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc hợp lý): 135 - 55 + 135 = 270 - 55 = 215. Cách 2 (Tính trong ngoặc trước): 55 - 135 = -80, sau đó 135 - (-80) = 135 + 80 = 215. Đều đạt trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu (-135) cho 0đ toàn ý. Phá ngoặc đúng nhưng tính nhầm kết quả cuối chỉ cho 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "70"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đúng: (-85) - (15 - 170) = -85 - 15 + 170. Ý 2 (0.25đ): Nhóm và tính đúng: (-85 - 15) + 170 = -100 + 170 = 70.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc nhóm tròn trăm): -85 - 15 + 170 = -100 + 170 = 70. Cách 2 (Tính trong ngoặc trước): 15 - 170 = -155, sau đó -85 - (-155) = 70. Đều hưởng trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu (-170) cho 0đ. Đúng bước phá ngoặc nhưng tính nhầm kết quả chỉ cho 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "100"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Bỏ dấu ngoặc đúng: (456 - 78) - (456 - 178) = 456 - 78 - 456 + 178. Ý 2 (0.25đ): Nhóm và tính đúng: (456 - 456) + (178 - 78) = 0 + 100 = 100.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Bỏ ngoặc hợp lý): 456 - 78 - 456 + 178 = 100. Cách 2 (Tính từng ngoặc): 378 - 278 = 100. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Bỏ ngoặc thứ hai sai dấu (-178) cho 0đ. Phá ngoặc đúng nhưng tính sai bước sau cho 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "40"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng trong ngoặc tròn: 20 - 45 = -25, đưa về 160 - [95 - (-25)]. Ý 2 (0.25đ): Tính đúng ngoặc vuông 95 + 25 = 120 và kết quả cuối 160 - 120 = 40.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Từ trong ra ngoài): 160 - [95 - (-25)] = 160 - 120 = 40. Cách 2 (Phá ngoặc từ ngoài vào): 160 - 95 + (20 - 45) = 65 - 25 = 40. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Sai dấu 95 - (-25) = 70 chỉ cho tối đa 0.125đ nếu đúng 20 - 45 = -25."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "16"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Tính đúng lũy thừa (-3)^2 = 9, viết được 52 - 4 . 9. Ý 2 (0.25đ): Nhân trước trừ sau đúng: 52 - 36 = 16.\nb) NHIỀU CÁCH GIẢI: Học sinh viết 52 - 4 . (-3)^2 = 52 - 4 . 9 = 52 - 36 = 16.\nc) QUY TẮC TRỪ ĐIỂM: Tính sai (-3)^2 = -9 hoặc -6 cho 0đ. Tính đúng (-3)^2 = 9 nhưng trừ sai (52 - 36 != 16) chỉ cho 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "100"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đúng: 24 - 37 + 63 - 24 + 37 + 37. Ý 2 (0.25đ): Nhóm các cặp số đối nhau và số tròn trăm: (24 - 24) + (-37 + 37) + (63 + 37) = 0 + 0 + 100 = 100.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc hợp lý): 24 - 37 + 63 - 24 + 37 + 37 = 100. Cách 2 (Tính từng ngoặc): 50 - (-50) = 100. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Sai dấu khi phá ngoặc thứ hai cho 0đ. Phá ngoặc đúng nhưng tính sai kết quả cuối cho 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-14",
+            "x = -14"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chuyển vế đổi dấu đúng: x = -32 + 18. Ý 2 (0.25đ): Tính đúng kết quả x = -14.\nb) NHIỀU CÁCH GIẢI: Quy tắc chuyển vế hoặc quy tắc tìm số bị trừ đều dẫn tới x = -32 + 18 = -14, đạt trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế sai dấu (x = -32 - 18) cho 0đ. Chuyển vế đúng nhưng tính nhầm kết quả chỉ cho 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "-30",
+            "x = -30"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm đúng x + 12 = 32 - 50 = -18 (hoặc phá ngoặc 32 - x - 12 = 50 <=> 20 - x = 50). Ý 2 (0.25đ): Tính đúng x = -18 - 12 = -30.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Tìm số trừ): x + 12 = 32 - 50 = -18 => x = -30. Cách 2 (Phá ngoặc): 20 - x = 50 => x = 20 - 50 = -30. Đều hưởng 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu (32 - x + 12) hoặc tính sai 32 - 50 = 18 cho 0đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "-20",
+            "x = -20"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Bỏ ngoặc hoặc tìm số trừ đúng: 25 - 15 + x = -10 <=> 10 + x = -10 (hoặc 15 - x = 25 - (-10) = 35). Ý 2 (0.25đ): Tìm đúng x = -10 - 10 = -20.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Bỏ ngoặc): 10 + x = -10 => x = -20. Cách 2 (Tìm số trừ): 15 - x = 35 => x = 15 - 35 = -20. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Bỏ ngoặc sai dấu (25 - 15 - x = -10) cho 0đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "0",
+            "Tổng = 0",
+            "x thuộc {-4; -3; -2; -1; 0; 1; 2; 3; 4}, tổng = 0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Liệt kê đầy đủ các số nguyên x thỏa mãn -5 < x <= 4 là: x thuộc {-4; -3; -2; -1; 0; 1; 2; 3; 4}. Ý 2 (0.25đ): Tính đúng tổng bằng 0.\nb) NHIỀU CÁCH GIẢI: Nhóm các cặp số đối nhau (-4 + 4) + (-3 + 3) + (-2 + 2) + (-1 + 1) + 0 = 0 hoặc cộng tuần tự đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu số 4 hoặc thừa số -5 trừ 0.25đ phần liệt kê; nếu tính tổng đúng theo dãy đã liệt kê vẫn cho 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "80 triệu đồng",
+            "80",
+            "80 triệu"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Viết lời giải rõ ràng. Ý 2 (0.25đ): Viết đúng phép tính: (-50) + 130. Ý 3 (0.5đ): Tính đúng kết quả bằng 80 (triệu đồng).\nb) NHIỀU CÁCH GIẢI: Viết (-50) + 130 = 80 hoặc 130 + (-50) = 80 đều đạt 1.0đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu đơn vị 'triệu đồng' trừ 0.25đ. Đúng phép tính nhưng tính sai kết quả chỉ cho tối đa 0.5đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "170 triệu đồng",
+            "lãi 170 triệu đồng",
+            "170",
+            "cả năm công ty lãi 170 triệu đồng"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập đúng phép tính: (-50) + 130 + (-70) + 160 (hoặc 80 + (-70) + 160). Ý 2 (0.25đ): Tính đúng tổng bằng 170 (triệu đồng). Ý 3 (0.5đ): Kết luận rõ: Vì 170 > 0 nên cả năm công ty lãi 170 triệu đồng.\nb) NHIỀU CÁCH GIẢI: Cộng 4 quý hoặc lấy nửa đầu năm (80) cộng nửa cuối năm (90) ra 170 đều đạt 1.0đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu kết luận lãi/lỗ trừ 0.25đ - 0.5đ. Thiếu đơn vị 'triệu đồng' trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "{-7; -4; -3; -2; 0; 1; 2; 5}",
+            "x thuộc {-7; -4; -3; -2; 0; 1; 2; 5}",
+            "-7; -4; -3; -2; 0; 1; 2; 5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập luận được (x + 1) thuộc Ư(6) = {-6; -3; -2; -1; 1; 2; 3; 6}. Ý 2 (0.25đ): Lập bảng hoặc giải từng trường hợp tìm đủ 8 giá trị và kết luận: x thuộc {-7; -4; -3; -2; 0; 1; 2; 5}.\nb) NHIỀU CÁCH GIẢI: Lập bảng giá trị hoặc giải 8 phương trình tìm x đều đạt trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu các ước âm của 6 chỉ cho tối đa 0.25đ. Thiếu 1-2 giá trị x trừ 0.125đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "-a + 12 | 12 - a",
+          "2": "-35 + a | a - 35",
+          "3": "35",
+          "4": "-m + n - 5 | n - m - 5",
+          "5": "m + n",
+          "6": "<",
+          "7": "4",
+          "8": "N",
+          "9": "70 cm^2 | 70 cm2 | 70",
+          "10": "8°C | 8 độ C | 8"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "225"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đổi dấu đúng: 145 - (65 - 145) = 145 - 65 + 145. Ý 2 (0.25đ): Nhóm và tính đúng: (145 + 145) - 65 = 290 - 65 = 225.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc hợp lý): 145 - 65 + 145 = 290 - 65 = 225. Cách 2 (Tính trong ngoặc trước): 65 - 145 = -80, sau đó 145 - (-80) = 145 + 80 = 225. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu (-145) cho 0đ. Đúng bước phá ngoặc nhưng tính sai kết quả cuối chỉ cho 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "90"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đúng: (-65) - (35 - 190) = -65 - 35 + 190. Ý 2 (0.25đ): Nhóm và tính đúng: (-65 - 35) + 190 = -100 + 190 = 90.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc nhóm tròn trăm): -65 - 35 + 190 = -100 + 190 = 90. Cách 2 (Tính trong ngoặc trước): 35 - 190 = -155, sau đó -65 - (-155) = 90. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu (-190) cho 0đ. Phá ngoặc đúng nhưng tính sai bước sau cho 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "100"
+          ],
+          "description": "a) PHÂN RÃ BIỂM: Ý 1 (0.25đ): Bỏ dấu ngoặc đúng: (567 - 89) - (567 - 189) = 567 - 89 - 567 + 189. Ý 2 (0.25đ): Nhóm và tính đúng: (567 - 567) + (189 - 89) = 0 + 100 = 100.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Bỏ ngoặc hợp lý): Triệt tiêu 567 - 567 = 0, còn 189 - 89 = 100. Cách 2 (Tính từng ngoặc): 478 - 378 = 100. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Bỏ ngoặc thứ hai sai dấu (-189) cho 0đ. Phá ngoặc đúng nhưng tính nhầm kết quả cuối chỉ cho 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "60"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng trong ngoặc tròn: 30 - 65 = -35, đưa về 170 - [75 - (-35)]. Ý 2 (0.25đ): Tính đúng ngoặc vuông 75 + 35 = 110 và kết quả cuối 170 - 110 = 60.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Từ trong ra ngoài): 170 - [75 - (-35)] = 170 - 110 = 60. Cách 2 (Phá ngoặc từ ngoài vào): 170 - 75 + (30 - 65) = 95 - 35 = 60. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Sai dấu 75 - (-35) = 40 chỉ cho tối đa 0.125đ nếu đúng 30 - 65 = -35."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "17"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng lũy thừa (-2)^4 = 16, viết được 65 - 3 . 16. Ý 2 (0.25đ): Nhân trước trừ sau đúng: 65 - 48 = 17.\nb) NHIỀU CÁCH GIẢI: Học sinh viết 65 - 3 . (-2)^4 = 65 - 3 . 16 = 65 - 48 = 17.\nc) QUY TẮC TRỪ ĐIỂM: Tính sai (-2)^4 = -16 hoặc -8 cho 0đ. Tính đúng (-2)^4 = 16 nhưng trừ sai (65 - 48 != 17) chỉ cho 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "100"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đúng: 36 - 48 + 72 - 36 + 48 + 28. Ý 2 (0.25đ): Nhóm các cặp số đối nhau và số tròn trăm: (36 - 36) + (-48 + 48) + (72 + 28) = 0 + 0 + 100 = 100.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc hợp lý): 36 - 48 + 72 - 36 + 48 + 28 = 100. Cách 2 (Tính từng ngoặc): 60 - (-40) = 100. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Đổi dấu sai khi phá ngoặc thứ hai cho 0đ. Phá ngoặc đúng nhưng tính sai kết quả cuối chỉ cho 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-13",
+            "x = -13"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chuyển vế đổi dấu đúng: x = -35 + 22. Ý 2 (0.25đ): Tính đúng kết quả x = -13.\nb) NHIỀU CÁCH GIẢI: Quy tắc chuyển vế hoặc tìm số bị trừ đều dẫn tới x = -35 + 22 = -13, đạt trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế sai dấu (x = -35 - 22) cho 0đ. Chuyển vế đúng nhưng tính nhầm kết quả chỉ cho 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "-37",
+            "x = -37"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm đúng x + 15 = 40 - 62 = -22 (hoặc phá ngoặc 40 - x - 15 = 62 <=> 25 - x = 62). Ý 2 (0.25đ): Tính đúng x = -22 - 15 = -37.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Tìm số trừ): x + 15 = 40 - 62 = -22 => x = -37. Cách 2 (Phá ngoặc): 25 - x = 62 => x = 25 - 62 = -37. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu (40 - x + 15) hoặc tính sai 40 - 62 = 22 cho 0đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "-22",
+            "x = -22"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Bỏ ngoặc hoặc tìm số trừ đúng: 30 - 20 + x = -12 <=> 10 + x = -12 (hoặc 20 - x = 30 - (-12) = 42). Ý 2 (0.25đ): Tìm đúng x = -12 - 10 = -22.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Bỏ ngoặc): 10 + x = -12 => x = -22. Cách 2 (Tìm số trừ): 20 - x = 42 => x = 20 - 42 = -22. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Bỏ ngoặc sai dấu (30 - 20 - x = -12) cho 0đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            "Tổng = 7",
+            "x thuộc {-2; -1; 0; 1; 2; 3; 4}, tổng = 7"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Liệt kê đầy đủ các số nguyên x thỏa mãn -3 < x <= 4 là: x thuộc {-2; -1; 0; 1; 2; 3; 4}. Ý 2 (0.25đ): Tính đúng tổng: (-2 + 2) + (-1 + 1) + 0 + 3 + 4 = 7.\nb) NHIỀU CÁCH GIẢI: Nhóm các cặp số đối nhau hoặc cộng lần lượt từ trái sang phải ra 7 đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu số 4 hoặc thừa số -3 trừ 0.25đ phần liệt kê; nếu tính tổng đúng theo danh sách đã liệt kê vẫn cho 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "80 triệu đồng",
+            "80",
+            "80 triệu"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Viết lời giải phù hợp. Ý 2 (0.25đ): Viết đúng phép tính: (-60) + 140. Ý 3 (0.5đ): Tính đúng kết quả bằng 80 (triệu đồng).\nb) NHIỀU CÁCH GIẢI: Viết (-60) + 140 = 80 hoặc 140 + (-60) = 80 đều đạt 1.0đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu đơn vị 'triệu đồng' trừ 0.25đ. Đúng phép tính nhưng tính sai kết quả chỉ cho tối đa 0.5đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "170 triệu đồng",
+            "lãi 170 triệu đồng",
+            "170",
+            "cả năm công ty lãi 170 triệu đồng"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập đúng phép tính: (-60) + 140 + (-80) + 170 (hoặc 80 + (-80) + 170). Ý 2 (0.25đ): Tính đúng tổng bằng 170 (triệu đồng). Ý 3 (0.5đ): Kết luận rõ: Vì 170 > 0 nên cả năm công ty lãi 170 triệu đồng.\nb) NHIỀU CÁCH GIẢI: Cộng 4 quý hoặc lấy nửa đầu năm (80) cộng nửa cuối năm (90) ra 170 đều đạt 1.0đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu kết luận lãi/lỗ trừ 0.25đ - 0.5đ. Thiếu đơn vị 'triệu đồng' trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "{-4; -1; 0; 1; 3; 4; 5; 8}",
+            "x thuộc {-4; -1; 0; 1; 3; 4; 5; 8}",
+            "-4; -1; 0; 1; 3; 4; 5; 8"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập luận được (x - 2) thuộc Ư(6) = {-6; -3; -2; -1; 1; 2; 3; 6}. Ý 2 (0.25đ): Lập bảng hoặc giải từng trường hợp tìm đủ 8 giá trị và kết luận: x thuộc {-4; -1; 0; 1; 3; 4; 5; 8}.\nb) NHIỀU CÁCH GIẢI: Lập bảng giá trị hoặc giải 8 phương trình tìm x đều đạt trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu các ước âm của 6 chỉ cho tối đa 0.25đ. Thiếu 1-2 giá trị x trừ 0.125đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "-b + 9 | 9 - b",
+          "2": "-42 + b | b - 42",
+          "3": "42",
+          "4": "-p + q - 8 | q - p - 8",
+          "5": "p + q",
+          "6": ">",
+          "7": "2",
+          "8": "H",
+          "9": "64 cm^2 | 64 cm2 | 64",
+          "10": "6°C | 6 độ C | 6"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "235"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đổi dấu đúng: 155 - (75 - 155) = 155 - 75 + 155. Ý 2 (0.25đ): Nhóm và tính đúng: (155 + 155) - 75 = 310 - 75 = 235.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc hợp lý): 155 - 75 + 155 = 310 - 75 = 235. Cách 2 (Tính trong ngoặc trước): 75 - 155 = -80, sau đó 155 - (-80) = 155 + 80 = 235. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu (-155) cho 0đ. Đúng bước phá ngoặc nhưng tính sai kết quả cuối chỉ cho 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "60"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đúng: (-55) - (45 - 160) = -55 - 45 + 160. Ý 2 (0.25đ): Nhóm và tính đúng: (-55 - 45) + 160 = -100 + 160 = 60.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc nhóm tròn trăm): -55 - 45 + 160 = -100 + 160 = 60. Cách 2 (Tính trong ngoặc trước): 45 - 160 = -115, sau đó -55 - (-115) = 60. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu (-160) cho 0đ. Phá ngoặc đúng nhưng tính sai bước sau cho 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "100"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Bỏ dấu ngoặc đúng: (678 - 92) - (678 - 192) = 678 - 92 - 678 + 192. Ý 2 (0.25đ): Nhóm và tính đúng: (678 - 678) + (192 - 92) = 0 + 100 = 100.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Bỏ ngoặc hợp lý): Triệt tiêu 678 - 678 = 0, còn 192 - 92 = 100. Cách 2 (Tính từng ngoặc): 586 - 486 = 100. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Bỏ ngoặc thứ hai sai dấu (-192) cho 0đ. Phá ngoặc đúng nhưng tính nhầm kết quả cuối chỉ cho 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "70"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng trong ngoặc tròn: 25 - 70 = -45, đưa về 180 - [65 - (-45)]. Ý 2 (0.25đ): Tính đúng ngoặc vuông 65 + 45 = 110 và kết quả cuối 180 - 110 = 70.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Từ trong ra ngoài): 180 - [65 - (-45)] = 180 - 110 = 70. Cách 2 (Phá ngoặc từ ngoài vào): 180 - 65 + (25 - 70) = 115 - 45 = 70. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Sai dấu 65 - (-45) = 20 chỉ cho tối đa 0.125đ nếu đúng 25 - 70 = -45."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "118"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tính đúng lũy thừa (-2)^3 = -8, viết được 70 - 6 . (-8). Ý 2 (0.25đ): Nhân trước trừ sau đúng: 70 - (-48) = 70 + 48 = 118.\nb) NHIỀU CÁCH GIẢI: Cách 1: 70 - 6 . (-8) = 70 - (-48) = 118. Cách 2: Coi (-6) . (-8) = +48 nên viết 70 + 48 = 118. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Tính sai (-2)^3 = 8 hoặc -6 cho 0đ. Tính đúng (-2)^3 = -8 nhưng lấy 70 - 48 = 22 chỉ cho 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "100"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phá ngoặc đúng: 42 - 59 + 81 - 42 + 59 + 19. Ý 2 (0.25đ): Nhóm các cặp số đối nhau và số tròn trăm: (42 - 42) + (-59 + 59) + (81 + 19) = 0 + 0 + 100 = 100.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Phá ngoặc hợp lý): 42 - 59 + 81 - 42 + 59 + 19 = 100. Cách 2 (Tính từng ngoặc): 64 - (-36) = 100. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Đổi dấu sai khi phá ngoặc thứ hai cho 0đ. Phá ngoặc đúng nhưng tính sai kết quả cuối chỉ cho 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "-15",
+            "x = -15"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chuyển vế đổi dấu đúng: x = -40 + 25. Ý 2 (0.25đ): Tính đúng kết quả x = -15.\nb) NHIỀU CÁCH GIẢI: Quy tắc chuyển vế hoặc tìm số bị trừ đều dẫn tới x = -40 + 25 = -15, đạt trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Chuyển vế sai dấu (x = -40 - 25) cho 0đ. Chuyển vế đúng nhưng tính nhầm kết quả chỉ cho 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "-50",
+            "x = -50"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tìm đúng x + 20 = 45 - 75 = -30 (hoặc phá ngoặc 45 - x - 20 = 75 <=> 25 - x = 75). Ý 2 (0.25đ): Tính đúng x = -30 - 20 = -50.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Tìm số trừ): x + 20 = 45 - 75 = -30 => x = -50. Cách 2 (Phá ngoặc): 25 - x = 75 => x = 25 - 75 = -50. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu (45 - x + 20) hoặc tính sai 45 - 75 = 30 cho 0đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "-24",
+            "x = -24"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Bỏ ngoặc hoặc tìm số trừ đúng: 35 - 25 + x = -14 <=> 10 + x = -14 (hoặc 25 - x = 35 - (-14) = 49). Ý 2 (0.25đ): Tìm đúng x = -14 - 10 = -24.\nb) NHIỀU CÁCH GIẢI: Cách 1 (Bỏ ngoặc): 10 + x = -14 => x = -24. Cách 2 (Tìm số trừ): 25 - x = 49 => x = 25 - 49 = -24. Đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Bỏ ngoặc sai dấu (35 - 25 - x = -14) cho 0đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "9",
+            "Tổng = 9",
+            "x thuộc {-3; -2; -1; 0; 1; 2; 3; 4; 5}, tổng = 9"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Liệt kê đầy đủ các số nguyên x thỏa mãn -4 < x <= 5 là: x thuộc {-3; -2; -1; 0; 1; 2; 3; 4; 5}. Ý 2 (0.25đ): Tính đúng tổng: (-3 + 3) + (-2 + 2) + (-1 + 1) + 0 + 4 + 5 = 9.\nb) NHIỀU CÁCH GIẢI: Nhóm các cặp số đối nhau hoặc cộng lần lượt từ trái sang phải ra 9 đều đạt 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu số 5 hoặc thừa số -4 trừ 0.25đ phần liệt kê; nếu tính tổng đúng theo danh sách đã liệt kê vẫn cho 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "70 triệu đồng",
+            "70",
+            "70 triệu"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Viết lời giải phù hợp. Ý 2 (0.25đ): Viết đúng phép tính: (-55) + 125. Ý 3 (0.5đ): Tính đúng kết quả bằng 70 (triệu đồng).\nb) NHIỀU CÁCH GIẢI: Viết (-55) + 125 = 70 hoặc 125 + (-55) = 70 đều đạt 1.0đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu đơn vị 'triệu đồng' trừ 0.25đ. Đúng phép tính nhưng tính sai kết quả chỉ cho tối đa 0.5đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "175 triệu đồng",
+            "lãi 175 triệu đồng",
+            "175",
+            "cả năm công ty lãi 175 triệu đồng"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập đúng phép tính: (-55) + 125 + (-75) + 180 (hoặc 70 + (-75) + 180). Ý 2 (0.25đ): Tính đúng tổng bằng 175 (triệu đồng). Ý 3 (0.5đ): Kết luận rõ: Vì 175 > 0 nên cả năm công ty lãi 175 triệu đồng.\nb) NHIỀU CÁCH GIẢI: Cộng 4 quý hoặc lấy nửa đầu năm (70) cộng nửa cuối năm (105) ra 175 đều đạt 1.0đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu kết luận lãi/lỗ trừ 0.25đ - 0.5đ. Thiếu đơn vị 'triệu đồng' trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "{-8; -5; -4; -3; -1; 0; 1; 4}",
+            "x thuộc {-8; -5; -4; -3; -1; 0; 1; 4}",
+            "-8; -5; -4; -3; -1; 0; 1; 4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập luận được (x + 2) thuộc Ư(6) = {-6; -3; -2; -1; 1; 2; 3; 6}. Ý 2 (0.25đ): Lập bảng hoặc giải từng trường hợp tìm đủ 8 giá trị và kết luận: x thuộc {-8; -5; -4; -3; -1; 0; 1; 4}.\nb) NHIỀU CÁCH GIẢI: Lập bảng giá trị hoặc giải 8 phương trình tìm x đều đạt trọn 0.5đ.\nc) QUY TẮC TRỪ ĐIỂM: Thiếu các ước âm của 6 chỉ cho tối đa 0.25đ. Thiếu 1-2 giá trị x trừ 0.125đ."
+        }
+      }
+    }
+  }
+}

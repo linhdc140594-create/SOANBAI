@@ -1,0 +1,653 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "Căn thức, Hệ phương trình, Toán thực tế và Hệ thức lượng trong tam giác vuông",
+    "period": "Tuần 08 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_08_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 17.66,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 17.66,
+        "y0": 5.16,
+        "x1": 20.86,
+        "y1": 5.78
+      },
+      "3": {
+        "x0": 17.66,
+        "y0": 5.89,
+        "x1": 20.86,
+        "y1": 6.51
+      },
+      "4": {
+        "x0": 17.66,
+        "y0": 6.93,
+        "x1": 20.86,
+        "y1": 7.55
+      },
+      "5": {
+        "x0": 17.66,
+        "y0": 7.97,
+        "x1": 20.86,
+        "y1": 8.59
+      },
+      "6": {
+        "x0": 17.66,
+        "y0": 8.71,
+        "x1": 20.86,
+        "y1": 9.33
+      },
+      "7": {
+        "x0": 17.66,
+        "y0": 9.57,
+        "x1": 20.86,
+        "y1": 10.19
+      },
+      "8": {
+        "x0": 17.66,
+        "y0": 10.3,
+        "x1": 20.86,
+        "y1": 10.92
+      },
+      "9": {
+        "x0": 17.66,
+        "y0": 11.03,
+        "x1": 20.86,
+        "y1": 11.65
+      },
+      "10": {
+        "x0": 17.66,
+        "y0": 11.77,
+        "x1": 20.86,
+        "y1": 12.39
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "3"
+          ],
+          "2": [
+            "x >= 3",
+            "x \\ge 3",
+            "x>=3",
+            "x > 3 hoặc x = 3",
+            "[3; +\\infty)"
+          ],
+          "3": [
+            "x >= 3",
+            "x \\ge 3",
+            "x>=3",
+            "[3; +\\infty)"
+          ],
+          "4": [
+            "(2; 1)",
+            "(2;1)",
+            "x = 2; y = 1",
+            "x=2, y=1",
+            "x=2; y=1",
+            "2; 1"
+          ],
+          "5": [
+            "3/5",
+            "\\dfrac{3}{5}",
+            "\\frac{3}{5}",
+            "0.6",
+            "0,6"
+          ],
+          "6": [
+            "5\\sqrt{3}\\text{ cm}",
+            "5\\sqrt{3} cm",
+            "5\\sqrt{3}",
+            "5 căn 3",
+            "5 căn 3 cm",
+            "5\\sqrt{3}cm",
+            "8.66 cm",
+            "8.66"
+          ],
+          "7": [
+            "\\sqrt{11} - 3",
+            "\\sqrt{11}-3",
+            "căn 11 - 3",
+            "-3 + \\sqrt{11}"
+          ],
+          "8": [
+            "1"
+          ],
+          "9": [
+            "45^\\circ",
+            "45 độ",
+            "45",
+            "45°"
+          ],
+          "10": [
+            "5",
+            "x = 5",
+            "x=5"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(4; 2)",
+            "(4;2)",
+            "x = 4; y = 2",
+            "x=4, y=2",
+            "x=4; y=2",
+            "x = 4 và y = 2",
+            "4; 2"
+          ],
+          "description": "Ý 1 (0.5đ): Cộng từng vế hai phương trình của hệ được 5x = 20 (hoặc dùng phương pháp thế rút y = 2x - 6 thế vào phương trình thứ hai được 3x + 2x - 6 = 14).\nÝ 2 (0.5đ): Tìm được x = 4, thay x = 4 vào một trong hai phương trình tìm được y = 2.\nÝ 3 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (4; 2).\nCÁCH GIẢI KHÁC: Học sinh giải theo phương pháp cộng đại số hoặc phương pháp thế đều được hưởng trọn số điểm từng bước tương ứng.\nLƯU Ý TRỪ ĐIỂM: Sai một nghiệm do tính nhầm trừ 0.5đ; Thiếu câu kết luận nghiệm trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\dfrac{x - 1}{\\sqrt{x}}",
+            "\\frac{x-1}{\\sqrt{x}}",
+            "(x - 1)/\\sqrt{x}",
+            "(x-1)/căn x",
+            "\\sqrt{x} - \\dfrac{1}{\\sqrt{x}}",
+            "\\frac{x-1}{\\sqrt{x}}",
+            "\\dfrac{x\\sqrt{x}-\\sqrt{x}}{x}"
+          ],
+          "description": "Ý 1 (0.5đ): Phân tích mẫu x - \\sqrt{x} = \\sqrt{x}(\\sqrt{x} - 1) và quy đồng biểu thức trong ngoặc: [\\sqrt{x}\\cdot\\sqrt{x} - 1] / [\\sqrt{x}(\\sqrt{x} - 1)] = (x - 1) / [\\sqrt{x}(\\sqrt{x} - 1)].\nÝ 2 (0.5đ): Rút gọn ngoặc thứ nhất thành (\\sqrt{x} + 1) / \\sqrt{x}, sau đó nhân với phân thức nghịch đảo (x - 1) / (\\sqrt{x} + 1).\nÝ 3 (0.25đ): Triệt tiêu (\\sqrt{x} + 1) được kết quả tối giản B = (x - 1)/\\sqrt{x} (hoặc \\sqrt{x} - 1/\\sqrt{x}).\nCÁCH GIẢI KHÁC: Giữ nguyên (x - 1) ở mẫu và nhân chia trực tiếp đều được tối đa điểm.\nLƯU Ý TRỪ ĐIỂM: Sai dấu trong quá trình quy đồng dẫn đến sai kết quả trừ 0.5đ; Không rút gọn về dạng tối giản trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "15 xe",
+            "15 chiếc xe",
+            "15 chiếc",
+            "15",
+            "x = 15",
+            "x=15"
+          ],
+          "description": "Ý 1 (0.5đ): Gọi số xe ban đầu đội dự định sử dụng là x (chiếc, xe; điều kiện x \\in \\mathbb{N}^*, x > 0). Biểu diễn khối lượng hàng mỗi xe dự định chở là 75/x (tấn).\nÝ 2 (0.75đ): Số xe thực tế là x + 5 (xe). Số tấn hàng thực tế là 75 + 5 = 80 (tấn). Mỗi xe thực tế chở là 80/(x + 5) (tấn). Lập luận theo đề bài ta có phương trình: 75/x - 80/(x + 5) = 1.\nÝ 3 (0.75đ): Quy đồng khử mẫu đưa về phương trình bậc hai: 75(x + 5) - 80x = x(x + 5) <=> x^2 + 10x - 375 = 0. Giải phương trình tìm được x = 15 hoặc x = -25.\nÝ 4 (0.5đ): Đối chiếu điều kiện loại x = -25, nhận x = 15. Kết luận ban đầu đội xe dự định sử dụng 15 chiếc xe.\nCÁCH GIẢI KHÁC: Gọi ẩn là khối lượng mỗi xe chở theo dự định hoặc lập hệ 2 phương trình bậc nhất 2 ẩn (số xe x và số tấn y) đều cho điểm tối đa nếu giải đúng.\nLƯU Ý TRỪ ĐIỂM: Thiếu điều kiện của ẩn trừ 0.25đ; Không đối chiếu điều kiện trước khi kết luận trừ 0.25đ; Thiếu đơn vị ở kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "BC = 15 cm, AH = 7.2 cm, B \\approx 53^\\circ",
+            "BC = 15, AH = 7.2, B = 53",
+            "BC = 15 cm",
+            "AH = 7.2 cm",
+            "AH = 36/5 cm",
+            "AH = 7,2 cm",
+            "B \\approx 53^\\circ",
+            "B = 53^\\circ",
+            "góc B = 53°",
+            "B = 53 độ"
+          ],
+          "description": "Ý 1 (0.5đ): Áp dụng định lý Pythagoras trong tam giác ABC vuông tại A: BC^2 = AB^2 + AC^2 = 9^2 + 12^2 = 225 => BC = 15 cm.\nÝ 2 (0.5đ): Áp dụng hệ thức lượng AH . BC = AB . AC => AH = (AB . AC) / BC = (9 . 12) / 15 = 108/15 = 7.2 cm (hoặc dùng 1/AH^2 = 1/AB^2 + 1/AC^2).\nÝ 3 (0.5đ): Tính số đo góc B: sin B = AC / BC = 12/15 = 0.8 (hoặc tan B = AC / AB = 12/9 = 4/3) => \\widehat{B} \\approx 53^\\circ (làm tròn đến độ).\nCÁCH GIẢI KHÁC: Dùng cos B = AB / BC = 9/15 = 0.6 => \\widehat{B} \\approx 53^\\circ.\nLƯU Ý TRỪ ĐIỂM: Thiếu đơn vị (cm) ở mỗi độ dài cạnh trừ 0.125đ (tối đa trừ 0.25đ toàn bài); Làm tròn góc sai quy định trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "\\Delta ADE \\backsim \\Delta ACB",
+            "tam giác ADE đồng dạng tam giác ACB",
+            "AD.AB = AE.AC",
+            "AD/AC = AE/AB",
+            "góc ADE = góc ACB"
+          ],
+          "description": "Ý 1 (0.5đ): Cách 1 (Dùng cạnh - góc - cạnh): Xét tam giác AHB vuông tại H có HD \\perp AB => AH^2 = AD . AB. Xét tam giác AHC vuông tại H có HE \\perp AC => AH^2 = AE . AC. Từ đó suy ra AD . AB = AE . AC <=> AD / AC = AE / AB.\nÝ 2 (0.5đ): Xét \\Delta ADE và \\Delta ACB có: \\widehat{A} chung và tỉ lệ AD/AC = AE/AB => \\Delta ADE \\backsim \\Delta ACB (c - g - c).\nCÁCH 2 (Dùng góc - góc): Tứ giác ADHE có 3 góc vuông (\\widehat{A} = \\widehat{D} = \\widehat{E} = 90^\\circ) nên là hình chữ nhật => \\widehat{ADE} = \\widehat{AHE}. Mà \\widehat{AHE} = \\widehat{ACB} (cùng phụ \\widehat{EHC} hoặc do cùng phụ \\widehat{HAE}) => \\widehat{ADE} = \\widehat{ACB}. Lại có \\widehat{A} chung => \\Delta ADE \\backsim \\Delta ACB (g - g).\nLƯU Ý TRỪ ĐIỂM: Nêu thiếu căn cứ chứng minh hình chữ nhật hoặc hệ thức lượng trừ 0.25đ; Viết sai thứ tự đỉnh đồng dạng trừ 0.25đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "3"
+          ],
+          "2": [
+            "x >= 4",
+            "x \\ge 4",
+            "x>=4",
+            "x > 4 hoặc x = 4",
+            "[4; +\\infty)"
+          ],
+          "3": [
+            "x >= 4",
+            "x \\ge 4",
+            "x>=4",
+            "[4; +\\infty)"
+          ],
+          "4": [
+            "(3; 2)",
+            "(3;2)",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "x=3; y=2",
+            "3; 2"
+          ],
+          "5": [
+            "4/5",
+            "\\dfrac{4}{5}",
+            "\\frac{4}{5}",
+            "0.8",
+            "0,8"
+          ],
+          "6": [
+            "4\\sqrt{3}\\text{ cm}",
+            "4\\sqrt{3} cm",
+            "4\\sqrt{3}",
+            "4 căn 3",
+            "4 căn 3 cm",
+            "4\\sqrt{3}cm",
+            "6.93 cm",
+            "6.93"
+          ],
+          "7": [
+            "\\sqrt{5} - 2",
+            "\\sqrt{5}-2",
+            "căn 5 - 2",
+            "-2 + \\sqrt{5}"
+          ],
+          "8": [
+            "1"
+          ],
+          "9": [
+            "45^\\circ",
+            "45 độ",
+            "45",
+            "45°"
+          ],
+          "10": [
+            "10",
+            "x = 10",
+            "x=10"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "(3;2)",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "x=3; y=2",
+            "x = 3 và y = 2",
+            "3; 2"
+          ],
+          "description": "Ý 1 (0.5đ): Cộng từng vế hai phương trình: (3x - y) + (2x + y) = 7 + 8 <=> 5x = 15 (hoặc rút y = 3x - 7 thế vào phương trình thứ hai: 2x + 3x - 7 = 8 <=> 5x = 15).\nÝ 2 (0.5đ): Tìm được x = 3, thay x = 3 vào phương trình 2x + y = 8 được y = 8 - 2(3) = 2.\nÝ 3 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (3; 2).\nCÁCH GIẢI KHÁC: Phương pháp cộng đại số hay phương pháp thế đều được công nhận trọn điểm.\nLƯU Ý TRỪ ĐIỂM: Tính nhầm một ẩn trừ 0.5đ; Thiếu câu kết luận nghiệm trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\dfrac{x - 4}{\\sqrt{x}}",
+            "\\frac{x-4}{\\sqrt{x}}",
+            "(x - 4)/\\sqrt{x}",
+            "(x-4)/căn x",
+            "\\sqrt{x} - \\dfrac{4}{\\sqrt{x}}",
+            "\\frac{x-4}{\\sqrt{x}}",
+            "\\dfrac{x\\sqrt{x}-4\\sqrt{x}}{x}"
+          ],
+          "description": "Ý 1 (0.5đ): Quy đồng mẫu thức trong ngoặc với mẫu chung là \\sqrt{x}(\\sqrt{x} - 2): [\\sqrt{x}\\cdot\\sqrt{x} - 4] / [\\sqrt{x}(\\sqrt{x} - 2)] = (x - 4) / [\\sqrt{x}(\\sqrt{x} - 2)].\nÝ 2 (0.5đ): Phân tích tử x - 4 = (\\sqrt{x} - 2)(\\sqrt{x} + 2) để rút gọn biểu thức trong ngoặc thành (\\sqrt{x} + 2) / \\sqrt{x}, rồi nhân nghịch đảo với (x - 4) / (\\sqrt{x} + 2).\nÝ 3 (0.25đ): Triệt tiêu (\\sqrt{x} + 2) được kết quả tối giản B = (x - 4)/\\sqrt{x} (hoặc \\sqrt{x} - 4/\\sqrt{x}).\nCÁCH GIẢI KHÁC: Giữ nguyên ngoặc thứ nhất (x - 4)/[\\sqrt{x}(\\sqrt{x}-2)] rồi chia cho (\\sqrt{x}+2)/(x-4) đều được trọn điểm.\nLƯU Ý TRỪ ĐIỂM: Sai dấu trừ 0.5đ; Không đưa về phân thức tối giản trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "12 xe",
+            "12 chiếc xe",
+            "12 chiếc",
+            "12",
+            "x = 12",
+            "x=12"
+          ],
+          "description": "Ý 1 (0.5đ): Gọi số xe ban đầu của đội là x (chiếc xe, điều kiện x \\in \\mathbb{N}^*, x > 2). Lượng hàng mỗi xe dự định chở là 60/x (tấn).\nÝ 2 (0.75đ): Thực tế có 2 xe điều đi nên số xe còn lại là x - 2 (xe). Thực tế mỗi xe phải chở là 60/(x - 2) (tấn). Vì mỗi xe chở thêm 1 tấn nên ta có phương trình: 60/(x - 2) - 60/x = 1.\nÝ 3 (0.75đ): Quy đồng và khử mẫu: 60x - 60(x - 2) = x(x - 2) <=> 120 = x^2 - 2x <=> x^2 - 2x - 120 = 0. Giải phương trình bậc hai được x = 12 hoặc x = -10.\nÝ 4 (0.5đ): Đối chiếu điều kiện x > 2: loại x = -10, nhận x = 12. Kết luận ban đầu đội có 12 chiếc xe.\nCÁCH GIẢI KHÁC: Gọi năng suất chở hàng của mỗi xe là ẩn phụ hoặc lập hệ phương trình đều được chấp nhận.\nLƯU Ý TRỪ ĐIỂM: Thiếu điều kiện ẩn x > 2 trừ 0.25đ; Không đối chiếu điều kiện trừ 0.25đ; Thiếu đơn vị trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "BC = 20 cm, AH = 9.6 cm, B \\approx 53^\\circ",
+            "BC = 20, AH = 9.6, B = 53",
+            "BC = 20 cm",
+            "AH = 9.6 cm",
+            "AH = 48/5 cm",
+            "AH = 9,6 cm",
+            "B \\approx 53^\\circ",
+            "B = 53^\\circ",
+            "góc B = 53°",
+            "B = 53 độ"
+          ],
+          "description": "Ý 1 (0.5đ): Áp dụng định lý Pythagoras trong tam giác vuông ABC: BC^2 = AB^2 + AC^2 = 12^2 + 16^2 = 144 + 256 = 400 => BC = 20 cm.\nÝ 2 (0.5đ): Áp dụng hệ thức lượng AH . BC = AB . AC => AH = (12 . 16) / 20 = 192 / 20 = 9.6 cm.\nÝ 3 (0.5đ): Tính số đo góc B: sin B = AC / BC = 16/20 = 0.8 (hoặc tan B = 16/12 = 4/3) => \\widehat{B} \\approx 53^\\circ (làm tròn đến độ).\nCÁCH GIẢI KHÁC: Sử dụng tỉ số cos B = 12/20 = 0.6 => \\widehat{B} \\approx 53^\\circ.\nLƯU Ý TRỪ ĐIỂM: Quên ghi đơn vị cm ở các cạnh trừ 0.125đ đến 0.25đ; Làm tròn sai góc B trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "\\Delta ADE \\backsim \\Delta ACB",
+            "tam giác ADE đồng dạng tam giác ACB",
+            "AD.AB = AE.AC",
+            "AD/AC = AE/AB",
+            "góc ADE = góc ACB"
+          ],
+          "description": "Ý 1 (0.5đ): Áp dụng hệ thức lượng trong các tam giác vuông: \\Delta AHB vuông tại H có HD \\perp AB => AH^2 = AD . AB; \\Delta AHC vuông tại H có HE \\perp AC => AH^2 = AE . AC. Suy ra AD . AB = AE . AC <=> AD / AC = AE / AB.\nÝ 2 (0.5đ): Xét \\Delta ADE và \\Delta ACB có góc \\widehat{A} chung và AD / AC = AE / AB => \\Delta ADE \\backsim \\Delta ACB (c - g - c).\nCÁCH 2: Chứng minh tứ giác ADHE là hình chữ nhật => \\widehat{ADE} = \\widehat{AHE} = \\widehat{C}, kết hợp góc \\widehat{A} chung suy ra \\Delta ADE \\backsim \\Delta ACB (g - g).\nLƯU Ý TRỪ ĐIỂM: Không giải thích tại sao có hệ thức hoặc viết nhầm đỉnh tương ứng trừ 0.25đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "3"
+          ],
+          "2": [
+            "x >= 2",
+            "x \\ge 2",
+            "x>=2",
+            "x > 2 hoặc x = 2",
+            "[2; +\\infty)"
+          ],
+          "3": [
+            "x >= 3",
+            "x \\ge 3",
+            "x>=3",
+            "[3; +\\infty)"
+          ],
+          "4": [
+            "(2; 1)",
+            "(2;1)",
+            "x = 2; y = 1",
+            "x=2, y=1",
+            "x=2; y=1",
+            "2; 1"
+          ],
+          "5": [
+            "5/13",
+            "\\dfrac{5}{13}",
+            "\\frac{5}{13}",
+            "0.38"
+          ],
+          "6": [
+            "3\\sqrt{3}\\text{ cm}",
+            "3\\sqrt{3} cm",
+            "3\\sqrt{3}",
+            "3 căn 3",
+            "3 căn 3 cm",
+            "3\\sqrt{3}cm",
+            "5.2 cm",
+            "5.196"
+          ],
+          "7": [
+            "\\sqrt{2} - 1",
+            "\\sqrt{2}-1",
+            "căn 2 - 1",
+            "-1 + \\sqrt{2}"
+          ],
+          "8": [
+            "1"
+          ],
+          "9": [
+            "45^\\circ",
+            "45 độ",
+            "45",
+            "45°"
+          ],
+          "10": [
+            "4",
+            "x = 4",
+            "x=4"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 5)",
+            "(3;5)",
+            "x = 3; y = 5",
+            "x=3, y=5",
+            "x=3; y=5",
+            "x = 3 và y = 5",
+            "3; 5"
+          ],
+          "description": "Ý 1 (0.5đ): Cộng từng vế hai phương trình của hệ: (2x + y) + (3x - y) = 11 + 4 <=> 5x = 15 (hoặc rút y = 11 - 2x thế vào phương trình thứ hai: 3x - (11 - 2x) = 4 <=> 5x = 15).\nÝ 2 (0.5đ): Tìm được x = 3, thay x = 3 vào phương trình y = 11 - 2x tìm được y = 5.\nÝ 3 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (3; 5).\nCÁCH GIẢI KHÁC: Phương pháp cộng đại số hay thế đều được điểm tuyệt đối.\nLƯU Ý TRỪ ĐIỂM: Tính toán sai một ẩn trừ 0.5đ; Thiếu kết luận nghiệm trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\dfrac{x - 9}{\\sqrt{x}}",
+            "\\frac{x-9}{\\sqrt{x}}",
+            "(x - 9)/\\sqrt{x}",
+            "(x-9)/căn x",
+            "\\sqrt{x} - \\dfrac{9}{\\sqrt{x}}",
+            "\\frac{x-9}{\\sqrt{x}}",
+            "\\dfrac{x\\sqrt{x}-9\\sqrt{x}}{x}"
+          ],
+          "description": "Ý 1 (0.5đ): Phân tích mẫu x - 3\\sqrt{x} = \\sqrt{x}(\\sqrt{x} - 3) và quy đồng biểu thức trong ngoặc: [\\sqrt{x}\\cdot\\sqrt{x} - 9] / [\\sqrt{x}(\\sqrt{x} - 3)] = (x - 9) / [\\sqrt{x}(\\sqrt{x} - 3)].\nÝ 2 (0.5đ): Rút gọn ngoặc thứ nhất thành (\\sqrt{x} + 3) / \\sqrt{x}, rồi nhân nghịch đảo với (x - 9) / (\\sqrt{x} + 3).\nÝ 3 (0.25đ): Triệt tiêu thừa số (\\sqrt{x} + 3) được kết quả tối giản B = (x - 9)/\\sqrt{x} (hoặc \\sqrt{x} - 9/\\sqrt{x}).\nCÁCH GIẢI KHÁC: Biến đổi song song cả hai phân thức đều được chấp nhận.\nLƯU Ý TRỪ ĐIỂM: Sai dấu quy đồng trừ 0.5đ; Không rút gọn tối giản trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "20 xe",
+            "20 chiếc xe",
+            "20 chiếc",
+            "20",
+            "x = 20",
+            "x=20"
+          ],
+          "description": "Ý 1 (0.5đ): Gọi số xe ban đầu của đội là x (chiếc, xe; điều kiện x \\in \\mathbb{N}^*, x > 4). Dự định mỗi xe chở là 80/x (tấn hàng).\nÝ 2 (0.75đ): Thực tế có 4 xe điều đi nên số xe còn lại là x - 4 (xe). Thực tế mỗi xe chở là 80/(x - 4) (tấn). Vì mỗi xe chở nhiều hơn dự định 1 tấn nên ta có phương trình: 80/(x - 4) - 80/x = 1.\nÝ 3 (0.75đ): Quy đồng khử mẫu: 80x - 80(x - 4) = x(x - 4) <=> 320 = x^2 - 4x <=> x^2 - 4x - 320 = 0. Giải phương trình bậc hai được x = 20 hoặc x = -16.\nÝ 4 (0.5đ): Đối chiếu điều kiện x > 4: loại x = -16, nhận x = 20. Kết luận ban đầu đội xe có 20 chiếc xe.\nCÁCH GIẢI KHÁC: Lập hệ phương trình hoặc gọi ẩn là số hàng mỗi xe chở đều được hưởng điểm tối đa.\nLƯU Ý TRỪ ĐIỂM: Thiếu điều kiện ẩn trừ 0.25đ; Không đối chiếu điều kiện trừ 0.25đ; Thiếu đơn vị trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "BC = 10 cm, AH = 4.8 cm, B \\approx 53^\\circ",
+            "BC = 10, AH = 4.8, B = 53",
+            "BC = 10 cm",
+            "AH = 4.8 cm",
+            "AH = 24/5 cm",
+            "AH = 4,8 cm",
+            "B \\approx 53^\\circ",
+            "B = 53^\\circ",
+            "góc B = 53°",
+            "B = 53 độ"
+          ],
+          "description": "Ý 1 (0.5đ): Định lý Pythagoras trong tam giác vuông ABC: BC^2 = AB^2 + AC^2 = 6^2 + 8^2 = 100 => BC = 10 cm.\nÝ 2 (0.5đ): Hệ thức lượng AH . BC = AB . AC => AH = (6 . 8) / 10 = 48/10 = 4.8 cm.\nÝ 3 (0.5đ): Tính góc B: sin B = AC / BC = 8/10 = 0.8 (hoặc tan B = 8/6 = 4/3) => \\widehat{B} \\approx 53^\\circ (làm tròn đến độ).\nCÁCH GIẢI KHÁC: Dùng cos B = AB / BC = 6/10 = 0.6 => \\widehat{B} \\approx 53^\\circ.\nLƯU Ý TRỪ ĐIỂM: Quên đơn vị cm trừ 0.125đ đến 0.25đ; Làm tròn sai góc trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "\\Delta ADE \\backsim \\Delta ACB",
+            "tam giác ADE đồng dạng tam giác ACB",
+            "AD.AB = AE.AC",
+            "AD/AC = AE/AB",
+            "góc ADE = góc ACB"
+          ],
+          "description": "Ý 1 (0.5đ): Dùng hệ thức lượng: \\Delta AHB vuông tại H có HD \\perp AB => AH^2 = AD . AB; \\Delta AHC vuông tại H có HE \\perp AC => AH^2 = AE . AC. Từ đó suy ra AD . AB = AE . AC <=> AD / AC = AE / AB.\nÝ 2 (0.5đ): Xét \\Delta ADE và \\Delta ACB có góc \\widehat{A} chung và tỉ số AD / AC = AE / AB => \\Delta ADE \\backsim \\Delta ACB (c - g - c).\nCÁCH 2: Chỉ ra hình chữ nhật ADHE => \\widehat{ADE} = \\widehat{AHE} = \\widehat{C}, suy ra \\Delta ADE \\backsim \\Delta ACB (g - g).\nLƯU Ý TRỪ ĐIỂM: Viết sai đỉnh tương ứng của hai tam giác đồng dạng trừ 0.25đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "3"
+          ],
+          "2": [
+            "x >= 5",
+            "x \\ge 5",
+            "x>=5",
+            "x > 5 hoặc x = 5",
+            "[5; +\\infty)"
+          ],
+          "3": [
+            "x >= 3",
+            "x \\ge 3",
+            "x>=3",
+            "[3; +\\infty)"
+          ],
+          "4": [
+            "(3; 1)",
+            "(3;1)",
+            "x = 3; y = 1",
+            "x=3, y=1",
+            "x=3; y=1",
+            "3; 1"
+          ],
+          "5": [
+            "12/13",
+            "\\dfrac{12}{13}",
+            "\\frac{12}{13}",
+            "0.92"
+          ],
+          "6": [
+            "6\\sqrt{3}\\text{ cm}",
+            "6\\sqrt{3} cm",
+            "6\\sqrt{3}",
+            "6 căn 3",
+            "6 căn 3 cm",
+            "6\\sqrt{3}cm",
+            "10.39 cm",
+            "10.39"
+          ],
+          "7": [
+            "\\sqrt{10} - 3",
+            "\\sqrt{10}-3",
+            "căn 10 - 3",
+            "-3 + \\sqrt{10}"
+          ],
+          "8": [
+            "1"
+          ],
+          "9": [
+            "45^\\circ",
+            "45 độ",
+            "45",
+            "45°"
+          ],
+          "10": [
+            "9",
+            "x = 9",
+            "x=9"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 3)",
+            "(3;3)",
+            "x = 3; y = 3",
+            "x=3, y=3",
+            "x=3; y=3",
+            "x = 3 và y = 3",
+            "3; 3"
+          ],
+          "description": "Ý 1 (0.5đ): Cộng từng vế hai phương trình của hệ: (4x - y) + (2x + y) = 9 + 9 <=> 6x = 18 (hoặc rút y = 4x - 9 thế vào phương trình thứ hai: 2x + 4x - 9 = 9 <=> 6x = 18).\nÝ 2 (0.5đ): Tìm được x = 3, thay x = 3 vào phương trình y = 9 - 2x tìm được y = 9 - 2(3) = 3.\nÝ 3 (0.25đ): Kết luận hệ phương trình có nghiệm duy nhất (x; y) = (3; 3).\nCÁCH GIẢI KHÁC: Phương pháp cộng hay thế đều đạt điểm tối đa.\nLƯU Ý TRỪ ĐIỂM: Tính sai một ẩn trừ 0.5đ; Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\dfrac{x - 16}{\\sqrt{x}}",
+            "\\frac{x-16}{\\sqrt{x}}",
+            "(x - 16)/\\sqrt{x}",
+            "(x-16)/căn x",
+            "\\sqrt{x} - \\dfrac{16}{\\sqrt{x}}",
+            "\\frac{x-16}{\\sqrt{x}}",
+            "\\dfrac{x\\sqrt{x}-16\\sqrt{x}}{x}"
+          ],
+          "description": "Ý 1 (0.5đ): Phân tích mẫu x - 4\\sqrt{x} = \\sqrt{x}(\\sqrt{x} - 4) và quy đồng biểu thức trong ngoặc: [\\sqrt{x}\\cdot\\sqrt{x} - 16] / [\\sqrt{x}(\\sqrt{x} - 4)] = (x - 16) / [\\sqrt{x}(\\sqrt{x} - 4)].\nÝ 2 (0.5đ): Rút gọn ngoặc thứ nhất thành (\\sqrt{x} + 4) / \\sqrt{x}, rồi nhân nghịch đảo với (x - 16) / (\\sqrt{x} + 4).\nÝ 3 (0.25đ): Triệt tiêu (\\sqrt{x} + 4) được kết quả tối giản B = (x - 16)/\\sqrt{x} (hoặc \\sqrt{x} - 16/\\sqrt{x}).\nCÁCH GIẢI KHÁC: Nhân phân phối hoặc quy đồng đồng thời đều được cho điểm tối đa nếu kết quả đúng.\nLƯU Ý TRỪ ĐIỂM: Sai dấu quy đồng trừ 0.5đ; Không rút gọn tối giản trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "18 xe",
+            "18 chiếc xe",
+            "18 chiếc",
+            "18",
+            "x = 18",
+            "x=18"
+          ],
+          "description": "Ý 1 (0.5đ): Gọi số xe ban đầu của đội là x (chiếc, xe; điều kiện x \\in \\mathbb{N}^*, x > 3). Kế hoạch mỗi xe chở là 90/x (tấn nông sản).\nÝ 2 (0.75đ): Thực tế có 3 xe điều chuyển đi nên số xe còn lại là x - 3 (xe). Thực tế mỗi xe chở là 90/(x - 3) (tấn). Vì mỗi xe chở thêm 1 tấn nên ta có phương trình: 90/(x - 3) - 90/x = 1.\nÝ 3 (0.75đ): Quy đồng khử mẫu: 90x - 90(x - 3) = x(x - 3) <=> 270 = x^2 - 3x <=> x^2 - 3x - 270 = 0. Giải phương trình bậc hai được x = 18 hoặc x = -15.\nÝ 4 (0.5đ): Đối chiếu điều kiện x > 3: loại x = -15, nhận x = 18. Kết luận ban đầu đội xe có 18 chiếc xe.\nCÁCH GIẢI KHÁC: Gọi ẩn là khối lượng hàng mỗi xe chở hoặc lập hệ 2 phương trình đều được cho trọn điểm.\nLƯU Ý TRỪ ĐIỂM: Thiếu điều kiện x > 3 trừ 0.25đ; Không đối chiếu điều kiện trừ 0.25đ; Thiếu đơn vị trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "BC = 25 cm, AH = 12 cm, B \\approx 53^\\circ",
+            "BC = 25, AH = 12, B = 53",
+            "BC = 25 cm",
+            "AH = 12 cm",
+            "AH = 12cm",
+            "B \\approx 53^\\circ",
+            "B = 53^\\circ",
+            "góc B = 53°",
+            "B = 53 độ"
+          ],
+          "description": "Ý 1 (0.5đ): Tam giác ABC vuông tại A có BC^2 = AB^2 + AC^2 = 15^2 + 20^2 = 225 + 400 = 625 => BC = 25 cm.\nÝ 2 (0.5đ): Hệ thức lượng AH . BC = AB . AC => AH = (15 . 20) / 25 = 300 / 25 = 12 cm.\nÝ 3 (0.5đ): Tính góc B: sin B = AC / BC = 20/25 = 0.8 (hoặc tan B = 20/15 = 4/3) => \\widehat{B} \\approx 53^\\circ (làm tròn đến độ).\nCÁCH GIẢI KHÁC: Dùng cos B = AB / BC = 15/25 = 0.6 => \\widehat{B} \\approx 53^\\circ.\nLƯU Ý TRỪ ĐIỂM: Thiếu đơn vị cm trừ 0.125đ đến 0.25đ; Làm tròn góc sai trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "\\Delta ADE \\backsim \\Delta ACB",
+            "tam giác ADE đồng dạng tam giác ACB",
+            "AD.AB = AE.AC",
+            "AD/AC = AE/AB",
+            "góc ADE = góc ACB"
+          ],
+          "description": "Ý 1 (0.5đ): Hệ thức lượng trong tam giác vuông: \\Delta AHB vuông tại H có HD \\perp AB => AH^2 = AD . AB; \\Delta AHC vuông tại H có HE \\perp AC => AH^2 = AE . AC. Từ đó suy ra AD . AB = AE . AC <=> AD / AC = AE / AB.\nÝ 2 (0.5đ): Xét \\Delta ADE và \\Delta ACB có góc \\widehat{A} chung và tỉ số AD / AC = AE / AB => \\Delta ADE \\backsim \\Delta ACB (c - g - c).\nCÁCH 2: Dùng tứ giác ADHE là hình chữ nhật => \\widehat{ADE} = \\widehat{AHE} = \\widehat{C}, suy ra \\Delta ADE \\backsim \\Delta ACB (g - g).\nLƯU Ý TRỪ ĐIỂM: Viết sai thứ tự đỉnh tương ứng của hai tam giác trừ 0.25đ."
+        }
+      }
+    }
+  }
+}

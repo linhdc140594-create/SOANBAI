@@ -1,0 +1,433 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "TỔNG HỢP ÔN TẬP GHK1 - ĐẠI SỐ & HÌNH HỌC LƯỢNG GIÁC (BUỔI 2)",
+    "period": "Tuần 07 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_07_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 17.66,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 17.66,
+        "y0": 5.3,
+        "x1": 20.86,
+        "y1": 5.92
+      },
+      "3": {
+        "x0": 2.1,
+        "y0": 6.63,
+        "x1": 5.3,
+        "y1": 7.25
+      },
+      "4": {
+        "x0": 17.66,
+        "y0": 7.5,
+        "x1": 20.86,
+        "y1": 8.12
+      },
+      "5": {
+        "x0": 17.66,
+        "y0": 8.25,
+        "x1": 20.86,
+        "y1": 8.87
+      },
+      "6": {
+        "x0": 17.66,
+        "y0": 8.99,
+        "x1": 20.86,
+        "y1": 9.61
+      },
+      "7": {
+        "x0": 17.66,
+        "y0": 9.73,
+        "x1": 20.86,
+        "y1": 10.35
+      },
+      "8": {
+        "x0": 17.66,
+        "y0": 10.48,
+        "x1": 20.86,
+        "y1": 11.1
+      },
+      "9": {
+        "x0": 17.66,
+        "y0": 11.53,
+        "x1": 20.86,
+        "y1": 12.15
+      },
+      "10": {
+        "x0": 17.66,
+        "y0": 12.58,
+        "x1": 20.86,
+        "y1": 13.2
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "6 cm",
+          "2": "4/5",
+          "3": "6",
+          "4": "√5 - 2",
+          "5": "x ≥ 2",
+          "6": "7",
+          "7": "5",
+          "8": "2,5 m",
+          "9": "(3; 2)",
+          "10": "4"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "(3, 2)",
+            "x = 3; y = 2",
+            "x = 3, y = 2",
+            "{x = 3, y = 2}",
+            "(x; y) = (3; 2)",
+            "(x;y)=(3;2)",
+            "3; 2",
+            "3, 2"
+          ],
+          "description": "Giải hệ phương trình bậc nhất hai ẩn {2x + 3y = 12; 3x - y = 7}.\n- Ý 1 (0.25đ): Nhân phương trình (2) với 3 để đồng nhất hệ số: {2x + 3y = 12; 9x - 3y = 21} (hoặc rút y = 3x - 7 thế vào pt 1).\n- Ý 2 (0.50đ): Cộng từng vế hai phương trình được 11x = 33 => x = 3.\n- Ý 3 (0.25đ): Thay x = 3 vào pt (2): 3(3) - y = 7 => y = 9 - 7 = 2.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ phương trình là (x; y) = (3; 2).\n* Lưu ý sư phạm & trừ điểm: HS giải đúng x, y nhưng không kết luận trừ 0.25đ; nhầm dấu khi chuyển vế trừ điểm bước sai trở đi."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "2",
+            2,
+            "P = 2",
+            "P=2"
+          ],
+          "description": "Rút gọn biểu thức P = [1/(√x - 2) + 1/(√x + 2)] * (x - 4)/√x với x > 0, x ≠ 4.\n- Ý 1 (0.50đ): Quy đồng và cộng hai phân thức trong ngoặc: [ (√x + 2) + (√x - 2) ] / [ (√x - 2)(√x + 2) ] = 2√x / (x - 4).\n- Ý 2 (0.50đ): Thực hiện phép nhân với biểu thức ngoài ngoặc: P = [ 2√x / (x - 4) ] * [ (x - 4) / √x ].\n- Ý 3 (0.25đ): Rút gọn các thừa số chung và ra kết quả P = 2.\n* Lưu ý sư phạm & trừ điểm: Bỏ quên mẫu hoặc sai hằng đẳng thức hiệu hai bình phương ở mẫu trừ 0.5đ; thiếu điều kiện đã cho không trừ điểm vì đề bài đã nêu."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "35 km/h và 25 km/h",
+            "35 và 25",
+            "x = 35; y = 25",
+            "x = 35, y = 25",
+            "(35; 25)",
+            "35km/h; 25km/h",
+            "35 km/h; 25 km/h",
+            "v_A = 35 km/h, v_B = 25 km/h",
+            "35; 25"
+          ],
+          "description": "Giải bài toán bằng cách lập hệ phương trình (Chuyển động ngược chiều):\n- Ý 1 (0.50đ): Chọn ẩn và đặt điều kiện thích hợp. Gọi vận tốc xe đi từ A là x (km/h), xe đi từ B là y (km/h). Điều kiện: x > y > 0 (hoặc x > 10, y > 0).\n- Ý 2 (0.50đ): Lập phương trình hiệu vận tốc: Vì vận tốc xe A lớn hơn xe B là 10 km/h nên có pt: x - y = 10 (1).\n- Ý 3 (0.50đ): Lập phương trình tổng quãng đường: Sau 1.5 giờ xe A đi được 1.5x (km), xe B đi được 1.5y (km). Vì hai xe gặp nhau trên quãng đường 90 km nên: 1.5x + 1.5y = 90 <=> x + y = 60 (2).\n- Ý 4 (0.75đ): Lập và giải hệ phương trình: {x - y = 10; x + y = 60} <=> {2x = 70; y = x - 10} <=> {x = 35; y = 25}. Đối chiếu điều kiện thấy thỏa mãn (TMĐK).\n- Ý 5 (0.25đ): Kết luận rõ ràng: Vận tốc xe đi từ A là 35 km/h, xe đi từ B là 25 km/h.\n* Lưu ý sư phạm & trừ điểm: Thiếu điều kiện ẩn hoặc thiếu đối chiếu ĐK trừ 0.25đ; thiếu đơn vị ở đáp số trừ 0.25đ; lập luận thiếu căn cứ trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "C = 60°, AC = 6 cm, AB = 6√3 cm, AH = 3√3 cm",
+            "góc C = 60 độ; AC = 6 cm; AB = 6√3 cm; AH = 3√3 cm",
+            "C = 60°; AC = 6; AB = 6√3; AH = 3√3",
+            "60°; 6 cm; 6√3 cm; 3√3 cm",
+            "60°; 6; 6√3; 3√3"
+          ],
+          "description": "Giải tam giác vuông ABC vuông tại A có B = 30°, BC = 12 cm:\n- Ý 1 (0.25đ): Tính số đo góc C: góc C = 90° - góc B = 90° - 30° = 60°.\n- Ý 2 (0.50đ): Tính cạnh AC: AC = BC * sin B = 12 * sin 30° = 12 * 0.5 = 6 (cm).\n- Ý 3 (0.50đ): Tính cạnh AB: AB = BC * cos B = 12 * cos 30° = 12 * (√3 / 2) = 6√3 (cm) (hoặc dùng định lý Pytago: AB = √(12² - 6²) = 6√3 cm).\n- Ý 4 (0.25đ): Tính đường cao AH: AH = (AB * AC) / BC = (6√3 * 6) / 12 = 3√3 (cm) (hoặc AH = AC * sin 60° = 6 * (√3 / 2) = 3√3 cm).\n* Lưu ý sư phạm & trừ điểm: Thiếu đơn vị độ dài (cm) hoặc góc (°) ở kết luận cuối trừ tối đa 0.25đ toàn câu; sai hệ thức lượng không cho điểm thành phần đó."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "AD.AB = AE.AC = AH^2 (đpcm)",
+            "AD * AB = AE * AC = AH^2",
+            "AD.AB = AE.AC",
+            "đpcm"
+          ],
+          "description": "Chứng minh hệ thức: AD * AB = AE * AC:\n- Ý 1 (0.50đ): Xét tam giác ABH vuông tại H có HD ⊥ AB tại D, áp dụng hệ thức lượng ta có: AD * AB = AH².\n- Ý 2 (0.25đ): Xét tam giác ACH vuông tại H có HE ⊥ AC tại E, áp dụng hệ thức lượng ta có: AE * AC = AH².\n- Ý 3 (0.25đ): Từ hai điều trên suy ra AD * AB = AE * AC (= AH²) (đpcm).\n* Lưu ý sư phạm: Chấp nhận cách chứng minh tam giác đồng dạng ΔADE đồng dạng ΔACB => AD/AC = AE/AB => AD * AB = AE * AC (vẫn cho điểm tối đa 1.0đ nếu lập luận đầy đủ)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "8 cm",
+          "2": "4/5",
+          "3": "4",
+          "4": "√10 - 3",
+          "5": "x ≥ 4",
+          "6": "2",
+          "7": "5",
+          "8": "3 m",
+          "9": "(4; 2)",
+          "10": "4"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "(3, 2)",
+            "x = 3; y = 2",
+            "x = 3, y = 2",
+            "{x = 3, y = 2}",
+            "(x; y) = (3; 2)",
+            "3; 2",
+            "3, 2"
+          ],
+          "description": "Giải hệ phương trình: {3x + 2y = 13; 2x - y = 4}.\n- Ý 1 (0.25đ): Nhân pt (2) với 2: {3x + 2y = 13; 4x - 2y = 8} (hoặc rút y = 2x - 4 thế vào pt 1).\n- Ý 2 (0.50đ): Cộng từng vế hai pt: 7x = 21 => x = 3.\n- Ý 3 (0.25đ): Thay x = 3 vào pt: y = 2(3) - 4 = 2.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ là (x; y) = (3; 2).\n* Lưu ý sư phạm: Thiếu kết luận trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "2",
+            2,
+            "P = 2",
+            "P=2"
+          ],
+          "description": "Rút gọn P = [1/(√x - 3) + 1/(√x + 3)] * (x - 9)/√x với x > 0, x ≠ 9.\n- Ý 1 (0.50đ): Quy đồng trong ngoặc: [ (√x + 3) + (√x - 3) ] / [ (√x - 3)(√x + 3) ] = 2√x / (x - 9).\n- Ý 2 (0.50đ): Nhân với phân thức ngoài ngoặc: P = [ 2√x / (x - 9) ] * [ (x - 9) / √x ].\n- Ý 3 (0.25đ): Triệt tiêu thừa số chung thu được kết quả: P = 2."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "50 km/h và 30 km/h",
+            "50 và 30",
+            "x = 50; y = 30",
+            "x = 50, y = 30",
+            "(50; 30)",
+            "50km/h; 30km/h",
+            "50 km/h; 30 km/h",
+            "v_A = 50 km/h, v_B = 30 km/h",
+            "50; 30"
+          ],
+          "description": "Giải bài toán lập hệ phương trình (Hai ô tô đi ngược chiều):\n- Ý 1 (0.50đ): Đặt ẩn và điều kiện. Gọi vận tốc ô tô đi từ A là x (km/h), đi từ B là y (km/h) (ĐK: x > y > 0 hoặc x > 20, y > 0).\n- Ý 2 (0.50đ): Phương trình hiệu vận tốc: x - y = 20 (1).\n- Ý 3 (0.50đ): Phương trình quãng đường: 1.5x + 1.5y = 120 <=> x + y = 80 (2).\n- Ý 4 (0.75đ): Giải hệ phương trình {x - y = 20; x + y = 80} <=> {2x = 100; y = x - 20} <=> {x = 50; y = 30} (TMĐK).\n- Ý 5 (0.25đ): Kết luận: Vận tốc ô tô A là 50 km/h, ô tô B là 30 km/h.\n* Lưu ý sư phạm: Thiếu ĐK hoặc thiếu đối chiếu trừ 0.25đ; thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "C = 30°, AB = 5 cm, AC = 5√3 cm, AH = 5√3/2 cm",
+            "C = 30°; AB = 5; AC = 5√3; AH = (5√3)/2",
+            "góc C = 30 độ; AB = 5 cm; AC = 5√3 cm; AH = 2.5√3 cm",
+            "30°; 5 cm; 5√3 cm; (5√3)/2 cm",
+            "30°; 5; 5√3; 2.5√3"
+          ],
+          "description": "Giải tam giác ABC vuông tại A có B = 60°, BC = 10 cm, đường cao AH:\n- Ý 1 (0.25đ): Tính góc C: góc C = 90° - 60° = 30°.\n- Ý 2 (0.50đ): Tính AB: AB = BC * cos 60° = 10 * 0.5 = 5 (cm).\n- Ý 3 (0.50đ): Tính AC: AC = BC * sin 60° = 10 * (√3 / 2) = 5√3 (cm).\n- Ý 4 (0.25đ): Tính đường cao AH: AH = (AB * AC) / BC = (5 * 5√3) / 10 = (5√3) / 2 (cm) (hoặc 2.5√3 cm).\n* Lưu ý: Học sinh viết dạng số thập phân xấp xỉ không làm tròn đúng yêu cầu trừ 0.25đ, khuyến khích để căn thức."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "ADHE là hình chữ nhật => DE = AH (đpcm)",
+            "DE = AH",
+            "hình chữ nhật",
+            "đpcm"
+          ],
+          "description": "Chứng minh ADHE là hình chữ nhật và suy ra DE = AH:\n- Ý 1 (0.50đ): Tứ giác ADHE có góc DAE = 90° (tam giác ABC vuông tại A), góc ADH = 90° (HD ⊥ AB), góc AEH = 90° (HE ⊥ AC).\n- Ý 2 (0.25đ): Tứ giác có 3 góc vuông nên ADHE là hình chữ nhật.\n- Ý 3 (0.25đ): Hình chữ nhật ADHE có hai đường chéo bằng nhau => DE = AH (đpcm)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "7 cm",
+          "2": "12/13",
+          "3": "3",
+          "4": "√3 - 1",
+          "5": "x ≥ 3",
+          "6": "10",
+          "7": "6",
+          "8": "2 m",
+          "9": "(4; 3)",
+          "10": "2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 3)",
+            "(2, 3)",
+            "x = 2; y = 3",
+            "x = 2, y = 3",
+            "{x = 2, y = 3}",
+            "(x; y) = (2; 3)",
+            "2; 3",
+            "2, 3"
+          ],
+          "description": "Giải hệ phương trình: {2x + y = 7; 3x + 2y = 12}.\n- Ý 1 (0.25đ): Nhân phương trình (1) với 2: {4x + 2y = 14; 3x + 2y = 12} (hoặc rút y = 7 - 2x thế vào pt 2).\n- Ý 2 (0.50đ): Trừ từng vế hai phương trình: x = 14 - 12 = 2.\n- Ý 3 (0.25đ): Thay x = 2 vào pt (1): y = 7 - 2(2) = 3.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ là (x; y) = (2; 3).\n* Lưu ý sư phạm: Thiếu kết luận trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "2",
+            2,
+            "P = 2",
+            "P=2"
+          ],
+          "description": "Rút gọn P = [1/(√x - 1) + 1/(√x + 1)] * (x - 1)/√x với x > 0, x ≠ 1.\n- Ý 1 (0.50đ): Quy đồng trong ngoặc: [ (√x + 1) + (√x - 1) ] / [ (√x - 1)(√x + 1) ] = 2√x / (x - 1).\n- Ý 2 (0.50đ): Nhân với biểu thức ngoài ngoặc: P = [ 2√x / (x - 1) ] * [ (x - 1) / √x ].\n- Ý 3 (0.25đ): Rút gọn biểu thức thu được P = 2."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "14 km/h và 10 km/h",
+            "14 và 10",
+            "x = 14; y = 10",
+            "x = 14, y = 10",
+            "(14; 10)",
+            "14km/h; 10km/h",
+            "14 km/h; 10 km/h",
+            "v_A = 14 km/h, v_B = 10 km/h",
+            "14; 10"
+          ],
+          "description": "Giải bài toán lập hệ phương trình (Hai người đi xe đạp ngược chiều):\n- Ý 1 (0.50đ): Đặt ẩn và điều kiện. Gọi vận tốc người đi từ A là x (km/h), người đi từ B là y (km/h) (ĐK: x > y > 0 hoặc x > 4, y > 0).\n- Ý 2 (0.50đ): Phương trình hiệu vận tốc: x - y = 4 (1).\n- Ý 3 (0.50đ): Phương trình tổng quãng đường sau 2 giờ: 2x + 2y = 48 <=> x + y = 24 (2).\n- Ý 4 (0.75đ): Lập và giải hệ pt: {x - y = 4; x + y = 24} <=> {2x = 28; y = x - 4} <=> {x = 14; y = 10} (TMĐK).\n- Ý 5 (0.25đ): Kết luận: Vận tốc người đi từ A là 14 km/h, người đi từ B là 10 km/h.\n* Lưu ý sư phạm: Không đặt điều kiện hoặc quên đối chiếu điều kiện trừ 0.25đ; thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "C = 60°, AC = 4 cm, AB = 4√3 cm, AH = 2√3 cm",
+            "C = 60°; AC = 4; AB = 4√3; AH = 2√3",
+            "góc C = 60 độ; AC = 4 cm; AB = 4√3 cm; AH = 2√3 cm",
+            "60°; 4 cm; 4√3 cm; 2√3 cm",
+            "60°; 4; 4√3; 2√3"
+          ],
+          "description": "Giải tam giác ABC vuông tại A có B = 30°, BC = 8 cm, đường cao AH:\n- Ý 1 (0.25đ): Tính góc C: góc C = 90° - 30° = 60°.\n- Ý 2 (0.50đ): Tính cạnh AC: AC = BC * sin 30° = 8 * 0.5 = 4 (cm).\n- Ý 3 (0.50đ): Tính cạnh AB: AB = BC * cos 30° = 8 * (√3 / 2) = 4√3 (cm).\n- Ý 4 (0.25đ): Tính đường cao AH: AH = (AB * AC) / BC = (4 * 4√3) / 8 = 2√3 (cm).\n* Lưu ý sư phạm: Thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "AD.AB = AE.AC = AH^2 (đpcm)",
+            "AD * AB = AE * AC = AH^2",
+            "AD.AB = AE.AC",
+            "đpcm"
+          ],
+          "description": "Chứng minh hệ thức: AD * AB = AE * AC:\n- Ý 1 (0.50đ): Xét tam giác ABH vuông tại H, đường cao HD => AD * AB = AH² (hệ thức lượng).\n- Ý 2 (0.25đ): Xét tam giác ACH vuông tại H, đường cao HE => AE * AC = AH² (hệ thức lượng).\n- Ý 3 (0.25đ): Suy ra AD * AB = AE * AC = AH² (đpcm)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "9 cm",
+          "2": "12/13",
+          "3": "6",
+          "4": "√7 - 2",
+          "5": "x ≥ 3",
+          "6": "2",
+          "7": "10",
+          "8": "4 m",
+          "9": "(5; 3)",
+          "10": "2"
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "(3, 2)",
+            "x = 3; y = 2",
+            "x = 3, y = 2",
+            "{x = 3, y = 2}",
+            "(x; y) = (3; 2)",
+            "3; 2",
+            "3, 2"
+          ],
+          "description": "Giải hệ phương trình: {3x - 2y = 5; x + 2y = 7}.\n- Ý 1 (0.25đ): Nhận thấy hệ số của y đối nhau (-2 và 2), cộng từng vế hai phương trình (hoặc rút x = 7 - 2y thế vào pt 1).\n- Ý 2 (0.50đ): Cộng từng vế ta có: 4x = 12 => x = 3.\n- Ý 3 (0.25đ): Thay x = 3 vào pt (2): 3 + 2y = 7 => 2y = 4 => y = 2.\n- Ý 4 (0.25đ): Kết luận nghiệm của hệ là (x; y) = (3; 2).\n* Lưu ý sư phạm: Thiếu kết luận nghiệm trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "2",
+            2,
+            "P = 2",
+            "P=2"
+          ],
+          "description": "Rút gọn P = [1/(√x - 4) + 1/(√x + 4)] * (x - 16)/√x với x > 0, x ≠ 16.\n- Ý 1 (0.50đ): Quy đồng trong ngoặc: [ (√x + 4) + (√x - 4) ] / [ (√x - 4)(√x + 4) ] = 2√x / (x - 16).\n- Ý 2 (0.50đ): Nhân với biểu thức ngoài ngoặc: P = [ 2√x / (x - 16) ] * [ (x - 16) / √x ].\n- Ý 3 (0.25đ): Rút gọn ra P = 2."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "48 km/h và 32 km/h",
+            "48 và 32",
+            "x = 48; y = 32",
+            "x = 48, y = 32",
+            "(48; 32)",
+            "48km/h; 32km/h",
+            "48 km/h; 32 km/h",
+            "v_A = 48 km/h, v_B = 32 km/h",
+            "48; 32"
+          ],
+          "description": "Giải bài toán lập hệ phương trình (Hai xe máy ngược chiều gặp nhau sau 1.25 giờ):\n- Ý 1 (0.50đ): Đặt ẩn và điều kiện. Gọi vận tốc xe đi từ A là x (km/h), xe đi từ B là y (km/h) (ĐK: x > y > 0 hoặc x > 16, y > 0).\n- Ý 2 (0.50đ): Phương trình hiệu vận tốc: x - y = 16 (1).\n- Ý 3 (0.50đ): Phương trình tổng quãng đường: 1.25x + 1.25y = 100 <=> x + y = 80 (2).\n- Ý 4 (0.75đ): Lập và giải hệ: {x - y = 16; x + y = 80} <=> {2x = 96; y = x - 16} <=> {x = 48; y = 32} (TMĐK).\n- Ý 5 (0.25đ): Kết luận: Vận tốc xe máy A là 48 km/h, xe máy B là 32 km/h.\n* Lưu ý sư phạm: Đổi sai đơn vị thời gian (nếu đổi) hoặc thiếu ĐK trừ 0.25đ; thiếu đơn vị ở đáp số trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.5,
+          "results": [
+            "C = 30°, AB = 6 cm, AC = 6√3 cm, AH = 3√3 cm",
+            "C = 30°; AB = 6; AC = 6√3; AH = 3√3",
+            "góc C = 30 độ; AB = 6 cm; AC = 6√3 cm; AH = 3√3 cm",
+            "30°; 6 cm; 6√3 cm; 3√3 cm",
+            "30°; 6; 6√3; 3√3"
+          ],
+          "description": "Giải tam giác ABC vuông tại A có B = 60°, BC = 12 cm, đường cao AH:\n- Ý 1 (0.25đ): Tính góc C: góc C = 90° - 60° = 30°.\n- Ý 2 (0.50đ): Tính cạnh AB: AB = BC * cos 60° = 12 * 0.5 = 6 (cm).\n- Ý 3 (0.50đ): Tính cạnh AC: AC = BC * sin 60° = 12 * (√3 / 2) = 6√3 (cm).\n- Ý 4 (0.25đ): Tính đường cao AH: AH = (AB * AC) / BC = (6 * 6√3) / 12 = 3√3 (cm).\n* Lưu ý sư phạm: Quên ghi đơn vị (cm, °) trừ tối đa 0.25đ toàn câu."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "ADHE là hình chữ nhật => DE = AH (đpcm)",
+            "DE = AH",
+            "hình chữ nhật",
+            "đpcm"
+          ],
+          "description": "Chứng minh tứ giác ADHE là hình chữ nhật và suy ra DE = AH:\n- Ý 1 (0.50đ): Tứ giác ADHE có 3 góc vuông: góc DAE = 90° (ΔABC vuông tại A), góc ADH = 90° (HD ⊥ AB), góc AEH = 90° (HE ⊥ AC).\n- Ý 2 (0.25đ): Suy ra ADHE là hình chữ nhật (dấu hiệu nhận biết hình chữ nhật).\n- Ý 3 (0.25đ): Do ADHE là hình chữ nhật nên hai đường chéo bằng nhau => DE = AH (đpcm)."
+        }
+      }
+    }
+  }
+}

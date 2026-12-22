@@ -1,0 +1,657 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "Đại số & Hình học Học kỳ I",
+    "period": "Tuần 12 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_12_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.26,
+        "y0": 4.43,
+        "x1": 20.86,
+        "y1": 5.05
+      },
+      "2": {
+        "x0": 18.26,
+        "y0": 5.19,
+        "x1": 20.86,
+        "y1": 5.81
+      },
+      "3": {
+        "x0": 18.26,
+        "y0": 5.95,
+        "x1": 20.86,
+        "y1": 6.57
+      },
+      "4": {
+        "x0": 18.26,
+        "y0": 6.84,
+        "x1": 20.86,
+        "y1": 7.46
+      },
+      "5": {
+        "x0": 18.26,
+        "y0": 7.73,
+        "x1": 20.86,
+        "y1": 8.35
+      },
+      "6": {
+        "x0": 18.26,
+        "y0": 8.67,
+        "x1": 20.86,
+        "y1": 9.29
+      },
+      "7": {
+        "x0": 18.26,
+        "y0": 9.74,
+        "x1": 20.86,
+        "y1": 10.36
+      },
+      "8": {
+        "x0": 18.26,
+        "y0": 10.81,
+        "x1": 20.86,
+        "y1": 11.43
+      },
+      "9": {
+        "x0": 18.27,
+        "y0": 11.58,
+        "x1": 20.87,
+        "y1": 12.2
+      },
+      "10": {
+        "x0": 18.26,
+        "y0": 12.34,
+        "x1": 20.86,
+        "y1": 12.96
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "2\\pi cm",
+            "2\\pi",
+            "2pi cm",
+            "2pi",
+            "6.28 cm",
+            "6.28"
+          ],
+          "2": [
+            "5 cm",
+            "5",
+            "5cm"
+          ],
+          "3": [
+            "3 cm",
+            "3",
+            "3cm"
+          ],
+          "4": [
+            "\\sqrt{10} - 3",
+            "\\sqrt{10}-3",
+            "-3 + \\sqrt{10}",
+            "can(10) - 3"
+          ],
+          "5": [
+            "x > 2",
+            "x>2",
+            "(2; +\\infty)",
+            "x thuộc (2; +vc)"
+          ],
+          "6": [
+            "4\\sqrt{3}",
+            "4\\sqrt3",
+            "4can3",
+            "4 can 3"
+          ],
+          "7": [
+            "(4; 2)",
+            "x = 4; y = 2",
+            "x=4, y=2",
+            "(4, 2)",
+            "4; 2",
+            "x = 4 và y = 2"
+          ],
+          "8": [
+            "4,8 cm",
+            "4.8 cm",
+            "4,8",
+            "4.8",
+            "24/5 cm",
+            "24/5"
+          ],
+          "9": [
+            "12 cm",
+            "12",
+            "12cm"
+          ],
+          "10": [
+            "6\\pi m",
+            "6\\pi",
+            "6pi m",
+            "6pi",
+            "600\\pi cm",
+            "18.84 m",
+            "18.84"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "(2, 1)",
+            "x = 2; y = 1",
+            "x=2, y=1",
+            "x = 2 và y = 1",
+            "x = 2, y = 1",
+            "2; 1"
+          ],
+          "description": "Ý 1 (0.25đ): Biến đổi nhân hệ số đưa về cùng hệ số của một ẩn (VD: nhân pt 1 với 2, pt 2 với 3 được 4x - 6y = 2 và 9x + 6y = 24; hoặc phương pháp thế x = (1 + 3y)/2 hoặc y = (8 - 3x)/2).\nÝ 2 (0.50đ): Thực hiện phép cộng/trừ triệt tiêu hoặc thế để tìm được giá trị đúng của ẩn thứ nhất (13x = 26 => x = 2; hoặc 13y = 13 => y = 1).\nÝ 3 (0.25đ): Thay giá trị vừa tìm được vào một trong các phương trình để tìm đúng giá trị ẩn còn lại (y = 1 hoặc x = 2).\nÝ 4 (0.25đ): Kết luận nghiệm duy nhất của hệ phương trình (x; y) = (2; 1).\n* CÁCH GIẢI KHÁC: Dùng phương pháp thế hay phương pháp ma trận/Cramer nếu hợp lý và ra kết quả chính xác đều được điểm tối đa.\n* LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước biến đổi nhưng logic phía sau khớp thì không cho điểm bước sai; thiếu câu kết luận nghiệm trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\sqrt{x}",
+            "\\sqrt x",
+            "can(x)",
+            "can x",
+            "sqrt(x)",
+            "sqrt x"
+          ],
+          "description": "Ý 1 (0.50đ): Xác định mẫu thức chung của ngoặc là x - 1 = (\\sqrt{x}-1)(\\sqrt{x}+1), quy đồng và cộng tử thức: [\\sqrt{x}(\\sqrt{x}-1) + 2\\sqrt{x}] / [(\\sqrt{x}-1)(\\sqrt{x}+1)] = (x + \\sqrt{x}) / [(\\sqrt{x}-1)(\\sqrt{x}+1)].\nÝ 2 (0.25đ): Phân tích tử thành nhân tử \\sqrt{x}(\\sqrt{x}+1) và rút gọn biểu thức trong ngoặc thành \\sqrt{x} / (\\sqrt{x}-1).\nÝ 3 (0.25đ): Thực hiện phép chia bằng cách nhân nghịch đảo với (x-1)/(\\sqrt{x}+1) = (\\sqrt{x}-1), triệt tiêu (\\sqrt{x}-1) được kết quả P = \\sqrt{x}.\nÝ 4 (0.25đ): Kết luận: Vậy P = \\sqrt{x} với x >= 0, x != 1.\n* LƯU Ý TRỪ ĐIỂM: Học sinh không ghi lại điều kiện ở kết luận vẫn chấp nhận nếu đề đã cho sẵn ĐKXĐ; tính toán sai tử thức trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "300 và 500",
+            "300 bộ và 500 bộ",
+            "x = 300, y = 500",
+            "Tổ I: 300 bộ, Tổ II: 500 bộ",
+            "Tổ I: 300 bộ quần áo, Tổ II: 500 bộ quần áo",
+            "Tổ 1: 300, Tổ 2: 500",
+            "(300; 500)",
+            "300; 500"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi số bộ quần áo tổ I và tổ II phải may theo kế hoạch lần lượt là x, y (bộ quần áo). Điều kiện: x, y thuộc N*, x, y < 800.\nÝ 2 (0.50đ): Do kế hoạch cả 2 tổ may 800 bộ nên ta có phương trình (1): x + y = 800.\nÝ 3 (0.50đ): Lập luận số bộ vượt mức hoặc số bộ thực tế may được:\n  - Cách A: Số bộ may vượt mức: 0.15x + 0.20y = 945 - 800 = 145 <=> 3x + 4y = 2900 (2).\n  - Cách B: Tổng số bộ thực tế: 1.15x + 1.20y = 945 <=> 115x + 120y = 94500 (2).\nÝ 4 (1.00đ): Lập hệ phương trình từ (1) và (2), trình bày quá trình giải hệ đúng ra x = 300, y = 500.\nÝ 5 (0.25đ): Đối chiếu điều kiện (thỏa mãn) và kết luận rõ ràng: Theo kế hoạch tổ I phải may 300 bộ, tổ II phải may 500 bộ.\n* CÁCH GIẢI KHÁC: Gọi 1 ẩn (Tổ I là x, tổ II là 800 - x) rồi lập phương trình bậc nhất một ẩn: 1.15x + 1.20(800 - x) = 945 (hoặc 0.15x + 0.20(800-x) = 145) => giải ra x = 300, 800 - x = 500 vẫn được hưởng trọn vẹn 2.5 điểm theo từng bước tương đương.\n* LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện hoặc đặt điều kiện thiếu trừ 0.25đ; không đối chiếu điều kiện trừ 0.125đ; thiếu đơn vị đo trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "A, B, O, C cùng thuộc đường tròn đường kính AO",
+            "A, B, O, C cùng thuộc một đường tròn"
+          ],
+          "description": "Ý 1 (0.50đ): Lập luận AB là tiếp tuyến của (O) tại B => AB vuông góc OB => góc ABO = 90 độ => tam giác ABO vuông tại B => A, B, O cùng thuộc đường tròn đường kính AO (hoặc tâm là trung điểm AO).\nÝ 2 (0.50đ): Tương tự, AC là tiếp tuyến của (O) tại C => AC vuông góc OC => góc ACO = 90 độ => tam giác ACO vuông tại C => A, C, O cùng thuộc đường tròn đường kính AO.\nÝ 3 (0.25đ): Kết luận: Bốn điểm A, B, O, C cùng thuộc đường tròn đường kính AO (đpcm).\n* CÁCH GIẢI KHÁC: Gọi M là trung điểm AO, chỉ ra MB = MO = MA = MC = AO/2 trong hai tam giác vuông ABO và ACO => 4 điểm thuộc đường tròn (M; AO/2) cho đủ 1.25 điểm."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OA vuông góc BC",
+            "OA \\perp BC",
+            "CD song song OA",
+            "CD // OA"
+          ],
+          "description": "- Phần 1: Chứng minh OA vuông góc BC tại H (0.50đ):\n  + Nêu được AB = AC (tính chất 2 tiếp tuyến cắt nhau) và OB = OC = R (0.25đ).\n  + Suy ra OA là đường trung trực của đoạn thẳng BC => OA vuông góc BC tại H (và H là trung điểm BC) (0.25đ).\n  *(Cách khác: Chứng minh tam giác ABC cân tại A có AH là phân giác => AH là đường cao; hoặc tam giác OBC cân tại O có OH là phân giác => OH vuông góc BC)*.\n- Phần 2: Chứng minh CD // OA (0.75đ):\n  + Cách 1 (Góc nội tiếp): Chỉ ra BD là đường kính của (O), C thuộc (O) => góc BCD = 90 độ (góc nội tiếp chắn nửa đường tròn) (0.25đ) => CD vuông góc BC (0.25đ). Mà OA vuông góc BC tại H => CD // OA (quan hệ từ vuông góc đến song song) (0.25đ).\n  + Cách 2 (Đường trung bình): Xét tam giác BCD có O là trung điểm BD (BD là đường kính), H là trung điểm BC (do OA là trung trực BC) (0.50đ) => OH là đường trung bình của tam giác BCD => OH // CD, mà H thuộc OA nên OA // CD (0.25đ).\n* Cả 2 cách đều cho điểm trọn vẹn 0.75đ cho phần 2."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "2\\pi cm",
+            "2\\pi",
+            "2pi cm",
+            "2pi",
+            "6.28 cm",
+            "6.28"
+          ],
+          "2": [
+            "7,5 cm",
+            "7.5 cm",
+            "7,5",
+            "7.5",
+            "15/2 cm",
+            "15/2"
+          ],
+          "3": [
+            "6 cm",
+            "6",
+            "6cm"
+          ],
+          "4": [
+            "4 - \\sqrt{15}",
+            "4-\\sqrt{15}",
+            "-\\sqrt{15} + 4",
+            "4 - can(15)"
+          ],
+          "5": [
+            "x > 7",
+            "x>7",
+            "(7; +\\infty)",
+            "x thuộc (7; +vc)"
+          ],
+          "6": [
+            "4\\sqrt{2}",
+            "4\\sqrt2",
+            "4can2",
+            "4 can 2"
+          ],
+          "7": [
+            "(3; 1)",
+            "x = 3; y = 1",
+            "x=3, y=1",
+            "(3, 1)",
+            "3; 1",
+            "x = 3 và y = 1"
+          ],
+          "8": [
+            "7,2 cm",
+            "7.2 cm",
+            "7,2",
+            "7.2",
+            "36/5 cm",
+            "36/5"
+          ],
+          "9": [
+            "8 cm",
+            "8",
+            "8cm"
+          ],
+          "10": [
+            "7\\pi m",
+            "7\\pi",
+            "7pi m",
+            "7pi",
+            "700\\pi cm",
+            "21.98 m",
+            "21.98"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(1; 2)",
+            "(1, 2)",
+            "x = 1; y = 2",
+            "x=1, y=2",
+            "x = 1 và y = 2",
+            "x = 1, y = 2",
+            "1; 2"
+          ],
+          "description": "Ý 1 (0.25đ): Nhân hai vế: pt 1 với 3, pt 2 với 2 ta được hệ: 9x + 6y = 21 và 4x - 6y = -8 (hoặc biểu diễn thế).\nÝ 2 (0.50đ): Cộng từng vế hai phương trình được 13x = 13 => x = 1 (hoặc tìm được y = 2 trước).\nÝ 3 (0.25đ): Thay x = 1 vào pt 3x + 2y = 7 => 3(1) + 2y = 7 => 2y = 4 => y = 2.\nÝ 4 (0.25đ): Kết luận nghiệm duy nhất của hệ phương trình (x; y) = (1; 2).\n* LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước biến đổi nhưng logic phía sau khớp thì không cho điểm bước sai; thiếu câu kết luận nghiệm trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\sqrt{x}",
+            "\\sqrt x",
+            "can(x)",
+            "can x",
+            "sqrt(x)",
+            "sqrt x"
+          ],
+          "description": "Ý 1 (0.50đ): Mẫu chung ngoặc là x - 4 = (\\sqrt{x}-2)(\\sqrt{x}+2). Quy đồng và rút gọn tử: [\\sqrt{x}(\\sqrt{x}-2) + 4\\sqrt{x}] / [(\\sqrt{x}-2)(\\sqrt{x}+2)] = (x + 2\\sqrt{x}) / [(\\sqrt{x}-2)(\\sqrt{x}+2)].\nÝ 2 (0.25đ): Phân tích tử x + 2\\sqrt{x} = \\sqrt{x}(\\sqrt{x}+2) rồi rút gọn cho (\\sqrt{x}+2) được \\sqrt{x}/(\\sqrt{x}-2).\nÝ 3 (0.25đ): Thực hiện phép chia: [\\sqrt{x}/(\\sqrt{x}-2)] * [(x-4)/(\\sqrt{x}+2)] = [\\sqrt{x}/(\\sqrt{x}-2)] * (\\sqrt{x}-2) = \\sqrt{x}.\nÝ 4 (0.25đ): Kết luận: Vậy P = \\sqrt{x} với x >= 0, x != 4.\n* LƯU Ý TRỪ ĐIỂM: Quy đồng sai tử trừ 0.25đ; thực hiện sai phép chia phân thức trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "400 và 300",
+            "400 chi tiết máy và 300 chi tiết máy",
+            "x = 400, y = 300",
+            "Tổ I: 400 chi tiết máy, Tổ II: 300 chi tiết máy",
+            "Tổ I: 400, Tổ II: 300",
+            "Tổ 1: 400, Tổ 2: 300",
+            "(400; 300)",
+            "400; 300"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi số chi tiết máy tổ I và tổ II sản xuất theo kế hoạch lần lượt là x, y (chi tiết máy). Điều kiện: x, y thuộc N*, x, y < 700.\nÝ 2 (0.50đ): Theo kế hoạch hai tổ sản xuất 700 chi tiết máy nên có phương trình (1): x + y = 700.\nÝ 3 (0.50đ): Thực tế tổ I vượt 15%, tổ II vượt 20%, cả 2 tổ làm được 820 chi tiết (vượt 820 - 700 = 120 chi tiết). Ta có phương trình (2): 0.15x + 0.20y = 120 <=> 3x + 4y = 2400 (hoặc 1.15x + 1.20y = 820).\nÝ 4 (1.00đ): Lập hệ phương trình, giải hệ tìm được x = 400, y = 300.\nÝ 5 (0.25đ): Đối chiếu điều kiện (thỏa mãn) và kết luận: Theo kế hoạch tổ I sản xuất 400 chi tiết máy, tổ II sản xuất 300 chi tiết máy.\n* CÁCH GIẢI KHÁC: Đặt 1 ẩn x (chi tiết máy tổ I), tổ II là 700 - x. Lập pt 0.15x + 0.20(700 - x) = 120 => x = 400, tổ II là 300 (vẫn cho 2.5 điểm).\n* LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện ẩn trừ 0.25đ; không đối chiếu điều kiện trừ 0.125đ; thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "A, B, O, C cùng thuộc đường tròn đường kính AO",
+            "A, B, O, C cùng thuộc một đường tròn"
+          ],
+          "description": "Ý 1 (0.50đ): Lập luận AB là tiếp tuyến của (O) tại B => AB vuông góc OB => góc ABO = 90 độ => tam giác ABO vuông tại B => A, B, O cùng thuộc đường tròn đường kính AO.\nÝ 2 (0.50đ): Lập luận AC là tiếp tuyến của (O) tại C => AC vuông góc OC => góc ACO = 90 độ => tam giác ACO vuông tại C => A, C, O cùng thuộc đường tròn đường kính AO.\nÝ 3 (0.25đ): Từ đó suy ra bốn điểm A, B, O, C cùng thuộc đường tròn đường kính AO (đpcm).\n* CÁCH GIẢI KHÁC: Gọi M là trung điểm AO, chỉ ra MA = MB = MO = MC = AO/2 được hưởng trọn vẹn 1.25 điểm."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OA vuông góc BC",
+            "OA \\perp BC",
+            "CD song song OA",
+            "CD // OA"
+          ],
+          "description": "- Phần 1: Chứng minh OA vuông góc BC tại H (0.50đ):\n  + AB = AC (tính chất hai tiếp tuyến cắt nhau), OB = OC = R => OA là đường trung trực của BC (0.25đ).\n  + Do đó OA vuông góc BC tại H (và H là trung điểm BC) (0.25đ).\n- Phần 2: Chứng minh CD // OA (0.75đ):\n  + Cách 1: Tam giác BCD nội tiếp đường tròn (O) đường kính BD => góc BCD = 90 độ (góc nội tiếp chắn nửa đường tròn) (0.25đ) => CD vuông góc BC (0.25đ). Mà OA vuông góc BC tại H => CD // OA (cùng vuông góc với BC) (0.25đ).\n  + Cách 2: O là trung điểm đường kính BD, H là trung điểm dây BC => OH là đường trung bình của tam giác BCD (0.50đ) => OH // CD, mà H thuộc OA => OA // CD (0.25đ)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "2\\pi cm",
+            "2\\pi",
+            "2pi cm",
+            "2pi",
+            "6.28 cm",
+            "6.28"
+          ],
+          "2": [
+            "6,5 cm",
+            "6.5 cm",
+            "6,5",
+            "6.5",
+            "13/2 cm",
+            "13/2"
+          ],
+          "3": [
+            "5 cm",
+            "5",
+            "5cm"
+          ],
+          "4": [
+            "3\\sqrt{3} - 5",
+            "3\\sqrt{3}-5",
+            "3\\sqrt3 - 5",
+            "-5 + 3\\sqrt{3}",
+            "3can3 - 5"
+          ],
+          "5": [
+            "x > 5",
+            "x>5",
+            "(5; +\\infty)",
+            "x thuộc (5; +vc)"
+          ],
+          "6": [
+            "5\\sqrt{3}",
+            "5\\sqrt3",
+            "5can3",
+            "5 can 3"
+          ],
+          "7": [
+            "(3; 2)",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "(3, 2)",
+            "3; 2",
+            "x = 3 và y = 2"
+          ],
+          "8": [
+            "2,4 cm",
+            "2.4 cm",
+            "2,4",
+            "2.4",
+            "12/5 cm",
+            "12/5"
+          ],
+          "9": [
+            "15 cm",
+            "15",
+            "15cm"
+          ],
+          "10": [
+            "5\\pi m",
+            "5\\pi",
+            "5pi m",
+            "5pi",
+            "500\\pi cm",
+            "15.7 m",
+            "15.7"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "(2, 1)",
+            "x = 2; y = 1",
+            "x=2, y=1",
+            "x = 2 và y = 1",
+            "x = 2, y = 1",
+            "2; 1"
+          ],
+          "description": "Ý 1 (0.25đ): Nhân hai vế: pt 1 với 3, pt 2 với 2 ta được hệ: 9x - 6y = 12 và 4x + 6y = 14 (hoặc rút thế y = (3x - 4)/2).\nÝ 2 (0.50đ): Cộng từng vế hai phương trình được 13x = 26 => x = 2.\nÝ 3 (0.25đ): Thay x = 2 vào pt 2x + 3y = 7 => 2(2) + 3y = 7 => 3y = 3 => y = 1.\nÝ 4 (0.25đ): Kết luận nghiệm duy nhất của hệ phương trình (x; y) = (2; 1).\n* LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước biến đổi nhưng logic phía sau khớp thì không cho điểm bước sai; thiếu câu kết luận nghiệm trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\sqrt{x}",
+            "\\sqrt x",
+            "can(x)",
+            "can x",
+            "sqrt(x)",
+            "sqrt x"
+          ],
+          "description": "Ý 1 (0.50đ): Mẫu chung ngoặc là x - 9 = (\\sqrt{x}-3)(\\sqrt{x}+3). Quy đồng và rút gọn tử: [\\sqrt{x}(\\sqrt{x}-3) + 6\\sqrt{x}] / [(\\sqrt{x}-3)(\\sqrt{x}+3)] = (x + 3\\sqrt{x}) / [(\\sqrt{x}-3)(\\sqrt{x}+3)].\nÝ 2 (0.25đ): Phân tích tử x + 3\\sqrt{x} = \\sqrt{x}(\\sqrt{x}+3) rồi rút gọn cho (\\sqrt{x}+3) được \\sqrt{x}/(\\sqrt{x}-3).\nÝ 3 (0.25đ): Thực hiện phép chia: [\\sqrt{x}/(\\sqrt{x}-3)] * [(x-9)/(\\sqrt{x}+3)] = [\\sqrt{x}/(\\sqrt{x}-3)] * (\\sqrt{x}-3) = \\sqrt{x}.\nÝ 4 (0.25đ): Kết luận: Vậy P = \\sqrt{x} với x >= 0, x != 9.\n* LƯU Ý TRỪ ĐIỂM: Quy đồng sai tử trừ 0.25đ; thực hiện sai phép chia phân thức trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "400 và 200",
+            "400 chiếc áo và 200 chiếc áo",
+            "x = 400, y = 200",
+            "Tổ I: 400 chiếc áo len, Tổ II: 200 chiếc áo len",
+            "Tổ I: 400 áo, Tổ II: 200 áo",
+            "Tổ I: 400, Tổ II: 200",
+            "Tổ 1: 400, Tổ 2: 200",
+            "(400; 200)",
+            "400; 200"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi số chiếc áo len tổ I và tổ II phải dệt theo kế hoạch lần lượt là x, y (chiếc áo). Điều kiện: x, y thuộc N*, x, y < 600.\nÝ 2 (0.50đ): Theo kế hoạch hai tổ dệt 600 chiếc áo len nên có phương trình (1): x + y = 600.\nÝ 3 (0.50đ): Thực tế tổ I vượt 10%, tổ II vượt 15%, cả 2 tổ dệt được 670 chiếc (vượt 670 - 600 = 70 chiếc). Ta có phương trình (2): 0.10x + 0.15y = 70 <=> 2x + 3y = 1400 (hoặc 1.10x + 1.15y = 670).\nÝ 4 (1.00đ): Lập hệ phương trình, giải hệ tìm được x = 400, y = 200.\nÝ 5 (0.25đ): Đối chiếu điều kiện (thỏa mãn) và kết luận: Theo kế hoạch tổ I dệt 400 chiếc áo len, tổ II dệt 200 chiếc áo len.\n* CÁCH GIẢI KHÁC: Gọi 1 ẩn x (chiếc áo tổ I), tổ II là 600 - x. Lập pt 0.10x + 0.15(600 - x) = 70 => x = 400, tổ II là 200 (vẫn cho 2.5 điểm).\n* LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện ẩn trừ 0.25đ; không đối chiếu điều kiện trừ 0.125đ; thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "A, B, O, C cùng thuộc đường tròn đường kính AO",
+            "A, B, O, C cùng thuộc một đường tròn"
+          ],
+          "description": "Ý 1 (0.50đ): Lập luận AB là tiếp tuyến của (O) tại B => AB vuông góc OB => góc ABO = 90 độ => tam giác ABO vuông tại B => A, B, O cùng thuộc đường tròn đường kính AO.\nÝ 2 (0.50đ): Lập luận AC là tiếp tuyến của (O) tại C => AC vuông góc OC => góc ACO = 90 độ => tam giác ACO vuông tại C => A, C, O cùng thuộc đường tròn đường kính AO.\nÝ 3 (0.25đ): Từ đó suy ra bốn điểm A, B, O, C cùng thuộc đường tròn đường kính AO (đpcm).\n* CÁCH GIẢI KHÁC: Gọi M là trung điểm AO, chỉ ra MA = MB = MO = MC = AO/2 được hưởng trọn vẹn 1.25 điểm."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OA vuông góc BC",
+            "OA \\perp BC",
+            "CD song song OA",
+            "CD // OA"
+          ],
+          "description": "- Phần 1: Chứng minh OA vuông góc BC tại H (0.50đ):\n  + AB = AC (tính chất hai tiếp tuyến cắt nhau), OB = OC = R => OA là đường trung trực của BC (0.25đ).\n  + Do đó OA vuông góc BC tại H (và H là trung điểm BC) (0.25đ).\n- Phần 2: Chứng minh CD // OA (0.75đ):\n  + Cách 1: Tam giác BCD nội tiếp đường tròn (O) đường kính BD => góc BCD = 90 độ (góc nội tiếp chắn nửa đường tròn) (0.25đ) => CD vuông góc BC (0.25đ). Mà OA vuông góc BC tại H => CD // OA (cùng vuông góc với BC) (0.25đ).\n  + Cách 2: O là trung điểm đường kính BD, H là trung điểm dây BC => OH là đường trung bình của tam giác BCD (0.50đ) => OH // CD, mà H thuộc OA => OA // CD (0.25đ)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "score_per_question": 0.25,
+        "answers": {
+          "1": [
+            "2\\pi cm",
+            "2\\pi",
+            "2pi cm",
+            "2pi",
+            "6.28 cm",
+            "6.28"
+          ],
+          "2": [
+            "8,5 cm",
+            "8.5 cm",
+            "8,5",
+            "8.5",
+            "17/2 cm",
+            "17/2"
+          ],
+          "3": [
+            "9 cm",
+            "9",
+            "9cm"
+          ],
+          "4": [
+            "\\sqrt{5} - 2",
+            "\\sqrt{5}-2",
+            "-\\sqrt{5} + 2",
+            "can(5) - 2",
+            "can 5 - 2"
+          ],
+          "5": [
+            "x > 8",
+            "x>8",
+            "(8; +\\infty)",
+            "x thuộc (8; +vc)"
+          ],
+          "6": [
+            "5\\sqrt{2}",
+            "5\\sqrt2",
+            "5can2",
+            "5 can 2"
+          ],
+          "7": [
+            "(3; 3)",
+            "x = 3; y = 3",
+            "x=3, y=3",
+            "(3, 3)",
+            "3; 3",
+            "x = 3 và y = 3"
+          ],
+          "8": [
+            "9,6 cm",
+            "9.6 cm",
+            "9,6",
+            "9.6",
+            "48/5 cm",
+            "48/5"
+          ],
+          "9": [
+            "12 cm",
+            "12",
+            "12cm"
+          ],
+          "10": [
+            "8\\pi m",
+            "8\\pi",
+            "8pi m",
+            "8pi",
+            "800\\pi cm",
+            "25.12 m",
+            "25.12"
+          ]
+        }
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(1; 2)",
+            "(1, 2)",
+            "x = 1; y = 2",
+            "x=1, y=2",
+            "x = 1 và y = 2",
+            "x = 1, y = 2",
+            "1; 2"
+          ],
+          "description": "Ý 1 (0.25đ): Nhân hai vế: pt 1 với 2, pt 2 với 3 ta được hệ: 4x + 6y = 16 và 9x - 6y = -3 (hoặc rút thế x = (8 - 3y)/2).\nÝ 2 (0.50đ): Cộng từng vế hai phương trình được 13x = 13 => x = 1.\nÝ 3 (0.25đ): Thay x = 1 vào pt 2x + 3y = 8 => 2(1) + 3y = 8 => 3y = 6 => y = 2.\nÝ 4 (0.25đ): Kết luận nghiệm duy nhất của hệ phương trình (x; y) = (1; 2).\n* LƯU Ý TRỪ ĐIỂM: Sai dấu ở bước biến đổi nhưng logic phía sau khớp thì không cho điểm bước sai; thiếu câu kết luận nghiệm trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "\\sqrt{x}",
+            "\\sqrt x",
+            "can(x)",
+            "can x",
+            "sqrt(x)",
+            "sqrt x"
+          ],
+          "description": "Ý 1 (0.50đ): Mẫu chung ngoặc là x - 16 = (\\sqrt{x}-4)(\\sqrt{x}+4). Quy đồng và rút gọn tử: [\\sqrt{x}(\\sqrt{x}-4) + 8\\sqrt{x}] / [(\\sqrt{x}-4)(\\sqrt{x}+4)] = (x + 4\\sqrt{x}) / [(\\sqrt{x}-4)(\\sqrt{x}+4)].\nÝ 2 (0.25đ): Phân tích tử x + 4\\sqrt{x} = \\sqrt{x}(\\sqrt{x}+4) rồi rút gọn cho (\\sqrt{x}+4) được \\sqrt{x}/(\\sqrt{x}-4).\nÝ 3 (0.25đ): Thực hiện phép chia: [\\sqrt{x}/(\\sqrt{x}-4)] * [(x-16)/(\\sqrt{x}+4)] = [\\sqrt{x}/(\\sqrt{x}-4)] * (\\sqrt{x}-4) = \\sqrt{x}.\nÝ 4 (0.25đ): Kết luận: Vậy P = \\sqrt{x} với x >= 0, x != 16.\n* LƯU Ý TRỪ ĐIỂM: Quy đồng sai tử trừ 0.25đ; thực hiện sai phép chia phân thức trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "300 và 200",
+            "300 cây và 200 cây",
+            "x = 300, y = 200",
+            "Đội I: 300 cây xanh, Đội II: 200 cây xanh",
+            "Đội I: 300 cây, Đội II: 200 cây",
+            "Đội I: 300, Đội II: 200",
+            "Đội 1: 300, Đội 2: 200",
+            "(300; 200)",
+            "300; 200"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi số cây xanh đội I và đội II phải trồng theo kế hoạch lần lượt là x, y (cây). Điều kiện: x, y thuộc N*, x, y < 500.\nÝ 2 (0.50đ): Theo kế hoạch hai đội trồng tổng cộng 500 cây nên có phương trình (1): x + y = 500.\nÝ 3 (0.50đ): Thực tế đội I vượt 15%, đội II vượt 10%, cả 2 đội trồng được 565 cây (vượt 565 - 500 = 65 cây). Ta có phương trình (2): 0.15x + 0.10y = 65 <=> 3x + 2y = 1300 (hoặc 1.15x + 1.10y = 565).\nÝ 4 (1.00đ): Lập hệ phương trình, giải hệ tìm được x = 300, y = 200.\nÝ 5 (0.25đ): Đối chiếu điều kiện (thỏa mãn) và kết luận: Theo kế hoạch đội I trồng 300 cây xanh, đội II trồng 200 cây xanh.\n* CÁCH GIẢI KHÁC: Gọi 1 ẩn x (cây đội I), đội II là 500 - x. Lập pt 0.15x + 0.10(500 - x) = 65 => x = 300, đội II là 200 (vẫn cho 2.5 điểm).\n* LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện ẩn trừ 0.25đ; không đối chiếu điều kiện trừ 0.125đ; thiếu đơn vị trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "A, B, O, C cùng thuộc đường tròn đường kính AO",
+            "A, B, O, C cùng thuộc một đường tròn"
+          ],
+          "description": "Ý 1 (0.50đ): Lập luận AB là tiếp tuyến của (O) tại B => AB vuông góc OB => góc ABO = 90 độ => tam giác ABO vuông tại B => A, B, O cùng thuộc đường tròn đường kính AO.\nÝ 2 (0.50đ): Lập luận AC là tiếp tuyến của (O) tại C => AC vuông góc OC => góc ACO = 90 độ => tam giác ACO vuông tại C => A, C, O cùng thuộc đường tròn đường kính AO.\nÝ 3 (0.25đ): Từ đó suy ra bốn điểm A, B, O, C cùng thuộc đường tròn đường kính AO (đpcm).\n* CÁCH GIẢI KHÁC: Gọi M là trung điểm AO, chỉ ra MA = MB = MO = MC = AO/2 được hưởng trọn vẹn 1.25 điểm."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OA vuông góc BC",
+            "OA \\perp BC",
+            "CD song song OA",
+            "CD // OA"
+          ],
+          "description": "- Phần 1: Chứng minh OA vuông góc BC tại H (0.50đ):\n  + AB = AC (tính chất hai tiếp tuyến cắt nhau), OB = OC = R => OA là đường trung trực của BC (0.25đ).\n  + Do đó OA vuông góc BC tại H (và H là trung điểm BC) (0.25đ).\n- Phần 2: Chứng minh CD // OA (0.75đ):\n  + Cách 1: Tam giác BCD nội tiếp đường tròn (O) đường kính BD => góc BCD = 90 độ (góc nội tiếp chắn nửa đường tròn) (0.25đ) => CD vuông góc BC (0.25đ). Mà OA vuông góc BC tại H => CD // OA (cùng vuông góc với BC) (0.25đ).\n  + Cách 2: O là trung điểm đường kính BD, H là trung điểm dây BC => OH là đường trung bình của tam giác BCD (0.50đ) => OH // CD, mà H thuộc OA => OA // CD (0.25đ)."
+        }
+      }
+    }
+  }
+}

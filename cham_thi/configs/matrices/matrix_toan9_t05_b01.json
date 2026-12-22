@@ -1,0 +1,537 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "Hệ phương trình & Rút gọn phân thức chứa căn bậc hai",
+    "period": "Tuần 05 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_05_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        18.0,
+        100.0,
+        120.0,
+        138.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        128.0,
+        100.0,
+        573.0,
+        138.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "1": {
+        "A": [
+          1.22,
+          7.91
+        ],
+        "B": [
+          5.94,
+          7.91
+        ],
+        "C": [
+          10.66,
+          7.91
+        ],
+        "D": [
+          15.4,
+          7.91
+        ]
+      },
+      "2": {
+        "A": [
+          1.22,
+          9.0
+        ],
+        "B": [
+          5.94,
+          9.0
+        ],
+        "C": [
+          10.69,
+          9.0
+        ],
+        "D": [
+          15.41,
+          9.0
+        ]
+      },
+      "3": {
+        "A": [
+          1.21,
+          10.35
+        ],
+        "B": [
+          5.94,
+          10.35
+        ],
+        "C": [
+          10.66,
+          10.35
+        ],
+        "D": [
+          15.42,
+          10.35
+        ]
+      },
+      "4": {
+        "A": [
+          1.22,
+          11.43
+        ],
+        "B": [
+          10.67,
+          11.43
+        ],
+        "C": [
+          1.24,
+          11.98
+        ],
+        "D": [
+          10.71,
+          11.98
+        ]
+      },
+      "5": {
+        "A": [
+          1.25,
+          13.77
+        ],
+        "B": [
+          5.96,
+          13.77
+        ],
+        "C": [
+          10.69,
+          13.77
+        ],
+        "D": [
+          15.43,
+          13.77
+        ]
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "A"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "x = 2; y = 1",
+            "x=2, y=1",
+            "2; 1",
+            "x = 2 và y = 1",
+            "x=2; y=1",
+            "(2, 1)"
+          ],
+          "description": "Ý 1 (0.5đ): Sử dụng phương pháp cộng đại số, cộng vế theo vế hai phương trình ta được 3x = 6. Ý 2 (0.5đ): Giải ra x = 2, thay vào một trong hai phương trình tìm được y = 1. Ý 3 (0.25đ): Kết luận nghiệm của hệ phương trình là (2; 1). LƯU Ý: Học sinh có thể dùng phương pháp thế (rút x = y + 1 từ PT dưới thế lên PT trên), vẫn cho điểm tối đa nếu đúng các bước. Trừ 0.25đ nếu thiếu câu kết luận nghiệm."
+        },
+        "câu_1b": {
+          "max_score": 1.25,
+          "results": [
+            "(1; 2)",
+            "x = 1; y = 2",
+            "x=1, y=2",
+            "1; 2",
+            "x = 1 và y = 2",
+            "x=1; y=2",
+            "(1, 2)"
+          ],
+          "description": "Ý 1 (0.5đ): Nhân PT(1) với 2 và PT(2) với 3 (hoặc tương đương) để cân bằng hệ số, ta được hệ mới: 6x + 4y = 14 và 6x + 9y = 24. Ý 2 (0.5đ): Trừ vế theo vế ta được 5y = 10 => y = 2. Thay y = 2 vào PT ban đầu tìm được x = 1. Ý 3 (0.25đ): Kết luận nghiệm của hệ là (1; 2). LƯU Ý: Bắt chặt lỗi tính toán nhầm dấu khi trừ vế theo vế. Nếu sai từ bước nhân hệ số dẫn đến sai toàn bài thì cho 0 điểm phần sau."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "4/(sqrt(x)-3)",
+            "4 / (căn x - 3)",
+            "4/(căn x - 3)",
+            "\\\\frac{4}{\\\\sqrt{x}-3}",
+            "\\\\dfrac{4}{\\\\sqrt{x}-3}",
+            "4/(\\\\sqrt{x}-3)",
+            "4/(căn(x)-3)"
+          ],
+          "description": "Ý 1 (0.5đ): Phân tích tử số phân thức thứ nhất 2căn(x)+6 = 2(căn(x)+3) và mẫu số x-9 = (căn(x)-3)(căn(x)+3), rút gọn phân thức đầu tiên thành 2/(căn(x)-3). Ý 2 (0.5đ): Đổi dấu phân thức thứ hai: - 2/(3-căn(x)) = + 2/(căn(x)-3). Ý 3 (0.25đ): Cộng hai phân thức cùng mẫu ta được kết quả 4/(căn(x)-3). LƯU Ý: Học sinh có thể quy đồng mẫu chung là x-9 ngay từ đầu mà không rút gọn phân thức thứ nhất, nếu làm đúng vẫn trọn điểm. Bắt chặt lỗi sai dấu khi đổi chiều 3-căn(x)."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "3/(sqrt(x)+2)",
+            "3 / (căn x + 2)",
+            "3/(căn x + 2)",
+            "\\\\frac{3}{\\\\sqrt{x}+2}",
+            "\\\\dfrac{3}{\\\\sqrt{x}+2}",
+            "3/(\\\\sqrt{x}+2)",
+            "3/(căn(x)+2)"
+          ],
+          "description": "Ý 1 (0.5đ): Xác định mẫu thức chung là (căn(x)-2)(căn(x)+2) = x-4. Quy đồng hai phân thức đầu tiên: (căn(x)-2 + căn(x)+2)/(x-4). Ý 2 (0.5đ): Cộng gộp tử số của cả 3 phân thức: (2căn(x) + căn(x) - 6) / (x-4) = (3căn(x) - 6) / (x-4). Ý 3 (0.25đ): Phân tích tử số thành 3(căn(x)-2) và rút gọn với mẫu số để ra kết quả cuối cùng 3/(căn(x)+2). LƯU Ý: Trừ 0.25đ nếu học sinh ra đến (3căn(x)-6)/(x-4) nhưng không rút gọn bước cuối."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "Chiều rộng 10m, chiều dài 15m",
+            "Chiều dài 15m, chiều rộng 10m",
+            "rộng 10m, dài 15m",
+            "dài 15m, rộng 10m",
+            "10m và 15m",
+            "15m và 10m",
+            "rộng 10, dài 15",
+            "dài 15, rộng 10",
+            "10 và 15",
+            "15 và 10",
+            "10; 15",
+            "15; 10",
+            "x=10, y=15",
+            "x = 10, y = 15",
+            "x=15, y=10",
+            "x = 15, y = 10"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi chiều rộng là x (m), điều kiện x > 0. Biểu diễn chiều dài là x + 5 (m). Ý 2 (0.5đ): Lập phương trình diện tích: x(x + 5) = 150 <=> x^2 + 5x - 150 = 0. Ý 3 (0.5đ): Giải phương trình bậc hai tìm được x = 10 (nhận) và x = -15 (loại). Ý 4 (0.25đ): Kết luận chiều rộng 10m, chiều dài 15m. LƯU Ý: Học sinh có thể lập hệ phương trình (x-y=5 và xy=150), cho điểm tương đương. Bắt chặt lỗi thiếu điều kiện của ẩn hoặc thiếu đơn vị."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "48",
+            "48m",
+            "48 mét",
+            "48 m"
+          ],
+          "description": "Ý 1 (0.5đ): Tính chu vi khu vườn: 2 * (10 + 15) = 50 (m). Ý 2 (0.5đ): Tính chiều dài bờ tường cần xây bằng cách lấy chu vi trừ đi cổng: 50 - 2 = 48 (m). Kết luận. LƯU Ý: Nếu học sinh làm gộp 1 phép tính 2*(10+15)-2 = 48m vẫn cho điểm tối đa. Nếu sai kết quả ở câu a nhưng mang xuống câu b tính đúng logic thì có thể châm chước cho 50% số điểm câu b tùy quy định chấm."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "B",
+          "2": "C",
+          "3": "D",
+          "4": "A",
+          "5": "B"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 2)",
+            "x = 2; y = 2",
+            "x=2, y=2",
+            "2; 2",
+            "x = 2 và y = 2",
+            "x=2; y=2",
+            "(2, 2)"
+          ],
+          "description": "Ý 1 (0.5đ): Sử dụng phương pháp cộng đại số, cộng vế theo vế hai phương trình ta được 4x = 8. Ý 2 (0.5đ): Giải ra x = 2, thay vào phương trình x + y = 4 tìm được y = 2. Ý 3 (0.25đ): Kết luận nghiệm của hệ phương trình là (2; 2). LƯU Ý: Chấp nhận phương pháp thế. Trừ 0.25đ nếu thiếu kết luận."
+        },
+        "câu_1b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "x = 2; y = 1",
+            "x=2, y=1",
+            "2; 1",
+            "x = 2 và y = 1",
+            "x=2; y=1",
+            "(2, 1)"
+          ],
+          "description": "Ý 1 (0.5đ): Nhân PT(1) với 3 và PT(2) với 2 để cân bằng hệ số của x, ta được: 6x + 9y = 21 và 6x + 4y = 16. Ý 2 (0.5đ): Trừ vế theo vế ta được 5y = 5 => y = 1. Thay y = 1 vào PT ban đầu tìm được x = 2. Ý 3 (0.25đ): Kết luận nghiệm của hệ là (2; 1). LƯU Ý: Học sinh có thể khử y trước (nhân 2 và 3), các bước cho điểm tương tự."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "5/(sqrt(x)-4)",
+            "5 / (căn x - 4)",
+            "5/(căn x - 4)",
+            "\\\\frac{5}{\\\\sqrt{x}-4}",
+            "\\\\dfrac{5}{\\\\sqrt{x}-4}",
+            "5/(\\\\sqrt{x}-4)",
+            "5/(căn(x)-4)"
+          ],
+          "description": "Ý 1 (0.5đ): Phân tích tử số 3căn(x)+12 = 3(căn(x)+4) và mẫu số x-16 = (căn(x)-4)(căn(x)+4), rút gọn phân thức đầu thành 3/(căn(x)-4). Ý 2 (0.5đ): Đổi dấu phân thức thứ hai: - 2/(4-căn(x)) = + 2/(căn(x)-4). Ý 3 (0.25đ): Cộng hai phân thức cùng mẫu ta được 5/(căn(x)-4). LƯU Ý: Bắt chặt lỗi sai dấu khi đổi chiều mẫu số."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "5/(sqrt(x)+3)",
+            "5 / (căn x + 3)",
+            "5/(căn x + 3)",
+            "\\\\frac{5}{\\\\sqrt{x}+3}",
+            "\\\\dfrac{5}{\\\\sqrt{x}+3}",
+            "5/(\\\\sqrt{x}+3)",
+            "5/(căn(x)+3)"
+          ],
+          "description": "Ý 1 (0.5đ): Xác định mẫu thức chung là x-9. Quy đồng hai phân thức đầu: (2căn(x)-6 + 2căn(x)+6)/(x-9). Ý 2 (0.5đ): Cộng gộp tử số của cả 3 phân thức: (4căn(x) + căn(x) - 15) / (x-9) = (5căn(x) - 15) / (x-9). Ý 3 (0.25đ): Phân tích tử số thành 5(căn(x)-3) và rút gọn với mẫu số để ra kết quả 5/(căn(x)+3). LƯU Ý: Trừ 0.25đ nếu không rút gọn bước cuối cùng."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "Chiều rộng 8m, chiều dài 12m",
+            "Chiều dài 12m, chiều rộng 8m",
+            "rộng 8m, dài 12m",
+            "dài 12m, rộng 8m",
+            "8m và 12m",
+            "12m và 8m",
+            "rộng 8, dài 12",
+            "dài 12, rộng 8",
+            "8 và 12",
+            "12 và 8",
+            "8; 12",
+            "12; 8",
+            "x=8, y=12",
+            "x = 8, y = 12",
+            "x=12, y=8",
+            "x = 12, y = 8"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi chiều rộng là x (m), đk x > 0. Chiều dài là x + 4 (m). Ý 2 (0.5đ): Lập phương trình: x(x + 4) = 96 <=> x^2 + 4x - 96 = 0. Ý 3 (0.5đ): Giải phương trình tìm được x = 8 (nhận) và x = -12 (loại). Ý 4 (0.25đ): Kết luận chiều rộng 8m, chiều dài 12m. LƯU Ý: Thiếu điều kiện trừ 0.25đ."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "37",
+            "37m",
+            "37 mét",
+            "37 m"
+          ],
+          "description": "Ý 1 (0.5đ): Tính chu vi khu vườn: 2 * (8 + 12) = 40 (m). Ý 2 (0.5đ): Tính chiều dài bờ tường: 40 - 3 = 37 (m). Kết luận. LƯU Ý: Quên nhân 2 khi tính chu vi là lỗi phổ biến, cho 0 điểm toàn bộ câu b nếu mắc lỗi này."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "C",
+          "2": "D",
+          "3": "A",
+          "4": "B",
+          "5": "C"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "3; 2",
+            "x = 3 và y = 2",
+            "x=3; y=2",
+            "(3, 2)"
+          ],
+          "description": "Ý 1 (0.5đ): Nhân PT(2) với 2 ta được 4x - 2y = 8. Cộng với PT(1) ta được 5x = 15. Ý 2 (0.5đ): Giải ra x = 3, thay vào tìm được y = 2. Ý 3 (0.25đ): Kết luận nghiệm của hệ phương trình là (3; 2). LƯU Ý: Chấp nhận phương pháp thế (rút x = 7 - 2y). Trừ 0.25đ nếu thiếu kết luận."
+        },
+        "câu_1b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "x = 2; y = 1",
+            "x=2, y=1",
+            "2; 1",
+            "x = 2 và y = 1",
+            "x=2; y=1",
+            "(2, 1)"
+          ],
+          "description": "Ý 1 (0.5đ): Nhân PT(1) với 2 và PT(2) với 3 để cân bằng hệ số của x, ta được: 6x + 8y = 20 và 6x + 9y = 21. Ý 2 (0.5đ): Trừ vế theo vế ta được y = 1. Thay y = 1 vào PT ban đầu tìm được x = 2. Ý 3 (0.25đ): Kết luận nghiệm của hệ là (2; 1). LƯU Ý: Bắt chặt lỗi tính toán nhầm dấu."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "7/(sqrt(x)-5)",
+            "7 / (căn x - 5)",
+            "7/(căn x - 5)",
+            "\\\\frac{7}{\\\\sqrt{x}-5}",
+            "\\\\dfrac{7}{\\\\sqrt{x}-5}",
+            "7/(\\\\sqrt{x}-5)",
+            "7/(căn(x)-5)"
+          ],
+          "description": "Ý 1 (0.5đ): Phân tích tử số 4căn(x)+20 = 4(căn(x)+5) và mẫu số x-25 = (căn(x)-5)(căn(x)+5), rút gọn phân thức đầu thành 4/(căn(x)-5). Ý 2 (0.5đ): Đổi dấu phân thức thứ hai: - 3/(5-căn(x)) = + 3/(căn(x)-5). Ý 3 (0.25đ): Cộng hai phân thức cùng mẫu ta được 7/(căn(x)-5). LƯU Ý: Bắt chặt lỗi sai dấu khi đổi chiều mẫu số."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "7/(sqrt(x)+1)",
+            "7 / (căn x + 1)",
+            "7/(căn x + 1)",
+            "\\\\frac{7}{\\\\sqrt{x}+1}",
+            "\\\\dfrac{7}{\\\\sqrt{x}+1}",
+            "7/(\\\\sqrt{x}+1)",
+            "7/(căn(x)+1)"
+          ],
+          "description": "Ý 1 (0.5đ): Xác định mẫu thức chung là x-1. Quy đồng hai phân thức đầu: (3căn(x)-3 + 3căn(x)+3)/(x-1). Ý 2 (0.5đ): Cộng gộp tử số của cả 3 phân thức: (6căn(x) + căn(x) - 7) / (x-1) = (7căn(x) - 7) / (x-1). Ý 3 (0.25đ): Phân tích tử số thành 7(căn(x)-1) và rút gọn với mẫu số để ra kết quả 7/(căn(x)+1). LƯU Ý: Trừ 0.25đ nếu không rút gọn bước cuối cùng."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "Chiều rộng 8m, chiều dài 14m",
+            "Chiều dài 14m, chiều rộng 8m",
+            "rộng 8m, dài 14m",
+            "dài 14m, rộng 8m",
+            "8m và 14m",
+            "14m và 8m",
+            "rộng 8, dài 14",
+            "dài 14, rộng 8",
+            "8 và 14",
+            "14 và 8",
+            "8; 14",
+            "14; 8",
+            "x=8, y=14",
+            "x = 8, y = 14",
+            "x=14, y=8",
+            "x = 14, y = 8"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi chiều rộng là x (m), đk x > 0. Chiều dài là x + 6 (m). Ý 2 (0.5đ): Lập phương trình: x(x + 6) = 112 <=> x^2 + 6x - 112 = 0. Ý 3 (0.5đ): Giải phương trình tìm được x = 8 (nhận) và x = -14 (loại). Ý 4 (0.25đ): Kết luận chiều rộng 8m, chiều dài 14m. LƯU Ý: Thiếu điều kiện trừ 0.25đ."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "40",
+            "40m",
+            "40 mét",
+            "40 m"
+          ],
+          "description": "Ý 1 (0.5đ): Tính chu vi khu vườn: 2 * (8 + 14) = 44 (m). Ý 2 (0.5đ): Tính chiều dài bờ tường: 44 - 4 = 40 (m). Kết luận. LƯU Ý: Quên nhân 2 khi tính chu vi là lỗi phổ biến, cho 0 điểm toàn bộ câu b nếu mắc lỗi này."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "D",
+          "2": "A",
+          "3": "B",
+          "4": "C",
+          "5": "D"
+        },
+        "score_per_question": 0.5
+      },
+      "essay": {
+        "câu_1a": {
+          "max_score": 1.25,
+          "results": [
+            "(5; 3)",
+            "x = 5; y = 3",
+            "x=5, y=3",
+            "5; 3",
+            "x = 5 và y = 3",
+            "x=5; y=3",
+            "(5, 3)"
+          ],
+          "description": "Ý 1 (0.5đ): Sử dụng phương pháp cộng đại số, cộng vế theo vế hai phương trình ta được 3x = 15. Ý 2 (0.5đ): Giải ra x = 5, thay vào phương trình x + 3y = 14 tìm được 3y = 9 => y = 3. Ý 3 (0.25đ): Kết luận nghiệm của hệ phương trình là (5; 3). LƯU Ý: Chấp nhận phương pháp thế. Trừ 0.25đ nếu thiếu kết luận."
+        },
+        "câu_1b": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 1)",
+            "x = 2; y = 1",
+            "x=2, y=1",
+            "2; 1",
+            "x = 2 và y = 1",
+            "x=2; y=1",
+            "(2, 1)"
+          ],
+          "description": "Ý 1 (0.5đ): Nhân PT(1) với 2 và PT(2) với 3 để cân bằng hệ số của y, ta được: 8x + 6y = 22 và 9x + 6y = 24. Ý 2 (0.5đ): Trừ vế theo vế ta được x = 2. Thay x = 2 vào PT ban đầu tìm được y = 1. Ý 3 (0.25đ): Kết luận nghiệm của hệ là (2; 1). LƯU Ý: Bắt chặt lỗi tính toán nhầm dấu."
+        },
+        "câu_2a": {
+          "max_score": 1.25,
+          "results": [
+            "9/(sqrt(x)-2)",
+            "9 / (căn x - 2)",
+            "9/(căn x - 2)",
+            "\\\\frac{9}{\\\\sqrt{x}-2}",
+            "\\\\dfrac{9}{\\\\sqrt{x}-2}",
+            "9/(\\\\sqrt{x}-2)",
+            "9/(căn(x)-2)"
+          ],
+          "description": "Ý 1 (0.5đ): Phân tích tử số 5căn(x)+10 = 5(căn(x)+2) và mẫu số x-4 = (căn(x)-2)(căn(x)+2), rút gọn phân thức đầu thành 5/(căn(x)-2). Ý 2 (0.5đ): Đổi dấu phân thức thứ hai: - 4/(2-căn(x)) = + 4/(căn(x)-2). Ý 3 (0.25đ): Cộng hai phân thức cùng mẫu ta được 9/(căn(x)-2). LƯU Ý: Bắt chặt lỗi sai dấu khi đổi chiều mẫu số."
+        },
+        "câu_2b": {
+          "max_score": 1.25,
+          "results": [
+            "9/(sqrt(x)+4)",
+            "9 / (căn x + 4)",
+            "9/(căn x + 4)",
+            "\\\\frac{9}{\\\\sqrt{x}+4}",
+            "\\\\dfrac{9}{\\\\sqrt{x}+4}",
+            "9/(\\\\sqrt{x}+4)",
+            "9/(căn(x)+4)"
+          ],
+          "description": "Ý 1 (0.5đ): Xác định mẫu thức chung là x-16. Quy đồng hai phân thức đầu: (4căn(x)-16 + 4căn(x)+16)/(x-16). Ý 2 (0.5đ): Cộng gộp tử số của cả 3 phân thức: (8căn(x) + căn(x) - 36) / (x-16) = (9căn(x) - 36) / (x-16). Ý 3 (0.25đ): Phân tích tử số thành 9(căn(x)-4) và rút gọn với mẫu số để ra kết quả 9/(căn(x)+4). LƯU Ý: Trừ 0.25đ nếu không rút gọn bước cuối cùng."
+        },
+        "câu_3a": {
+          "max_score": 1.5,
+          "results": [
+            "Chiều rộng 9m, chiều dài 16m",
+            "Chiều dài 16m, chiều rộng 9m",
+            "rộng 9m, dài 16m",
+            "dài 16m, rộng 9m",
+            "9m và 16m",
+            "16m và 9m",
+            "rộng 9, dài 16",
+            "dài 16, rộng 9",
+            "9 và 16",
+            "16 và 9",
+            "9; 16",
+            "16; 9",
+            "x=9, y=16",
+            "x = 9, y = 16",
+            "x=16, y=9",
+            "x = 16, y = 9"
+          ],
+          "description": "Ý 1 (0.25đ): Gọi chiều rộng là x (m), đk x > 0. Chiều dài là x + 7 (m). Ý 2 (0.5đ): Lập phương trình: x(x + 7) = 144 <=> x^2 + 7x - 144 = 0. Ý 3 (0.5đ): Giải phương trình tìm được x = 9 (nhận) và x = -16 (loại). Ý 4 (0.25đ): Kết luận chiều rộng 9m, chiều dài 16m. LƯU Ý: Thiếu điều kiện trừ 0.25đ."
+        },
+        "câu_3b": {
+          "max_score": 1.0,
+          "results": [
+            "45",
+            "45m",
+            "45 mét",
+            "45 m"
+          ],
+          "description": "Ý 1 (0.5đ): Tính chu vi khu vườn: 2 * (9 + 16) = 50 (m). Ý 2 (0.5đ): Tính chiều dài bờ tường: 50 - 5 = 45 (m). Kết luận. LƯU Ý: Quên nhân 2 khi tính chu vi là lỗi phổ biến, cho 0 điểm toàn bộ câu b nếu mắc lỗi này."
+        }
+      }
+    }
+  }
+}

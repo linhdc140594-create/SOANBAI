@@ -1,0 +1,553 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "Căn thức, Phương trình - Hệ phương trình, Tỉ số lượng giác & Đường tròn - Tiếp tuyến",
+    "period": "Tuần 15 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_15_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.26,
+        "y0": 4.91,
+        "x1": 20.86,
+        "y1": 5.53
+      },
+      "2": {
+        "x0": 18.26,
+        "y0": 5.79,
+        "x1": 20.86,
+        "y1": 6.41
+      },
+      "3": {
+        "x0": 18.26,
+        "y0": 6.54,
+        "x1": 20.86,
+        "y1": 7.16
+      },
+      "4": {
+        "x0": 18.26,
+        "y0": 7.29,
+        "x1": 20.86,
+        "y1": 7.91
+      },
+      "5": {
+        "x0": 18.26,
+        "y0": 8.05,
+        "x1": 20.86,
+        "y1": 8.67
+      },
+      "6": {
+        "x0": 18.26,
+        "y0": 8.8,
+        "x1": 20.86,
+        "y1": 9.42
+      },
+      "7": {
+        "x0": 18.26,
+        "y0": 9.55,
+        "x1": 20.86,
+        "y1": 10.17
+      },
+      "8": {
+        "x0": 18.26,
+        "y0": 10.3,
+        "x1": 20.86,
+        "y1": 10.92
+      },
+      "9": {
+        "x0": 18.26,
+        "y0": 11.06,
+        "x1": 20.86,
+        "y1": 11.68
+      },
+      "10": {
+        "x0": 18.26,
+        "y0": 11.81,
+        "x1": 20.86,
+        "y1": 12.43
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x >= 3",
+            "x >= 3",
+            "x>=3",
+            "x ≥ 3",
+            "x \\ge 3"
+          ],
+          "2": [
+            "1 - sqrt(5)",
+            "1 - căn 5",
+            "1-\\sqrt{5}",
+            "1 - \\sqrt{5}"
+          ],
+          "3": [
+            "4",
+            "x = 4",
+            "x=4"
+          ],
+          "4": [
+            "x <= 4",
+            "x<=4",
+            "x ≤ 4",
+            "x \\le 4"
+          ],
+          "5": [
+            "4/5",
+            "\\frac{4}{5}",
+            "\\dfrac{4}{5}",
+            "0,8",
+            "0.8"
+          ],
+          "6": [
+            "5 cm",
+            "5",
+            "5cm"
+          ],
+          "7": [
+            "8 cm",
+            "8",
+            "8cm"
+          ],
+          "8": [
+            "2",
+            "2 điểm",
+            "2 điểm chung"
+          ],
+          "9": [
+            "2pi cm",
+            "2\\pi cm",
+            "2π cm",
+            "2pi",
+            "2π"
+          ],
+          "10": [
+            "6pi cm^2",
+            "6\\pi cm^2",
+            "6π cm²",
+            "6pi",
+            "6π"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "x = 3; y = 2",
+            "(x; y) = (3; 2)"
+          ],
+          "description": "Giải hệ 2x+y=8, 3x-y=7: cộng đại số (hoặc thế) tìm đúng x=3 (0.5đ), tìm đúng y=2 (0.5đ), kết luận nghiệm (3; 2) (0.25đ). Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "2/sqrt(x)",
+            "\\frac{2}{\\sqrt{x}}",
+            "2/căn x"
+          ],
+          "description": "Quy đồng rút gọn trong ngoặc đúng (\\sqrt{x}-1)/(\\sqrt{x}(\\sqrt{x}+2)) (0.5đ), nhân nghịch đảo và rút gọn (0.5đ), kết luận P = 2/\\sqrt{x} (0.25đ)."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "400 và 200",
+            "x = 400, y = 200"
+          ],
+          "description": "Gọi ẩn và ĐK 0 < x, y < 600 (0.25đ); lập hệ x+y=600 và 1,1x+1,2y=680 (1.0đ); giải đúng x=400, y=200 (0.75đ); đối chiếu ĐK và kết luận tổ I: 400 sp, tổ II: 200 sp (0.5đ). CÁCH 2: Chấp nhận đặt 0,1x + 0,2y = vượt mức hoặc lập phương trình 1 ẩn."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "M, A, O, B cùng thuộc một đường tròn",
+            "OM ⊥ AB tại H"
+          ],
+          "description": "Vẽ hình đúng (0.25đ). Chứng minh 4 điểm M, A, O, B cùng thuộc đường tròn đường kính OM (dùng tính chất tiếp tuyến vuông góc bán kính + trung tuyến ứng cạnh huyền tam giác vuông MAO, MBO, hoặc 2 góc đối 90°) (0.5đ). Chứng minh OM là đường trung trực của AB => OM ⊥ AB tại H (0.5đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OH . OM = R^2",
+            "MA^2 = MH . MO"
+          ],
+          "description": "Ý 1 (0.625đ): Chứng minh tam giác đồng dạng OHA ~ OAM (g.g) (hoặc dùng tỉ số lượng giác cos) => OH . OM = R^2. Ý 2 (0.625đ): Chứng minh tam giác đồng dạng MHA ~ MAO (g.g) => MA^2 = MH . MO. (Nếu dùng trực tiếp hệ thức lượng mà không chứng minh tam giác đồng dạng trừ 0.25đ nếu giáo viên yêu cầu chuẩn GDPT 2018; nếu chứng minh rõ ràng đủ điểm tối đa)."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x >= 4",
+            "x>=4",
+            "x ≥ 4",
+            "x \\ge 4"
+          ],
+          "2": [
+            "1 - sqrt(7)",
+            "1 - căn 7",
+            "1-\\sqrt{7}",
+            "1 - \\sqrt{7}"
+          ],
+          "3": [
+            "5",
+            "x = 5",
+            "x=5"
+          ],
+          "4": [
+            "x <= 5",
+            "x<=5",
+            "x ≤ 5",
+            "x \\le 5"
+          ],
+          "5": [
+            "3/5",
+            "\\frac{3}{5}",
+            "\\dfrac{3}{5}",
+            "0,6",
+            "0.6"
+          ],
+          "6": [
+            "6 cm",
+            "6",
+            "6cm"
+          ],
+          "7": [
+            "16 cm",
+            "16",
+            "16cm"
+          ],
+          "8": [
+            "1",
+            "1 điểm",
+            "1 điểm chung"
+          ],
+          "9": [
+            "4pi cm",
+            "4\\pi cm",
+            "4π cm",
+            "4pi",
+            "4π"
+          ],
+          "10": [
+            "16pi cm^2",
+            "16\\pi cm^2",
+            "16π cm²",
+            "16pi",
+            "16π"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "x = 3; y = 1",
+            "(x; y) = (3; 1)"
+          ],
+          "description": "Giải hệ 3x+y=10, 2x-y=5: cộng đại số (hoặc thế) tìm đúng x=3 (0.5đ), tìm đúng y=1 (0.5đ), kết luận nghiệm (3; 1) (0.25đ). Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "2/sqrt(x)",
+            "\\frac{2}{\\sqrt{x}}",
+            "2/căn x"
+          ],
+          "description": "Quy đồng rút gọn trong ngoặc đúng (\\sqrt{x}-1)/(\\sqrt{x}(\\sqrt{x}+1)) (0.5đ), nhân nghịch đảo và rút gọn (0.5đ), kết luận P = 2/\\sqrt{x} (0.25đ)."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "300 và 400",
+            "x = 300, y = 400"
+          ],
+          "description": "Gọi ẩn và ĐK 0 < x, y < 700 (0.25đ); lập hệ x+y=700 và 1,1x+1,15y=790 (1.0đ); giải đúng x=300, y=400 (0.75đ); đối chiếu ĐK và kết luận tổ I: 300 sp, tổ II: 400 sp (0.5đ). CÁCH 2: Chấp nhận đặt 0,1x + 0,2y = vượt mức hoặc lập phương trình 1 ẩn."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "S, A, O, B cùng thuộc một đường tròn",
+            "OS ⊥ AB tại K"
+          ],
+          "description": "Vẽ hình đúng (0.25đ). Chứng minh 4 điểm S, A, O, B cùng thuộc đường tròn đường kính OS (dùng tính chất tiếp tuyến vuông góc bán kính + trung tuyến ứng cạnh huyền tam giác vuông SAO, SBO, hoặc 2 góc đối 90°) (0.5đ). Chứng minh OS là đường trung trực của AB => OS ⊥ AB tại K (0.5đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OK . OS = R^2",
+            "SA^2 = SK . SO"
+          ],
+          "description": "Ý 1 (0.625đ): Chứng minh tam giác đồng dạng OKA ~ OAS (g.g) (hoặc dùng tỉ số lượng giác cos) => OK . OS = R^2. Ý 2 (0.625đ): Chứng minh tam giác đồng dạng SKA ~ SAO (g.g) => SA^2 = SK . SO. (Nếu dùng trực tiếp hệ thức lượng mà không chứng minh tam giác đồng dạng trừ 0.25đ nếu giáo viên yêu cầu chuẩn GDPT 2018; nếu chứng minh rõ ràng đủ điểm tối đa)."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x >= 5",
+            "x>=5",
+            "x ≥ 5",
+            "x \\ge 5"
+          ],
+          "2": [
+            "1 - sqrt(6)",
+            "1 - căn 6",
+            "1-\\sqrt{6}",
+            "1 - \\sqrt{6}"
+          ],
+          "3": [
+            "6",
+            "x = 6",
+            "x=6"
+          ],
+          "4": [
+            "x <= 3",
+            "x<=3",
+            "x ≤ 3",
+            "x \\le 3"
+          ],
+          "5": [
+            "12/13",
+            "\\frac{12}{13}",
+            "\\dfrac{12}{13}"
+          ],
+          "6": [
+            "7 cm",
+            "7",
+            "7cm"
+          ],
+          "7": [
+            "24 cm",
+            "24",
+            "24cm"
+          ],
+          "8": [
+            "0",
+            "0 điểm",
+            "không có điểm chung"
+          ],
+          "9": [
+            "4pi cm",
+            "4\\pi cm",
+            "4π cm",
+            "4pi",
+            "4π"
+          ],
+          "10": [
+            "12pi cm^2",
+            "12\\pi cm^2",
+            "12π cm²",
+            "12pi",
+            "12π"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; -1)",
+            "x = 3; y = -1",
+            "(x; y) = (3; -1)"
+          ],
+          "description": "Giải hệ 4x+y=11, x-y=4: cộng đại số (hoặc thế) tìm đúng x=3 (0.5đ), tìm đúng y=-1 (0.5đ), kết luận nghiệm (3; -1) (0.25đ). Sai dấu ở kết luận hoặc thiếu kết luận trừ 0.125đ-0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "3/sqrt(x)",
+            "\\frac{3}{\\sqrt{x}}",
+            "3/căn x"
+          ],
+          "description": "Quy đồng rút gọn trong ngoặc đúng (\\sqrt{x}-1)/(\\sqrt{x}(\\sqrt{x}+3)) (0.5đ), nhân nghịch đảo và rút gọn (0.5đ), kết luận P = 3/\\sqrt{x} (0.25đ)."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "400 và 400",
+            "x = 400, y = 400"
+          ],
+          "description": "Gọi ẩn và ĐK 0 < x, y < 800 (0.25đ); lập hệ x+y=800 và 1,15x+1,2y=940 (1.0đ); giải đúng x=400, y=400 (0.75đ); đối chiếu ĐK và kết luận tổ I: 400 sp, tổ II: 400 sp (0.5đ). CÁCH 2: Chấp nhận đặt 0,1x + 0,2y = vượt mức hoặc lập phương trình 1 ẩn."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "P, C, O, D cùng thuộc một đường tròn",
+            "OP ⊥ CD tại I"
+          ],
+          "description": "Vẽ hình đúng (0.25đ). Chứng minh 4 điểm P, C, O, D cùng thuộc đường tròn đường kính OP (dùng tính chất tiếp tuyến vuông góc bán kính + trung tuyến ứng cạnh huyền tam giác vuông PCO, PDO, hoặc 2 góc đối 90°) (0.5đ). Chứng minh OP là đường trung trực của CD => OP ⊥ CD tại I (0.5đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OI . OP = R^2",
+            "PC^2 = PI . PO"
+          ],
+          "description": "Ý 1 (0.625đ): Chứng minh tam giác đồng dạng OIC ~ OCP (g.g) (hoặc dùng tỉ số lượng giác cos) => OI . OP = R^2. Ý 2 (0.625đ): Chứng minh tam giác đồng dạng PIC ~ PCO (g.g) => PC^2 = PI . PO. (Nếu dùng trực tiếp hệ thức lượng mà không chứng minh tam giác đồng dạng trừ 0.25đ nếu giáo viên yêu cầu chuẩn GDPT 2018; nếu chứng minh rõ ràng đủ điểm tối đa)."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x >= 2",
+            "x>=2",
+            "x ≥ 2",
+            "x \\ge 2"
+          ],
+          "2": [
+            "2 - sqrt(2)",
+            "2 - căn 2",
+            "2-\\sqrt{2}",
+            "2 - \\sqrt{2}"
+          ],
+          "3": [
+            "7",
+            "x = 7",
+            "x=7"
+          ],
+          "4": [
+            "x <= 6",
+            "x<=6",
+            "x ≤ 6",
+            "x \\le 6"
+          ],
+          "5": [
+            "5/13",
+            "\\frac{5}{13}",
+            "\\dfrac{5}{13}"
+          ],
+          "6": [
+            "8 cm",
+            "8",
+            "8cm"
+          ],
+          "7": [
+            "6 cm",
+            "6",
+            "6cm"
+          ],
+          "8": [
+            "2",
+            "2 điểm",
+            "2 điểm chung"
+          ],
+          "9": [
+            "2pi cm",
+            "2\\pi cm",
+            "2π cm",
+            "2pi",
+            "2π"
+          ],
+          "10": [
+            "8pi cm^2",
+            "8\\pi cm^2",
+            "8π cm²",
+            "8pi",
+            "8π"
+          ]
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(4; 2)",
+            "x = 4; y = 2",
+            "(x; y) = (4; 2)"
+          ],
+          "description": "Giải hệ x+2y=8, 3x-2y=8: cộng đại số (hoặc thế) tìm đúng x=4 (0.5đ), tìm đúng y=2 (0.5đ), kết luận nghiệm (4; 2) (0.25đ). Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "4/sqrt(x)",
+            "\\frac{4}{\\sqrt{x}}",
+            "4/căn x"
+          ],
+          "description": "Quy đồng rút gọn trong ngoặc đúng (\\sqrt{x}-1)/(\\sqrt{x}(\\sqrt{x}+4)) (0.5đ), nhân nghịch đảo và rút gọn (0.5đ), kết luận P = 4/\\sqrt{x} (0.25đ)."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "500 và 400",
+            "x = 500, y = 400"
+          ],
+          "description": "Gọi ẩn và ĐK 0 < x, y < 900 (0.25đ); lập hệ x+y=900 và 1,1x+1,2y=1030 (1.0đ); giải đúng x=500, y=400 (0.75đ); đối chiếu ĐK và kết luận tổ I: 500 sp, tổ II: 400 sp (0.5đ). CÁCH 2: Chấp nhận đặt 0,1x + 0,2y = vượt mức hoặc lập phương trình 1 ẩn."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "K, E, O, F cùng thuộc một đường tròn",
+            "OK ⊥ EF tại M"
+          ],
+          "description": "Vẽ hình đúng (0.25đ). Chứng minh 4 điểm K, E, O, F cùng thuộc đường tròn đường kính OK (dùng tính chất tiếp tuyến vuông góc bán kính + trung tuyến ứng cạnh huyền tam giác vuông KEO, KFO, hoặc 2 góc đối 90°) (0.5đ). Chứng minh OK là đường trung trực của EF => OK ⊥ EF tại M (0.5đ)."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "OM . OK = R^2",
+            "KE^2 = KM . KO"
+          ],
+          "description": "Ý 1 (0.625đ): Chứng minh tam giác đồng dạng OME ~ OEK (g.g) (hoặc dùng tỉ số lượng giác cos) => OM . OK = R^2. Ý 2 (0.625đ): Chứng minh tam giác đồng dạng KME ~ KEO (g.g) => KE^2 = KM . KO. (Nếu dùng trực tiếp hệ thức lượng mà không chứng minh tam giác đồng dạng trừ 0.25đ nếu giáo viên yêu cầu chuẩn GDPT 2018; nếu chứng minh rõ ràng đủ điểm tối đa)."
+        }
+      }
+    }
+  }
+}

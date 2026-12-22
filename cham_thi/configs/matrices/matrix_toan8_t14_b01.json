@@ -1,0 +1,1374 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "Định lí Thalès & Rút gọn phân thức + Phân giác Thalès",
+    "period": "Tuần 14 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_14_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.39,
+        "x1": 20.86,
+        "y1": 5.01
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.29,
+        "x1": 20.86,
+        "y1": 5.91
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 6.11,
+        "x1": 20.86,
+        "y1": 6.73
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 6.86,
+        "x1": 20.86,
+        "y1": 7.48
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 7.74,
+        "x1": 20.86,
+        "y1": 8.36
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 8.79,
+        "x1": 20.86,
+        "y1": 9.41
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 9.83,
+        "x1": 20.86,
+        "y1": 10.45
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 10.68,
+        "x1": 20.86,
+        "y1": 11.3
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 11.43,
+        "x1": 20.86,
+        "y1": 12.05
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 12.19,
+        "x1": 20.86,
+        "y1": 12.81
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "\\dfrac{2}{5} | 2/5 | 0,4 | 0.4",
+          "2": "12 cm | 12\\text{ cm} | 12",
+          "3": "12 | 12 cm",
+          "4": "6 | 6 cm",
+          "5": "x ≠ 3 | x \\ne 3 | x != 3 | x khác 3",
+          "6": "\\dfrac{2x}{3y} | 2x/(3y) | 2x/3y",
+          "7": "1",
+          "8": "7 cm | 7\\text{ cm} | 7",
+          "9": "6 | 6 cm",
+          "10": "6 | 6 cm"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Trừ hai phân thức cùng mẫu: [(3x + 2) - (2x + 1)] / (x + 1) = (3x + 2 - 2x - 1) / (x + 1) = (x + 1) / (x + 1). Ý 2 (0.25đ): Rút gọn được kết quả bằng 1. b) CÁCH GIẢI KHÁC: Chuyển phép trừ thành cộng với phân thức đối (3x + 2)/(x + 1) + (-2x - 1)/(x + 1) = (x + 1)/(x + 1) = 1. Học sinh làm theo bất kỳ cách nào đúng đều đạt điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Nếu phá ngoặc sai dấu thành (3x + 2 - 2x + 1)/(x + 1) = (x + 3)/(x + 1) thì chấm 0.0đ cả ý. Đề bài đã cho sẵn điều kiện xác định nên không yêu cầu tìm ĐKXĐ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{2x+8}{x^2-4}",
+            "(2x+8)/(x^2-4)",
+            "\\dfrac{2(x+4)}{(x-2)(x+2)}",
+            "2(x+4)/((x-2)(x+2))",
+            "\\dfrac{2(x+4)}{x^2-4}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích mẫu x^2 - 4 = (x - 2)(x + 2) và quy đồng mẫu thức chung: [2(x + 2) + 4] / [(x - 2)(x + 2)]. Ý 2 (0.25đ): Thu gọn tử thức ra kết quả tối giản (2x + 8)/(x^2 - 4) hoặc 2(x + 4)/[(x - 2)(x + 2)]. b) CÁCH GIẢI KHÁC: Có thể giữ mẫu ở dạng tích (x - 2)(x + 2) hoặc nhân bung thành x^2 - 4, đặt nhân tử chung ở tử thành 2(x + 4) hoặc để 2x + 8 đều được chấp nhận và hưởng trọn điểm. c) QUY TẮC TRỪ ĐIỂM: Nếu quy đồng đúng (0.25đ) nhưng nhân phân phối sai 2(x + 2) thành 2x + 2 thì trừ 0.25đ bước sau. Nếu tự ý rút gọn sai quy tắc (ví dụ rút gọn 8 với 4) thì trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x+3}{2}",
+            "(x+3)/2",
+            "\\dfrac{1}{2}(x+3)",
+            "0.5(x+3)",
+            "0,5x + 1,5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích các đa thức thành nhân tử: x^2 - 9 = (x - 3)(x + 3) và 2x + 4 = 2(x + 2). Ý 2 (0.25đ): Thực hiện phép nhân và rút gọn các nhân tử chung (x - 3) và (x + 2), ra kết quả (x + 3)/2. b) CÁCH GIẢI KHÁC: Có thể nhân tử với tử, mẫu với mẫu trước rồi mới phân tích nhân tử để rút gọn đều đạt điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Phân tích sai hằng đẳng thức x^2 - 9 hoặc đặt sai nhân tử chung 2x + 4 thì chấm 0.0đ. Rút gọn nhầm dấu thành -(x + 3)/2 trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3}{x-1}",
+            "3/(x-1)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đổi phép chia thành phép nhân nghịch đảo và phân tích đa thức thành nhân tử: [3(x - 2)] / [(x - 1)(x + 1)] * (x + 1) / (x - 2). Ý 2 (0.25đ): Rút gọn các nhân tử chung (x - 2) và (x + 1), ra kết quả 3/(x - 1). b) CÁCH GIẢI KHÁC: Học sinh có thể làm tách 2 bước (nhân nghịch đảo trước, phân tích nhân tử sau) hoặc làm gộp trong 1 bước đều hưởng trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Nếu quên nghịch đảo phân thức thứ hai thì chấm 0.0đ. Nếu nhân nghịch đảo đúng và phân tích đúng nhưng rút gọn sai kết quả cuối thì chấm 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng và cộng hai phân thức trong ngoặc: (x + 1 + x - 1) / [(x - 1)(x + 1)] = 2x / (x^2 - 1). Ý 2 (0.25đ): Thực hiện phép nhân [2x / (x^2 - 1)] * [(x^2 - 1) / 2x] và rút gọn ra kết quả 1. b) CÁCH GIẢI KHÁC: Áp dụng tính chất phân phối của phép nhân đối với phép cộng: [1/(x - 1)] * [(x^2 - 1)/2x] + [1/(x + 1)] * [(x^2 - 1)/2x] = (x + 1)/2x + (x - 1)/2x = 2x/2x = 1. Làm cách nào đúng đều đạt trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Cộng trong ngoặc sai tử thức (ví dụ ra 2/(x^2 - 1)) thì chấm 0.0đ. Đúng bước trong ngoặc nhưng rút gọn sai bước cuối chấm 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng và trừ trong ngoặc với MTC x(x - 2): (x^2 - 4) / [x(x - 2)] = [(x - 2)(x + 2)] / [x(x - 2)] = (x + 2)/x. Ý 2 (0.25đ): Nhân nghịch đảo [(x + 2)/x] * [x/(x + 2)] và rút gọn ra kết quả 1. b) CÁCH GIẢI KHÁC: Có thể giữ nguyên (x^2 - 4)/[x(x - 2)] * [x/(x + 2)] rồi mới phân tích x^2 - 4 = (x - 2)(x + 2) để rút gọn đều đạt điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Nếu quên nghịch đảo phép chia ở ngoài ngoặc mà vẫn tính đúng trong ngoặc thì chấm tối đa 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4",
+            "4",
+            "x \\in \\{4\\}",
+            "S = \\{4\\}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân đơn thức với đa thức và thu gọn: x^2 - 3x - x^2 + 12 = 0 <=> -3x + 12 = 0 <=> -3x = -12. Ý 2 (0.25đ): Tìm được x = 4 và kết luận. b) CÁCH GIẢI KHÁC: Chuyển vế -3x + 12 = 0 <=> 3x = 12 <=> x = 4 đều được chấp nhận. c) QUY TẮC TRỪ ĐIỂM: Nhân phân phối sai dấu x(x - 3) thành x^2 + 3x thì chấm 0.0đ. Nếu thu gọn đúng -3x + 12 = 0 (0.25đ) nhưng chia nhầm ra x = -4 thì trừ 0.25đ. Thiếu câu kết luận 'Vậy x = 4' không trừ điểm nếu đã viết rõ dòng cuối 'x = 4'."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{2; \\dfrac{5}{3}\\}",
+            "x = 2; x = 5/3",
+            "x = 2 hoặc x = 5/3",
+            "2; 5/3",
+            "x = 2; x = \\dfrac{5}{3}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt nhân tử chung (x - 2) đưa về phương trình tích: (x - 2)(3x - 5) = 0. Ý 2 (0.25đ): Giải hai trường hợp x - 2 = 0 hoặc 3x - 5 = 0, tìm được đầy đủ hai nghiệm x = 2 và x = 5/3. b) CÁCH GIẢI KHÁC: Học sinh có thể giải riêng từng trường hợp rồi kết luận bằng ký hiệu tập hợp hoặc chữ 'hoặc'. c) QUY TẮC TRỪ ĐIỂM: Nếu học sinh chia cả hai vế cho (x - 2) làm mất nghiệm x = 2 thì chỉ cho tối đa 0.25đ (nếu tìm đúng x = 5/3). Thiếu một trong hai nghiệm trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{2; -4\\}",
+            "x = 2; x = -4",
+            "x = 2 hoặc x = -4",
+            "2; -4",
+            "-4; 2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng hằng đẳng thức hiệu hai bình phương đưa về phương trình tích: (x + 1 - 3)(x + 1 + 3) = 0 <=> (x - 2)(x + 4) = 0. Ý 2 (0.25đ): Tìm được đầy đủ hai nghiệm x = 2 và x = -4. b) CÁCH GIẢI KHÁC: Viết (x + 1)^2 = 9 <=> x + 1 = 3 hoặc x + 1 = -3 <=> x = 2 hoặc x = -4. Học sinh làm theo cách này đúng vẫn hưởng trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Nếu chỉ lấy một trường hợp x + 1 = 3 dẫn đến thiếu nghiệm x = -4 thì trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{2; 3\\}",
+            "x = 2; x = 3",
+            "x = 2 hoặc x = 3",
+            "2; 3",
+            "3; 2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tách hạng tử -5x = -2x - 3x và nhóm hạng tử đưa về phương trình tích: (x - 2)(x - 3) = 0. Ý 2 (0.25đ): Giải phương trình tích tìm được đầy đủ hai nghiệm x = 2 và x = 3. b) CÁCH GIẢI KHÁC: Thêm bớt tạo hằng đẳng thức (x - 5/2)^2 - 1/4 = 0 <=> (x - 3)(x - 2) = 0. Mọi cách tách hợp lệ đều đạt điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Tách sai dấu hạng tử dẫn đến nhân tử sai thì chấm 0.0đ. Thiếu 1 nghiệm ở bước cuối trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "DB = 4 cm, DC = 6 cm",
+            "DB = 4\\text{ cm}; DC = 6\\text{ cm}",
+            "DB = 4, DC = 6"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Xét tam giác ABC có AD là đường phân giác của góc BAC, suy ra tỉ lệ thức DB/AB = DC/AC (hoặc DB/DC = AB/AC = 6/9 = 2/3). Ý 2 (0.5đ): Áp dụng tính chất dãy tỉ số bằng nhau: DB/AB = DC/AC = (DB + DC)/(AB + AC) = BC/(AB + AC) = 10/(6 + 9) = 10/15 = 2/3. Ý 3 (0.5đ): Tính chính xác DB = (2/3)*6 = 4 cm (0.25đ) và DC = (2/3)*9 = 6 cm (0.25đ). b) CÁCH GIẢI KHÁC: Đặt DB = x (cm) (0 < x < 10) => DC = 10 - x (cm). Lập phương trình x/6 = (10 - x)/9 <=> 9x = 60 - 6x <=> 15x = 60 <=> x = 4 => DB = 4 cm, DC = 6 cm. Học sinh giải bằng cách đặt ẩn lập phương trình đúng được hưởng trọn 1.25đ. c) QUY TẮC TRỪ ĐIỂM: Thiếu giải thích 'AD là đường phân giác của tam giác ABC' trừ 0.125đ. Thiếu đơn vị 'cm' ở kết quả cuối cùng của cả bài hình trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DE = 3,6 cm",
+            "DE = 3.6 cm",
+            "DE = \\dfrac{18}{5} cm",
+            "DE = 18/5 cm",
+            "Tam giác ADE cân tại E"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Phần 1 - Tính DE (0.75đ): Ý 1 (0.25đ): Xét tam giác ABC có DE // AB (E thuộc AC), áp dụng hệ quả định lí Thalès suy ra DE/AB = CD/CB. Ý 2 (0.25đ): Thay số DE/6 = 6/10. Ý 3 (0.25đ): Tính đúng DE = (6*6)/10 = 3,6 cm (hoặc 18/5 cm). Phần 2 - Chứng minh tam giác ADE cân tại E (0.5đ): Ý 1 (0.25đ): Vì DE // AB nên góc EDA = góc DAB (hai góc so le trong). Ý 2 (0.25đ): Mà góc DAB = góc DAE (vì AD là tia phân giác góc BAC), suy ra góc EDA = góc DAE => tam giác ADE cân tại E (dấu hiệu nhận biết). b) CÁCH GIẢI KHÁC: Tính DE có thể viết tỉ số CE/CA = CD/CB = 6/10 => CE = 5,4 cm => AE = 3,6 cm, sau đó chứng minh tam giác ADE cân tại E => DE = AE = 3,6 cm. Nếu học sinh chứng minh tam giác cân trước rồi suy ra DE = AE = 3,6 cm đúng vẫn đạt trọn 1.25đ. c) QUY TẮC TRỪ ĐIỂM: Thiếu lí do 'so le trong' hoặc thiếu giải thích 'AD là phân giác' trừ 0.125đ mỗi lỗi. Nếu tính sai DC ở câu a nhưng áp dụng đúng công thức DE = 6 * DC / 10 ở câu b thì chấm điểm phương pháp 0.25đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "\\dfrac{2}{5} | 2/5 | 0,4 | 0.4",
+          "2": "6 cm | 6\\text{ cm} | 6",
+          "3": "15 | 15 cm",
+          "4": "6 | 6 cm",
+          "5": "x ≠ -4 | x \\ne -4 | x != -4 | x khác -4",
+          "6": "\\dfrac{2x}{3y} | 2x/(3y) | 2x/3y",
+          "7": "1",
+          "8": "8 cm | 8\\text{ cm} | 8",
+          "9": "8 | 8 cm",
+          "10": "6 | 6 cm"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Trừ hai phân thức cùng mẫu: [(4x + 3) - (3x + 1)] / (x + 2) = (4x + 3 - 3x - 1) / (x + 2) = (x + 2) / (x + 2). Ý 2 (0.25đ): Rút gọn được kết quả bằng 1. b) CÁCH GIẢI KHÁC: Chuyển phép trừ thành cộng với phân thức đối (4x + 3)/(x + 2) + (-3x - 1)/(x + 2) = (x + 2)/(x + 2) = 1. Học sinh làm theo bất kỳ cách nào đúng đều đạt điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu thành (4x + 3 - 3x + 1)/(x + 2) = (x + 4)/(x + 2) thì chấm 0.0đ cả ý."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3x+15}{x^2-9}",
+            "(3x+15)/(x^2-9)",
+            "\\dfrac{3(x+5)}{(x-3)(x+3)}",
+            "3(x+5)/((x-3)(x+3))",
+            "\\dfrac{3(x+5)}{x^2-9}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích mẫu x^2 - 9 = (x - 3)(x + 3) và quy đồng mẫu thức chung: [3(x + 3) + 6] / [(x - 3)(x + 3)]. Ý 2 (0.25đ): Thu gọn tử thức ra kết quả tối giản (3x + 15)/(x^2 - 9) hoặc 3(x + 5)/[(x - 3)(x + 3)]. b) CÁCH GIẢI KHÁC: Giữ mẫu ở dạng tích (x - 3)(x + 3) hoặc nhân bung thành x^2 - 9, đặt nhân tử chung ở tử thành 3(x + 5) hoặc để 3x + 15 đều đạt trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Nhân phân phối sai 3(x + 3) thành 3x + 3 thì trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x+4}{3}",
+            "(x+4)/3",
+            "\\dfrac{1}{3}(x+4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂM ĐIỂM: Ý 1 (0.25đ): Phân tích các đa thức thành nhân tử: x^2 - 16 = (x - 4)(x + 4) và 3x + 9 = 3(x + 3). Ý 2 (0.25đ): Thực hiện phép nhân và rút gọn các nhân tử chung (x - 4) và (x + 3), ra kết quả (x + 4)/3. b) CÁCH GIẢI KHÁC: Nhân tử với tử, mẫu với mẫu trước rồi phân tích nhân tử để rút gọn đều đạt điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Phân tích sai hằng đẳng thức x^2 - 16 hoặc đặt sai nhân tử chung 3x + 9 thì chấm 0.0đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4}{x-2}",
+            "4/(x-2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đổi phép chia thành phép nhân nghịch đảo và phân tích đa thức thành nhân tử: [4(x - 3)] / [(x - 2)(x + 2)] * (x + 2) / (x - 3). Ý 2 (0.25đ): Rút gọn các nhân tử chung (x - 3) và (x + 2), ra kết quả 4/(x - 2). b) CÁCH GIẢI KHÁC: Làm tách 2 bước (nhân nghịch đảo trước, phân tích nhân tử sau) hoặc làm gộp trong 1 bước đều hưởng trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Quên nghịch đảo phân thức thứ hai chấm 0.0đ. Rút gọn sai bước cuối chấm 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng và cộng hai phân thức trong ngoặc: (x + 2 + x - 2) / [(x - 2)(x + 2)] = 2x / (x^2 - 4). Ý 2 (0.25đ): Thực hiện phép nhân [2x / (x^2 - 4)] * [(x^2 - 4) / 2x] và rút gọn ra kết quả 1. b) CÁCH GIẢI KHÁC: Nhân phân phối (x^2 - 4)/2x vào từng hạng tử trong ngoặc: (x + 2)/2x + (x - 2)/2x = 2x/2x = 1. Đều đạt trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Cộng trong ngoặc sai tử thức chấm 0.0đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng và trừ trong ngoặc với MTC x(x - 3): (x^2 - 9) / [x(x - 3)] = [(x - 3)(x + 3)] / [x(x - 3)] = (x + 3)/x. Ý 2 (0.25đ): Nhân nghịch đảo [(x + 3)/x] * [x/(x + 3)] và rút gọn ra kết quả 1. b) CÁCH GIẢI KHÁC: Giữ nguyên (x^2 - 9)/[x(x - 3)] * [x/(x + 3)] rồi phân tích nhân tử rút gọn đều đạt điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Quên nghịch đảo phép chia ngoài ngoặc nhưng đúng trong ngoặc chấm tối đa 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5",
+            "5",
+            "x \\in \\{5\\}",
+            "S = \\{5\\}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân đơn thức với đa thức và thu gọn: x^2 - 4x - x^2 + 20 = 0 <=> -4x + 20 = 0 <=> -4x = -20. Ý 2 (0.25đ): Tìm được x = 5. b) CÁCH GIẢI KHÁC: Chuyển vế -4x + 20 = 0 <=> 4x = 20 <=> x = 5 đều đạt 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Nhân phân phối sai dấu x(x - 4) thành x^2 + 4x thì chấm 0.0đ. Thu gọn đúng -4x + 20 = 0 (0.25đ) nhưng chia sai dấu ra x = -5 trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{3; \\dfrac{7}{2}\\}",
+            "x = 3; x = 7/2",
+            "x = 3 hoặc x = 7/2",
+            "3; 7/2",
+            "x = 3; x = 3,5",
+            "3; 3.5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt nhân tử chung (x - 3) đưa về phương trình tích: (x - 3)(2x - 7) = 0. Ý 2 (0.25đ): Giải hai trường hợp x - 3 = 0 hoặc 2x - 7 = 0, tìm được đầy đủ hai nghiệm x = 3 và x = 7/2 (hoặc 3,5). b) CÁCH GIẢI KHÁC: Trình bày dạng tập hợp hoặc dùng chữ 'hoặc' đều được chấp nhận. c) QUY TẮC TRỪ ĐIỂM: Chia cả hai vế cho (x - 3) làm mất nghiệm x = 3 chỉ cho tối đa 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{2; -6\\}",
+            "x = 2; x = -6",
+            "x = 2 hoặc x = -6",
+            "2; -6",
+            "-6; 2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng hằng đẳng thức hiệu hai bình phương đưa về phương trình tích: (x + 2 - 4)(x + 2 + 4) = 0 <=> (x - 2)(x + 6) = 0. Ý 2 (0.25đ): Tìm được đầy đủ hai nghiệm x = 2 và x = -6. b) CÁCH GIẢI KHÁC: Viết (x + 2)^2 = 16 <=> x + 2 = 4 hoặc x + 2 = -4 <=> x = 2 hoặc x = -6 đều hưởng trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Thiếu nghiệm âm x = -6 trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{3; 4\\}",
+            "x = 3; x = 4",
+            "x = 3 hoặc x = 4",
+            "3; 4",
+            "4; 3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tách hạng tử -7x = -3x - 4x và nhóm hạng tử đưa về phương trình tích: (x - 3)(x - 4) = 0. Ý 2 (0.25đ): Tìm được đầy đủ hai nghiệm x = 3 và x = 4. b) CÁCH GIẢI KHÁC: Thêm bớt tạo hằng đẳng thức (x - 7/2)^2 - 1/4 = 0 <=> (x - 4)(x - 3) = 0 đều đạt 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Tách sai dấu dẫn đến nhân tử sai chấm 0.0đ. Thiếu 1 nghiệm trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "DB = 6 cm, DC = 9 cm",
+            "DB = 6\\text{ cm}; DC = 9\\text{ cm}",
+            "DB = 6, DC = 9"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Xét tam giác ABC có AD là đường phân giác của góc BAC, suy ra tỉ lệ thức DB/AB = DC/AC (hoặc DB/DC = AB/AC = 8/12 = 2/3). Ý 2 (0.5đ): Áp dụng tính chất dãy tỉ số bằng nhau: DB/8 = DC/12 = (DB + DC)/(8 + 12) = BC/20 = 15/20 = 3/4. Ý 3 (0.5đ): Tính chính xác DB = (3/4)*8 = 6 cm (0.25đ) và DC = (3/4)*12 = 9 cm (0.25đ). b) CÁCH GIẢI KHÁC: Đặt DB = x (cm) (0 < x < 15) => DC = 15 - x (cm). Lập phương trình x/8 = (15 - x)/12 <=> 12x = 120 - 8x <=> 20x = 120 <=> x = 6 => DB = 6 cm, DC = 9 cm. Đạt trọn 1.25đ. c) QUY TẮC TRỪ ĐIỂM: Thiếu giải thích 'AD là đường phân giác' trừ 0.125đ. Thiếu đơn vị 'cm' ở kết quả cuối cùng của cả bài hình trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DE = 4,8 cm",
+            "DE = 4.8 cm",
+            "DE = \\dfrac{24}{5} cm",
+            "DE = 24/5 cm",
+            "Tam giác ADE cân tại E"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Phần 1 - Tính DE (0.75đ): Ý 1 (0.25đ): Xét tam giác ABC có DE // AB (E thuộc AC), áp dụng hệ quả định lí Thalès suy ra DE/AB = CD/CB. Ý 2 (0.25đ): Thay số DE/8 = 9/15. Ý 3 (0.25đ): Tính đúng DE = (8*9)/15 = 4,8 cm (hoặc 24/5 cm). Phần 2 - Chứng minh tam giác ADE cân tại E (0.5đ): Ý 1 (0.25đ): Vì DE // AB nên góc EDA = góc DAB (hai góc so le trong). Ý 2 (0.25đ): Mà góc DAB = góc DAE (vì AD là tia phân giác góc BAC), suy ra góc EDA = góc DAE => tam giác ADE cân tại E. b) CÁCH GIẢI KHÁC: Tính CE/CA = CD/CB = 9/15 => CE = 7,2 cm => AE = 4,8 cm, chứng minh tam giác ADE cân tại E => DE = AE = 4,8 cm. Đạt trọn 1.25đ. c) QUY TẮC TRỪ ĐIỂM: Thiếu lí do 'so le trong' hoặc 'AD là phân giác' trừ 0.125đ mỗi lỗi."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "\\dfrac{3}{4} | 3/4 | 0,75 | 0.75",
+          "2": "20 cm | 20\\text{ cm} | 20",
+          "3": "12 | 12 cm",
+          "4": "8 | 8 cm",
+          "5": "x ≠ 6 | x \\ne 6 | x != 6 | x khác 6",
+          "6": "\\dfrac{2x}{3y} | 2x/(3y) | 2x/3y",
+          "7": "1",
+          "8": "9 cm | 9\\text{ cm} | 9",
+          "9": "10 | 10 cm",
+          "10": "8 | 8 cm"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Trừ hai phân thức cùng mẫu: [(5x + 4) - (4x + 1)] / (x + 3) = (5x + 4 - 4x - 1) / (x + 3) = (x + 3) / (x + 3). Ý 2 (0.25đ): Rút gọn được kết quả bằng 1. b) CÁCH GIẢI KHÁC: Chuyển phép trừ thành cộng với phân thức đối (5x + 4)/(x + 3) + (-4x - 1)/(x + 3) = (x + 3)/(x + 3) = 1. Đạt trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu thành (5x + 4 - 4x + 1)/(x + 3) = (x + 5)/(x + 3) thì chấm 0.0đ cả ý."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4x+24}{x^2-16}",
+            "(4x+24)/(x^2-16)",
+            "\\dfrac{4(x+6)}{(x-4)(x+4)}",
+            "4(x+6)/((x-4)(x+4))",
+            "\\dfrac{4(x+6)}{x^2-16}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích mẫu x^2 - 16 = (x - 4)(x + 4) và quy đồng mẫu thức chung: [4(x + 4) + 8] / [(x - 4)(x + 4)]. Ý 2 (0.25đ): Thu gọn tử thức ra kết quả tối giản (4x + 24)/(x^2 - 16) hoặc 4(x + 6)/[(x - 4)(x + 4)]. b) CÁCH GIẢI KHÁC: Giữ mẫu ở dạng tích (x - 4)(x + 4) hoặc nhân bung thành x^2 - 16, đặt nhân tử chung ở tử thành 4(x + 6) hoặc để 4x + 24 đều đạt trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Nhân phân phối sai 4(x + 4) thành 4x + 4 thì trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x+5}{4}",
+            "(x+5)/4",
+            "\\dfrac{1}{4}(x+5)",
+            "0.25(x+5)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích các đa thức thành nhân tử: x^2 - 25 = (x - 5)(x + 5) và 4x + 12 = 4(x + 3). Ý 2 (0.25đ): Thực hiện phép nhân và rút gọn các nhân tử chung (x - 5) và (x + 3), ra kết quả (x + 5)/4. b) CÁCH GIẢI KHÁC: Nhân tử với tử, mẫu với mẫu trước rồi phân tích nhân tử để rút gọn đều đạt điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Phân tích sai hằng đẳng thức x^2 - 25 hoặc đặt sai nhân tử chung 4x + 12 chấm 0.0đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5}{x-3}",
+            "5/(x-3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đổi phép chia thành phép nhân nghịch đảo và phân tích đa thức thành nhân tử: [5(x - 2)] / [(x - 3)(x + 3)] * (x + 3) / (x - 2). Ý 2 (0.25đ): Rút gọn các nhân tử chung (x - 2) và (x + 3), ra kết quả 5/(x - 3). b) CÁCH GIẢI KHÁC: Làm tách 2 bước hoặc làm gộp 1 bước đều hưởng trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Quên nghịch đảo phân thức thứ hai chấm 0.0đ. Rút gọn sai bước cuối chấm 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng và cộng hai phân thức trong ngoặc: (x + 3 + x - 3) / [(x - 3)(x + 3)] = 2x / (x^2 - 9). Ý 2 (0.25đ): Thực hiện phép nhân [2x / (x^2 - 9)] * [(x^2 - 9) / 2x] và rút gọn ra kết quả 1. b) CÁCH GIẢI KHÁC: Nhân phân phối (x^2 - 9)/2x vào từng phân thức trong ngoặc: (x + 3)/2x + (x - 3)/2x = 2x/2x = 1. Đều đạt trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Cộng trong ngoặc sai tử thức chấm 0.0đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng và trừ trong ngoặc với MTC x(x - 4): (x^2 - 16) / [x(x - 4)] = [(x - 4)(x + 4)] / [x(x - 4)] = (x + 4)/x. Ý 2 (0.25đ): Nhân nghịch đảo [(x + 4)/x] * [x/(x + 4)] và rút gọn ra kết quả 1. b) CÁCH GIẢI KHÁC: Giữ nguyên (x^2 - 16)/[x(x - 4)] * [x/(x + 4)] rồi phân tích nhân tử rút gọn đều đạt điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Quên nghịch đảo phép chia ngoài ngoặc nhưng đúng trong ngoặc chấm tối đa 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 6",
+            "6",
+            "x \\in \\{6\\}",
+            "S = \\{6\\}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân đơn thức với đa thức và thu gọn: x^2 - 5x - x^2 + 30 = 0 <=> -5x + 30 = 0 <=> -5x = -30. Ý 2 (0.25đ): Tìm được x = 6. b) CÁCH GIẢI KHÁC: Chuyển vế -5x + 30 = 0 <=> 5x = 30 <=> x = 6 đều đạt 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Nhân phân phối sai dấu x(x - 5) thành x^2 + 5x thì chấm 0.0đ. Thu gọn đúng -5x + 30 = 0 (0.25đ) nhưng chia sai dấu ra x = -6 trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{1; \\dfrac{3}{4}\\}",
+            "x = 1; x = 3/4",
+            "x = 1 hoặc x = 3/4",
+            "1; 3/4",
+            "x = 1; x = 0,75",
+            "1; 0.75"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt nhân tử chung (x - 1) đưa về phương trình tích: (x - 1)(4x - 3) = 0. Ý 2 (0.25đ): Giải hai trường hợp x - 1 = 0 hoặc 4x - 3 = 0, tìm được đầy đủ hai nghiệm x = 1 và x = 3/4 (hoặc 0,75). b) CÁCH GIẢI KHÁC: Trình bày dạng tập hợp hoặc dùng chữ 'hoặc' đều được chấp nhận. c) QUY TẮC TRỪ ĐIỂM: Chia cả hai vế cho (x - 1) làm mất nghiệm x = 1 chỉ cho tối đa 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{2; -8\\}",
+            "x = 2; x = -8",
+            "x = 2 hoặc x = -8",
+            "2; -8",
+            "-8; 2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng hằng đẳng thức hiệu hai bình phương đưa về phương trình tích: (x + 3 - 5)(x + 3 + 5) = 0 <=> (x - 2)(x + 8) = 0. Ý 2 (0.25đ): Tìm được đầy đủ hai nghiệm x = 2 và x = -8. b) CÁCH GIẢI KHÁC: Viết (x + 3)^2 = 25 <=> x + 3 = 5 hoặc x + 3 = -5 <=> x = 2 hoặc x = -8 đều hưởng trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Thiếu nghiệm âm x = -8 trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{2; 4\\}",
+            "x = 2; x = 4",
+            "x = 2 hoặc x = 4",
+            "2; 4",
+            "4; 2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tách hạng tử -6x = -2x - 4x và nhóm hạng tử đưa về phương trình tích: (x - 2)(x - 4) = 0. Ý 2 (0.25đ): Tìm được đầy đủ hai nghiệm x = 2 và x = 4. b) CÁCH GIẢI KHÁC: Thêm bớt tạo hằng đẳng thức (x - 3)^2 - 1 = 0 <=> (x - 4)(x - 2) = 0 đều đạt 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Tách sai dấu dẫn đến nhân tử sai chấm 0.0đ. Thiếu 1 nghiệm trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "DB = 8 cm, DC = 12 cm",
+            "DB = 8\\text{ cm}; DC = 12\\text{ cm}",
+            "DB = 8, DC = 12"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Xét tam giác ABC có AD là đường phân giác của góc BAC, suy ra tỉ lệ thức DB/AB = DC/AC (hoặc DB/DC = AB/AC = 10/15 = 2/3). Ý 2 (0.5đ): Áp dụng tính chất dãy tỉ số bằng nhau: DB/10 = DC/15 = (DB + DC)/(10 + 15) = BC/25 = 20/25 = 4/5. Ý 3 (0.5đ): Tính chính xác DB = (4/5)*10 = 8 cm (0.25đ) và DC = (4/5)*15 = 12 cm (0.25đ). b) CÁCH GIẢI KHÁC: Đặt DB = x (cm) (0 < x < 20) => DC = 20 - x (cm). Lập phương trình x/10 = (20 - x)/15 <=> 15x = 200 - 10x <=> 25x = 200 <=> x = 8 => DB = 8 cm, DC = 12 cm. Đạt trọn 1.25đ. c) QUY TẮC TRỪ ĐIỂM: Thiếu giải thích 'AD là đường phân giác' trừ 0.125đ. Thiếu đơn vị 'cm' ở kết quả cuối cùng của cả bài hình trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DE = 6 cm",
+            "DE = 6\\text{ cm}",
+            "DE = 6",
+            "Tam giác ADE cân tại E"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Phần 1 - Tính DE (0.75đ): Ý 1 (0.25đ): Xét tam giác ABC có DE // AB (E thuộc AC), áp dụng hệ quả định lí Thalès suy ra DE/AB = CD/CB. Ý 2 (0.25đ): Thay số DE/10 = 12/20. Ý 3 (0.25đ): Tính đúng DE = (10*12)/20 = 6 cm. Phần 2 - Chứng minh tam giác ADE cân tại E (0.5đ): Ý 1 (0.25đ): Vì DE // AB nên góc EDA = góc DAB (hai góc so le trong). Ý 2 (0.25đ): Mà góc DAB = góc DAE (vì AD là tia phân giác góc BAC), suy ra góc EDA = góc DAE => tam giác ADE cân tại E. b) CÁCH GIẢI KHÁC: Tính CE/CA = CD/CB = 12/20 => CE = 9 cm => AE = 6 cm, chứng minh tam giác ADE cân tại E => DE = AE = 6 cm. Đạt trọn 1.25đ. c) QUY TẮC TRỪ ĐIỂM: Thiếu lí do 'so le trong' hoặc 'AD là phân giác' trừ 0.125đ mỗi lỗi."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "\\dfrac{3}{4} | 3/4 | 0,75 | 0.75",
+          "2": "21 cm | 21\\text{ cm} | 21",
+          "3": "18 | 18 cm",
+          "4": "7 | 7 cm",
+          "5": "x ≠ -7 | x \\ne -7 | x != -7 | x khác -7",
+          "6": "\\dfrac{2x}{3y} | 2x/(3y) | 2x/3y",
+          "7": "1",
+          "8": "10 cm | 10\\text{ cm} | 10",
+          "9": "12 | 12 cm",
+          "10": "9 | 9 cm"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Trừ hai phân thức cùng mẫu: [(6x + 5) - (5x + 1)] / (x + 4) = (6x + 5 - 5x - 1) / (x + 4) = (x + 4) / (x + 4). Ý 2 (0.25đ): Rút gọn được kết quả bằng 1. b) CÁCH GIẢI KHÁC: Chuyển phép trừ thành cộng với phân thức đối (6x + 5)/(x + 4) + (-5x - 1)/(x + 4) = (x + 4)/(x + 4) = 1. Đạt trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Phá ngoặc sai dấu thành (6x + 5 - 5x + 1)/(x + 4) = (x + 6)/(x + 4) thì chấm 0.0đ cả ý."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5x+35}{x^2-25}",
+            "(5x+35)/(x^2-25)",
+            "\\dfrac{5(x+7)}{(x-5)(x+5)}",
+            "5(x+7)/((x-5)(x+5))",
+            "\\dfrac{5(x+7)}{x^2-25}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích mẫu x^2 - 25 = (x - 5)(x + 5) và quy đồng mẫu thức chung: [5(x + 5) + 10] / [(x - 5)(x + 5)]. Ý 2 (0.25đ): Thu gọn tử thức ra kết quả tối giản (5x + 35)/(x^2 - 25) hoặc 5(x + 7)/[(x - 5)(x + 5)]. b) CÁCH GIẢI KHÁC: Giữ mẫu ở dạng tích (x - 5)(x + 5) hoặc nhân bung thành x^2 - 25, đặt nhân tử chung ở tử thành 5(x + 7) hoặc để 5x + 35 đều đạt trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Nhân phân phối sai 5(x + 5) thành 5x + 5 thì trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x+6}{5}",
+            "(x+6)/5",
+            "\\dfrac{1}{5}(x+6)",
+            "0.2(x+6)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Phân tích các đa thức thành nhân tử: x^2 - 36 = (x - 6)(x + 6) và 5x + 15 = 5(x + 3). Ý 2 (0.25đ): Thực hiện phép nhân và rút gọn các nhân tử chung (x - 6) và (x + 3), ra kết quả (x + 6)/5. b) CÁCH GIẢI KHÁC: Nhân tử với tử, mẫu với mẫu trước rồi phân tích nhân tử để rút gọn đều đạt điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Phân tích sai hằng đẳng thức x^2 - 36 hoặc đặt sai nhân tử chung 5x + 15 chấm 0.0đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{6}{x-4}",
+            "6/(x-4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đổi phép chia thành phép nhân nghịch đảo và phân tích đa thức thành nhân tử: [6(x - 3)] / [(x - 4)(x + 4)] * (x + 4) / (x - 3). Ý 2 (0.25đ): Rút gọn các nhân tử chung (x - 3) và (x + 4), ra kết quả 6/(x - 4). b) CÁCH GIẢI KHÁC: Làm tách 2 bước hoặc làm gộp 1 bước đều hưởng trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Quên nghịch đảo phân thức thứ hai chấm 0.0đ. Rút gọn sai bước cuối chấm 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng và cộng hai phân thức trong ngoặc: (x + 4 + x - 4) / [(x - 4)(x + 4)] = 2x / (x^2 - 16). Ý 2 (0.25đ): Thực hiện phép nhân [2x / (x^2 - 16)] * [(x^2 - 16) / 2x] và rút gọn ra kết quả 1. b) CÁCH GIẢI KHÁC: Nhân phân phối (x^2 - 16)/2x vào từng phân thức trong ngoặc: (x + 4)/2x + (x - 4)/2x = 2x/2x = 1. Đều đạt trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Cộng trong ngoặc sai tử thức chấm 0.0đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng và trừ trong ngoặc với MTC x(x - 5): (x^2 - 25) / [x(x - 5)] = [(x - 5)(x + 5)] / [x(x - 5)] = (x + 5)/x. Ý 2 (0.25đ): Nhân nghịch đảo [(x + 5)/x] * [x/(x + 5)] và rút gọn ra kết quả 1. b) CÁCH GIẢI KHÁC: Giữ nguyên (x^2 - 25)/[x(x - 5)] * [x/(x + 5)] rồi phân tích nhân tử rút gọn đều đạt điểm tối đa. c) QUY TẮC TRỪ ĐIỂM: Quên nghịch đảo phép chia ngoài ngoặc nhưng đúng trong ngoặc chấm tối đa 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 7",
+            "7",
+            "x \\in \\{7\\}",
+            "S = \\{7\\}"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân đơn thức với đa thức và thu gọn: x^2 - 6x - x^2 + 42 = 0 <=> -6x + 42 = 0 <=> -6x = -42. Ý 2 (0.25đ): Tìm được x = 7. b) CÁCH GIẢI KHÁC: Chuyển vế -6x + 42 = 0 <=> 6x = 42 <=> x = 7 đều đạt 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Nhân phân phối sai dấu x(x - 6) thành x^2 + 6x thì chấm 0.0đ. Thu gọn đúng -6x + 42 = 0 (0.25đ) nhưng chia sai dấu ra x = -7 trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{4; \\dfrac{2}{5}\\}",
+            "x = 4; x = 2/5",
+            "x = 4 hoặc x = 2/5",
+            "4; 2/5",
+            "x = 4; x = 0,4",
+            "4; 0.4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt nhân tử chung (x - 4) đưa về phương trình tích: (x - 4)(5x - 2) = 0. Ý 2 (0.25đ): Giải hai trường hợp x - 4 = 0 hoặc 5x - 2 = 0, tìm được đầy đủ hai nghiệm x = 4 và x = 2/5 (hoặc 0,4). b) CÁCH GIẢI KHÁC: Trình bày dạng tập hợp hoặc dùng chữ 'hoặc' đều được chấp nhận. c) QUY TẮC TRỪ ĐIỂM: Chia cả hai vế cho (x - 4) làm mất nghiệm x = 4 chỉ cho tối đa 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{2; -10\\}",
+            "x = 2; x = -10",
+            "x = 2 hoặc x = -10",
+            "2; -10",
+            "-10; 2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng hằng đẳng thức hiệu hai bình phương đưa về phương trình tích: (x + 4 - 6)(x + 4 + 6) = 0 <=> (x - 2)(x + 10) = 0. Ý 2 (0.25đ): Tìm được đầy đủ hai nghiệm x = 2 và x = -10. b) CÁCH GIẢI KHÁC: Viết (x + 4)^2 = 36 <=> x + 4 = 6 hoặc x + 4 = -6 <=> x = 2 hoặc x = -10 đều hưởng trọn 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Thiếu nghiệm âm x = -10 trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x \\in \\{3; 5\\}",
+            "x = 3; x = 5",
+            "x = 3 hoặc x = 5",
+            "3; 5",
+            "5; 3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Tách hạng tử -8x = -3x - 5x và nhóm hạng tử đưa về phương trình tích: (x - 3)(x - 5) = 0. Ý 2 (0.25đ): Tìm được đầy đủ hai nghiệm x = 3 và x = 5. b) CÁCH GIẢI KHÁC: Thêm bớt tạo hằng đẳng thức (x - 4)^2 - 1 = 0 <=> (x - 5)(x - 3) = 0 đều đạt 0.5đ. c) QUY TẮC TRỪ ĐIỂM: Tách sai dấu dẫn đến nhân tử sai chấm 0.0đ. Thiếu 1 nghiệm trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "DB = 6 cm, DC = 8 cm",
+            "DB = 6\\text{ cm}; DC = 8\\text{ cm}",
+            "DB = 6, DC = 8"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Xét tam giác ABC có AD là đường phân giác của góc BAC, suy ra tỉ lệ thức DB/AB = DC/AC (hoặc DB/DC = AB/AC = 9/12 = 3/4). Ý 2 (0.5đ): Áp dụng tính chất dãy tỉ số bằng nhau: DB/9 = DC/12 = (DB + DC)/(9 + 12) = BC/21 = 14/21 = 2/3. Ý 3 (0.5đ): Tính chính xác DB = (2/3)*9 = 6 cm (0.25đ) và DC = (2/3)*12 = 8 cm (0.25đ). b) CÁCH GIẢI KHÁC: Đặt DB = x (cm) (0 < x < 14) => DC = 14 - x (cm). Lập phương trình x/9 = (14 - x)/12 <=> 12x = 126 - 9x <=> 21x = 126 <=> x = 6 => DB = 6 cm, DC = 8 cm. Đạt trọn 1.25đ. c) QUY TẮC TRỪ ĐIỂM: Thiếu giải thích 'AD là đường phân giác' trừ 0.125đ. Thiếu đơn vị 'cm' ở kết quả cuối cùng của cả bài hình trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "DE = \\dfrac{36}{7} cm",
+            "DE = 36/7 cm",
+            "DE = 5\\dfrac{1}{7} cm",
+            "DE \\approx 5,14 cm",
+            "Tam giác ADE cân tại E"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Phần 1 - Tính DE (0.75đ): Ý 1 (0.25đ): Xét tam giác ABC có DE // AB (E thuộc AC), áp dụng hệ quả định lí Thalès suy ra DE/AB = CD/CB. Ý 2 (0.25đ): Thay số DE/9 = 8/14 (hoặc 4/7). Ý 3 (0.25đ): Tính đúng DE = (9*8)/14 = 36/7 cm. Phần 2 - Chứng minh tam giác ADE cân tại E (0.5đ): Ý 1 (0.25đ): Vì DE // AB nên góc EDA = góc DAB (hai góc so le trong). Ý 2 (0.25đ): Mà góc DAB = góc DAE (vì AD là tia phân giác góc BAC), suy ra góc EDA = góc DAE => tam giác ADE cân tại E. b) CÁCH GIẢI KHÁC: Tính CE/CA = CD/CB = 8/14 = 4/7 => CE = 48/7 cm => AE = 12 - 48/7 = 36/7 cm, chứng minh tam giác ADE cân tại E => DE = AE = 36/7 cm. Đạt trọn 1.25đ. c) QUY TẮC TRỪ ĐIỂM: Thiếu lí do 'so le trong' hoặc 'AD là phân giác' trừ 0.125đ mỗi lỗi. Khuyến khích để phân số tối giản 36/7 cm, nếu làm tròn 5,14 cm vẫn chấp nhận."
+        }
+      }
+    },
+    "RL_101": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\dfrac{3x + 2}{x + 1} - \\dfrac{2x + 1}{x + 1}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra 1. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Rút gọn \\dfrac{x + 1}{x + 2} + \\dfrac{x + 3}{x + 2}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra 2. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x + 2}",
+            "(1)/(x + 2)",
+            "1/x + 2"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x - 2} - \\dfrac{4}{x^2 - 4}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x + 2}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x - 2}",
+            "(1)/(x - 2)",
+            "1/x - 2"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x + 2} + \\dfrac{4}{x^2 - 4}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x - 2}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x - 2}",
+            "(1)/(x - 2)",
+            "1/x - 2"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x} + \\dfrac{2}{x^2 - 2x}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x - 2}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 3}{2}",
+            "(x + 3)/(2)",
+            "x + 3/2"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 9}{2x + 4} \\cdot \\dfrac{x + 2}{x - 3}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{x + 3}{2}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "(x + 1)(x + 2)",
+            "x^2 + 3x + 2",
+            "x^2+3x+2",
+            "(x+2)(x+1)"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 + 2x + 1}{x - 2} \\cdot \\dfrac{x^2 - 4}{x + 1}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra (x + 1)(x + 2). Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{3}{x - 1}",
+            "(3)/(x - 1)",
+            "3/x - 1"
+          ],
+          "description": "Rút gọn \\dfrac{3x - 6}{x^2 - 1} : \\dfrac{x - 2}{x + 1}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{3}{x - 1}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{x + 2}{x}",
+            "-(x + 2)/(x)",
+            "-x + 2/x",
+            "-(x+2)/x",
+            "(-x-2)/x",
+            "\\frac{-x-2}{x}"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 4}{2x} : \\dfrac{2 - x}{2}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra -\\dfrac{x + 2}{x}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "x(x - 1)",
+            "x^2 - 1x",
+            "x^2-1x"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 3x}{x + 1} : \\dfrac{x - 3}{x^2 - 1}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra x(x - 1). Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 1} + \\dfrac{1}{x + 1}\\right) \\cdot \\dfrac{x^2 - 1}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 2."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 2} - \\dfrac{1}{x + 2}\\right) \\cdot \\dfrac{x^2 - 4}{2}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 2."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x}{x - 2} - \\dfrac{4}{x^2 - 2x}\\right) : \\dfrac{x + 2}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 1."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x}{x + 1} + \\dfrac{1}{x - 1}\\right) \\cdot \\dfrac{x^2 - 1}{x^2 + 1}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 1."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "x + 2"
+          ],
+          "description": "Rút gọn \\left(1 + \\dfrac{2}{x - 2}\\right) \\cdot \\dfrac{x^2 - 4}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x + 2."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "x - 3"
+          ],
+          "description": "Rút gọn \\left(1 - \\dfrac{3}{x + 3}\\right) : \\dfrac{x}{x^2 - 9}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x - 3."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 3}",
+            "(x)/(x - 3)",
+            "x/x - 3"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 3} + \\dfrac{3}{x^2 - 3x}\\right) : \\dfrac{x + 3}{x^2}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra \\dfrac{x}{x - 3}."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{2}{x - 1} - \\dfrac{2}{x + 1}\\right) : \\dfrac{2}{x^2 - 1}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 2."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x + 2}{x - 2} - \\dfrac{x - 2}{x + 2}\\right) : \\dfrac{4x}{x^2 - 4}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 2."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "x + 2"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x^2}{x - 2} - x\\right) : \\dfrac{2x}{x^2 - 4}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x + 2."
+        }
+      }
+    },
+    "RL_102": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\dfrac{4x + 3}{x + 2} - \\dfrac{3x + 1}{x + 2}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra 1. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Rút gọn \\dfrac{x + 2}{x + 3} + \\dfrac{x + 4}{x + 3}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra 2. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x + 3}",
+            "(1)/(x + 3)",
+            "1/x + 3"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x - 3} - \\dfrac{6}{x^2 - 9}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x + 3}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x - 3}",
+            "(1)/(x - 3)",
+            "1/x - 3"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x + 3} + \\dfrac{6}{x^2 - 9}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x - 3}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x - 3}",
+            "(1)/(x - 3)",
+            "1/x - 3"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x} + \\dfrac{3}{x^2 - 3x}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x - 3}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 4}{3}",
+            "(x + 4)/(3)",
+            "x + 4/3"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 16}{3x + 9} \\cdot \\dfrac{x + 3}{x - 4}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{x + 4}{3}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "(x + 2)(x + 3)",
+            "x^2 + 5x + 6",
+            "x^2+5x+6",
+            "(x+3)(x+2)"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 + 4x + 4}{x - 3} \\cdot \\dfrac{x^2 - 9}{x + 2}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra (x + 2)(x + 3). Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{4}{x - 2}",
+            "(4)/(x - 2)",
+            "4/x - 2"
+          ],
+          "description": "Rút gọn \\dfrac{4x - 12}{x^2 - 4} : \\dfrac{x - 3}{x + 2}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{4}{x - 2}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{x + 3}{x}",
+            "-(x + 3)/(x)",
+            "-x + 3/x",
+            "-(x+3)/x",
+            "(-x-3)/x",
+            "\\frac{-x-3}{x}"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 9}{3x} : \\dfrac{3 - x}{3}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra -\\dfrac{x + 3}{x}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "x(x - 2)",
+            "x^2 - 2x",
+            "x^2-2x"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 4x}{x + 2} : \\dfrac{x - 4}{x^2 - 4}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra x(x - 2). Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 2} + \\dfrac{1}{x + 2}\\right) \\cdot \\dfrac{x^2 - 4}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 2."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "3"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 3} - \\dfrac{1}{x + 3}\\right) \\cdot \\dfrac{x^2 - 9}{2}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 3."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x}{x - 3} - \\dfrac{9}{x^2 - 3x}\\right) : \\dfrac{x + 3}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 1."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x}{x + 2} + \\dfrac{2}{x - 2}\\right) \\cdot \\dfrac{x^2 - 4}{x^2 + 4}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 1."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "x + 3"
+          ],
+          "description": "Rút gọn \\left(1 + \\dfrac{3}{x - 3}\\right) \\cdot \\dfrac{x^2 - 9}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x + 3."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "x - 4"
+          ],
+          "description": "Rút gọn \\left(1 - \\dfrac{4}{x + 4}\\right) : \\dfrac{x}{x^2 - 16}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x - 4."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 4}",
+            "(x)/(x - 4)",
+            "x/x - 4"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 4} + \\dfrac{4}{x^2 - 4x}\\right) : \\dfrac{x + 4}{x^2}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra \\dfrac{x}{x - 4}."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "3"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{3}{x - 2} - \\dfrac{3}{x + 2}\\right) : \\dfrac{4}{x^2 - 4}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 3."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "3"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x + 3}{x - 3} - \\dfrac{x - 3}{x + 3}\\right) : \\dfrac{4x}{x^2 - 9}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 3."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "x + 3"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x^2}{x - 3} - x\\right) : \\dfrac{3x}{x^2 - 9}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x + 3."
+        }
+      }
+    },
+    "RL_103": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\dfrac{5x + 4}{x + 3} - \\dfrac{4x + 1}{x + 3}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra 1. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Rút gọn \\dfrac{x + 3}{x + 4} + \\dfrac{x + 5}{x + 4}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra 2. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x + 4}",
+            "(1)/(x + 4)",
+            "1/x + 4"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x - 4} - \\dfrac{8}{x^2 - 16}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x + 4}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x - 4}",
+            "(1)/(x - 4)",
+            "1/x - 4"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x + 4} + \\dfrac{8}{x^2 - 16}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x - 4}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x - 4}",
+            "(1)/(x - 4)",
+            "1/x - 4"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x} + \\dfrac{4}{x^2 - 4x}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x - 4}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 5}{4}",
+            "(x + 5)/(4)",
+            "x + 5/4"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 25}{4x + 16} \\cdot \\dfrac{x + 4}{x - 5}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{x + 5}{4}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "(x + 3)(x + 4)",
+            "x^2 + 7x + 12",
+            "x^2+7x+12",
+            "(x+4)(x+3)"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 + 6x + 9}{x - 4} \\cdot \\dfrac{x^2 - 16}{x + 3}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra (x + 3)(x + 4). Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{5}{x - 3}",
+            "(5)/(x - 3)",
+            "5/x - 3"
+          ],
+          "description": "Rút gọn \\dfrac{5x - 20}{x^2 - 9} : \\dfrac{x - 4}{x + 3}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{5}{x - 3}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{x + 4}{x}",
+            "-(x + 4)/(x)",
+            "-x + 4/x",
+            "-(x+4)/x",
+            "(-x-4)/x",
+            "\\frac{-x-4}{x}"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 16}{4x} : \\dfrac{4 - x}{4}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra -\\dfrac{x + 4}{x}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "x(x - 3)",
+            "x^2 - 3x",
+            "x^2-3x"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 5x}{x + 3} : \\dfrac{x - 5}{x^2 - 9}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra x(x - 3). Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 3} + \\dfrac{1}{x + 3}\\right) \\cdot \\dfrac{x^2 - 9}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 2."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "4"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 4} - \\dfrac{1}{x + 4}\\right) \\cdot \\dfrac{x^2 - 16}{2}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 4."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x}{x - 4} - \\dfrac{16}{x^2 - 4x}\\right) : \\dfrac{x + 4}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 1."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x}{x + 3} + \\dfrac{3}{x - 3}\\right) \\cdot \\dfrac{x^2 - 9}{x^2 + 9}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 1."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "x + 4"
+          ],
+          "description": "Rút gọn \\left(1 + \\dfrac{4}{x - 4}\\right) \\cdot \\dfrac{x^2 - 16}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x + 4."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "x - 5"
+          ],
+          "description": "Rút gọn \\left(1 - \\dfrac{5}{x + 5}\\right) : \\dfrac{x}{x^2 - 25}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x - 5."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 5}",
+            "(x)/(x - 5)",
+            "x/x - 5"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 5} + \\dfrac{5}{x^2 - 5x}\\right) : \\dfrac{x + 5}{x^2}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra \\dfrac{x}{x - 5}."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "4"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{4}{x - 3} - \\dfrac{4}{x + 3}\\right) : \\dfrac{6}{x^2 - 9}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 4."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "4"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x + 4}{x - 4} - \\dfrac{x - 4}{x + 4}\\right) : \\dfrac{4x}{x^2 - 16}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 4."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "x + 4"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x^2}{x - 4} - x\\right) : \\dfrac{4x}{x^2 - 16}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x + 4."
+        }
+      }
+    },
+    "RL_104": {
+      "mcq": {
+        "answers": {},
+        "score_per_question": 0.0
+      },
+      "essay": {
+        "bài_1a": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\dfrac{6x + 5}{x + 4} - \\dfrac{5x + 1}{x + 4}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra 1. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1b": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Rút gọn \\dfrac{x + 4}{x + 5} + \\dfrac{x + 6}{x + 5}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra 2. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1c": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x + 5}",
+            "(1)/(x + 5)",
+            "1/x + 5"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x - 5} - \\dfrac{10}{x^2 - 25}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x + 5}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1d": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x - 5}",
+            "(1)/(x - 5)",
+            "1/x - 5"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x + 5} + \\dfrac{10}{x^2 - 25}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x - 5}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1e": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{1}{x - 5}",
+            "(1)/(x - 5)",
+            "1/x - 5"
+          ],
+          "description": "Rút gọn \\dfrac{1}{x} + \\dfrac{5}{x^2 - 5x}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{1}{x - 5}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1f": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x + 6}{5}",
+            "(x + 6)/(5)",
+            "x + 6/5"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 36}{5x + 25} \\cdot \\dfrac{x + 5}{x - 6}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{x + 6}{5}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1g": {
+          "max_score": 0.5,
+          "results": [
+            "(x + 4)(x + 5)",
+            "x^2 + 9x + 20",
+            "x^2+9x+20",
+            "(x+5)(x+4)"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 + 8x + 16}{x - 5} \\cdot \\dfrac{x^2 - 25}{x + 4}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra (x + 4)(x + 5). Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1h": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{6}{x - 4}",
+            "(6)/(x - 4)",
+            "6/x - 4"
+          ],
+          "description": "Rút gọn \\dfrac{6x - 30}{x^2 - 16} : \\dfrac{x - 5}{x + 4}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra \\dfrac{6}{x - 4}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1i": {
+          "max_score": 0.5,
+          "results": [
+            "-\\dfrac{x + 5}{x}",
+            "-(x + 5)/(x)",
+            "-x + 5/x",
+            "-(x+5)/x",
+            "(-x-5)/x",
+            "\\frac{-x-5}{x}"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 25}{5x} : \\dfrac{5 - x}{5}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra -\\dfrac{x + 5}{x}. Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_1j": {
+          "max_score": 0.5,
+          "results": [
+            "x(x - 4)",
+            "x^2 - 4x",
+            "x^2-4x"
+          ],
+          "description": "Rút gọn \\dfrac{x^2 - 6x}{x + 4} : \\dfrac{x - 6}{x^2 - 16}. Ý 1 (0.25đ): Quy đồng / phân tích nhân tử đúng. Ý 2 (0.25đ): Rút gọn tối giản ra x(x - 4). Sai dấu hoặc chưa rút gọn tối giản trừ 0.25đ."
+        },
+        "bài_2a": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 4} + \\dfrac{1}{x + 4}\\right) \\cdot \\dfrac{x^2 - 16}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 2."
+        },
+        "bài_2b": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 5} - \\dfrac{1}{x + 5}\\right) \\cdot \\dfrac{x^2 - 25}{2}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 5."
+        },
+        "bài_2c": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x}{x - 5} - \\dfrac{25}{x^2 - 5x}\\right) : \\dfrac{x + 5}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 1."
+        },
+        "bài_2d": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x}{x + 4} + \\dfrac{4}{x - 4}\\right) \\cdot \\dfrac{x^2 - 16}{x^2 + 16}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 1."
+        },
+        "bài_2e": {
+          "max_score": 0.5,
+          "results": [
+            "x + 5"
+          ],
+          "description": "Rút gọn \\left(1 + \\dfrac{5}{x - 5}\\right) \\cdot \\dfrac{x^2 - 25}{x}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x + 5."
+        },
+        "bài_2f": {
+          "max_score": 0.5,
+          "results": [
+            "x - 6"
+          ],
+          "description": "Rút gọn \\left(1 - \\dfrac{6}{x + 6}\\right) : \\dfrac{x}{x^2 - 36}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x - 6."
+        },
+        "bài_2g": {
+          "max_score": 0.5,
+          "results": [
+            "\\dfrac{x}{x - 6}",
+            "(x)/(x - 6)",
+            "x/x - 6"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{1}{x - 6} + \\dfrac{6}{x^2 - 6x}\\right) : \\dfrac{x + 6}{x^2}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra \\dfrac{x}{x - 6}."
+        },
+        "bài_2h": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{5}{x - 4} - \\dfrac{5}{x + 4}\\right) : \\dfrac{8}{x^2 - 16}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 5."
+        },
+        "bài_2i": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x + 5}{x - 5} - \\dfrac{x - 5}{x + 5}\\right) : \\dfrac{4x}{x^2 - 25}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra 5."
+        },
+        "bài_2j": {
+          "max_score": 0.5,
+          "results": [
+            "x + 5"
+          ],
+          "description": "Rút gọn \\left(\\dfrac{x^2}{x - 5} - x\\right) : \\dfrac{5x}{x^2 - 25}. Ý 1 (0.25đ): Quy đồng và rút gọn đúng biểu thức trong ngoặc. Ý 2 (0.25đ): Nhân/chia rút gọn cuối cùng ra x + 5."
+        }
+      }
+    }
+  }
+}
