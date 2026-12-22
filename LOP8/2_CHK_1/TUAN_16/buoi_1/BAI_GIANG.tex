@@ -1,0 +1,129 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.9mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.5mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][5]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 8 -- TUẦN 16 -- BUỔI 1 (CÂU 11--14)}}
+
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+
+% ==================== TRANG 1: MẶT TRƯỚC (CÂU 11 - 12 Ý) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- ĐẠI SỐ \& TỨ GIÁC (CÂU 11--14)} & \textbf{TOÁN LỚP 8 -- TUẦN 16} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 1 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 11. Rút gọn biểu thức (ý a--f) và phân tích đa thức thành nhân tử (ý g--l):}\par\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(x + 7)^2 - (x - 6)(x + 6)$} &
+\oBaiTap[5]{b)}{$(x - 5)^2 - (x - 4)(x + 4)$} \\
+\hline
+\oBaiTap[5]{c)}{$(2x - 3)^2 - 4x(x - 5)$} &
+\oBaiTap[5]{d)}{$(3x + 2)^2 - 9x(x + 4)$} \\
+\hline
+\oBaiTap[5]{e)}{$(x + 4)(x^2 - 4x + 16) - x^3$} &
+\oBaiTap[5]{f)}{$(x - 5)(x^2 + 5x + 25) - x^3$} \\
+\hline
+\oBaiTap[5]{g)}{$7x^2 - 28x$} &
+\oBaiTap[5]{h)}{$8x^2 - 24x$} \\
+\hline
+\oBaiTap[5]{i)}{$x^2 - 36y^2 + 6x + 36y$} &
+\oBaiTap[5]{j)}{$x^2 - 49y^2 - 7x - 49y$} \\
+\hline
+\oBaiTap[5]{k)}{$x^2 - 11x + 18$} &
+\oBaiTap[5]{l)}{$x^2 - 11x + 24$} \\
+\hline
+\end{tabularx}
+
+\newpage
+
+% ==================== TRANG 2: MẶT SAU (CÂU 12, 13, 14) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- ĐẠI SỐ \& TỨ GIÁC (CÂU 11--14)} & \textbf{TOÁN 8 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12. Tìm $x$, biết:}\par\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(x + 6)^2 - x(x - 4) = 68$} &
+\oBaiTap[5]{b)}{$x(x - 9) + 6(x - 9) = 0$} \\
+\hline
+\oBaiTap[6]{c)}{$(2x - 5)^2 - (x + 2)^2 = 0$} &
+\oBaiTap[6]{d)}{$x^2 - 10x + 21 = 0$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13.} Cho $\triangle HIK$ vuông tại $H$, đường cao $HO$. Kẻ $OA \perp HI$ tại $A$ ($A \in HI$) và $OB \perp HK$ tại $B$ ($B \in HK$).\par\vspace{0.3mm}
+\textbf{a)} Chứng minh tứ giác $HAOB$ là hình chữ nhật và suy ra $HO = AB$.\par\vspace{0.3mm}
+\textbf{b)} Lấy điểm $C$ sao cho $B$ là trung điểm của đoạn thẳng $HC$. Chứng minh tứ giác $AOCB$ là hình bình hành và tìm điều kiện của $\triangle HIK$ để tứ giác $HAOB$ là hình vuông.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14.} Tìm giá trị lớn nhất của biểu thức $Q = \dfrac{24}{x^2 - 8x + 22}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{9}
+\\ \hline
+\end{tabularx}
+
+\end{document}
