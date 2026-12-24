@@ -1,0 +1,121 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.9mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.5mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][5]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 7 -- TUẦN 16 -- BUỔI 2 (CÂU 11--14)}}
+
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+
+% ==================== TRANG 1: MẶT TRƯỚC (CÂU 11 - 12 Ý) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỈ LỆ THỨC \& DTSBN (CÂU 11--14)} & \textbf{TOÁN LỚP 7 -- TUẦN 16} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 2 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 11. Tìm $x$ trong các tỉ lệ thức sau:}\par\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[4]{a)}{$ \dfrac{x}{24} = \dfrac{-5}{8} $} & \oBaiTap[4]{b)}{$ \dfrac{35}{x} = \dfrac{-7}{4} $} \\
+\hline
+\oBaiTap[4]{c)}{$ \dfrac{x + 6}{9} = \dfrac{5}{3} $} & \oBaiTap[4]{d)}{$ \dfrac{x - 7}{8} = \dfrac{5}{4} $} \\
+\hline
+\oBaiTap[4]{e)}{$ \dfrac{3x - 5}{4} = \dfrac{11}{2} $} & \oBaiTap[4]{f)}{$ \dfrac{2x + 7}{5} = \dfrac{15}{3} $} \\
+\hline
+\oBaiTap[5]{g)}{$ \dfrac{x}{3} = \dfrac{27}{x} $} & \oBaiTap[5]{h)}{$ \dfrac{x}{5} = \dfrac{20}{x} $} \\
+\hline
+\oBaiTap[5]{i)}{$ \dfrac{x - 6}{4} = \dfrac{9}{x - 6} $} & \oBaiTap[5]{j)}{$ \dfrac{x + 5}{3} = \dfrac{12}{x + 5} $} \\
+\hline
+\oBaiTap[5]{k)}{$ \dfrac{2x - 5}{3} = \dfrac{x + 4}{2} $} & \oBaiTap[5]{l)}{$ \dfrac{3x - 1}{5} = \dfrac{2x + 4}{4} $} \\
+\hline
+\end{tabularx}
+
+\newpage
+
+% ==================== TRANG 2: MẶT SAU (CÂU 12, 13, 14) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỈ LỆ THỨC \& DTSBN (CÂU 11--14)} & \textbf{TOÁN 7 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12. Tìm $x, y$ (và $z$) ứng dụng tính chất dãy tỉ số bằng nhau:}\par\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ 7x = 5y \text{ và } y - x = 10 $} & \oBaiTap[5]{b)}{$ \dfrac{x}{6} = \dfrac{y}{5} \text{ và } 2x - y = 21 $} \\
+\hline
+\oBaiTap[6]{c)}{$ \dfrac{x}{3} = \dfrac{y}{4};\; \dfrac{y}{5} = \dfrac{z}{6} \text{ và } x + y + z = 59 $} & \oBaiTap[6]{d)}{$ 2x = 3y = 5z \text{ và } x + y + z = 93 $} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13.} Cho $\triangle HIK$ cân tại $H$ ($\widehat{H} < 90^\circ$). Gọi $O$ là trung điểm của cạnh $IK$.\par\vspace{0.3mm}
+\textbf{a)} Chứng minh $\triangle HIO = \triangle HKO$, từ đó suy ra $HO \perp IK$ và $HO$ là tia phân giác của $\widehat{IHK}$.\par\vspace{0.3mm}
+\textbf{b)} Kẻ $OA \perp HI$ ($A \in HI$) và $OB \perp HK$ ($B \in HK$). Chứng minh $\triangle OIA = \triangle OKB$, suy ra $OA = OB$ và $AB \parallel IK$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14.} Tìm ba số $x, y, z$ biết $\dfrac{x}{2} = \dfrac{y}{4} = \dfrac{z}{5}$ và $3x^2 + y^2 - z^2 = 48$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{8}
+\\ \hline
+\end{tabularx}
+
+\end{document}
