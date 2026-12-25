@@ -1,0 +1,318 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usetikzlibrary{calc,angles,quotes,arrows.meta}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[top=0.55cm, bottom=0.85cm, footskip=0.40cm, left=0.95cm, right=0.95cm]{geometry}
+\usepackage[dethi]{ex_test}
+\SAOPTN{widthSA=2.4,heightSA=0.52}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\theorempreskipamount}{0.8pt}
+\setlength{\theorempostskipamount}{0.8pt}
+
+% 1. Hình Thalès thực tế (cột cờ / cây / tòa nhà song song cọc tiêu): #1=BC(cọc), #2=AB(bóng cọc), #3=AD(bóng vật)
+\newcommand{\hinhThalesBong}[3]{%
+\begin{tikzpicture}[scale=0.52, baseline=(current bounding box.center), every node/.style={font=\scriptsize}]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.7,0);
+  \coordinate (D) at (4.6,0);
+  \coordinate (C) at (1.7,1.1);
+  \coordinate (E) at (4.6,2.98);
+  \draw[thick] (A) -- (D) -- (E) -- cycle;
+  \draw[thick, blue!75!black] (B) -- (C);
+  \draw (1.7,0.22) -- (1.48,0.22) -- (1.48,0);
+  \draw (4.6,0.22) -- (4.38,0.22) -- (4.38,0);
+  \node[below left] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below right] at (D) {$D$};
+  \node[above left] at (C) {$C$};
+  \node[above right] at (E) {$E$};
+  \node[right] at (1.72,0.52) {#1};
+  \node[below=1pt] at (0.85,0) {#2};
+  \draw[<->, thin] (0,-0.78) -- (4.6,-0.78) node[midway, below=0.5pt] {#3};
+\end{tikzpicture}%
+}
+
+% 2. Hình Thalès đo khoảng cách (sông/ao/kênh, tam giác MN//BC): #1=AM, #2=MB, #3=MN
+\newcommand{\hinhThalesTamGiac}[3]{%
+\begin{tikzpicture}[scale=0.56, baseline=(current bounding box.center), every node/.style={font=\scriptsize}]
+  \coordinate (A) at (1.9,2.6);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (4.2,0);
+  \coordinate (M) at ($(A)!0.44!(B)$);
+  \coordinate (N) at ($(A)!0.44!(C)$);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick, blue!75!black] (M) -- (N);
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[left] at (M) {$M$};
+  \node[right] at (N) {$N$};
+  \node[above left] at ($(A)!0.5!(M)$) {#1};
+  \node[below left] at ($(M)!0.5!(B)$) {#2};
+  \node[below=1pt] at ($(M)!0.5!(N)$) {#3};
+\end{tikzpicture}%
+}
+
+% 3. Hình phân giác trong tam giác ABC (AD là phân giác): #1=AB, #2=AC, #3=DB
+\newcommand{\hinhPhanGiac}[3]{%
+\begin{tikzpicture}[scale=0.54, baseline=(current bounding box.center), every node/.style={font=\scriptsize}]
+  \coordinate (A) at (1.5,2.5);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (4.5,0);
+  \coordinate (D) at (1.95,0);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick, blue!75!black] (A) -- (D);
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below=1pt] at (D) {$D$};
+  \node[above left] at ($(A)!0.5!(B)$) {#1};
+  \node[above right] at ($(A)!0.5!(C)$) {#2};
+  \node[below=1pt] at (0.95,0) {#3};
+\end{tikzpicture}%
+}
+
+% 4. Hình bình hành câu 14 Đ/S: #1=AB, #2=AD, #3=góc A
+\newcommand{\hinhHBH}[3]{%
+\begin{tikzpicture}[scale=0.46, baseline=(current bounding box.center), every node/.style={font=\scriptsize}]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (3.6,0);
+  \coordinate (D) at (60:2.2);
+  \coordinate (C) at ($(D)+(3.6,0)$);
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[dashed, gray] (A) -- (C);
+  \draw[dashed, gray] (B) -- (D);
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[below] at (1.8,0) {#1};
+  \node[left] at ($(A)!0.5!(D)$) {#2};
+  \node[right] at (0.35,0.42) {#3};
+\end{tikzpicture}%
+}
+
+% 5. Hình chữ nhật có 2 đường chéo cắt tại O: #1=AB, #2=BC
+\newcommand{\hinhHCN}[2]{%
+\begin{tikzpicture}[scale=0.48, baseline=(current bounding box.center), every node/.style={font=\scriptsize}]
+  \coordinate (A) at (0,2.0);
+  \coordinate (B) at (3.4,2.0);
+  \coordinate (C) at (3.4,0);
+  \coordinate (D) at (0,0);
+  \coordinate (O) at (1.7,1.0);
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw (A) -- (C) (B) -- (D);
+  \fill (O) circle (1.3pt);
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+  \node[above] at (O) {$O$};
+  \node[above] at (1.7,2.0) {#1};
+  \node[right] at (3.4,1.0) {#2};
+\end{tikzpicture}%
+}
+
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize\textit{Bộ 10 đề ôn tập Cuối Học kì I Toán 8 (Chuẩn Hà Tĩnh 2026--2027) -- Đề số 01 -- Trang \thepage/2}}
+
+\begin{document}
+\fontsize{10.2pt}{13.0pt}\selectfont
+
+% ==================== TRANG 1 ====================
+\noindent
+\begin{tabularx}{\linewidth}{X r}
+\textbf{SỞ GIÁO DỤC VÀ ĐÀO TẠO HÀ TĨNH} & \textbf{ĐỀ ÔN TẬP CUỐI HỌC KÌ I -- ĐỀ SỐ 01} \\
+\textbf{TRUNG TÂM TOÁN THẦY LĨNH} & \textbf{NĂM HỌC 2026 -- 2027 -- Môn: TOÁN 8} \\
+\textit{\footnotesize (Chuẩn cấu trúc Công văn 7991/BGDĐT)} & \textit{\footnotesize Thời gian làm bài: 90 phút (không kể thời gian phát đề)} \\
+\hline
+\end{tabularx}
+\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+\textbf{Họ và tên học sinh:} \dotfill & \textbf{Lớp:} \makebox[1.6cm]{\dotfill}\quad \textbf{SBD:} \makebox[2.2cm]{\dotfill} \\
+\end{tabularx}
+\vspace{1.0mm}
+
+\noindent\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm).} \textit{\footnotesize (Câu 1--12; mỗi câu đúng 0,25đ)}\par\vspace{0.6mm}
+\begin{ex}
+Biểu thức nào sau đây là đơn thức?
+\choice
+{$x^2 + y$}
+{\True $-5x^2y^3$}
+{$\dfrac{3}{x}$}
+{$2x - 1$}
+\end{ex}
+\begin{ex}
+Bậc của đa thức $A = 4x^3y^2 - 5xy^4 + 2x^2y - 7$ là:
+\choice
+{$3$}
+{$4$}
+{\True $5$}
+{$6$}
+\end{ex}
+\begin{ex}
+Khai triển hằng đẳng thức $(2x - 3)^2$ ta được:
+\choice
+{$4x^2 - 9$}
+{$4x^2 - 6x + 9$}
+{\True $4x^2 - 12x + 9$}
+{$2x^2 - 12x + 9$}
+\end{ex}
+\begin{ex}
+Phân tích đa thức $x^2 - 16$ thành nhân tử ta được:
+\choice
+{$(x - 4)^2$}
+{\True $(x - 4)(x + 4)$}
+{$(x - 8)(x + 8)$}
+{$(x + 4)^2$}
+\end{ex}
+\begin{ex}
+Tứ giác $ABCD$ có $\widehat{A} = 80^\circ, \widehat{B} = 110^\circ, \widehat{C} = 70^\circ$. Số đo $\widehat{D}$ bằng:
+\choice
+{$90^\circ$}
+{\True $100^\circ$}
+{$110^\circ$}
+{$80^\circ$}
+\end{ex}
+\begin{ex}
+Hình bình hành có hai đường chéo bằng nhau là:
+\choice
+{hình thang cân}
+{hình thoi}
+{\True hình chữ nhật}
+{hình bình hành thường}
+\end{ex}
+\begin{ex}
+Hình vuông có hai đường chéo:
+\choice
+{\True bằng nhau và vuông góc tại trung điểm mỗi đường}
+{chỉ bằng nhau}
+{chỉ vuông góc}
+{song song với nhau}
+\end{ex}
+\begin{ex}
+Cho $\triangle ABC$, $M \in AB, N \in AC$ sao cho $MN \parallel BC$. Khẳng định nào đúng?
+\choice
+{\True $\dfrac{AM}{AB} = \dfrac{AN}{AC}$}
+{$\dfrac{AM}{MB} = \dfrac{AC}{AN}$}
+{$\dfrac{AM}{AB} = \dfrac{NC}{AC}$}
+{$\dfrac{MB}{AB} = \dfrac{AN}{AC}$}
+\end{ex}
+\begin{ex}
+Đường trung bình $MN$ của $\triangle ABC$ ($M, N$ là trung điểm $AB, AC$) có độ dài $MN = 7\text{ cm}$. Độ dài cạnh $BC$ là:
+\choice
+{$3{,}5\text{ cm}$}
+{$7\text{ cm}$}
+{\True $14\text{ cm}$}
+{$21\text{ cm}$}
+\end{ex}
+\begin{ex}
+Cho $\triangle ABC$ có $AD$ là tia phân giác trong ($D \in BC$). Khẳng định đúng là:
+\choice
+{$\dfrac{DB}{DC} = \dfrac{AC}{AB}$}
+{\True $\dfrac{DB}{DC} = \dfrac{AB}{AC}$}
+{$\dfrac{DB}{BC} = \dfrac{AB}{AC}$}
+{$\dfrac{DA}{DC} = \dfrac{AB}{BC}$}
+\end{ex}
+\begin{ex}
+Dữ liệu nào sau đây là dữ liệu định tính (không phải là số)?
+\choice
+{Chiều cao của học sinh lớp 8A}
+{Số điểm 10 môn Toán trong tháng}
+{\True Xếp loại học lực: Tốt, Khá, Đạt, Chưa đạt}
+{Cân nặng của học sinh}
+\end{ex}
+\begin{ex}
+Để biểu diễn tỉ lệ phần trăm các loại sách trong thư viện nhà trường, biểu đồ thích hợp nhất là:
+\choice
+{Biểu đồ đoạn thẳng}
+{\True Biểu đồ hình quạt tròn}
+{Biểu đồ tranh}
+{Bảng tần số}
+\end{ex}
+
+
+\vspace{0.8mm}
+\noindent\textbf{PHẦN II. Câu trắc nghiệm đúng sai (2,0 điểm).} \textit{\footnotesize (Câu 13--14; mỗi ý a, b, c, d chọn Đúng hoặc Sai)}\par\vspace{0.6mm}
+\noindent\textbf{\color{violet}Câu 13.} Cho hai đa thức $P = x^2 - 4xy + 5$ và $Q = 2x^2 + 4xy - 2$.\par
+\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=0.75cm, itemsep=0.5pt, topsep=1pt]
+  \item Đa thức $P$ có bậc bằng $2$.
+  \item $P + Q = 3x^2 + 3$.
+  \item $Q - P = x^2 + 8xy + 3$.
+  \item $P + 4y^2 \ge 5$ với mọi giá trị của $x, y$.
+\end{enumerate}
+
+
+\clearpage
+% ==================== TRANG 2 ====================
+\noindent\begin{tabularx}{\linewidth}{@{}X c@{}}
+\textbf{\color{violet}Câu 14.} Cho hình bình hành $ABCD$ có $AB = 8\text{ cm}$, $AD = 5\text{ cm}$, $\widehat{A} = 60^\circ$. &
+\hinhHBH{8 cm}{5 cm}{$60^\circ$}
+\end{tabularx}\par\vspace{0.3mm}
+\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=0.75cm, itemsep=0.5pt, topsep=1pt]
+  \item Độ dài cạnh $CD = 8\text{ cm}$.
+  \item Số đo góc $\widehat{C} = 120^\circ$.
+  \item Hai đường chéo $AC$ và $BD$ cắt nhau tại trung điểm của mỗi đường.
+  \item Chu vi hình bình hành $ABCD$ bằng $26\text{ cm}$.
+\end{enumerate}
+
+
+\vspace{1.2mm}
+\noindent\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn (2,0 điểm).} \textit{\footnotesize (Câu 15--18; mỗi câu đúng 0,5đ)}\par\vspace{0.8mm}
+\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}
+\textbf{\color{violet}Câu 15.} Tính nhanh giá trị của biểu thức $A = 65^2 - 35^2$. & \shortans{$3000$}
+\end{tabularx}\par\vspace{1.0mm}
+\noindent\begin{tabularx}{\linewidth}{@{}X c@{}}
+\textbf{\color{violet}Câu 16.} Để đo chiều cao cột cờ $DE$, người ta cắm cọc $BC = 1{,}5\text{ m}$ vuông góc mặt đất, đo bóng cọc $AB = 2\text{ m}$ và bóng cột cờ $AD = 12\text{ m}$ (hình bên). Chiều cao cột cờ $DE$ (đơn vị: mét) là:\par\vspace{1.2mm}\noindent\shortans{$9$} &
+\hinhThalesBong{1,5 m}{2 m}{12 m}
+\end{tabularx}\vspace{0.8mm}
+\noindent\begin{tabularx}{\linewidth}{@{}X c@{}}
+\textbf{\color{violet}Câu 17.} Cho $\triangle ABC$ có $AB = 6\text{ cm}, AC = 9\text{ cm}$, tia phân giác $AD$ ($D \in BC$) có $DB = 4\text{ cm}$ (hình bên). Độ dài $DC$ (cm) là:\par\vspace{1.2mm}\noindent\shortans{$6$} &
+\hinhPhanGiac{6 cm}{9 cm}{4 cm}
+\end{tabularx}\vspace{0.8mm}
+\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}
+\textbf{\color{violet}Câu 18.} Một lớp 8 có $40$ học sinh, biểu đồ quạt tròn cho thấy $35\%$ đạt học sinh Giỏi. Số học sinh Giỏi của lớp đó là: & \shortans{$14$}
+\end{tabularx}\par\vspace{1.0mm}
+
+
+\vspace{1.2mm}
+\noindent\textbf{PHẦN IV. Tự luận (3,0 điểm).} \textit{\footnotesize (Thí sinh trình bày chi tiết lời giải vào giấy làm bài)}\par\vspace{0.8mm}
+
+\noindent\textbf{\color{violet}Câu 19 (0,75 điểm).}
+\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=0.75cm, itemsep=1.0pt, topsep=1pt]
+  \item Rút gọn biểu thức $A = (x + 3)^2 - (x - 2)(x + 2)$.
+  \item Tìm $x$, biết: $x(x - 5) + 3(x - 5) = 0$.
+\end{enumerate}
+
+\vspace{0.8mm}
+\noindent\textbf{\color{violet}Câu 20 (0,50 điểm).} Bảng sau thống kê số học sinh Giỏi của bốn khối ở một trường THCS: Khối 6: $45$ HS; Khối 7: $40$ HS; Khối 8: $50$ HS; Khối 9: $65$ HS. Tính tổng số học sinh Giỏi của toàn trường và tỉ lệ phần trăm học sinh Giỏi của Khối 8 so với toàn trường.\par
+
+\vspace{1.0mm}
+\noindent\textbf{\color{violet}Câu 21 (1,25 điểm).} Cho $\triangle ABC$ vuông tại $A$ ($AB < AC$), trung tuyến $AM$. Kẻ $MD \perp AB$ ($D \in AB$) và $ME \perp AC$ ($E \in AC$).
+\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=0.75cm, itemsep=1.0pt, topsep=1pt]
+  \item (0,65 điểm) Chứng minh tứ giác $ADME$ là hình chữ nhật và $DE = \dfrac{1}{2}BC$.
+  \item (0,60 điểm) Gọi $F$ là điểm đối xứng với $M$ qua $E$. Chứng minh $AMCF$ là hình thoi. Tìm điều kiện của $\triangle ABC$ để $ADME$ là hình vuông.
+\end{enumerate}
+
+\vspace{0.8mm}
+\noindent\textbf{\color{violet}Câu 22 (0,50 điểm).} Tìm giá trị nhỏ nhất của biểu thức $P = x^2 - 6x + y^2 + 4y + 20$.\par
+
+\vspace{2.5mm}
+\begin{center}
+  \textbf{--- HẾT ---}\\
+  \textit{\footnotesize Cán bộ coi thi không giải thích gì thêm.}
+\end{center}
+
+\end{document}
