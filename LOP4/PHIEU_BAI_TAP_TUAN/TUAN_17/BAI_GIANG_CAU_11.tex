@@ -1,0 +1,303 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.85cm, footskip=0.45cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+\usetikzlibrary{calc,arrows.meta}
+\DeclareUnicodeCharacter{00B2}{\ensuremath{^2}}
+\DeclareUnicodeCharacter{00B3}{\ensuremath{^3}}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4pt}
+\setlength{\fboxrule}{0.55pt}
+
+% Dòng kẻ chấm mờ chuẩn viết tay tiểu học
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=17.8pt%
+  \vspace{0.4mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!55}\dotfill}\par%
+  }%
+  \vspace{0.2mm}%
+  \endgroup%
+}
+
+% Khung bài tập
+\newcommand{\khungBaiTap}[1]{%
+  \vspace{0.9mm}%
+  \noindent\fbox{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+      \vspace{0.35mm}%
+      #1%
+      \vspace{0.35mm}%
+    }%
+  }%
+  \vspace{0.5mm}%
+}
+
+% ==================== 7 HÌNH VẼ TIKZ CÂU 11 (ĐỔI SỐ 100% ĐỂ GIẢNG TUẦN 17) ====================
+
+% Bài 1 (Dạng 1701): HCN chu vi 120m, hơn 20m -> mở rộng chiều rộng thành HV
+\newcommand{\hinhGiangMot}{%
+\begin{tikzpicture}[scale=0.84, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (3.8,1.7);
+  \fill[gray!30] (0,1.7) rectangle (3.8,2.8);
+  \draw[line width=0.8pt] (0,0) rectangle (3.8,1.7);
+  \draw[dashed, line width=0.75pt] (0,1.7) -- (0,2.8) -- (3.8,2.8) -- (3.8,1.7);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.25) -- (3.8,-0.25) node[midway, below] {Chiều dài};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.25,0) -- (-0.25,1.7) node[midway, left] {Rộng};
+  \node at (1.9,0.85) {Mảnh vườn ban đầu};
+  \node at (1.9,2.25) {Phần mở rộng};
+\end{tikzpicture}%
+}
+
+% Bài 2 (Dạng 1702): Tấm bìa 70cm x 30cm cắt thành hình vuông
+\newcommand{\hinhGiangHai}{%
+\begin{tikzpicture}[scale=0.84, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (1.8,1.8);
+  \fill[gray!30] (1.8,0) rectangle (4.2,1.8);
+  \draw[line width=0.8pt] (0,0) rectangle (4.2,1.8);
+  \draw[dashed, line width=0.75pt] (1.8,0) -- (1.8,1.8);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,2.08) -- (4.2,2.08) node[midway, above] {$70\,\text{cm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.28,0) -- (-0.28,1.8) node[midway, left] {$30\,\text{cm}$};
+  \node[align=center] at (0.9,0.9) {Hình\\vuông};
+  \node[align=center] at (3.0,0.9) {Phần\\cắt đi};
+\end{tikzpicture}%
+}
+
+% Bài 3 (Dạng 1703): Thửa ruộng CV 180m, hơn 10m -> mở rộng thành HV
+\newcommand{\hinhGiangBa}{%
+\begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (3.8,2.1);
+  \fill[gray!30] (0,2.1) rectangle (3.8,2.85);
+  \draw[line width=0.8pt] (0,0) rectangle (3.8,2.1);
+  \draw[dashed, line width=0.75pt] (0,2.1) -- (0,2.85) -- (3.8,2.85) -- (3.8,2.1);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.25) -- (3.8,-0.25) node[midway, below] {Chiều dài};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.25,0) -- (-0.25,2.1) node[midway, left] {Rộng};
+  \node at (1.9,1.05) {Thửa ruộng ban đầu};
+  \node at (1.9,2.47) {Phần mở rộng};
+\end{tikzpicture}%
+}
+
+% Bài 4 (Dạng 1704): Sân gạch 45m x 20m mở rộng chiều dài thêm 9m
+\newcommand{\hinhGiangBon}{%
+\begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (3.3,1.75);
+  \fill[gray!30] (3.3,0) rectangle (4.2,1.75);
+  \draw[line width=0.8pt] (0,0) rectangle (3.3,1.75);
+  \draw[dashed, line width=0.75pt] (3.3,0) -- (4.2,0) -- (4.2,1.75) -- (3.3,1.75);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,2.03) -- (3.3,2.03) node[midway, above] {$45\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (3.3,2.03) -- (4.2,2.03) node[midway, above] {$9\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.28,0) -- (-0.28,1.75) node[midway, left] {$20\,\text{m}$};
+  \node at (1.65,0.88) {Sân ban đầu};
+  \node[rotate=90, font=\tiny] at (3.75,0.88) {Tăng thêm};
+\end{tikzpicture}%
+}
+
+% Bài 5 (Dạng 1705): Mảnh vườn nửa CV 80m, hơn 20m -> ngăn khu hình vuông
+\newcommand{\hinhGiangNam}{%
+\begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (1.9,1.7);
+  \fill[gray!30] (1.9,0) rectangle (3.9,1.7);
+  \draw[line width=0.8pt] (0,0) rectangle (3.9,1.7);
+  \draw[dashed, line width=0.75pt] (1.9,0) -- (1.9,1.7);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.25) -- (3.9,-0.25) node[midway, below] {Chiều dài};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.25,0) -- (-0.25,1.7) node[midway, left] {Rộng};
+  \node[align=center, font=\tiny] at (0.95,0.85) {Khu\\hình vuông};
+  \node[align=center] at (2.90,0.85) {Phần\\còn lại};
+\end{tikzpicture}%
+}
+
+% Bài 6 (Dạng 1706): Tấm gỗ 80dm x 30dm cưa bỏ đầu rộng 8dm
+\newcommand{\hinhGiangSau}{%
+\begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (3.3,1.65);
+  \fill[gray!30] (3.3,0) rectangle (4.2,1.65);
+  \draw[line width=0.8pt] (0,0) rectangle (4.2,1.65);
+  \draw[dashed, line width=0.75pt] (3.3,0) -- (3.3,1.65);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,1.93) -- (4.2,1.93) node[midway, above] {$80\,\text{dm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (3.3,-0.25) -- (4.2,-0.25) node[midway, below] {$8\,\text{dm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.28,0) -- (-0.28,1.65) node[midway, left] {$30\,\text{dm}$};
+  \node at (1.65,0.82) {Phần còn lại};
+  \node[rotate=90] at (3.75,0.82) {Cưa bỏ};
+\end{tikzpicture}%
+}
+
+% Bài 7 (Dạng 1707): Khu vườn CV 200m, hơn 20m -> thu hoạch tấn + mở rộng thành HV
+\newcommand{\hinhGiangBay}{%
+\begin{tikzpicture}[scale=0.80, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (3.8,1.8);
+  \fill[gray!30] (0,1.8) rectangle (3.8,2.7);
+  \draw[line width=0.8pt] (0,0) rectangle (3.8,1.8);
+  \draw[dashed, line width=0.75pt] (0,1.8) -- (0,2.7) -- (3.8,2.7) -- (3.8,1.8);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.25) -- (3.8,-0.25) node[midway, below] {Chiều dài};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.25,0) -- (-0.25,1.8) node[midway, left] {Rộng};
+  \node at (1.9,0.9) {Khu vườn ban đầu};
+  \node at (1.9,2.25) {Phần tăng thêm};
+\end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 4 -- TUẦN 17 (TỔNG HỢP CÂU 11)}}
+\fontsize{10.1pt}{13.0pt}\selectfont
+
+% ==================== TRANG 1: MẶT TRƯỚC (BÀI 1 - BÀI 3) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG HỢP DẠNG CÂU 11 (HÌNH HỌC 2 Ý)} & \textbf{TOÁN LỚP 4 -- TUẦN 17} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Đổi số giảng mẫu tương ứng Mã 1701 -- 1707} & \textit{Tờ bài giảng -- Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+% BÀI 1 (DẠNG 1701)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 1 (Dạng Mã 1701).} Một mảnh vườn hình chữ nhật có chu vi $120\,\text{m}$, chiều dài hơn chiều rộng $20\,\text{m}$ (như hình vẽ).\par\vspace{0.5mm}
+    \textbf{a)} Tính diện tích mảnh vườn đó theo đơn vị $\text{m}^2$ rồi đổi sang $\text{dm}^2$.\par\vspace{0.3mm}
+    \textbf{b)} Người ta kéo dài chiều rộng về một phía để mảnh vườn trở thành hình vuông. Tính diện tích phần đất mở rộng thêm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{9}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{8mm}\centering
+    \hinhGiangMot
+  \end{minipage}
+}
+
+% BÀI 2 (DẠNG 1702)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 2 (Dạng Mã 1702).} Một tấm bìa hình chữ nhật có chiều dài $70\,\text{cm}$, chiều rộng $30\,\text{cm}$ (như hình vẽ).\par\vspace{0.5mm}
+    \textbf{a)} Tính diện tích tấm bìa đó theo đơn vị $\text{cm}^2$ rồi đổi sang $\text{dm}^2$.\par\vspace{0.3mm}
+    \textbf{b)} Bạn Minh cắt bớt chiều dài để phần còn lại là một hình vuông có cạnh bằng chiều rộng tấm bìa. Tính diện tích phần bìa đã cắt đi.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{8}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{8mm}\centering
+    \hinhGiangHai
+  \end{minipage}
+}
+
+% BÀI 3 (DẠNG 1703)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 3 (Dạng Mã 1703).} Một thửa ruộng hình chữ nhật có chu vi $180\,\text{m}$, chiều dài hơn chiều rộng $10\,\text{m}$ (như hình vẽ).\par\vspace{0.5mm}
+    \textbf{a)} Tính diện tích thửa ruộng đó. Biết cứ $1\,\text{m}^2$ thu hoạch được $4\,\text{kg}$ rau, hỏi cả thửa ruộng thu hoạch được bao nhiêu tạ rau?\par\vspace{0.3mm}
+    \textbf{b)} Người ta mở rộng chiều rộng về một phía để thửa ruộng trở thành hình vuông. Tính diện tích phần đất mở rộng thêm.
+    \par\vspace{0.4mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{9}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{9mm}\centering
+    \hinhGiangBa
+  \end{minipage}
+}
+
+\newpage
+
+% ==================== TRANG 2: MẶT SAU (BÀI 4 - BÀI 7) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG HỢP DẠNG CÂU 11 (HÌNH HỌC 2 Ý)} & \textbf{TOÁN 4 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+% BÀI 4 (DẠNG 1704)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 4 (Dạng Mã 1704).} Một sân gạch hình chữ nhật có chiều dài $45\,\text{m}$, chiều rộng $20\,\text{m}$ (như hình vẽ).\par\vspace{0.4mm}
+    \textbf{a)} Tính diện tích sân gạch đó theo đơn vị $\text{m}^2$ rồi đổi sang $\text{dm}^2$.\par\vspace{0.2mm}
+    \textbf{b)} Người ta mở rộng chiều dài sân thêm $9\,\text{m}$ và giữ nguyên chiều rộng. Tính diện tích phần sân tăng thêm.
+    \par\vspace{0.3mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{5}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{3mm}\centering
+    \hinhGiangBon
+  \end{minipage}
+}
+
+% BÀI 5 (DẠNG 1705)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 5 (Dạng Mã 1705).} Một mảnh vườn hình chữ nhật có nửa chu vi là $80\,\text{m}$, chiều dài hơn chiều rộng $20\,\text{m}$ (như hình vẽ).\par\vspace{0.4mm}
+    \textbf{a)} Tính diện tích mảnh vườn đó theo đơn vị $\text{m}^2$ rồi đổi sang $\text{dm}^2$.\par\vspace{0.2mm}
+    \textbf{b)} Bác chủ vườn ngăn một đầu mảnh vườn để làm khu hình vuông có cạnh bằng chiều rộng. Tính diện tích phần vườn còn lại.
+    \par\vspace{0.3mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{6}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{4mm}\centering
+    \hinhGiangNam
+  \end{minipage}
+}
+
+% BÀI 6 (DẠNG 1706)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 6 (Dạng Mã 1706).} Một tấm gỗ hình chữ nhật có chiều dài $80\,\text{dm}$, chiều rộng $30\,\text{dm}$ (như hình vẽ).\par\vspace{0.4mm}
+    \textbf{a)} Tính diện tích tấm gỗ đó theo đơn vị $\text{dm}^2$ rồi đổi sang $\text{m}^2$.\par\vspace{0.2mm}
+    \textbf{b)} Bác thợ mộc cưa bỏ ở một đầu một hình chữ nhật rộng $8\,\text{dm}$ (chiều còn lại $30\,\text{dm}$). Tính diện tích phần gỗ còn lại.
+    \par\vspace{0.3mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{5}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{3mm}\centering
+    \hinhGiangSau
+  \end{minipage}
+}
+
+% BÀI 7 (DẠNG 1707)
+\khungBaiTap{%
+  \noindent
+  \begin{minipage}[t]{0.60\linewidth}
+    \vspace{0pt}
+    \textbf{Bài 7 (Dạng Mã 1707).} Một khu vườn hình chữ nhật có chu vi $200\,\text{m}$, chiều dài hơn chiều rộng $20\,\text{m}$ (như hình vẽ).\par\vspace{0.4mm}
+    \textbf{a)} Tính diện tích khu vườn. Biết cứ $1\,\text{m}^2$ thu được $5\,\text{kg}$ khoai, hỏi cả khu vườn thu hoạch được bao nhiêu tấn khoai?\par\vspace{0.2mm}
+    \textbf{b)} Kéo dài chiều rộng về một phía để khu vườn thành hình vuông. Tính diện tích phần đất tăng thêm.
+    \par\vspace{0.3mm}%
+    \noindent\textit{Bài giải:}
+    \dongke{6}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.38\linewidth}
+    \vspace{4mm}\centering
+    \hinhGiangBay
+  \end{minipage}
+}
+
+\end{document}
