@@ -790,7 +790,7 @@ def main():
         compile_and_check(tex_exam, 8)
 
         bg_tex_str, bg_md_str = bg_fn()
-        tex_bg = os.path.join(bdir, "BAI_GIANG.tex")
+        tex_bg = os.path.join(bdir, f"BAI_GIANG_LOP6_TUAN17-BUOI_{b_num}.tex")
         with open(tex_bg, "w", encoding="utf-8") as f:
             f.write(bg_tex_str)
         with open(os.path.join(bdir, "DAP_AN_BAI_GIANG.md"), "w", encoding="utf-8") as f:
