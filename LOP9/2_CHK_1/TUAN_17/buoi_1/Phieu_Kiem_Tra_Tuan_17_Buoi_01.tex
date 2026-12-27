@@ -1,0 +1,368 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.6,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\dongkeHaiCot}[1]{%
+  \par\vspace{0.5mm}%
+  \noindent%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+  \hfill%
+  {\color{gray!60}\vrule}%
+  \hfill%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+}
+
+\newcommand{\oBaiTap}[3][20]{%
+  \vspace{1.0mm}%
+  {\raggedright\noindent\textbf{#2} #3\par}%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 9 - TUẦN 17 - BUỔI 1}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của biểu thức $\sqrt{2x - 8}$ là: \shortans{x \ge 4}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(2 - \sqrt{5})^2} + 2$ là: \shortans{\sqrt{5}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Tích các nghiệm của phương trình $(x - 3)(2x + 4) = 0$ là: \shortans{-6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $3x - 12 < 0$ là: \shortans{x < 4}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 10, \widehat{B} = 30^\circ$. Độ dài $AC$ là: \shortans{5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Giá trị của biểu thức $\sin 35^\circ - \cos 55^\circ$ là: \shortans{0}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Đường tròn $(O; 5\text{ cm})$ có dây $AB$ cách $O$ một đoạn $4\text{ cm}$. Độ dài $AB$: \shortans{6\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường thẳng $d$ cách tâm $O$ của $(O; 6\text{ cm})$ bằng $6\text{ cm}$. Số điểm chung: \shortans{1}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung $60^\circ$ của đường tròn bán kính $9\text{ cm}$ là: \shortans{3\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn bán kính $6\text{ cm}$, cung $90^\circ$ là: \shortans{9\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 3x + 2y = 12 \\ 2x - y = 1 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} - 1} - \dfrac{1}{\sqrt{x}}\right) : \dfrac{\sqrt{x} + 1}{x - 1}\text{ với } x > 0,\, x \ne 1.$} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Quãng đường $AB$ dài $210\text{ km}$. Cùng một lúc, một xe ô tô đi từ $A$ và một xe tải đi từ $B$ đi ngược chiều nhau và gặp nhau sau $2$ giờ. Tính vận tốc của mỗi xe, biết vận tốc xe ô tô lớn hơn vận tốc xe tải là $15\text{ km/h}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ và điểm $M$ nằm ngoài đường tròn sao cho $OM = 2R$. Kẻ hai tiếp tuyến $MA, MB$ với $(O)$ ($A, B$ là các tiếp điểm). Gọi $H$ là giao điểm của $OM$ và $AB$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $M, A, O, B$ cùng thuộc một đường tròn và $OM \perp AB$ tại trung điểm $H$ của $AB$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Tính độ dài $MA$, số đo góc $\widehat{AMB}$, độ dài $OH$ và độ dài $AB$ theo $R$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của biểu thức $\sqrt{3x - 15}$ là: \shortans{x \ge 5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(3 - \sqrt{10})^2} + 3$ là: \shortans{\sqrt{10}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Tích các nghiệm của phương trình $(x - 4)(2x + 6) = 0$ là: \shortans{-12}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $4x - 20 < 0$ là: \shortans{x < 5}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 12, \widehat{B} = 30^\circ$. Độ dài $AC$ là: \shortans{6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Giá trị của biểu thức $\cos 28^\circ - \sin 62^\circ$ là: \shortans{0}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Đường tròn $(O; 10\text{ cm})$ có dây $AB$ cách $O$ một đoạn $6\text{ cm}$. Độ dài $AB$: \shortans{16\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường thẳng $d$ cách tâm $O$ của $(O; 7\text{ cm})$ bằng $5\text{ cm}$. Số điểm chung: \shortans{2}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung $60^\circ$ của đường tròn bán kính $12\text{ cm}$ là: \shortans{4\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn bán kính $8\text{ cm}$, cung $90^\circ$ là: \shortans{16\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 2x + 3y = 13 \\ 3x - y = 3 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} - 2} - \dfrac{1}{\sqrt{x}}\right) : \dfrac{\sqrt{x} + 2}{x - 4}\text{ với } x > 0,\, x \ne 4.$} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Quãng đường $AB$ dài $270\text{ km}$. Cùng một lúc, một xe ô tô đi từ $A$ và một xe tải đi từ $B$ đi ngược chiều nhau và gặp nhau sau $3$ giờ. Tính vận tốc của mỗi xe, biết vận tốc xe ô tô lớn hơn vận tốc xe tải là $10\text{ km/h}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ và điểm $S$ nằm ngoài đường tròn sao cho $OS = 2R$. Kẻ hai tiếp tuyến $SC, SD$ với $(O)$ ($C, D$ là các tiếp điểm). Gọi $I$ là giao điểm của $OS$ và $CD$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $S, C, O, D$ cùng thuộc một đường tròn và $OS \perp CD$ tại trung điểm $I$ của $CD$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Tính độ dài $SC$, số đo góc $\widehat{CSD}$, độ dài $OI$ và độ dài $CD$ theo $R$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của biểu thức $\sqrt{4x - 24}$ là: \shortans{x \ge 6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(2 - \sqrt{7})^2} + 2$ là: \shortans{\sqrt{7}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Tích các nghiệm của phương trình $(x - 5)(3x + 6) = 0$ là: \shortans{-10}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $5x - 30 < 0$ là: \shortans{x < 6}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 14, \widehat{B} = 30^\circ$. Độ dài $AC$ là: \shortans{7}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Giá trị của biểu thức $\tan 42^\circ - \cot 48^\circ$ là: \shortans{0}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Đường tròn $(O; 13\text{ cm})$ có dây $AB$ cách $O$ một đoạn $5\text{ cm}$. Độ dài $AB$: \shortans{24\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường thẳng $d$ cách tâm $O$ của $(O; 5\text{ cm})$ bằng $8\text{ cm}$. Số điểm chung: \shortans{0}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung $90^\circ$ của đường tròn bán kính $10\text{ cm}$ là: \shortans{5\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn bán kính $6\text{ cm}$, cung $120^\circ$ là: \shortans{12\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 4x - y = 10 \\ 3x + 2y = 13 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} - 3} - \dfrac{1}{\sqrt{x}}\right) : \dfrac{\sqrt{x} + 3}{x - 9}\text{ với } x > 0,\, x \ne 9.$} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Quãng đường $AB$ dài $220\text{ km}$. Cùng một lúc, một xe ô tô đi từ $A$ và một xe tải đi từ $B$ đi ngược chiều nhau và gặp nhau sau $2$ giờ. Tính vận tốc của mỗi xe, biết vận tốc xe ô tô lớn hơn vận tốc xe tải là $10\text{ km/h}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ và điểm $P$ nằm ngoài đường tròn sao cho $OP = 2R$. Kẻ hai tiếp tuyến $PE, PF$ với $(O)$ ($E, F$ là các tiếp điểm). Gọi $K$ là giao điểm của $OP$ và $EF$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $P, E, O, F$ cùng thuộc một đường tròn và $OP \perp EF$ tại trung điểm $K$ của $EF$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Tính độ dài $PE$, số đo góc $\widehat{EPF}$, độ dài $OK$ và độ dài $EF$ theo $R$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{ĐIỂM SỐ} & \centering\textbf{LỜI NHẬN XÉT CỦA THẦY CÔ} \tabularnewline
+\hline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.0mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Điều kiện xác định của biểu thức $\sqrt{5x - 35}$ là: \shortans{x \ge 7}\par\vspace{0.7mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $\sqrt{(4 - \sqrt{17})^2} + 4$ là: \shortans{\sqrt{17}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Tích các nghiệm của phương trình $(x - 6)(2x + 4) = 0$ là: \shortans{-12}\par\vspace{0.7mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Nghiệm của bất phương trình $6x - 42 < 0$ là: \shortans{x < 7}\par\vspace{0.7mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $BC = 16, \widehat{B} = 30^\circ$. Độ dài $AC$ là: \shortans{8}\par\vspace{0.7mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Giá trị của biểu thức $\sin 40^\circ - \cos 50^\circ$ là: \shortans{0}\par\vspace{0.7mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Đường tròn $(O; 17\text{ cm})$ có dây $AB$ cách $O$ một đoạn $8\text{ cm}$. Độ dài $AB$: \shortans{30\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Đường thẳng $d$ cách tâm $O$ của $(O; 9\text{ cm})$ bằng $9\text{ cm}$. Số điểm chung: \shortans{1}\par\vspace{0.7mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Độ dài cung $120^\circ$ của đường tròn bán kính $9\text{ cm}$ là: \shortans{6\pi\text{ cm}}\par\vspace{0.7mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Diện tích hình quạt tròn bán kính $12\text{ cm}$, cung $60^\circ$ là: \shortans{24\pi\text{ cm}^2}\par\vspace{0.7mm}
+\vspace{0.8mm}
+\noindent\textbf{Câu 11 (2,5 điểm).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[20]{a) (1,25 điểm)}{Giải hệ phương trình: $\begin{cases} 5x - 2y = 16 \\ 2x + y = 10 \end{cases}$} &
+\oBaiTap[20]{b) (1,25 điểm)}{Rút gọn biểu thức $P = \left(\dfrac{1}{\sqrt{x} - 4} - \dfrac{1}{\sqrt{x}}\right) : \dfrac{\sqrt{x} + 4}{x - 16}\text{ với } x > 0,\, x \ne 16.$} \tabularnewline
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12 (2,5 điểm).} Quãng đường $AB$ dài $300\text{ km}$. Cùng một lúc, một xe ô tô đi từ $A$ và một xe tải đi từ $B$ đi ngược chiều nhau và gặp nhau sau $3$ giờ. Tính vận tốc của mỗi xe, biết vận tốc xe ô tô lớn hơn vận tốc xe tải là $20\text{ km/h}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,5 điểm).} Cho đường tròn $(O; R)$ và điểm $Q$ nằm ngoài đường tròn sao cho $OQ = 2R$. Kẻ hai tiếp tuyến $QM, QN$ với $(O)$ ($M, N$ là các tiếp điểm). Gọi $I$ là giao điểm của $OQ$ và $MN$.\par\vspace{0.3mm}
+\textbf{a) (1,25 điểm)} Chứng minh rằng bốn điểm $Q, M, O, N$ cùng thuộc một đường tròn và $OQ \perp MN$ tại trung điểm $I$ của $MN$.\par\vspace{0.3mm}
+\textbf{b) (1,25 điểm)} Tính độ dài $QM$, số đo góc $\widehat{MQN}$, độ dài $OI$ và độ dài $MN$ theo $R$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\end{document}

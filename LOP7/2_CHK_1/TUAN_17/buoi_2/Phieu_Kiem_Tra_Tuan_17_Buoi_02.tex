@@ -1,0 +1,414 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.8,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][6]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 7 - TUẦN 17 - BUỔI 2}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Giá trị của $\sqrt{144} + \sqrt{9}$ là: \shortans{15}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Cho $\tfrac{x}{5} = \tfrac{y}{2}$ và $x - y = 18$. Giá trị của $y$ là: \shortans{12}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số thực $x > 0$ thỏa mãn $x^2 = 49$ là: \shortans{7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Làm tròn số $3{,}14159$ đến hàng phần trăm ta được: \shortans{3{,}14}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho $2x = 3y$ và $x + y = 25$. Giá trị của $x$ là: \shortans{15}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hai góc kề bù có một góc bằng $124^\circ$. Góc còn lại bằng: \shortans{56^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tia $Ot$ là phân giác của $\widehat{xOy} = 116^\circ$. Số đo $\widehat{xOt}$ là: \shortans{58^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $d$ là trung trực của đoạn $AB = 14\text{ cm}$ cắt $AB$ tại $M$. Độ dài $MA$: \shortans{7\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$ cân tại $A$ có $\widehat{A} = 50^\circ$. Số đo góc ở đáy $\widehat{B}$ là: \shortans{65^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $\widehat{B} = 37^\circ$. Số đo góc $\widehat{C}$ là: \shortans{53^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ \dfrac{x}{16} = \dfrac{-3}{8} $} & \oBaiTap[6]{b)}{$ \dfrac{x - 4}{12} = \dfrac{3}{4} $} \\
+\hline
+\oBaiTap[6]{c)}{$ \dfrac{x + 2}{3} = \dfrac{x - 4}{2} $} & \oBaiTap[6]{d)}{$ \dfrac{x - 1}{5} = \dfrac{x + 3}{7} $} \\
+\hline
+\oBaiTap[6]{e)}{$ |x - 5| = 9 $} & \oBaiTap[6]{f)}{$ (x + 3)^2 = 64 $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Vận dụng tính chất dãy tỉ số bằng nhau giải hai bài toán sau:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[9]{a) (1,0 điểm)}{Tìm $x, y, z$ biết $2x = 3y = 4z$ và $x + y + z = 52$.} & \oBaiTap[9]{b) (1,0 điểm)}{Ba tổ công nhân sản xuất được số sản phẩm tỉ lệ với $3;\, 5;\, 7$. Biết tổ thứ ba làm nhiều hơn tổ thứ nhất $32$ sản phẩm. Tính số sản phẩm mỗi tổ làm được.} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle ABC$ vuông tại $A$ ($AB < AC$). Tia phân giác của góc $\widehat{B}$ cắt cạnh $AC$ tại $D$. Kẻ $DE \perp BC$ tại $E$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh rằng $\triangle ABD = \triangle EBD$ (cạnh huyền -- góc nhọn) và suy ra $BD$ là đường trung trực của đoạn thẳng $AE$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Gọi $K$ là giao điểm của $BA$ và $ED$. Chứng minh rằng $DK = DC$ và $AE \parallel KC$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho ba số $a, b, c$ khác $0$ thỏa mãn $\dfrac{a + b - c}{c} = \dfrac{b + c - a}{a} = \dfrac{c + a - b}{b}$. Tính giá trị biểu thức $P = \left(1 + \dfrac{b}{a}\right)\left(1 + \dfrac{c}{b}\right)\left(1 + \dfrac{a}{c}\right)$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Giá trị của $\sqrt{169} + \sqrt{16}$ là: \shortans{17}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Cho $\tfrac{x}{7} = \tfrac{y}{3}$ và $x - y = 24$. Giá trị của $y$ là: \shortans{18}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số thực $x > 0$ thỏa mãn $x^2 = 81$ là: \shortans{9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Làm tròn số $2{,}71828$ đến hàng phần trăm ta được: \shortans{2{,}72}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho $3x = 4y$ và $x + y = 35$. Giá trị của $x$ là: \shortans{20}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hai góc kề bù có một góc bằng $132^\circ$. Góc còn lại bằng: \shortans{48^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tia $Ot$ là phân giác của $\widehat{xOy} = 128^\circ$. Số đo $\widehat{xOt}$ là: \shortans{64^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $d$ là trung trực của đoạn $AB = 18\text{ cm}$ cắt $AB$ tại $M$. Độ dài $MA$: \shortans{9\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$ cân tại $A$ có $\widehat{A} = 40^\circ$. Số đo góc ở đáy $\widehat{B}$ là: \shortans{70^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $\widehat{B} = 42^\circ$. Số đo góc $\widehat{C}$ là: \shortans{48^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ \dfrac{x}{20} = \dfrac{-3}{5} $} & \oBaiTap[6]{b)}{$ \dfrac{x - 5}{15} = \dfrac{2}{3} $} \\
+\hline
+\oBaiTap[6]{c)}{$ \dfrac{x + 3}{4} = \dfrac{x - 2}{3} $} & \oBaiTap[6]{d)}{$ \dfrac{x - 2}{4} = \dfrac{x + 4}{6} $} \\
+\hline
+\oBaiTap[6]{e)}{$ |x - 6| = 11 $} & \oBaiTap[6]{f)}{$ (x + 4)^2 = 49 $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Vận dụng tính chất dãy tỉ số bằng nhau giải hai bài toán sau:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[9]{a) (1,0 điểm)}{Tìm $x, y, z$ biết $3x = 4y = 6z$ và $x + y + z = 54$.} & \oBaiTap[9]{b) (1,0 điểm)}{Ba tổ công nhân sản xuất được số sản phẩm tỉ lệ với $4;\, 5;\, 7$. Biết tổ thứ ba làm nhiều hơn tổ thứ nhất $27$ sản phẩm. Tính số sản phẩm mỗi tổ làm được.} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle MNP$ vuông tại $M$ ($MN < MP$). Tia phân giác của góc $\widehat{N}$ cắt cạnh $MP$ tại $D$. Kẻ $DE \perp NP$ tại $E$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh rằng $\triangle MND = \triangle END$ (cạnh huyền -- góc nhọn) và suy ra $ND$ là đường trung trực của đoạn thẳng $ME$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Gọi $K$ là giao điểm của $NM$ và $ED$. Chứng minh rằng $DK = DP$ và $ME \parallel KP$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho ba số $x, y, z$ khác $0$ thỏa mãn $\dfrac{x + y - z}{z} = \dfrac{y + z - x}{x} = \dfrac{z + x - y}{y}$. Tính giá trị $Q = \dfrac{(x+y)(y+z)(z+x)}{xyz}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Giá trị của $\sqrt{196} + \sqrt{25}$ là: \shortans{19}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Cho $\tfrac{x}{8} = \tfrac{y}{5}$ và $x - y = 21$. Giá trị của $y$ là: \shortans{35}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số thực $x > 0$ thỏa mãn $x^2 = 121$ là: \shortans{11}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Làm tròn số $5{,}6374$ đến hàng phần trăm ta được: \shortans{5{,}64}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho $2x = 5y$ và $x + y = 42$. Giá trị của $x$ là: \shortans{30}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hai góc kề bù có một góc bằng $118^\circ$. Góc còn lại bằng: \shortans{62^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tia $Ot$ là phân giác của $\widehat{xOy} = 136^\circ$. Số đo $\widehat{xOt}$ là: \shortans{68^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $d$ là trung trực của đoạn $AB = 22\text{ cm}$ cắt $AB$ tại $M$. Độ dài $MA$: \shortans{11\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$ cân tại $A$ có $\widehat{A} = 64^\circ$. Số đo góc ở đáy $\widehat{B}$ là: \shortans{58^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $\widehat{B} = 29^\circ$. Số đo góc $\widehat{C}$ là: \shortans{61^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ \dfrac{x}{24} = \dfrac{-5}{6} $} & \oBaiTap[6]{b)}{$ \dfrac{x - 6}{18} = \dfrac{4}{3} $} \\
+\hline
+\oBaiTap[6]{c)}{$ \dfrac{x + 5}{5} = \dfrac{x - 1}{3} $} & \oBaiTap[6]{d)}{$ \dfrac{x - 3}{3} = \dfrac{x + 5}{5} $} \\
+\hline
+\oBaiTap[6]{e)}{$ |x - 7| = 12 $} & \oBaiTap[6]{f)}{$ (x + 5)^2 = 36 $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Vận dụng tính chất dãy tỉ số bằng nhau giải hai bài toán sau:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[9]{a) (1,0 điểm)}{Tìm $x, y, z$ biết $2x = 3y = 5z$ và $x + y + z = 62$.} & \oBaiTap[9]{b) (1,0 điểm)}{Ba tổ công nhân sản xuất được số sản phẩm tỉ lệ với $3;\, 4;\, 6$. Biết tổ thứ ba làm nhiều hơn tổ thứ nhất $36$ sản phẩm. Tính số sản phẩm mỗi tổ làm được.} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle DEF$ vuông tại $D$ ($DE < DF$). Tia phân giác của góc $\widehat{E}$ cắt cạnh $DF$ tại $I$. Kẻ $IH \perp EF$ tại $H$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh rằng $\triangle DEI = \triangle HEI$ (cạnh huyền -- góc nhọn) và suy ra $EI$ là đường trung trực của đoạn thẳng $DH$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Gọi $M$ là giao điểm của $ED$ và $HI$. Chứng minh rằng $IM = IF$ và $DH \parallel MF$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho ba số $a, b, c$ khác $0$ thỏa mãn $\dfrac{a + b}{c} = \dfrac{b + c}{a} = \dfrac{c + a}{b}$. Tính giá trị biểu thức $M = \left(1 + \dfrac{a}{b}\right)\left(1 + \dfrac{b}{c}\right)\left(1 + \dfrac{c}{a}\right)$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Giá trị của $\sqrt{225} + \sqrt{36}$ là: \shortans{21}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Cho $\tfrac{x}{9} = \tfrac{y}{4}$ và $x - y = 30$. Giá trị của $y$ là: \shortans{24}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số thực $x > 0$ thỏa mãn $x^2 = 144$ là: \shortans{12}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Làm tròn số $7{,}4862$ đến hàng phần trăm ta được: \shortans{7{,}49}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Cho $3x = 5y$ và $x + y = 48$. Giá trị của $x$ là: \shortans{30}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hai góc kề bù có một góc bằng $146^\circ$. Góc còn lại bằng: \shortans{34^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Tia $Ot$ là phân giác của $\widehat{xOy} = 148^\circ$. Số đo $\widehat{xOt}$ là: \shortans{74^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $d$ là trung trực của đoạn $AB = 26\text{ cm}$ cắt $AB$ tại $M$. Độ dài $MA$: \shortans{13\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} $\triangle ABC$ cân tại $A$ có $\widehat{A} = 76^\circ$. Số đo góc ở đáy $\widehat{B}$ là: \shortans{52^\circ}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} $\triangle ABC$ vuông tại $A$ có $\widehat{B} = 54^\circ$. Số đo góc $\widehat{C}$ là: \shortans{36^\circ}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Tìm $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ \dfrac{x}{28} = \dfrac{-3}{7} $} & \oBaiTap[6]{b)}{$ \dfrac{x - 7}{21} = \dfrac{2}{7} $} \\
+\hline
+\oBaiTap[6]{c)}{$ \dfrac{x + 4}{6} = \dfrac{x - 2}{4} $} & \oBaiTap[6]{d)}{$ \dfrac{x - 4}{5} = \dfrac{x + 2}{7} $} \\
+\hline
+\oBaiTap[6]{e)}{$ |x - 8| = 15 $} & \oBaiTap[6]{f)}{$ (x + 6)^2 = 81 $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Vận dụng tính chất dãy tỉ số bằng nhau giải hai bài toán sau:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[9]{a) (1,0 điểm)}{Tìm $x, y, z$ biết $2x = 4y = 5z$ và $x + y + z = 57$.} & \oBaiTap[9]{b) (1,0 điểm)}{Ba tổ công nhân sản xuất được số sản phẩm tỉ lệ với $2;\, 5;\, 6$. Biết tổ thứ ba làm nhiều hơn tổ thứ nhất $44$ sản phẩm. Tính số sản phẩm mỗi tổ làm được.} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle PQR$ vuông tại $P$ ($PQ < PR$). Tia phân giác của góc $\widehat{Q}$ cắt cạnh $PR$ tại $K$. Kẻ $KH \perp QR$ tại $H$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh rằng $\triangle PQK = \triangle HQK$ (cạnh huyền -- góc nhọn) và suy ra $QK$ là đường trung trực của đoạn thẳng $PH$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Gọi $E$ là giao điểm của $QP$ và $HK$. Chứng minh rằng $KE = KR$ và $PH \parallel ER$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho ba số $x, y, z$ khác $0$ thỏa mãn $\dfrac{x + y}{z} = \dfrac{y + z}{x} = \dfrac{z + x}{y}$. Tính giá trị $N = \dfrac{(x+y)(y+z)(z+x)}{xyz}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\end{document}

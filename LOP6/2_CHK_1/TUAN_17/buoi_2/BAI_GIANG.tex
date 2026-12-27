@@ -1,0 +1,119 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+\usetikzlibrary{calc,arrows.meta}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.9mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.5mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][5]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 6 -- TUẦN 17 -- BUỔI 2 (CÂU 11--14)}}
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG DUYỆT CHK1 SỐ 2 (CÂU 11--14)} & \textbf{TOÁN LỚP 6 -- TUẦN 17} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 2 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+\vspace{1.2mm}
+\noindent\textbf{Câu 11. Thực hiện phép tính (tính hợp lý nếu có thể):}\par\vspace{0.6mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(-148) + 63 + 148 + (-163)$} & \oBaiTap[5]{b)}{$(-215) + 84 + 215 + (-184)$} \\
+\hline
+\oBaiTap[5]{c)}{$384 - (384 - 72) - 122$} & \oBaiTap[5]{d)}{$519 - (519 - 65) - 115$} \\
+\hline
+\oBaiTap[5]{e)}{$(-34) \cdot 61 + (-34) \cdot 39$} & \oBaiTap[5]{f)}{$(-57) \cdot 48 + (-57) \cdot 52$} \\
+\hline
+\oBaiTap[5]{g)}{$(-26) \cdot 71 - 26 \cdot 29 + 1\,600$} & \oBaiTap[5]{h)}{$(-42) \cdot 55 - 42 \cdot 45 + 3\,200$} \\
+\hline
+\oBaiTap[5]{i)}{$260 : \big\{78 - \big[54 : 2 + (5^2 + 0)\big]\big\}$} & \oBaiTap[5]{j)}{$280 : \big\{84 - \big[62 : 2 + (4^2 + 9)\big]\big\}$} \\
+\hline
+\oBaiTap[5]{k)}{$(-3)^3 \cdot 3 + 150 : (-5) + (-1)^{2026}$} & \oBaiTap[5]{l)}{$(-4)^2 \cdot 6 + 270 : (-9) + (-1)^{2027}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG DUYỆT CHK1 SỐ 2 (CÂU 11--14)} & \textbf{TOÁN 6 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+\vspace{1.4mm}
+\noindent\textbf{Câu 12. Tìm số nguyên $x$, biết:}\par\vspace{0.6mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$5x - 19 = -54$} & \oBaiTap[5]{b)}{$(x + 4)(3x - 18) = 0$} \\
+\hline
+\oBaiTap[6]{c)}{$(x - 3)^3 = -27$} & \oBaiTap[6]{d)}{$x \in \text{BC}(12, 20)$ và $100 < x < 150$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.6mm}%
+  \noindent\begin{minipage}[c]{0.59\linewidth}%
+    \textbf{Câu 13.} Một khu vườn hình chữ nhật có chiều dài $30\text{ m}$ và chiều rộng $20\text{ m}$. Xung quanh khu vườn người ta làm lối đi lát gạch rộng đều $2\text{ m}$ (phần tô đậm), ở giữa trồng hoa.\par\vspace{0.5mm}%
+    \textbf{a)} Tính diện tích phần đất trồng hoa và diện tích lối đi lát gạch.\par\vspace{0.4mm}%
+    \textbf{b)} Chi phí lát gạch là $150\,000$ đồng mỗi mét vuông. Tính tổng số tiền lát gạch lối đi.%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.38\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.78, every node/.style={font=\scriptsize}]
+      \fill[gray!28] (0,0) rectangle (4.6,2.6);
+      \fill[white] (0.5,0.45) rectangle (4.1,2.15);
+      \draw[line width=0.8pt] (0,0) rectangle (4.6,2.6);
+      \draw[line width=0.65pt] (0.5,0.45) rectangle (4.1,2.15);
+      \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,2.88) -- (4.6,2.88) node[midway, above] {$30\,\text{m}$};
+      \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.88,0) -- (4.88,2.6) node[midway, right] {$20\,\text{m}$};
+      \draw[{Latex[length=1.0mm]}-{Latex[length=1.0mm]}, thin] (0,1.3) -- (0.5,1.3) node[midway, above, font=\tiny] {$2\,\text{m}$};
+      \node at (2.3,1.3) {Trồng hoa};
+    \end{tikzpicture}
+  \end{minipage}\par\vspace{0.6mm}%
+  \noindent\textit{Bài giải:}\dongke{10}%
+}}
+
+\vspace{1.6mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14.} Cho tổng $S = 1 + 2 + 2^2 + 2^3 + \dots + 2^{50}$. Chứng minh rằng $S + 1 = 2^{51}$ và so sánh $S$ với $2^{51}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{8}
+\\ \hline
+\end{tabularx}
+\end{document}

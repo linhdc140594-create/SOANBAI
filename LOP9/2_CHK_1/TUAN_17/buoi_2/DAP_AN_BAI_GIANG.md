@@ -1,0 +1,4 @@
+# ĐÁP ÁN PHIẾU BÀI GIẢNG TOÁN 9 — TUẦN 17 — BUỔI 2 (ĐỔI SỐ 100%)
+- **Câu 11:** a) $(2;\, 1)$; b) $(4;\, 2)$; c) $A = \dfrac{1}{\sqrt{x} + 5}$; d) $B = \dfrac{1}{\sqrt{x} + 6}$; e) $C = 1$; f) $D = \sqrt{x}$.
+- **Câu 12:** Hệ PT: $x + y = 600$ và $0{,}15x + 0{,}25y = 110 \Rightarrow 0{,}10y = 20 \Rightarrow y = 200, x = 400$. Vậy phân xưởng I $400$ chi tiết, phân xưởng II $200$ chi tiết.
+- **Câu 13:** a) $SP = SD, TQ = TD \Rightarrow ST = PS + QT$; $OS, OT$ phân giác hai góc kề bù $\Rightarrow \widehat{SOT} = 90^\circ$. b) $\triangle OPS \sim \triangle TQO$ (g.g) $\Rightarrow PS \cdot QT = OP \cdot OQ = R^2$; gọi $I$ là trung điểm $ST$, $OI$ là đường trung bình hình thang vuông $PQTS \Rightarrow OI \perp PQ$ tại $O$ và $OI = \frac{ST}{2} \Rightarrow PQ$ là tiếp tuyến của $(I; \frac{ST}{2})$.

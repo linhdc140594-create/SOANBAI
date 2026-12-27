@@ -1,0 +1,106 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=17.5pt%
+  \vspace{0.6mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.4mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][4]{%
+  \vspace{0.8mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 7 -- TUẦN 17 -- BUỔI 1 (CÂU 11--14)}}
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỈ LỆ THỨC, DTSBN \& TAM GIÁC (CÂU 11--14)} & \textbf{TOÁN LỚP 7 -- TUẦN 17} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 1 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+\vspace{1.2mm}
+\noindent\textbf{Câu 11. Tìm $x$ trong các tỉ lệ thức sau:}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[4]{a)}{$\dfrac{x}{18} = \dfrac{-5}{6}$} & \oBaiTap[4]{b)}{$\dfrac{x}{25} = \dfrac{-3}{5}$} \\
+\hline
+\oBaiTap[4]{c)}{$\dfrac{-20}{x} = \dfrac{5}{4}$} & \oBaiTap[4]{d)}{$\dfrac{-27}{x} = \dfrac{9}{5}$} \\
+\hline
+\oBaiTap[4]{e)}{$\dfrac{x + 2}{14} = \dfrac{5}{7}$} & \oBaiTap[4]{f)}{$\dfrac{x - 5}{16} = \dfrac{3}{4}$} \\
+\hline
+\oBaiTap[4]{g)}{$\dfrac{2x - 3}{15} = \dfrac{3}{5}$} & \oBaiTap[4]{h)}{$\dfrac{3x + 2}{16} = \dfrac{5}{4}$} \\
+\hline
+\oBaiTap[4]{i)}{$\dfrac{x}{5} = \dfrac{20}{x}$} & \oBaiTap[4]{j)}{$\dfrac{x}{3} = \dfrac{27}{x}$} \\
+\hline
+\oBaiTap[4]{k)}{$\dfrac{x - 4}{2} = \dfrac{18}{x - 4}$} & \oBaiTap[4]{l)}{$\dfrac{x + 3}{5} = \dfrac{20}{x + 3}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỈ LỆ THỨC, DTSBN \& TAM GIÁC (CÂU 11--14)} & \textbf{TOÁN 7 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+\vspace{1.4mm}
+\noindent\textbf{Câu 12. Vận dụng tính chất dãy tỉ số bằng nhau:}\par\vspace{0.6mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[8]{a)}{Tìm $x, y, z$ biết $\dfrac{x}{3} = \dfrac{y}{5} = \dfrac{z}{4}$ và $2x + y - z = 28$.} &
+\oBaiTap[8]{b)}{Ba lớp 7A, 7B, 7C trồng tổng cộng $144$ cây. Số cây ba lớp tỉ lệ với $3;\, 4;\, 5$. Tính số cây mỗi lớp.} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13.} Cho $\triangle HIK$ vuông tại $H$ ($HI < HK$). Gọi $O$ là trung điểm của cạnh $IK$. Trên tia đối của tia $OH$ lấy điểm $E$ sao cho $OE = OH$.\par\vspace{0.3mm}
+\textbf{a)} Chứng minh $\triangle HIO = \triangle EKO$ (c.g.c), suy ra $HI = KE$ và $HI \parallel KE$.\par\vspace{0.3mm}
+\textbf{b)} Chứng minh $HK \perp KE$ và $\triangle HIK = \triangle EKH$, từ đó suy ra $HO = \dfrac{1}{2}IK$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14.} Cho tỉ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$ ($a,b,c,d \ne 0$, các mẫu khác $0$). Chứng minh rằng $\dfrac{4a + 3b}{4a - 3b} = \dfrac{4c + 3d}{4c - 3d}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\end{document}

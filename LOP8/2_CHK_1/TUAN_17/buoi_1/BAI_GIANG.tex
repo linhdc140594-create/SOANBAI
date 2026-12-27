@@ -1,0 +1,107 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=17.5pt%
+  \vspace{0.6mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.4mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][4]{%
+  \vspace{0.8mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 8 -- TUẦN 17 -- BUỔI 1 (CÂU 11--14)}}
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- ĐA THỨC, TÌM $x$ \& HÌNH THOI (CÂU 11--14)} & \textbf{TOÁN LỚP 8 -- TUẦN 17} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 1 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+\vspace{1.2mm}
+\noindent\textbf{Câu 11. Rút gọn biểu thức (ý a--f) và phân tích đa thức thành nhân tử (ý g--l):}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(x + 4)^2 - (x - 3)(x + 3)$} & \oBaiTap[5]{b)}{$(x - 6)^2 - (x - 5)(x + 5)$} \\
+\hline
+\oBaiTap[5]{c)}{$(2x - 5)^2 - 4x(x - 6)$} & \oBaiTap[5]{d)}{$(3x - 1)^2 - 9x(x - 2)$} \\
+\hline
+\oBaiTap[5]{e)}{$(x + 2)(x^2 - 2x + 4) - x^3$} & \oBaiTap[5]{f)}{$(x - 6)(x^2 + 6x + 36) - x^3$} \\
+\hline
+\oBaiTap[5]{g)}{$6x^2 - 54$} & \oBaiTap[5]{h)}{$7x^2 - 28$} \\
+\hline
+\oBaiTap[5]{i)}{$x^2 - 49y^2 + 7x + 49y$} & \oBaiTap[5]{j)}{$x^2 - 64y^2 - 8x - 64y$} \\
+\hline
+\oBaiTap[5]{k)}{$x^2 - 13x + 36$} & \oBaiTap[5]{l)}{$x^2 - 13x + 40$} \\
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- ĐA THỨC, TÌM $x$ \& HÌNH THOI (CÂU 11--14)} & \textbf{TOÁN 8 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+\vspace{1.4mm}
+\noindent\textbf{Câu 12. Tìm $x$, biết:}\par\vspace{0.6mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(x + 3)^2 - x(x - 5) = 42$} & \oBaiTap[5]{b)}{$x(x - 11) + 5(x - 11) = 0$} \\
+\hline
+\oBaiTap[5]{c)}{$(2x - 7)^2 - (x + 2)^2 = 0$} & \oBaiTap[5]{d)}{$x^2 - 12x + 32 = 0$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13.} Cho $\triangle HIK$ vuông tại $H$ ($HI < HK$), đường trung tuyến $HO$. Gọi $A$ là trung điểm của cạnh $HI$, lấy điểm $B$ đối xứng với $O$ qua $A$.\par\vspace{0.3mm}
+\textbf{a)} Chứng minh tứ giác $HBIO$ là hình thoi.\par\vspace{0.3mm}
+\textbf{b)} Chứng minh tứ giác $HBOK$ là hình bình hành và tìm điều kiện của $\triangle HIK$ để $HBIO$ là hình vuông.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14.} Tìm giá trị nhỏ nhất của biểu thức $N = x^2 + y^2 - 8x + 10y + 49$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{8}
+\\ \hline
+\end{tabularx}
+\end{document}

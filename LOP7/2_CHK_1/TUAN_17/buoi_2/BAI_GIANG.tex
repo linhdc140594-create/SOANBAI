@@ -1,0 +1,106 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=17.5pt%
+  \vspace{0.6mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.4mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][4]{%
+  \vspace{0.8mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 7 -- TUẦN 17 -- BUỔI 2 (CÂU 11--14)}}
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- DTSBN \& PHÂN GIÁC TAM GIÁC VUÔNG (11--14)} & \textbf{TOÁN LỚP 7 -- TUẦN 17} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 2 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+\vspace{1.2mm}
+\noindent\textbf{Câu 11. Tìm $x$, biết:}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[4]{a)}{$\dfrac{x}{21} = \dfrac{-4}{7}$} & \oBaiTap[4]{b)}{$\dfrac{x}{30} = \dfrac{-7}{10}$} \\
+\hline
+\oBaiTap[4]{c)}{$\dfrac{x - 3}{16} = \dfrac{5}{8}$} & \oBaiTap[4]{d)}{$\dfrac{x + 4}{18} = \dfrac{7}{6}$} \\
+\hline
+\oBaiTap[4]{e)}{$\dfrac{x + 1}{4} = \dfrac{x - 3}{2}$} & \oBaiTap[4]{f)}{$\dfrac{x - 2}{3} = \dfrac{x + 6}{5}$} \\
+\hline
+\oBaiTap[4]{g)}{$\dfrac{x + 5}{6} = \dfrac{x - 1}{4}$} & \oBaiTap[4]{h)}{$\dfrac{x - 5}{4} = \dfrac{x + 3}{6}$} \\
+\hline
+\oBaiTap[4]{i)}{$|x - 4| = 13$} & \oBaiTap[4]{j)}{$|x + 7| = 15$} \\
+\hline
+\oBaiTap[4]{k)}{$(x - 2)^2 = 100$} & \oBaiTap[4]{l)}{$(x + 5)^2 = 49$} \\
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- DTSBN \& PHÂN GIÁC TAM GIÁC VUÔNG (11--14)} & \textbf{TOÁN 7 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+\vspace{1.4mm}
+\noindent\textbf{Câu 12. Vận dụng tính chất dãy tỉ số bằng nhau:}\par\vspace{0.6mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[8]{a)}{Tìm $x, y, z$ biết $3x = 5y = 6z$ và $x + y + z = 63$.} &
+\oBaiTap[8]{b)}{Ba tổ làm được số sản phẩm tỉ lệ với $3;\, 5;\, 8$. Biết tổ thứ ba làm nhiều hơn tổ thứ nhất $45$ sản phẩm. Tính số sản phẩm mỗi tổ.} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13.} Cho $\triangle IJK$ vuông tại $I$ ($IJ < IK$). Tia phân giác của góc $\widehat{J}$ cắt cạnh $IK$ tại $M$. Kẻ $MN \perp JK$ tại $N$.\par\vspace{0.3mm}
+\textbf{a)} Chứng minh $\triangle IJM = \triangle NJM$ (ch-gn) và suy ra $JM$ là đường trung trực của đoạn thẳng $IN$.\par\vspace{0.3mm}
+\textbf{b)} Gọi $E$ là giao điểm của $JI$ và $NM$. Chứng minh $ME = MK$ và $IN \parallel EK$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14.} Cho ba số $a, b, c \ne 0$ thỏa mãn $\dfrac{a + b - c}{c} = \dfrac{b + c - a}{a} = \dfrac{c + a - b}{b}$. Tính giá trị biểu thức $K = \left(1 + \dfrac{a}{b}\right)\left(1 + \dfrac{b}{c}\right)\left(1 + \dfrac{c}{a}\right)$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\end{document}
