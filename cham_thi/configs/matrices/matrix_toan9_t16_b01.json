@@ -1,0 +1,433 @@
+{
+  "exam_info": {
+    "subject": "Toán 9",
+    "topic": "Phương trình, Bất phương trình, Hệ phương trình, Rút gọn biểu thức chứa căn & Đường tròn",
+    "period": "Tuần 16 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_16_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.26,
+        "y0": 4.91,
+        "x1": 20.86,
+        "y1": 5.53
+      },
+      "2": {
+        "x0": 18.26,
+        "y0": 5.79,
+        "x1": 20.86,
+        "y1": 6.41
+      },
+      "3": {
+        "x0": 18.26,
+        "y0": 6.54,
+        "x1": 20.86,
+        "y1": 7.16
+      },
+      "4": {
+        "x0": 18.26,
+        "y0": 7.29,
+        "x1": 20.86,
+        "y1": 7.91
+      },
+      "5": {
+        "x0": 18.26,
+        "y0": 8.05,
+        "x1": 20.86,
+        "y1": 8.67
+      },
+      "6": {
+        "x0": 18.26,
+        "y0": 8.8,
+        "x1": 20.86,
+        "y1": 9.42
+      },
+      "7": {
+        "x0": 18.26,
+        "y0": 9.55,
+        "x1": 20.86,
+        "y1": 10.17
+      },
+      "8": {
+        "x0": 18.26,
+        "y0": 10.3,
+        "x1": 20.86,
+        "y1": 10.92
+      },
+      "9": {
+        "x0": 18.26,
+        "y0": 11.06,
+        "x1": 20.86,
+        "y1": 11.68
+      },
+      "10": {
+        "x0": 18.26,
+        "y0": 11.81,
+        "x1": 20.86,
+        "y1": 12.43
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "x >= 3",
+          "2": "1 - sqrt(5)",
+          "3": "5",
+          "4": "x <= 5",
+          "5": "3/5",
+          "6": "6 cm",
+          "7": "12 cm",
+          "8": "1",
+          "9": "3*pi cm",
+          "10": "9*pi cm^2"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(2; 3)",
+            "x = 2; y = 3",
+            "x=2, y=3",
+            "2; 3",
+            "(2, 3)",
+            "x=2;y=3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Nhân PT(2) với 3 được 9x - 3y = 9 (0.25đ); Cộng vế với PT(1) được 11x = 22 => x = 2 (0.5đ); Thay x = 2 vào PT(2) tìm được y = 3 (0.25đ); Kiểm tra và kết luận nghiệm (x; y) = (2; 3) (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Cộng đại số (chuẩn). Cách 2 - Phương pháp thế: từ PT(2) rút y = 3x - 3 thế vào PT(1) => 2x + 3(3x - 3) = 13 => 11x = 22 => x = 2, y = 3. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu câu kết luận nghiệm trừ 0.125đ; Sai phép biến đổi dấu ở bước cộng/trừ trừ 0.25đ cho bước đó; Trình bày thiếu cặp ngoặc khi viết nghiệm (x; y) không trừ nếu đã ghi rõ x = 2, y = 3."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "2/(sqrt(x)-2)",
+            "\\dfrac{2}{\\sqrt{x}-2}",
+            "2/(can x - 2)",
+            "2 / (sqrt(x) - 2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Quy đồng và rút gọn ngoặc đầu: (x + 2*sqrt(x) - 2*sqrt(x) + 4)/(x - 4) = (x + 4)/(x - 4) (0.5đ); Biến đổi phép chia thành nhân nghịch đảo: ((x + 4)/(x - 4)) * ((2*sqrt(x) + 4)/(x + 4)) = (2*(sqrt(x) + 2))/(x - 4) (0.5đ); Rút gọn (sqrt(x) + 2) với (x - 4) được P = 2/(sqrt(x) - 2) (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Rút gọn ngoặc rồi nhân nghịch đảo (chuẩn). Cách 2 - Phân tích x - 4 = (sqrt(x)-2)(sqrt(x)+2) ngay từ đầu để rút gọn nhanh. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Không nhắc lại ĐKXĐ x >= 0, x != 4 không trừ nếu đề đã cho, nhưng nếu biến đổi sai mẫu làm mất điều kiện trừ 0.25đ; Rút gọn chưa triệt để (còn (sqrt(x)+2)/(x-4)) trừ 0.25đ; Sai dấu ngoặc khi trừ phân thức trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "20 giờ và 30 giờ",
+            "x = 20, y = 30",
+            "vòi I: 20h, vòi II: 30h",
+            "20; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Đặt ẩn và điều kiện x, y > 12 (0.25đ); Biểu diễn năng suất 1 giờ: 1/x và 1/y (0.25đ); Lập PT 1/x + 1/y = 1/12 (0.25đ); Lập PT 4/x + 9/y = 1/2 (0.5đ); Đặt ẩn phụ u = 1/x, v = 1/y giải hệ tìm u = 1/20, v = 1/30 (0.5đ); Tìm x = 20, y = 30, đối chiếu điều kiện và kết luận (0.75đ). b) CÁCH GIẢI KHÁC: Cách 1 - Ẩn phụ u = 1/x, v = 1/y (chuẩn). Cách 2 - Cộng đại số trực tiếp trên 1/x, 1/y không đặt tên biến phụ. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện x, y > 12 trừ 0.25đ; Không đối chiếu điều kiện trước khi kết luận trừ 0.125đ; Thiếu đơn vị giờ trừ 0.25đ cho cả bài; Thiếu kết luận riêng từng vòi trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "H là trung điểm AB",
+            "CB là tiếp tuyến của (O)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Xét tam giác OAB cân tại O có OH vuông góc AB => H là trung điểm AB (0.5đ); Chứng minh OC là trung trực AB => CA = CB (0.25đ); Chứng minh tam giác OAC = tam giác OBC (c.c.c) (0.25đ); Suy ra góc OBC = góc OAC = 90 độ => CB vuông góc OB tại B thuộc (O) => CB là tiếp tuyến (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Tam giác bằng nhau c.c.c (chuẩn). Cách 2 - Tam giác vuông OAC và OBC bằng nhau theo cạnh huyền - cạnh góc vuông (OA = OB = R, OC chung). Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu lý do B thuộc (O) khi kết luận tiếp tuyến trừ 0.125đ; Gọi sai tên góc hoặc thiếu ký hiệu vuông góc trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "O, A, C, B cùng thuộc đường tròn đường kính OC",
+            "OH * OC = R^2",
+            "BD song song OC"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Chứng minh 4 điểm O, A, C, B cùng thuộc đường tròn đường kính OC (0.5đ); Chứng minh tam giác OHA đồng dạng tam giác OAC (g.g) => OH*OC = OA^2 = R^2 (0.5đ); Chứng minh OH là đường trung bình tam giác ABD => OH // BD => BD // OC (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Đường trung bình tam giác ABD (chuẩn). Cách 2 - Chứng minh BD vuông góc AB (do góc ABD = 90 độ nội tiếp chắn nửa đường tròn), mà OC vuông góc AB => BD // OC. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Không nêu rõ vì sao O là trung điểm AD trừ 0.125đ; Viết sai thứ tự đỉnh tam giác đồng dạng trừ 0.125đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "x >= 5",
+          "2": "1 - sqrt(7)",
+          "3": "6",
+          "4": "x <= 6",
+          "5": "12/13",
+          "6": "7 cm",
+          "7": "6 cm",
+          "8": "0",
+          "9": "3*pi cm",
+          "10": "6*pi cm^2"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(4; 2)",
+            "x = 4; y = 2",
+            "x=4, y=2",
+            "4; 2",
+            "(4, 2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Nhân PT(2) với 2 được 4x - 2y = 12 (0.25đ); Cộng vế với PT(1) được 7x = 28 => x = 4 (0.5đ); Thay x = 4 vào PT(2) tìm được y = 2 (0.25đ); Kết luận nghiệm (x; y) = (4; 2) (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Cộng đại số (chuẩn). Cách 2 - Thế y = 2x - 6 vào PT(1) => 3x + 2(2x - 6) = 16 => x = 4, y = 2. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu kết luận trừ 0.125đ; Sai dấu khi cộng/trừ vế trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "3/(sqrt(x)-3)",
+            "\\dfrac{3}{\\sqrt{x}-3}",
+            "3/(can x - 3)",
+            "3 / (sqrt(x) - 3)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Quy đồng và rút gọn ngoặc đầu thành (x + 9)/(x - 9) (0.5đ); Nhân nghịch đảo với (3*sqrt(x) + 9)/(x + 9) được 3*(sqrt(x) + 3)/(x - 9) (0.5đ); Rút gọn được P = 3/(sqrt(x) - 3) (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Quy đồng và nhân nghịch đảo (chuẩn). Cách 2 - Phân tích x - 9 = (sqrt(x)-3)(sqrt(x)+3) để rút gọn nhanh. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Rút gọn chưa triệt để trừ 0.25đ; Sai dấu trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "15 giờ và 30 giờ",
+            "x = 15, y = 30",
+            "vòi I: 15h, vòi II: 30h",
+            "15; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Đặt ẩn x, y > 10 (0.25đ); Biểu diễn năng suất 1/x, 1/y (0.25đ); Lập PT 1/x + 1/y = 1/10 (0.25đ); Lập PT 3/x + 9/y = 1/2 (0.5đ); Giải hệ tìm 1/y = 1/30 => y = 30, 1/x = 1/15 => x = 15 (0.5đ); Đối chiếu và kết luận (0.75đ). b) CÁCH GIẢI KHÁC: Cách 1 - Đặt ẩn phụ u = 1/x, v = 1/y (chuẩn). Cách 2 - Biến đổi trực tiếp trên hệ phân thức. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện x, y > 10 trừ 0.25đ; Thiếu đơn vị giờ trừ 0.25đ cho cả bài; Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "I là trung điểm MN",
+            "EN là tiếp tuyến của (O)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Tam giác OMN cân tại O có OI vuông góc MN => I là trung điểm MN (0.5đ); OE là trung trực MN => EM = EN (0.25đ); Tam giác OME = tam giác ONE (c.c.c) (0.25đ); Suy ra góc ONE = 90 độ => EN là tiếp tuyến (O) (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Tam giác bằng nhau c.c.c (chuẩn). Cách 2 - Cạnh huyền - cạnh góc vuông trong hai tam giác vuông OME và ONE. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu lý do N thuộc (O) trừ 0.125đ; Sai ký hiệu góc trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "O, M, E, N cùng thuộc đường tròn đường kính OE",
+            "OI * OE = R^2",
+            "NK song song OE"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Chứng minh 4 điểm O, M, E, N cùng thuộc đường tròn đường kính OE (0.5đ); Tam giác OIM đồng dạng tam giác OME (g.g) => OI*OE = R^2 (0.5đ); OI là đường trung bình tam giác MNK => OI // NK => NK // OE (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Đường trung bình tam giác MNK (chuẩn). Cách 2 - Chứng minh NK vuông góc MN (góc nội tiếp chắn nửa đường tròn), kết hợp OE vuông góc MN => NK // OE. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu lý do O là trung điểm MK trừ 0.125đ; Sai thứ tự đỉnh tam giác đồng dạng trừ 0.125đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "x >= 4",
+          "2": "1 - sqrt(2)",
+          "3": "7",
+          "4": "x <= 7",
+          "5": "4/5",
+          "6": "8 cm",
+          "7": "10 cm",
+          "8": "2",
+          "9": "6*pi cm",
+          "10": "12*pi cm^2"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 1)",
+            "x = 3; y = 1",
+            "x=3, y=1",
+            "3; 1",
+            "(3, 1)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Nhân PT(1) với 3 được 12x + 3y = 39 (0.25đ); Cộng vế với PT(2) được 14x = 42 => x = 3 (0.5đ); Thay x = 3 tìm được y = 1 (0.25đ); Kết luận nghiệm (x; y) = (3; 1) (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Cộng đại số (chuẩn). Cách 2 - Thế y = 13 - 4x vào PT(2) => 2x - 3(13 - 4x) = 3 => x = 3, y = 1. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu kết luận trừ 0.125đ; Sai dấu biến đổi trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "2/(sqrt(x)-1)",
+            "\\dfrac{2}{\\sqrt{x}-1}",
+            "2/(can x - 1)",
+            "2 / (sqrt(x) - 1)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Quy đồng và rút gọn ngoặc đầu thành (x + 1)/(x - 1) (0.5đ); Nhân nghịch đảo với (2*sqrt(x) + 2)/(x + 1) được 2*(sqrt(x) + 1)/(x - 1) (0.5đ); Rút gọn được P = 2/(sqrt(x) - 1) (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Quy đồng và nhân nghịch đảo (chuẩn). Cách 2 - Phân tích x - 1 = (sqrt(x)-1)(sqrt(x)+1) để rút gọn nhanh. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Rút gọn chưa triệt để trừ 0.25đ; Sai dấu trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "12 giờ và 24 giờ",
+            "x = 12, y = 24",
+            "vòi I: 12h, vòi II: 24h",
+            "12; 24"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Đặt ẩn x, y > 8 (0.25đ); Biểu diễn năng suất 1/x, 1/y (0.25đ); Lập PT 1/x + 1/y = 1/8 (0.25đ); Lập PT 3/x + 6/y = 1/2 (0.5đ); Giải hệ tìm 1/y = 1/24 => y = 24, 1/x = 1/12 => x = 12 (0.5đ); Đối chiếu và kết luận (0.75đ). b) CÁCH GIẢI KHÁC: Cách 1 - Ẩn phụ u = 1/x, v = 1/y (chuẩn). Cách 2 - Cộng đại số trực tiếp trên hệ phân thức. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện x, y > 8 trừ 0.25đ; Thiếu đơn vị giờ trừ 0.25đ cho cả bài; Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "K là trung điểm CD",
+            "PD là tiếp tuyến của (O)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Tam giác OCD cân tại O có OK vuông góc CD => K là trung điểm CD (0.5đ); OP là trung trực CD => PC = PD (0.25đ); Tam giác OCP = tam giác ODP (c.c.c) (0.25đ); Suy ra góc ODP = 90 độ => PD là tiếp tuyến (O) (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Tam giác bằng nhau c.c.c (chuẩn). Cách 2 - Cạnh huyền - cạnh góc vuông trong hai tam giác vuông OCP và ODP. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu lý do D thuộc (O) trừ 0.125đ; Sai ký hiệu góc trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "O, C, P, D cùng thuộc đường tròn đường kính OP",
+            "OK * OP = R^2",
+            "DE song song OP"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Chứng minh 4 điểm O, C, P, D cùng thuộc đường tròn đường kính OP (0.5đ); Tam giác OKC đồng dạng tam giác OCP (g.g) => OK*OP = R^2 (0.5đ); OK là đường trung bình tam giác CDE => OK // DE => DE // OP (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Đường trung bình tam giác CDE (chuẩn). Cách 2 - Chứng minh DE vuông góc CD (góc nội tiếp chắn nửa đường tròn), kết hợp OP vuông góc CD => DE // OP. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu lý do O là trung điểm CE trừ 0.125đ; Sai thứ tự đỉnh tam giác đồng dạng trừ 0.125đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "x >= 2",
+          "2": "1 - sqrt(3)",
+          "3": "8",
+          "4": "x <= 4",
+          "5": "15/17",
+          "6": "9 cm",
+          "7": "24 cm",
+          "8": "1",
+          "9": "3*pi cm",
+          "10": "8*pi cm^2"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 1.25,
+          "results": [
+            "(3; 2)",
+            "x = 3; y = 2",
+            "x=3, y=2",
+            "3; 2",
+            "(3, 2)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Nhân PT(2) với 3 được 3x + 9y = 27 (0.25đ); Trừ vế với PT(1) được 11y = 22 => y = 2 (0.5đ); Thay y = 2 tìm được x = 3 (0.25đ); Kết luận nghiệm (x; y) = (3; 2) (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Cộng/trừ đại số (chuẩn). Cách 2 - Thế x = 9 - 3y vào PT(1) => 3(9 - 3y) - 2y = 5 => y = 2, x = 3. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu kết luận trừ 0.125đ; Sai dấu biến đổi trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 1.25,
+          "results": [
+            "4/(sqrt(x)-4)",
+            "\\dfrac{4}{\\sqrt{x}-4}",
+            "4/(can x - 4)",
+            "4 / (sqrt(x) - 4)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Quy đồng và rút gọn ngoặc đầu thành (x + 16)/(x - 16) (0.5đ); Nhân nghịch đảo với (4*sqrt(x) + 16)/(x + 16) được 4*(sqrt(x) + 4)/(x - 16) (0.5đ); Rút gọn được P = 4/(sqrt(x) - 4) (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Quy đồng và nhân nghịch đảo (chuẩn). Cách 2 - Phân tích x - 16 = (sqrt(x)-4)(sqrt(x)+4) để rút gọn nhanh. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Rút gọn chưa triệt để trừ 0.25đ; Sai dấu trừ 0.25đ."
+        },
+        "câu_12": {
+          "max_score": 2.5,
+          "results": [
+            "10 giờ và 15 giờ",
+            "x = 10, y = 15",
+            "vòi I: 10h, vòi II: 15h",
+            "10; 15"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Đặt ẩn x, y > 6 (0.25đ); Biểu diễn năng suất 1/x, 1/y (0.25đ); Lập PT 1/x + 1/y = 1/6 (0.25đ); Lập PT 2/x + 6/y = 3/5 (0.5đ); Giải hệ tìm 4/y = 4/15 => y = 15, x = 10 (0.5đ); Đối chiếu và kết luận (0.75đ). b) CÁCH GIẢI KHÁC: Cách 1 - Ẩn phụ u = 1/x, v = 1/y (chuẩn). Cách 2 - Cộng đại số trực tiếp trên hệ phân thức. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện x, y > 6 trừ 0.25đ; Thiếu đơn vị giờ trừ 0.25đ cho cả bài; Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.25,
+          "results": [
+            "M là trung điểm EF",
+            "KF là tiếp tuyến của (O)"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Tam giác OEF cân tại O có OM vuông góc EF => M là trung điểm EF (0.5đ); OK là trung trực EF => KE = KF (0.25đ); Tam giác OEK = tam giác OFK (c.c.c) (0.25đ); Suy ra góc OFK = 90 độ => KF là tiếp tuyến (O) (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Tam giác bằng nhau c.c.c (chuẩn). Cách 2 - Cạnh huyền - cạnh góc vuông trong hai tam giác vuông OEK và OFK. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu lý do F thuộc (O) trừ 0.125đ; Sai ký hiệu góc trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.25,
+          "results": [
+            "O, E, K, F cùng thuộc đường tròn đường kính OK",
+            "OM * OK = R^2",
+            "FN song song OK"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Chứng minh 4 điểm O, E, K, F cùng thuộc đường tròn đường kính OK (0.5đ); Tam giác OME đồng dạng tam giác OEK (g.g) => OM*OK = R^2 (0.5đ); OM là đường trung bình tam giác EFN => OM // FN => FN // OK (0.25đ). b) CÁCH GIẢI KHÁC: Cách 1 - Đường trung bình tam giác EFN (chuẩn). Cách 2 - Chứng minh FN vuông góc EF (góc nội tiếp chắn nửa đường tròn), kết hợp OK vuông góc EF => FN // OK. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu lý do O là trung điểm EN trừ 0.125đ; Sai thứ tự đỉnh tam giác đồng dạng trừ 0.125đ."
+        }
+      }
+    }
+  }
+}

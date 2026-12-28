@@ -1,0 +1,683 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "Kiểm tra định kỳ",
+    "period": "Tuần 16 - Buổi 01",
+    "template_file": "Phieu_Kiem_Tra_Tuan_16_Buoi_01.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.89,
+        "x1": 20.86,
+        "y1": 5.51
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.65,
+        "x1": 20.86,
+        "y1": 6.27
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 6.42,
+        "x1": 20.86,
+        "y1": 7.04
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 7.18,
+        "x1": 20.86,
+        "y1": 7.8
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 7.94,
+        "x1": 20.86,
+        "y1": 8.56
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 8.7,
+        "x1": 20.86,
+        "y1": 9.32
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 9.47,
+        "x1": 20.86,
+        "y1": 10.09
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 10.23,
+        "x1": 20.86,
+        "y1": 10.85
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 10.99,
+        "x1": 20.86,
+        "y1": 11.61
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 11.76,
+        "x1": 20.86,
+        "y1": 12.38
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "-12",
+          "2": "-4",
+          "3": "-6",
+          "4": "12",
+          "5": "25",
+          "6": "2",
+          "7": "9",
+          "8": "70°",
+          "9": "65°",
+          "10": "55°"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -10",
+            "-10",
+            "x=-10"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Đặt ĐKXĐ x != 0 (0.125đ); Nhân chéo -7x = 70 (0.125đ); Tìm được x = -10 và kết luận (0.25đ). b) CÁCH GIẢI KHÁC: Dùng tính chất tỉ lệ thức x = 14*5/(-7) = -10. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu ĐKXĐ trừ 0.125đ; không đối chiếu điều kiện trừ 0.125đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {9; -3}",
+            "x = 9; x = -3",
+            "9; -3",
+            "-3; 9",
+            "x=9 hoặc x=-3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: ĐKXĐ x != 3 (0.125đ); Biến đổi (x-3)^2 = 36 (0.125đ); Tìm x - 3 = 6 hoặc x - 3 = -6 suy ra x = 9 hoặc x = -3 (0.25đ). b) CÁCH GIẢI KHÁC: Đặt t = x - 3. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu ĐKXĐ trừ 0.125đ; sót nghiệm (chỉ ra x = 9) trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 14",
+            "14",
+            "x=14"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Nhân chéo 2(2x-1) = 3(x+4) (0.25đ); Thu gọn 4x - 2 = 3x + 12 => x = 14 (0.25đ). b) CÁCH GIẢI KHÁC: Quy đồng mẫu chung 6 rồi khử mẫu. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Sai dấu khi phá ngoặc trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Nhóm (5/12 + 7/12) + (-3/8 - 5/8) (0.25đ); Tính 1 - 1 = 0 (0.25đ). b) CÁCH GIẢI KHÁC: Quy đồng mẫu chung 24 rồi tính trực tiếp. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Tính đúng kết quả 0 nhưng không hợp lý trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Đặt (-4/9)*(5/11 + 6/11) + 13/9 (0.25đ); Tính -4/9 + 13/9 = 9/9 = 1 (0.25đ). b) CÁCH GIẢI KHÁC: Tính từng tích rồi cộng. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Không áp dụng tính chất phân phối trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Tính căn 0.25 = 0.5, |-1/2| = 1/2, (-1/2)^2 = 1/4 (0.25đ); Thay vào tính 3*0.5 - 0.5 + 3 = 4 (0.25đ). b) CÁCH GIẢI KHÁC: Đổi sang phân số toàn bộ rồi tính. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Nhầm dấu bình phương số âm trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 24; y = 30",
+            "(24; 30)",
+            "x=24, y=30",
+            "24; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Lập x/4 = y/5 (0.125đ); Áp dụng tính chất dãy tỉ số bằng nhau (y-x)/(5-4) = 6 (0.125đ); Tìm x = 24, y = 30 (0.25đ). b) CÁCH GIẢI KHÁC: Đặt k hoặc phương pháp thế. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Đảo ngược tỉ số trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 9; y = 15",
+            "(9; 15)",
+            "x=9, y=15",
+            "9; 15"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Biến đổi 2x/6 = y/5 (0.125đ); Áp dụng tính chất (2x+y)/(6+5) = 33/11 = 3 (0.125đ); Tìm x = 9, y = 15 (0.25đ). b) CÁCH GIẢI KHÁC: Đặt x = 3k, y = 5k thay vào 2x + y = 33. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Quên nhân hệ số 2 ở mẫu trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 16; y = 24; z = 30",
+            "(16; 24; 30)",
+            "16; 24; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Quy đồng nối dãy x/8 = y/12 = z/15 (0.25đ); Tính (x+y+z)/35 = 70/35 = 2 => x = 16, y = 24, z = 30 (0.25đ). b) CÁCH GIẢI KHÁC: Biểu diễn x, z theo y. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Nối dãy sai trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12; y = 9; z = 6",
+            "(12; 9; 6)",
+            "12; 9; 6"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Chia cho BCNN(3,4,6)=12 được x/4 = y/3 = z/2 (0.25đ); Tính 27/9 = 3 => x = 12, y = 9, z = 6 (0.25đ). b) CÁCH GIẢI KHÁC: Đặt 3x = 4y = 6z = k. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Đưa về dãy tỉ số sai trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "18; 12; 9",
+            "x = 18; y = 12; z = 9",
+            "18 máy, 12 máy, 9 máy"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Gọi số máy x, y, z (N*) (0.25đ); Lập 4x = 6y = 8z => x/6 = y/4 = z/3 (0.25đ); Tính 39/13 = 3 (0.25đ); Tìm x = 18, y = 12, z = 9 máy (0.25đ). b) CÁCH GIẢI KHÁC: Lập tỉ lệ nghịch trực tiếp 1/4 : 1/6 : 1/8 = 6 : 4 : 3. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện N* trừ 0.125đ; thiếu đơn vị trừ 0.25đ cho cả bài."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "50%",
+            "50"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Lập tỉ số phần trăm (18 - 12)/12 * 100% (0.5đ); Tính ra 50% và kết luận (0.5đ). b) CÁCH GIẢI KHÁC: Tính độ chênh lệch 6 máy rồi chia cho 12. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Chia nhầm cho 18 trừ 0.5đ; thiếu ký hiệu % trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "VT = VP (đpcm)",
+            "đpcm"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Đặt a/b = c/d = k => a = bk, c = dk (0.25đ); Tính VT = VP = b^2/d^2 và kết luận (0.25đ). b) CÁCH GIẢI KHÁC: Dùng tính chất dãy tỉ số bằng nhau và tích trung tỉ bằng tích ngoại tỉ. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện k != 0 trừ 0.125đ; thiếu kết luận trừ 0.125đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "-20",
+          "2": "-6",
+          "3": "-15",
+          "4": "20",
+          "5": "20",
+          "6": "2",
+          "7": "8",
+          "8": "50°",
+          "9": "50°",
+          "10": "48°"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -8",
+            "-8",
+            "x=-8"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: ĐKXĐ x != 0 (0.125đ); Nhân chéo -9x = 72 (0.125đ); Tìm x = -8 và kết luận (0.25đ). b) CÁCH GIẢI KHÁC: Dùng tỉ lệ thức trực tiếp. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu ĐKXĐ trừ 0.125đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {4; -8}",
+            "x = 4; x = -8",
+            "4; -8",
+            "-8; 4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: ĐKXĐ x != -2 (0.125đ); (x+2)^2 = 36 (0.125đ); Tìm x = 4 hoặc x = -8 (0.25đ). b) CÁCH GIẢI KHÁC: Đặt ẩn phụ t = x + 2. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Sót nghiệm trừ 0.25đ; thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 18",
+            "18",
+            "x=18"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Nhân chéo 3(3x-2) = 4(2x+3) (0.25đ); Thu gọn 9x - 6 = 8x + 12 => x = 18 (0.25đ). b) CÁCH GIẢI KHÁC: Quy đồng mẫu 12. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Sai dấu khi chuyển vế trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Nhóm (4/15 + 11/15) + (-5/9 - 4/9) (0.25đ); Tính 1 - 1 = 0 (0.25đ). b) CÁCH GIẢI KHÁC: Quy đồng mẫu chung 45. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Không tính hợp lý trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Đặt (-5/8)*(3/13 + 10/13) + 21/8 (0.25đ); Tính -5/8 + 21/8 = 16/8 = 2 (0.25đ). b) CÁCH GIẢI KHÁC: Tính từng tích rồi cộng. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Sai phép cộng phân số cùng mẫu trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Tính căn 0.09 = 0.3, |-1/5| = 1/5, (-1/3)^2 = 1/9 (0.25đ); Tính 4*0.3 - 0.2 + 2 = 3 (0.25đ). b) CÁCH GIẢI KHÁC: Đổi toàn bộ sang phân số. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Nhầm giá trị tuyệt đối trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 25; y = 30",
+            "(25; 30)",
+            "25; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Lập x/5 = y/6 (0.125đ); (y-x)/(6-5) = 5 (0.125đ); Tìm x = 25, y = 30 (0.25đ). b) CÁCH GIẢI KHÁC: Phương pháp thế. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12; y = 9",
+            "(12; 9)",
+            "12; 9"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Biến đổi 2x/8 = y/3 (0.125đ); (2x+y)/11 = 33/11 = 3 (0.125đ); Tìm x = 12, y = 9 (0.25đ). b) CÁCH GIẢI KHÁC: Đặt ẩn phụ k. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Quên nhân hệ số 2 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 9; y = 12; z = 18",
+            "(9; 12; 18)",
+            "9; 12; 18"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Quy đồng nối dãy x/3 = y/4 = z/6 (0.25đ); Tính 39/13 = 3 => x = 9, y = 12, z = 18 (0.25đ). b) CÁCH GIẢI KHÁC: Đặt biến theo y. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Nối dãy sai trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12; y = 8; z = 6",
+            "(12; 8; 6)",
+            "12; 8; 6"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Chia cho 12 được x/6 = y/4 = z/3 (0.25đ); Tính 26/13 = 2 => x = 12, y = 8, z = 6 (0.25đ). b) CÁCH GIẢI KHÁC: Đặt 2x = 3y = 4z = k. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "16; 12; 8",
+            "x = 16; y = 12; z = 8",
+            "16 máy, 12 máy, 8 máy"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Gọi số máy x, y, z (N*) (0.25đ); 3x = 4y = 6z => x/4 = y/3 = z/2 (0.25đ); 36/9 = 4 (0.25đ); x = 16, y = 12, z = 8 máy (0.25đ). b) CÁCH GIẢI KHÁC: Tỉ lệ nghịch 1/3 : 1/4 : 1/6. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu đơn vị trừ 0.25đ cho cả bài."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "50%",
+            "50"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: (12 - 8)/8 * 100% (0.5đ); Tính 50% và kết luận (0.5đ). b) CÁCH GIẢI KHÁC: Tính phần chênh lệch 4 máy so với đội III. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Chia nhầm cho 12 trừ 0.5đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "VT = VP (đpcm)",
+            "đpcm"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Đặt a/b = c/d = k => a = bk, c = dk (0.25đ); Biến đổi VT = VP = b^2/d^2 và kết luận (0.25đ). b) CÁCH GIẢI KHÁC: Dùng tính chất tỉ lệ thức. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện k khác 0, +-1 trừ 0.125đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "-15",
+          "2": "-9",
+          "3": "-12",
+          "4": "28",
+          "5": "18",
+          "6": "2",
+          "7": "10",
+          "8": "40°",
+          "9": "105°",
+          "10": "62°"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -12",
+            "-12",
+            "x=-12"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: ĐKXĐ x != 0 (0.125đ); -5x = 60 (0.125đ); x = -12 và kết luận (0.25đ). b) CÁCH GIẢI KHÁC: Nhân chéo trực tiếp. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {10; -2}",
+            "x = 10; x = -2",
+            "10; -2",
+            "-2; 10"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: ĐKXĐ x != 4 (0.125đ); (x-4)^2 = 36 (0.125đ); x = 10 hoặc x = -2 (0.25đ). b) CÁCH GIẢI KHÁC: Đặt ẩn phụ. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Sót nghiệm trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 27",
+            "27",
+            "x=27"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: 3(2x+1) = 5(x+6) (0.25đ); 6x + 3 = 5x + 30 => x = 27 (0.25đ). b) CÁCH GIẢI KHÁC: Quy đồng mẫu 15. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Sai dấu trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: (7/16 + 9/16) + (-3/10 - 7/10) = 1 - 1 = 0 (0.5đ). b) CÁCH GIẢI KHÁC: Quy đồng mẫu 80. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Không tính hợp lý trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "2"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: (-3/7)*(4/15 + 11/15) + 17/7 = -3/7 + 17/7 = 2 (0.5đ). b) CÁCH GIẢI KHÁC: Tính từng tích rồi cộng. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Sai phép cộng trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "5"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: 5*0.4 - 1 + 1/4*16 = 2 - 1 + 4 = 5 (0.5đ). b) CÁCH GIẢI KHÁC: Đổi phân số. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Nhầm căn 0.16 trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20; y = 28",
+            "(20; 28)",
+            "20; 28"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: x/5 = y/7 => (y-x)/2 = 8/2 = 4 => x = 20, y = 28 (0.5đ). b) CÁCH GIẢI KHÁC: Phương pháp thế. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 6; y = 15",
+            "(6; 15)",
+            "6; 15"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: 3x/6 = y/5 => (3x+y)/11 = 33/11 = 3 => x = 6, y = 15 (0.5đ). b) CÁCH GIẢI KHÁC: Đặt k. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Quên nhân 3 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12; y = 30; z = 20",
+            "(12; 30; 20)",
+            "12; 30; 20"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: x/6 = y/15 = z/10 => 62/31 = 2 => x = 12, y = 30, z = 20 (0.5đ). b) CÁCH GIẢI KHÁC: Biểu diễn theo y. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Nối dãy sai trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20; y = 8; z = 4",
+            "(20; 8; 4)",
+            "20; 8; 4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: x/5 = y/2 = z/1 => 32/8 = 4 => x = 20, y = 8, z = 4 (0.5đ). b) CÁCH GIẢI KHÁC: Đặt 2x = 5y = 10z = k. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "15; 10; 5",
+            "x = 15; y = 10; z = 5",
+            "15 máy, 10 máy, 5 máy"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Gọi x, y, z (N*) (0.25đ); 2x = 3y = 6z => x/3 = y/2 = z/1 (0.25đ); 30/6 = 5 (0.25đ); x = 15, y = 10, z = 5 máy (0.25đ). b) CÁCH GIẢI KHÁC: Tỉ lệ nghịch 1/2 : 1/3 : 1/6. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu đơn vị trừ 0.25đ cho cả bài."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "50%",
+            "50"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: (15 - 10)/10 * 100% = 50% và kết luận (1.0đ). b) CÁCH GIẢI KHÁC: Tính chênh lệch 5 máy chia cho 10. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Chia nhầm cho 15 trừ 0.5đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "VT = VP (đpcm)",
+            "đpcm"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Đặt a/b = c/d = k => a = bk, c = dk (0.25đ); VT = VP = k^2 và kết luận (0.25đ). b) CÁCH GIẢI KHÁC: Dùng tính chất tỉ lệ thức. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện k != 0 trừ 0.125đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "-18",
+          "2": "-5",
+          "3": "-9",
+          "4": "28",
+          "5": "25",
+          "6": "2",
+          "7": "10",
+          "8": "60°",
+          "9": "100°",
+          "10": "37°"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -15",
+            "-15",
+            "x=-15"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: ĐKXĐ x != 0 (0.125đ); -8x = 120 (0.125đ); x = -15 và kết luận (0.25đ). b) CÁCH GIẢI KHÁC: Nhân chéo trực tiếp. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {9; -11}",
+            "x = 9; x = -11",
+            "9; -11",
+            "-11; 9"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: ĐKXĐ x != -1 (0.125đ); (x+1)^2 = 100 (0.125đ); x = 9 hoặc x = -11 (0.25đ). b) CÁCH GIẢI KHÁC: Đặt ẩn phụ. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Sót nghiệm trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 8",
+            "8",
+            "x=8"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: 4(3x+1) = 5(2x+4) (0.25đ); 12x + 4 = 10x + 20 => x = 8 (0.25đ). b) CÁCH GIẢI KHÁC: Quy đồng mẫu 20. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Sai dấu trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "0"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: (5/18 + 13/18) + (-4/7 - 3/7) = 1 - 1 = 0 (0.5đ). b) CÁCH GIẢI KHÁC: Quy đồng mẫu 126. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Không tính hợp lý trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: (-7/11)*(5/12 + 7/12) + 18/11 = -7/11 + 18/11 = 1 (0.5đ). b) CÁCH GIẢI KHÁC: Tính từng tích rồi cộng. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Sai phép cộng trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "3"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: 2*0.8 - 0.6 + 1/16*32 = 1.6 - 0.6 + 2 = 3 (0.5đ). b) CÁCH GIẢI KHÁC: Đổi phân số. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Nhầm căn 0.64 trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 15; y = 24",
+            "(15; 24)",
+            "15; 24"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: x/5 = y/8 => (y-x)/3 = 9/3 = 3 => x = 15, y = 24 (0.5đ). b) CÁCH GIẢI KHÁC: Phương pháp thế. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 15; y = 12",
+            "(15; 12)",
+            "15; 12"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: 2x/10 = y/4 => (2x+y)/14 = 42/14 = 3 => x = 15, y = 12 (0.5đ). b) CÁCH GIẢI KHÁC: Đặt k. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Quên nhân 2 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 16; y = 12; z = 30",
+            "(16; 12; 30)",
+            "16; 12; 30"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: x/8 = y/6 = z/15 => 58/29 = 2 => x = 16, y = 12, z = 30 (0.5đ). b) CÁCH GIẢI KHÁC: Biểu diễn theo y. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Nối dãy sai trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20; y = 12; z = 4",
+            "(20; 12; 4)",
+            "20; 12; 4"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: x/5 = y/3 = z/1 => 36/9 = 4 => x = 20, y = 12, z = 4 (0.5đ). b) CÁCH GIẢI KHÁC: Đặt 3x = 5y = 15z = k. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "20; 16; 8",
+            "x = 20; y = 16; z = 8",
+            "20 máy, 16 máy, 8 máy"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Gọi x, y, z (N*) (0.25đ); 4x = 5y = 10z => x/5 = y/4 = z/2 (0.25đ); 44/11 = 4 (0.25đ); x = 20, y = 16, z = 8 máy (0.25đ). b) CÁCH GIẢI KHÁC: Tỉ lệ nghịch 1/4 : 1/5 : 1/10. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu đơn vị trừ 0.25đ cho cả bài."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "25%",
+            "25"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: (20 - 16)/16 * 100% = 25% và kết luận (1.0đ). b) CÁCH GIẢI KHÁC: Tính chênh lệch 4 máy chia cho 16. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Chia nhầm cho 20 trừ 0.5đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "VT = VP (đpcm)",
+            "đpcm"
+          ],
+          "description": "a) PHÂN RÃ BIỂU ĐIỂM: Đặt a/b = c/d = k => a = bk, c = dk (0.25đ); VT = VP = k^2 và kết luận (0.25đ). b) CÁCH GIẢI KHÁC: Dùng tính chất tỉ lệ thức. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm của bước/ý tương ứng. c) LƯU Ý TRỪ ĐIỂM: Thiếu điều kiện k != 0, b != +-d trừ 0.125đ."
+        }
+      }
+    }
+  }
+}

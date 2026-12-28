@@ -1150,6 +1150,163 @@ def register_drive_folder(
     }
 
 
+def rewrite_bang_diem_links_to_drive(bang_diem_md: str, local_dest: str) -> bool:
+    """Cập nhật link file:/// trong BANG_DIEM.md trỏ sang thư mục trên G:\\My Drive\\DIEM THI\\... sau khi dọn bản cục bộ."""
+    if not bang_diem_md or not os.path.exists(bang_diem_md) or not local_dest or not os.path.isdir(local_dest):
+        return False
+    try:
+        with open(bang_diem_md, "r", encoding="utf-8") as f:
+            txt = f.read()
+        abs_dest = os.path.abspath(local_dest)
+        dest_uri_base = "file:///" + abs_dest.replace("\\", "/").replace(" ", "%20")
+
+        # Cập nhật dòng Thư mục PDF bài chấm / Thư mục PDF đã dập điểm
+        txt = re.sub(
+            r"(- \*\*Thư mục PDF (?:bài chấm|đã dập điểm):\*\* )`[^`]+`",
+            lambda m: f"{m.group(1)}`{abs_dest}`",
+            txt
+        )
+
+        # Cập nhật từng link [TEN_FILE.pdf](file:///...) nếu file tồn tại trong local_dest
+        def _repl_link(m):
+            fname = m.group(1)
+            if os.path.isfile(os.path.join(abs_dest, fname)):
+                return f"[{fname}]({dest_uri_base}/{fname.replace(' ', '%20')})"
+            return m.group(0)
+
+        txt = re.sub(r"\[([^\]]+\.pdf)\]\(file:///[^)]+\)", _repl_link, txt, flags=re.IGNORECASE)
+        with open(bang_diem_md, "w", encoding="utf-8") as f:
+            f.write(txt)
+        return True
+    except Exception:
+        return False
+
+
+def _is_protected_path(path: str) -> bool:
+    """Chặn tuyệt đối việc xóa nhầm thư mục/file quan trọng (de_goc, danh_sach CSV, BANG_DIEM, cache JSON)."""
+    norm = os.path.abspath(path).replace("\\", "/").lower()
+    if "/de_goc/" in norm or norm.endswith("/de_goc"):
+        return True
+    base = os.path.basename(norm)
+    if base.endswith((".csv", ".md", ".json", ".xlsx")):
+        return True
+    return False
+
+
+def cleanup_local_after_drive_sync(
+    d_res: dict,
+    pdf_dir: str = None,
+    tex_dir: str = None,
+    bg_temp_dir: str = None,
+    scan_pdf: str = None,
+    extra_files: list = None,
+    extra_dirs: list = None,
+    delete_scan: bool = True,
+    bang_diem_md: str = None
+) -> dict:
+    """
+    Tự động dọn dẹp các file nặng cục bộ (PDF bài chấm, file .tex tạm, ảnh nền tạm, file scan gốc)
+    SAU KHI xác minh 100% file PDF đã được copy nguyên vẹn sang Google Drive cục bộ (G:\\My Drive\\DIEM THI\\...).
+    Giữ lại toàn bộ dữ liệu nhẹ quan trọng: BANG_DIEM.md, gemini_cache_*.json, de_goc/, danh_sach_*.csv.
+    """
+    if not d_res or not isinstance(d_res, dict):
+        return {"cleaned": False, "reason": "Không có kết quả đồng bộ Google Drive"}
+    local_dest = d_res.get("local_dest")
+    if not local_dest or not os.path.isdir(local_dest):
+        return {"cleaned": False, "reason": "Thư mục đích trên Google Drive không tồn tại"}
+    if int(d_res.get("copied_pdfs", 0) or 0) <= 0:
+        return {"cleaned": False, "reason": "Chưa copy được file PDF nào sang Google Drive"}
+
+    # Cổng an toàn bắt buộc: đối chiếu 100% file PDF nguồn đã tồn tại nguyên vẹn trên Drive
+    if pdf_dir and os.path.isdir(pdf_dir):
+        src_pdfs = [f for f in os.listdir(pdf_dir) if f.lower().endswith(".pdf")]
+        if not src_pdfs:
+            return {"cleaned": False, "reason": "Thư mục pdf_dir trống"}
+        for fn in src_pdfs:
+            src_f = os.path.join(pdf_dir, fn)
+            dst_f = os.path.join(local_dest, fn)
+            if not os.path.isfile(dst_f):
+                return {"cleaned": False, "reason": f"Thiếu file trên Drive: {fn}"}
+            src_sz = os.path.getsize(src_f)
+            dst_sz = os.path.getsize(dst_f)
+            if dst_sz <= 0 or dst_sz != src_sz:
+                return {"cleaned": False, "reason": f"Kích thước không khớp trên Drive: {fn}"}
+
+    # Cập nhật link BANG_DIEM.md trỏ sang Drive trước khi xóa bản cục bộ
+    if bang_diem_md and os.path.exists(bang_diem_md):
+        rewrite_bang_diem_links_to_drive(bang_diem_md, local_dest)
+
+    removed_files = 0
+    freed_bytes = 0
+    removed_scan = False
+
+    def _safe_remove_file(fpath: str):
+        nonlocal removed_files, freed_bytes
+        if not fpath or not os.path.isfile(fpath) or _is_protected_path(fpath):
+            return False
+        try:
+            sz = os.path.getsize(fpath)
+            os.remove(fpath)
+            removed_files += 1
+            freed_bytes += sz
+            return True
+        except Exception:
+            return False
+
+    def _safe_remove_dir_contents(dpath: str, remove_empty_dir: bool = True):
+        if not dpath or not os.path.isdir(dpath) or _is_protected_path(dpath):
+            return
+        for dp, _, fns in os.walk(dpath, topdown=False):
+            for fn in fns:
+                _safe_remove_file(os.path.join(dp, fn))
+            if remove_empty_dir:
+                try:
+                    if not os.listdir(dp):
+                        os.rmdir(dp)
+                except Exception:
+                    pass
+
+    # 1. Xóa toàn bộ PDF bài chấm cục bộ (đã kiểm chứng trên Drive)
+    if pdf_dir and os.path.isdir(pdf_dir):
+        _safe_remove_dir_contents(pdf_dir, remove_empty_dir=True)
+        # Nếu thư mục cha hoc_sinh đã trống sau khi dọn pdf + tex thì gỡ luôn sau bước 2
+
+    # 2. Xóa thư mục TeX trung gian & ảnh nền tạm
+    if tex_dir and os.path.isdir(tex_dir):
+        _safe_remove_dir_contents(tex_dir, remove_empty_dir=True)
+    if bg_temp_dir and os.path.isdir(bg_temp_dir):
+        _safe_remove_dir_contents(bg_temp_dir, remove_empty_dir=True)
+
+    # Dọn thư mục cha hoc_sinh nếu đã rỗng
+    if pdf_dir:
+        parent_hs = os.path.dirname(os.path.abspath(pdf_dir))
+        if os.path.basename(parent_hs) == "hoc_sinh" and os.path.isdir(parent_hs):
+            try:
+                if not os.listdir(parent_hs):
+                    os.rmdir(parent_hs)
+            except Exception:
+                pass
+
+    # 3. Xóa file scan PDF gốc (nếu được bật và không nằm trong de_goc)
+    if delete_scan and scan_pdf and os.path.isfile(scan_pdf):
+        if _safe_remove_file(scan_pdf):
+            removed_scan = True
+
+    # 4. Xóa các file / thư mục phụ trợ nếu được chỉ định
+    for ef in (extra_files or []):
+        _safe_remove_file(ef)
+    for ed in (extra_dirs or []):
+        _safe_remove_dir_contents(ed, remove_empty_dir=False)
+
+    return {
+        "cleaned": True,
+        "removed_files": removed_files,
+        "freed_mb": round(freed_bytes / (1024 * 1024), 2),
+        "removed_scan": removed_scan,
+        "local_dest": local_dest
+    }
+
+
 def format_drive_status_lines(d_res: dict) -> str:
     """Định dạng dòng báo cáo Drive chuẩn ở bước cuối của cham_thi_offline.py / cham_bai_le.py."""
     if not d_res:

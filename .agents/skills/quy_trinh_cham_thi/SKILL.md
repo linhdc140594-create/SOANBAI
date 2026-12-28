@@ -22,6 +22,7 @@ python cham_thi/cham_thi_offline.py --buoi "<path_buoi_thi>"
    - Script tự động copy song song sang 2 nhánh trên `G:\My Drive\DIEM THI\`:
      - **Nhánh Theo Tuần:** `G:\My Drive\DIEM THI\<Năm học>\<Tuần>\<Khối>\<Nhóm lớp_Buổi>\` (toàn bộ PDF + `00_BANG_DIEM.pdf` để gửi Zalo lớp).
      - **Nhánh Hồ sơ học sinh:** `G:\My Drive\DIEM THI\HO_SO_HOC_SINH\<Năm học>\<Khối>\<Lớp>\<Họ và tên>\<WWBB>_<HO_TEN>_<DIEM>.pdf` (VD: `1401_DUONG_HOANG_THIEN_9.5.pdf`, lưu xuyên suốt cả năm theo từng em).
+   - **Tự động dọn file nặng cục bộ sau khi lên Drive:** Ngay sau khi xác minh đủ 100% PDF trên `G:\My Drive\DIEM THI\...` (khớp dung lượng), hệ thống tự động xóa `hoc_sinh/pdf/`, `hoc_sinh/tex/`, `anh_bai_thi/`, `file_scan/*.pdf` (và file gốc trong `SCAN_GOP/DA_XU_LY/` khi mọi lớp đều chấm xong), tự cập nhật link trong `BANG_DIEM.md` sang ổ `G:\`. Luôn giữ lại `BANG_DIEM.md`, `gemini_cache_*.json`, `de_goc/`, `danh_sach_*.csv`. Dùng cờ `--keep-local` nếu cần giữ lại file cục bộ.
    - Nếu log cuối cùng in ra `[DRIVE_LINK_PENDING]` (thư mục tuần/lớp mới chưa có trong `cham_thi/configs/drive_index.json`), Agent **BẮT BUỘC** thực hiện ngay bằng lệnh `gdrive` trần:
      1. Tra Folder ID theo từng tầng còn thiếu bằng `gdrive readonly ls <parent_id> --json`.
      2. Bật quyền xem riêng trên đúng thư mục lớp cuối cùng: `gdrive mutate share <leaf_id> --type anyone --role reader --notify=false` (KHÔNG bật ở cấp Tuần hoặc Khối).

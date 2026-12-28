@@ -36,13 +36,14 @@ from src.gemini_grader import GeminiExamGrader
 from src.latex_overlay import LaTeXOverlayEngine
 
 class OfflineGradingPipeline:
-    def __init__(self, buoi_dir: str, dpi: int = 200, limit: int = None, workers: int = 4, scan_file: str = None, engine: str = "latex", thinking_budget: int = None, model_name: str = None, provider: str = None):
+    def __init__(self, buoi_dir: str, dpi: int = 200, limit: int = None, workers: int = 4, scan_file: str = None, engine: str = "latex", thinking_budget: int = None, model_name: str = None, provider: str = None, keep_local: bool = False):
         self.repo_root = os.path.dirname(os.path.abspath(__file__))
         self.scan_file = scan_file
         self.engine = engine.lower() if engine else "latex"
         self.thinking_budget = thinking_budget
         self.model_name = model_name
         self.provider = provider
+        self.keep_local = keep_local
         
         # Chuẩn hóa đường dẫn buoi_dir
         if not os.path.isabs(buoi_dir):
@@ -1089,11 +1090,13 @@ class OfflineGradingPipeline:
 
         # BƯỚC CUỐI BẮT BUỘC: Đồng bộ sang Google Drive (Năm học/Tuần/Khối/Nhóm lớp_Buổi) & xuất link chia sẻ
         drive_url_line = ""
+        cleanup_line = ""
+        display_pdf_dir = self.pdf_dir
         if "chua_ro_lop" in scan_name.lower():
             self.log(" [!] Bỏ qua đồng bộ Google Drive vì bài chưa xác định lớp (CHUA_RO_LOP).")
         else:
             try:
-                from src.drive_sync import sync_graded_folder_to_drive, format_drive_status_lines
+                from src.drive_sync import sync_graded_folder_to_drive, format_drive_status_lines, cleanup_local_after_drive_sync
                 d_res = sync_graded_folder_to_drive(
                     pdf_dir=self.pdf_dir,
                     bang_diem_md=bang_diem_path,
@@ -1104,6 +1107,21 @@ class OfflineGradingPipeline:
                     wait_sync_sec=0
                 )
                 drive_url_line = format_drive_status_lines(d_res)
+                if not getattr(self, "keep_local", False):
+                    c_res = cleanup_local_after_drive_sync(
+                        d_res=d_res,
+                        pdf_dir=self.pdf_dir,
+                        tex_dir=self.tex_dir,
+                        bg_temp_dir=os.path.join(self.ket_qua_dir, "anh_bai_thi"),
+                        scan_pdf=self.submission_pdf,
+                        delete_scan=True,
+                        bang_diem_md=bang_diem_path
+                    )
+                    if c_res.get("cleaned"):
+                        display_pdf_dir = d_res.get("local_dest") or self.pdf_dir
+                        cleanup_line = f" -> 🧹 Đã tự động dọn {c_res['removed_files']} file nặng cục bộ ({c_res['freed_mb']} MB) sau khi đồng bộ an toàn lên Google Drive.\n"
+                    else:
+                        cleanup_line = f" -> [!] Giữ lại file cục bộ do chưa xác minh dọn được: {c_res.get('reason', '')}\n"
             except Exception as de:
                 self.log(f" [!] Đồng bộ Google Drive chưa hoàn tất: {de}")
 
@@ -1111,7 +1129,7 @@ class OfflineGradingPipeline:
         avg_score = round(sum(scores) / len(scores), 2) if scores else 0.0
         max_score = max(scores) if scores else 0.0
         min_score = min(scores) if scores else 0.0
-        pdf_dir_url = "file:///" + os.path.abspath(self.pdf_dir).replace("\\", "/").replace(" ", "%20")
+        pdf_dir_url = "file:///" + os.path.abspath(display_pdf_dir).replace("\\", "/").replace(" ", "%20")
         bang_diem_url = "file:///" + os.path.abspath(bang_diem_path).replace("\\", "/").replace(" ", "%20")
 
         summary_brief = (
@@ -1122,6 +1140,7 @@ class OfflineGradingPipeline:
             f" -> 📁 Thư mục toàn bộ PDF bài chấm: {pdf_dir_url}\n"
             f" -> 📄 Chi tiết bảng điểm: {bang_diem_url}\n"
             f"{drive_url_line}"
+            f"{cleanup_line}"
             + ("=" * 70) + "\n"
         )
         self.log(summary_brief)
@@ -1130,7 +1149,7 @@ class OfflineGradingPipeline:
         """BƯỚC 4: Đồng bộ toàn bộ PDF bài chấm + 00_BANG_DIEM.pdf sang Google Drive và xuất link chia sẻ."""
         if not os.path.isdir(self.pdf_dir):
             raise FileNotFoundError(f"Chưa có thư mục PDF bài chấm để đồng bộ Drive: {self.pdf_dir}")
-        from src.drive_sync import sync_graded_folder_to_drive, format_drive_status_lines
+        from src.drive_sync import sync_graded_folder_to_drive, format_drive_status_lines, cleanup_local_after_drive_sync
         exam_info = self.config.get("exam_info", {}) if isinstance(self.config, dict) else {}
         scan_name = os.path.basename(self.submission_pdf) if self.submission_pdf else ""
         bang_diem_path = os.path.join(self.ket_qua_dir, "BANG_DIEM.md")
@@ -1143,9 +1162,22 @@ class OfflineGradingPipeline:
             share_anyone=True,
             wait_sync_sec=0
         )
+        cleanup_msg = ""
+        if not getattr(self, "keep_local", False):
+            c_res = cleanup_local_after_drive_sync(
+                d_res=d_res,
+                pdf_dir=self.pdf_dir,
+                tex_dir=self.tex_dir,
+                bg_temp_dir=os.path.join(self.ket_qua_dir, "anh_bai_thi"),
+                scan_pdf=self.submission_pdf,
+                delete_scan=True,
+                bang_diem_md=bang_diem_path if os.path.exists(bang_diem_path) else None
+            )
+            if c_res.get("cleaned"):
+                cleanup_msg = f"\n -> 🧹 Đã tự động dọn {c_res['removed_files']} file nặng cục bộ ({c_res['freed_mb']} MB) sau khi đồng bộ Drive."
         self.log("\n" + "=" * 70)
         self.log(" [BƯỚC 4: ĐỒNG BỘ GOOGLE DRIVE & XUẤT LINK CHIA SẺ]")
-        self.log(format_drive_status_lines(d_res).rstrip())
+        self.log(format_drive_status_lines(d_res).rstrip() + cleanup_msg)
         self.log("=" * 70)
         return d_res
 
@@ -1198,6 +1230,7 @@ def main():
     parser.add_argument("--full", action="store_true", help="Viết tắt cho --action full")
     parser.add_argument("--matrix", action="store_true", help="Viết tắt cho --action matrix (Bước 1)")
     parser.add_argument("--drive", action="store_true", help="Viết tắt cho --action drive (Bước 4 - Đồng bộ Drive & xuất link)")
+    parser.add_argument("--keep-local", action="store_true", help="Giữ lại các file PDF/TeX/file_scan cục bộ sau khi đồng bộ Google Drive (mặc định sẽ tự động xóa để tiết kiệm ổ cứng)")
     args = parser.parse_args()
 
     repo_root = os.path.dirname(os.path.abspath(__file__))
@@ -1262,7 +1295,8 @@ def main():
                 engine="pymupdf" if (args.pymupdf or args.engine == "pymupdf") else "latex",
                 thinking_budget=args.thinking_budget,
                 model_name=args.model,
-                provider=args.provider
+                provider=args.provider,
+                keep_local=args.keep_local
             )
             pipeline.load_exam_config()
             if action != "drive":

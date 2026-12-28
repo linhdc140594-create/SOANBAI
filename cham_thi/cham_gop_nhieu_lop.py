@@ -446,6 +446,7 @@ def main():
     parser.add_argument("--split-only", action="store_true", help="Chỉ tách file về đúng thư mục lớp, chưa chấm")
     parser.add_argument("--workers", type=int, default=4, help="Số luồng chấm AI song song")
     parser.add_argument("--no-archive", action="store_true", help="Không di chuyển file gốc sang SCAN_GOP/DA_XU_LY sau khi tách")
+    parser.add_argument("--keep-local", action="store_true", help="Giữ lại các file PDF cục bộ sau khi chấm & đồng bộ Google Drive (mặc định tự động xóa)")
     args = parser.parse_args()
 
     for _env_cand in (os.path.join(REPO_ROOT, ".env"), os.path.join(os.path.dirname(REPO_ROOT), ".env")):
@@ -475,6 +476,7 @@ def main():
         return
 
     all_splits = []
+    archived_pdfs = []
     archive_dir = os.path.join(REPO_ROOT, "QuanLyChamThi", "SCAN_GOP", "DA_XU_LY")
     os.makedirs(archive_dir, exist_ok=True)
 
@@ -487,6 +489,7 @@ def main():
                 stem, ext = os.path.splitext(os.path.basename(sp))
                 dst_arch = os.path.join(archive_dir, f"{stem}_{int(time.time())}{ext}")
             shutil.move(sp, dst_arch)
+            archived_pdfs.append(dst_arch)
             print(f"[*] Đã lưu trữ file scan gộp gốc vào: {os.path.relpath(dst_arch, REPO_ROOT)}", flush=True)
 
     if args.split_only:
@@ -494,13 +497,34 @@ def main():
         return
 
     print(f"\n[*] Pha 2: Bắt đầu chấm độc lập từng lớp ({len(all_splits)} lớp đã tách)...", flush=True)
+    all_ok = True
     for idx, item in enumerate(all_splits, 1):
         print(f"\n{'='*70}\n [LỚP {idx}/{len(all_splits)}] {item['group']} ({item['paper_count']} bài) -> {item['scan_pdf']}\n{'='*70}", flush=True)
         if "CHUA_RO_LOP" in item["group"] or "CHUA_PHAN_LOAI" in item["buoi_dir"]:
             print(" [!] Bỏ qua chấm tự động phần chưa rõ lớp — vui lòng kiểm tra file đã tách.", flush=True)
+            all_ok = False
             continue
         cmd = [sys.executable, os.path.join(REPO_ROOT, "cham_thi_offline.py"), "--scan", item["scan_pdf"], "--workers", str(args.workers)]
-        subprocess.run(cmd, cwd=REPO_ROOT)
+        if args.keep_local:
+            cmd.append("--keep-local")
+        proc = subprocess.run(cmd, cwd=REPO_ROOT)
+        if proc.returncode != 0:
+            all_ok = False
+
+    # Sau khi toàn bộ các lớp tách ra đã chấm & đồng bộ Google Drive thành công, dọn file scan gộp gốc trong DA_XU_LY (giữ lại *_manifest.json)
+    if all_ok and not args.keep_local and archived_pdfs:
+        freed = 0
+        removed = 0
+        for ap in archived_pdfs:
+            if os.path.isfile(ap):
+                try:
+                    freed += os.path.getsize(ap)
+                    os.remove(ap)
+                    removed += 1
+                except Exception:
+                    pass
+        if removed:
+            print(f"\n[*] 🧹 Đã tự động dọn {removed} file scan gộp gốc ({freed / (1024*1024):.2f} MB) trong SCAN_GOP/DA_XU_LY (giữ lại manifest.json).", flush=True)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,728 @@
+{
+  "exam_info": {
+    "subject": "Toán 7",
+    "topic": "Tỉ lệ thức, Dãy tỉ số bằng nhau & Tam giác cân",
+    "period": "Tuần 16 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_16_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.89,
+        "x1": 20.86,
+        "y1": 5.51
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.65,
+        "x1": 20.86,
+        "y1": 6.27
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 6.42,
+        "x1": 20.86,
+        "y1": 7.04
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 7.18,
+        "x1": 20.86,
+        "y1": 7.8
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 7.94,
+        "x1": 20.86,
+        "y1": 8.56
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 8.7,
+        "x1": 20.86,
+        "y1": 9.32
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 9.47,
+        "x1": 20.86,
+        "y1": 10.09
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 10.23,
+        "x1": 20.86,
+        "y1": 10.85
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 10.99,
+        "x1": 20.86,
+        "y1": 11.61
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 11.76,
+        "x1": 20.86,
+        "y1": 12.38
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": "8/5",
+          "2": "-6",
+          "3": "-15",
+          "4": "8",
+          "5": "15",
+          "6": "70°",
+          "7": "9 cm",
+          "8": "6 cm",
+          "9": "115°",
+          "10": "55°"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -15",
+            "-15",
+            "x=-15"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng tính chất tỉ lệ thức viết đúng x = (18 * (-5)) / 6 hoặc 6x = -90. Ý 2 (0.25đ): Tính đúng x = -15 và kết luận. CÁCH GIẢI KHÁC: Có thể rút gọn -5/6 rồi nhân hai vế với 18. Học sinh giải theo bất kỳ cách nào đúng đều được hưởng trọn số điểm. LƯU Ý TRỪ ĐIỂM: Tính sai dấu trừ 0.25đ; thiếu bước biến đổi trung gian nhưng đúng kết quả trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -15",
+            "-15",
+            "x=-15"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu đúng ĐKXĐ x ≠ 0 và biến đổi x = (24 * 5) / (-8) hoặc -8x = 120. Ý 2 (0.25đ): Tính đúng x = -15, thỏa mãn ĐK và kết luận. LƯU Ý TRỪ ĐIỂM: Thiếu ĐKXĐ x ≠ 0 trừ 0.125đ; tính sai dấu trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 9",
+            "9",
+            "x=9"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo đúng 4(x + 5) = 56 hoặc x + 5 = (8 * 7) / 4 = 14. Ý 2 (0.25đ): Giải đúng x = 14 - 5 = 9 và kết luận. LƯU Ý TRỪ ĐIỂM: Quên nhân phân phối 4 với 5 trừ 0.25đ; chuyển vế đổi dấu sai trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12",
+            "12",
+            "x=12"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Rút gọn 14/2 = 7 rồi suy ra 3x - 1 = 35 (hoặc nhân chéo 2(3x - 1) = 70). Ý 2 (0.25đ): Tìm đúng 3x = 36 suy ra x = 12 và kết luận. LƯU Ý TRỪ ĐIỂM: Chuyển vế không đổi dấu -1 thành +1 trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20",
+            "20",
+            "x=20"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo đúng 2(2x - 1) = 3(x + 6) tương đương 4x - 2 = 3x + 18. Ý 2 (0.25đ): Thu gọn đúng x = 20 và kết luận. LƯU Ý TRỪ ĐIỂM: Nhân phân phối sai dấu hoặc hệ số trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {9; -3}",
+            "x = 9; x = -3",
+            "x = 9 hoặc x = -3",
+            "9; -3",
+            "-3; 9"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu ĐKXĐ x ≠ 3 và nhân chéo đúng (x - 3)^2 = 36. Ý 2 (0.25đ): Chia 2 trường hợp x - 3 = 6 suy ra x = 9 và x - 3 = -6 suy ra x = -3, đối chiếu ĐK và kết luận. LƯU Ý TRỪ ĐIỂM: Thiếu nghiệm âm (chỉ ra x = 9) trừ 0.25đ; thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 24, y = 42",
+            "(24; 42)",
+            "x=24; y=42",
+            "24; 42"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập đúng tỉ lệ thức x/4 = y/7 và áp dụng DTSBN x/4 = y/7 = (y - x)/(7 - 4) = 18/3 = 6. Ý 2 (0.25đ): Tìm đúng x = 24, y = 42 và kết luận. CÁCH GIẢI KHÁC: Có thể đặt k hoặc rút y = 7x/4 thế vào y - x = 18. LƯU Ý TRỪ ĐIỂM: Lập ngược tỉ lệ x/7 = y/4 không cho điểm ý 1; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 30, y = 24",
+            "(30; 24)",
+            "x=30; y=24",
+            "30; 24"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng đúng tính chất DTSBN: x/5 = y/4 = 2x/10 = (2x - y)/(10 - 4) = 36/6 = 6. Ý 2 (0.25đ): Tìm đúng x = 30, y = 24 và kết luận. CÁCH GIẢI KHÁC: Đặt x/5 = y/4 = k rồi thế vào 2x - y = 36 tìm k = 6. LƯU Ý TRỪ ĐIỂM: Quên nhân mẫu số với 2 khi tạo 2x trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20, y = 30, z = 24",
+            "(20; 30; 24)",
+            "x=20; y=30; z=24",
+            "20; 30; 24"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng mẫu y thành x/10 = y/15 = z/12 và áp dụng DTSBN được (x + y + z)/(10 + 15 + 12) = 74/37 = 2. Ý 2 (0.25đ): Tính đúng x = 20, y = 30, z = 24 và kết luận. LƯU Ý TRỪ ĐIỂM: Quy đồng sai một trong các mẫu số trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 16, y = 12, z = 8",
+            "(16; 12; 8)",
+            "x=16; y=12; z=8",
+            "16; 12; 8"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chia cả 3 vế cho BCNN(3,4,6)=12 được x/4 = y/3 = z/2, áp dụng DTSBN được (x + y + z)/(4 + 3 + 2) = 36/9 = 4. Ý 2 (0.25đ): Tìm đúng x = 16, y = 12, z = 8 và kết luận. LƯU Ý TRỪ ĐIỂM: Chia sai mẫu số trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "ΔABM = ΔACM (c.c.c)",
+            "AM ⊥ BC",
+            "AM là tia phân giác góc BAC"
+          ],
+          "description": "PHÂN RÃ BIỂM: Ý 1 (0.5đ): Xét ΔABM và ΔACM có AB = AC (gt), MB = MC (gt), AM chung => ΔABM = ΔACM (c.c.c). Ý 2 (0.25đ): Suy ra góc AMB = góc AMC (tương ứng), mà góc AMB + góc AMC = 180° => mỗi góc bằng 90° => AM ⊥ BC. Ý 3 (0.25đ): Suy ra góc BAM = góc CAM (tương ứng) và tia AM nằm giữa AB, AC => AM là tia phân giác góc BAC. LƯU Ý TRỪ ĐIỂM: Thiếu giải thích kề bù 180° khi suy ra vuông góc trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "ΔMBE = ΔMCF (ch-gn)",
+            "ME = MF",
+            "EF // BC"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Chứng minh ΔMBE = ΔMCF (cạnh huyền - góc nhọn: góc E = góc F = 90°, MB = MC, góc B = góc C). Ý 2 (0.25đ): Suy ra ME = MF và BE = CF => AE = AB - BE = AC - CF = AF => ΔAEF cân tại A. Ý 3 (0.25đ): Suy ra góc AEF = (180° - góc A)/2 = góc B (vị trí đồng vị) => EF // BC. LƯU Ý TRỪ ĐIỂM: Không nêu vị trí đồng vị trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "(x; y; z) ∈ {(4; 6; 10), (-4; -6; -10)}",
+            "(4; 6; 10) và (-4; -6; -10)"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt x/2 = y/3 = z/5 = k => x = 2k, y = 3k, z = 5k. Thay vào x^2 + y^2 + z^2 = 152 => 38k^2 = 152 => k^2 = 4 => k = ±2. Ý 2 (0.25đ): Tính đúng hai bộ nghiệm (4; 6; 10) và (-4; -6; -10). CÁCH GIẢI KHÁC: Bình phương tỉ số x^2/4 = y^2/9 = z^2/25 = 4 nhưng phải nêu rõ x, y, z cùng dấu. LƯU Ý TRỪ ĐIỂM: Bỏ sót bộ nghiệm âm (-4; -6; -10) trừ 0.25đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": "7/3",
+          "2": "-10",
+          "3": "-12",
+          "4": "9",
+          "5": "24",
+          "6": "65°",
+          "7": "11 cm",
+          "8": "8 cm",
+          "9": "120°",
+          "10": "65°"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -12",
+            "-12",
+            "x=-12"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng tính chất tỉ lệ thức viết đúng x = (20 * (-3)) / 5 hoặc 5x = -60. Ý 2 (0.25đ): Tính đúng x = -12 và kết luận. LƯU Ý TRỪ ĐIỂM: Tính sai dấu trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -12",
+            "-12",
+            "x=-12"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu đúng ĐKXĐ x ≠ 0 và biến đổi x = (27 * 4) / (-9) hoặc -9x = 108. Ý 2 (0.25đ): Tính đúng x = -12, thỏa mãn ĐK và kết luận. LƯU Ý TRỪ ĐIỂM: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 14",
+            "14",
+            "x=14"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo đúng 3(x - 4) = 30 hoặc x - 4 = (6 * 5) / 3 = 10. Ý 2 (0.25đ): Giải đúng x = 10 + 4 = 14 và kết luận. LƯU Ý TRỪ ĐIỂM: Quên nhân phân phối 3 với -4 trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 6",
+            "6",
+            "x=6"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Rút gọn 9/3 = 3 suy ra 2x + 3 = 15 (hoặc 3(2x + 3) = 45). Ý 2 (0.25đ): Tính đúng 2x = 12 suy ra x = 6 và kết luận. LƯU Ý TRỪ ĐIỂM: Chuyển vế sai dấu trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 18",
+            "18",
+            "x=18"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo đúng 3(3x - 2) = 4(2x + 3) tương đương 9x - 6 = 8x + 12. Ý 2 (0.25đ): Thu gọn đúng x = 18 và kết luận. LƯU Ý TRỪ ĐIỂM: Nhân phân phối sai trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {4; -8}",
+            "x = 4; x = -8",
+            "x = 4 hoặc x = -8",
+            "4; -8",
+            "-8; 4"
+          ],
+          "description": "PHÂN RÃ BIỂM: Ý 1 (0.25đ): Nêu ĐKXĐ x ≠ -2 và nhân chéo đúng (x + 2)^2 = 36. Ý 2 (0.25đ): Giải 2 trường hợp x + 2 = 6 suy ra x = 4 và x + 2 = -6 suy ra x = -8, kết luận. LƯU Ý TRỪ ĐIỂM: Thiếu nghiệm âm trừ 0.25đ; thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 25, y = 40",
+            "(25; 40)",
+            "x=25; y=40",
+            "25; 40"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập đúng x/5 = y/8 và áp dụng DTSBN x/5 = y/8 = (y - x)/(8 - 5) = 15/3 = 5. Ý 2 (0.25đ): Tính đúng x = 25, y = 40 và kết luận. LƯU Ý TRỪ ĐIỂM: Lập ngược tỉ lệ trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 20, y = 15",
+            "(20; 15)",
+            "x=20; y=15",
+            "20; 15"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng đúng DTSBN: x/4 = y/3 = 2x/8 = (2x - y)/(8 - 3) = 25/5 = 5. Ý 2 (0.25đ): Tìm đúng x = 20, y = 15 và kết luận. LƯU Ý TRỪ ĐIỂM: Quên nhân mẫu số với 2 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 9, y = 12, z = 30",
+            "(9; 12; 30)",
+            "x=9; y=12; z=30",
+            "9; 12; 30"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng thành x/3 = y/4 = z/10, áp dụng DTSBN được (x + y + z)/(3 + 4 + 10) = 51/17 = 3. Ý 2 (0.25đ): Tính đúng x = 9, y = 12, z = 30 và kết luận. LƯU Ý TRỪ ĐIỂM: Quy đồng sai trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 18, y = 12, z = 9",
+            "(18; 12; 9)",
+            "x=18; y=12; z=9",
+            "18; 12; 9"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chia cả 3 vế cho BCNN(2,3,4)=12 được x/6 = y/4 = z/3, áp dụng DTSBN được 39/13 = 3. Ý 2 (0.25đ): Tính đúng x = 18, y = 12, z = 9 và kết luận. LƯU Ý TRỪ ĐIỂM: Chia sai mẫu số trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "ΔMNI = ΔMPI (c.c.c)",
+            "MI ⊥ NP",
+            "MI là tia phân giác góc NMP"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Xét ΔMNI và ΔMPI có MN = MP (gt), IN = IP (gt), MI chung => ΔMNI = ΔMPI (c.c.c). Ý 2 (0.25đ): Suy ra góc MIN = góc MIP = 90° (kề bù) => MI ⊥ NP. Ý 3 (0.25đ): Suy ra góc NMI = góc PMI => MI là tia phân giác góc NMP. LƯU Ý TRỪ ĐIỂM: Thiếu giải thích kề bù trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "ΔINH = ΔIPK (ch-gn)",
+            "IH = IK",
+            "HK // NP"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Chứng minh ΔINH = ΔIPK (ch-gn: góc H = góc K = 90°, IN = IP, góc N = góc P). Ý 2 (0.25đ): Suy ra IH = IK và NH = PK => MH = MK => ΔMHK cân tại M. Ý 3 (0.25đ): Suy ra góc MHK = (180° - góc M)/2 = góc N (đồng vị) => HK // NP. LƯU Ý TRỪ ĐIỂM: Không nêu vị trí đồng vị trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "(x; y; z) ∈ {(9; 12; 15), (-9; -12; -15)}",
+            "(9; 12; 15) và (-9; -12; -15)"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt x/3 = y/4 = z/5 = k => x = 3k, y = 4k, z = 5k. Thay vào 2x^2 + y^2 - z^2 = 81 => 9k^2 = 81 => k^2 = 9 => k = ±3. Ý 2 (0.25đ): Kết luận đủ 2 bộ nghiệm (9; 12; 15) và (-9; -12; -15). LƯU Ý TRỪ ĐIỂM: Thiếu nghiệm âm trừ 0.25đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": "9/4",
+          "2": "-12",
+          "3": "-16",
+          "4": "8",
+          "5": "10",
+          "6": "58°",
+          "7": "13 cm",
+          "8": "9 cm",
+          "9": "125°",
+          "10": "70°"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -12",
+            "-12",
+            "x=-12"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng tính chất tỉ lệ thức viết đúng x = (21 * (-4)) / 7 hoặc 7x = -84. Ý 2 (0.25đ): Tính đúng x = -12 và kết luận. LƯU Ý TRỪ ĐIỂM: Sai dấu trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -25",
+            "-25",
+            "x=-25"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu ĐKXĐ x ≠ 0 và biến đổi x = (30 * 5) / (-6) hoặc -6x = 150. Ý 2 (0.25đ): Tính đúng x = -25, thỏa mãn ĐK và kết luận. LƯU Ý TRỪ ĐIỂM: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 9",
+            "9",
+            "x=9"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo đúng 3(x + 3) = 36 hoặc x + 3 = (9 * 4) / 3 = 12. Ý 2 (0.25đ): Giải đúng x = 9 và kết luận. LƯU Ý TRỪ ĐIỂM: Quên nhân phân phối trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4",
+            "4",
+            "x=4"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Rút gọn 9/3 = 3 suy ra 4x - 1 = 15. Ý 2 (0.25đ): Giải đúng 4x = 16 suy ra x = 4 và kết luận. LƯU Ý TRỪ ĐIỂM: Chuyển vế sai dấu trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 22",
+            "22",
+            "x=22"
+          ],
+          "description": "PHÂN RÃ BIỂM: Ý 1 (0.25đ): Nhân chéo đúng 3(2x + 1) = 5(x + 5) tương đương 6x + 3 = 5x + 25. Ý 2 (0.25đ): Thu gọn đúng x = 22 và kết luận. LƯU Ý TRỪ ĐIỂM: Nhân phân phối sai trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {10; -2}",
+            "x = 10; x = -2",
+            "x = 10 hoặc x = -2",
+            "10; -2",
+            "-2; 10"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu ĐKXĐ x ≠ 4 và nhân chéo đúng (x - 4)^2 = 36. Ý 2 (0.25đ): Giải 2 trường hợp x - 4 = 6 suy ra x = 10 và x - 4 = -6 suy ra x = -2, kết luận. LƯU Ý TRỪ ĐIỂM: Thiếu nghiệm âm trừ 0.25đ; thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 25, y = 45",
+            "(25; 45)",
+            "x=25; y=45",
+            "25; 45"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập đúng x/5 = y/9 và áp dụng DTSBN x/5 = y/9 = (y - x)/(9 - 5) = 20/4 = 5. Ý 2 (0.25đ): Tìm đúng x = 25, y = 45 và kết luận. LƯU Ý TRỪ ĐIỂM: Lập ngược tỉ lệ trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 24, y = 20",
+            "(24; 20)",
+            "x=24; y=20",
+            "24; 20"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng đúng DTSBN: x/6 = y/5 = 2x/12 = (2x - y)/(12 - 5) = 28/7 = 4. Ý 2 (0.25đ): Tìm đúng x = 24, y = 20 và kết luận. LƯU Ý TRỪ ĐIỂM: Quên nhân mẫu số với 2 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 12, y = 30, z = 20",
+            "(12; 30; 20)",
+            "x=12; y=30; z=20",
+            "12; 30; 20"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng thành x/6 = y/15 = z/10, áp dụng DTSBN được (x + y + z)/(6 + 15 + 10) = 62/31 = 2. Ý 2 (0.25đ): Tìm đúng x = 12, y = 30, z = 20 và kết luận. LƯU Ý TRỪ ĐIỂM: Quy đồng sai trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 30, y = 12, z = 6",
+            "(30; 12; 6)",
+            "x=30; y=12; z=6",
+            "30; 12; 6"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chia cả 3 vế cho BCNN(2,5,10)=10 được x/5 = y/2 = z/1, áp dụng DTSBN được 48/8 = 6. Ý 2 (0.25đ): Tìm đúng x = 30, y = 12, z = 6 và kết luận. LƯU Ý TRỪ ĐIỂM: Chia sai mẫu số trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "ΔDEK = ΔDFK (c.c.c)",
+            "DK ⊥ EF",
+            "DK là tia phân giác góc EDF"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Xét ΔDEK và ΔDFK có DE = DF (gt), KE = KF (gt), DK chung => ΔDEK = ΔDFK (c.c.c). Ý 2 (0.25đ): Suy ra góc DKE = góc DKF = 90° (kề bù) => DK ⊥ EF. Ý 3 (0.25đ): Suy ra góc EDK = góc FDK => DK là tia phân giác góc EDF. LƯU Ý TRỪ ĐIỂM: Thiếu giải thích kề bù trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "ΔKEP = ΔKFQ (ch-gn)",
+            "KP = KQ",
+            "PQ // EF"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Chứng minh ΔKEP = ΔKFQ (ch-gn: góc P = góc Q = 90°, KE = KF, góc E = góc F). Ý 2 (0.25đ): Suy ra KP = KQ và EP = FQ => DP = DQ => ΔDPQ cân tại D. Ý 3 (0.25đ): Suy ra góc DPQ = (180° - góc D)/2 = góc E (đồng vị) => PQ // EF. LƯU Ý TRỪ ĐIỂM: Không nêu vị trí đồng vị trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "(x; y; z) ∈ {(6; 9; 12), (-6; -9; -12)}",
+            "(6; 9; 12) và (-6; -9; -12)"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt x/2 = y/3 = z/4 = k => x = 2k, y = 3k, z = 4k. Thay vào x^2 + 2y^2 - z^2 = 54 => 6k^2 = 54 => k^2 = 9 => k = ±3. Ý 2 (0.25đ): Kết luận đủ 2 bộ nghiệm (6; 9; 12) và (-6; -9; -12). LƯU Ý TRỪ ĐIỂM: Thiếu nghiệm âm trừ 0.25đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": "9/5",
+          "2": "-9",
+          "3": "-12",
+          "4": "10",
+          "5": "18",
+          "6": "50°",
+          "7": "14 cm",
+          "8": "10 cm",
+          "9": "110°",
+          "10": "75°"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "x = -15",
+            "-15",
+            "x=-15"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng tính chất tỉ lệ thức viết đúng x = (25 * (-3)) / 5 hoặc 5x = -75. Ý 2 (0.25đ): Tính đúng x = -15 và kết luận. LƯU Ý TRỪ ĐIỂM: Sai dấu trừ 0.25đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "x = -20",
+            "-20",
+            "x=-20"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu ĐKXĐ x ≠ 0 và biến đổi x = (32 * 5) / (-8) hoặc -8x = 160. Ý 2 (0.25đ): Tính đúng x = -20, thỏa mãn ĐK và kết luận. LƯU Ý TRỪ ĐIỂM: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 11",
+            "11",
+            "x=11"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo đúng 4(x - 5) = 24 hoặc x - 5 = (8 * 3) / 4 = 6. Ý 2 (0.25đ): Giải đúng x = 11 và kết luận. LƯU Ý TRỪ ĐIỂM: Quên nhân phân phối trừ 0.25đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 8",
+            "8",
+            "x=8"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Rút gọn 14/2 = 7 suy ra 5x + 2 = 42. Ý 2 (0.25đ): Giải đúng 5x = 40 suy ra x = 8 và kết luận. LƯU Ý TRỪ ĐIỂM: Chuyển vế sai dấu trừ 0.25đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "x = 8",
+            "8",
+            "x=8"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nhân chéo đúng 4(3x + 1) = 5(2x + 4) tương đương 12x + 4 = 10x + 20. Ý 2 (0.25đ): Thu gọn đúng 2x = 16 suy ra x = 8 và kết luận. LƯU Ý TRỪ ĐIỂM: Nhân phân phối sai trừ 0.25đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "x ∈ {9; -11}",
+            "x = 9; x = -11",
+            "x = 9 hoặc x = -11",
+            "9; -11",
+            "-11; 9"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Nêu ĐKXĐ x ≠ -1 và nhân chéo đúng (x + 1)^2 = 100. Ý 2 (0.25đ): Giải 2 trường hợp x + 1 = 10 suy ra x = 9 và x + 1 = -10 suy ra x = -11, kết luận. LƯU Ý TRỪ ĐIỂM: Thiếu nghiệm âm trừ 0.25đ; thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "x = 35, y = 42",
+            "(35; 42)",
+            "x=35; y=42",
+            "35; 42"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Lập đúng x/5 = y/6 và áp dụng DTSBN x/5 = y/6 = (y - x)/(6 - 5) = 7/1 = 7. Ý 2 (0.25đ): Tìm đúng x = 35, y = 42 và kết luận. LƯU Ý TRỪ ĐIỂM: Lập ngược tỉ lệ trừ 0.25đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "x = 25, y = 15",
+            "(25; 15)",
+            "x=25; y=15",
+            "25; 15"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Áp dụng đúng DTSBN: x/5 = y/3 = 2x/10 = (2x - y)/(10 - 3) = 35/7 = 5. Ý 2 (0.25đ): Tìm đúng x = 25, y = 15 và kết luận. LƯU Ý TRỪ ĐIỂM: Quên nhân mẫu số với 2 trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 16, y = 12, z = 30",
+            "(16; 12; 30)",
+            "x=16; y=12; z=30",
+            "16; 12; 30"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Quy đồng thành x/8 = y/6 = z/15, áp dụng DTSBN được (x + y + z)/(8 + 6 + 15) = 58/29 = 2. Ý 2 (0.25đ): Tìm đúng x = 16, y = 12, z = 30 và kết luận. LƯU Ý TRỪ ĐIỂM: Quy đồng sai trừ 0.25đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x = 25, y = 15, z = 5",
+            "(25; 15; 5)",
+            "x=25; y=15; z=5",
+            "25; 15; 5"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Chia cả 3 vế cho BCNN(3,5,15)=15 được x/5 = y/3 = z/1, áp dụng DTSBN được 45/9 = 5. Ý 2 (0.25đ): Tìm đúng x = 25, y = 15, z = 5 và kết luận. LƯU Ý TRỪ ĐIỂM: Chia sai mẫu số trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "ΔPQH = ΔPRH (c.c.c)",
+            "PH ⊥ QR",
+            "PH là tia phân giác góc QPR"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Xét ΔPQH và ΔPRH có PQ = PR (gt), HQ = HR (gt), PH chung => ΔPQH = ΔPRH (c.c.c). Ý 2 (0.25đ): Suy ra góc PHQ = góc PHR = 90° (kề bù) => PH ⊥ QR. Ý 3 (0.25đ): Suy ra góc QPH = góc RPH => PH là tia phân giác góc QPR. LƯU Ý TRỪ ĐIỂM: Thiếu giải thích kề bù trừ 0.125đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "ΔHQE = ΔHRF (ch-gn)",
+            "HE = HF",
+            "EF // QR"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.5đ): Chứng minh ΔHQE = ΔHRF (ch-gn: góc E = góc F = 90°, HQ = HR, góc Q = góc R). Ý 2 (0.25đ): Suy ra HE = HF và QE = RF => PE = PF => ΔPEF cân tại P. Ý 3 (0.25đ): Suy ra góc PEF = (180° - góc P)/2 = góc Q (đồng vị) => EF // QR. LƯU Ý TRỪ ĐIỂM: Không nêu vị trí đồng vị trừ 0.125đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "(x; y; z) ∈ {(4; 10; 6), (-4; -10; -6)}",
+            "(4; 10; 6) và (-4; -10; -6)"
+          ],
+          "description": "PHÂN RÃ BIỂU ĐIỂM: Ý 1 (0.25đ): Đặt x/2 = y/5 = z/3 = k => x = 2k, y = 5k, z = 3k. Thay vào x^2 + y^2 - 2z^2 = 44 => 11k^2 = 44 => k^2 = 4 => k = ±2. Ý 2 (0.25đ): Kết luận đủ 2 bộ nghiệm (4; 10; 6) và (-4; -10; -6). LƯU Ý TRỪ ĐIỂM: Thiếu nghiệm âm trừ 0.25đ."
+        }
+      }
+    }
+  }
+}

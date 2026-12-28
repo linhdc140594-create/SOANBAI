@@ -467,6 +467,7 @@ def main():
     parser.add_argument("--report-dir", required=True, help="Thư mục lưu BANG_DIEM.md và cache JSON")
     parser.add_argument("--workers", type=int, default=4, help="Số luồng chấm song song")
     parser.add_argument("--overwrite-name", action="store_true", help="Giữ nguyên tên file gốc thay vì nối thêm _DIEM")
+    parser.add_argument("--keep-local", action="store_true", help="Giữ lại các file PDF cục bộ sau khi đồng bộ Google Drive (mặc định tự động xóa)")
     args = parser.parse_args()
 
     _base = os.path.dirname(os.path.abspath(__file__))
@@ -580,8 +581,9 @@ def main():
         f.write("\n".join(lines) + "\n")
 
     drive_info = ""
+    display_out_dir = os.path.abspath(args.output_dir)
     try:
-        from src.drive_sync import sync_graded_folder_to_drive, format_drive_status_lines
+        from src.drive_sync import sync_graded_folder_to_drive, format_drive_status_lines, cleanup_local_after_drive_sync
         d_res = sync_graded_folder_to_drive(
             pdf_dir=args.output_dir,
             bang_diem_md=bd_path,
@@ -592,12 +594,28 @@ def main():
             wait_sync_sec=0
         )
         drive_info = "\n" + format_drive_status_lines(d_res).rstrip()
+        if not args.keep_local:
+            input_pdfs = [
+                os.path.join(args.input_dir, f)
+                for f in pdf_files
+                if os.path.isfile(os.path.join(args.input_dir, f))
+            ]
+            c_res = cleanup_local_after_drive_sync(
+                d_res=d_res,
+                pdf_dir=args.output_dir,
+                extra_files=input_pdfs,
+                delete_scan=False,
+                bang_diem_md=bd_path
+            )
+            if c_res.get("cleaned"):
+                display_out_dir = d_res.get("local_dest") or display_out_dir
+                drive_info += f"\n -> 🧹 Đã tự động dọn {c_res['removed_files']} file PDF cục bộ ({c_res['freed_mb']} MB) sau khi đồng bộ an toàn lên Google Drive."
     except Exception as de:
         print(f" [!] Cảnh báo đồng bộ Google Drive: {de}", flush=True)
 
     scores = [r["score"] for r in results]
     print(f"\n[HOÀN TẤT] {len(results)} bài trong {time.perf_counter()-t0:.1f}s | Cao nhất: {max(scores):g}đ | Thấp nhất: {min(scores):g}đ | Trung bình: {sum(scores)/len(scores):.2f}đ", flush=True)
-    print(f" -> Thư mục bài chấm: {os.path.abspath(args.output_dir)}", flush=True)
+    print(f" -> Thư mục bài chấm: {display_out_dir}", flush=True)
     print(f" -> Bảng điểm: {os.path.abspath(bd_path)}{drive_info}", flush=True)
 
 

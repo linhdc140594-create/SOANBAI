@@ -1,0 +1,703 @@
+{
+  "exam_info": {
+    "subject": "Toán 8",
+    "topic": "Kiểm tra định kỳ",
+    "period": "Tuần 16 - Buổi 02",
+    "template_file": "Phieu_Kiem_Tra_Tuan_16_Buoi_02.pdf",
+    "total_score": 10.0,
+    "mcq_max_score": 2.5,
+    "essay_max_score": 7.5
+  },
+  "layout_coordinates": {
+    "page_size": [
+      595.28,
+      841.89
+    ],
+    "table_left_border": 17.2,
+    "table_right_border": 578.1,
+    "score_box": {
+      "rect": [
+        17.2,
+        58.7,
+        120.3,
+        114.0
+      ],
+      "fontsize": 24,
+      "color": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "font": "C:/Windows/Fonts/arialbd.ttf",
+      "align": "center"
+    },
+    "comment_box": {
+      "rect": [
+        120.3,
+        58.7,
+        578.1,
+        114.0
+      ],
+      "fontsize": 9.5,
+      "color": [
+        0.0,
+        0.18,
+        0.65
+      ],
+      "font": "C:/Windows/Fonts/arial.ttf",
+      "align": "left"
+    },
+    "mcq_positions": {
+      "type": "shortans",
+      "1": {
+        "x0": 18.06,
+        "y0": 4.89,
+        "x1": 20.86,
+        "y1": 5.51
+      },
+      "2": {
+        "x0": 18.06,
+        "y0": 5.65,
+        "x1": 20.86,
+        "y1": 6.27
+      },
+      "3": {
+        "x0": 18.06,
+        "y0": 6.42,
+        "x1": 20.86,
+        "y1": 7.04
+      },
+      "4": {
+        "x0": 18.06,
+        "y0": 7.18,
+        "x1": 20.86,
+        "y1": 7.8
+      },
+      "5": {
+        "x0": 18.06,
+        "y0": 7.94,
+        "x1": 20.86,
+        "y1": 8.56
+      },
+      "6": {
+        "x0": 18.06,
+        "y0": 8.7,
+        "x1": 20.86,
+        "y1": 9.32
+      },
+      "7": {
+        "x0": 18.06,
+        "y0": 9.47,
+        "x1": 20.86,
+        "y1": 10.09
+      },
+      "8": {
+        "x0": 18.06,
+        "y0": 10.23,
+        "x1": 20.86,
+        "y1": 10.85
+      },
+      "9": {
+        "x0": 18.06,
+        "y0": 10.99,
+        "x1": 20.86,
+        "y1": 11.61
+      },
+      "10": {
+        "x0": 18.06,
+        "y0": 11.76,
+        "x1": 20.86,
+        "y1": 12.38
+      }
+    }
+  },
+  "scoring_matrix": {
+    "101": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x != +-2",
+            "x ≠ ±2",
+            "x != 2; x != -2",
+            "x != -2; x != 2",
+            "x ≠ 2; x ≠ -2",
+            "x ≠ -2; x ≠ 2",
+            "x != 2 và x != -2",
+            "x != -2 và x != 2",
+            "x ≠ 2 và x ≠ -2",
+            "x ≠ -2 và x ≠ 2",
+            "x != 2, x != -2",
+            "x != -2, x != 2"
+          ],
+          "2": "2x/(3y)",
+          "3": "2",
+          "4": "2",
+          "5": "(2x+1)/(x-3)",
+          "6": "9",
+          "7": "6",
+          "8": "9 cm",
+          "9": "2/3",
+          "10": "10 cm"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "5",
+            "5x + 5 / (x + 1)",
+            "(5x+5)/(x+1)"
+          ],
+          "description": "PHÂN RÃ: Cộng hai phân thức cùng mẫu (0.25đ): (3x-2+2x+7)/(x+1) = (5x+5)/(x+1); Đặt nhân tử chung và rút gọn (0.25đ): 5(x+1)/(x+1) = 5. CÁCH GIẢI: Quy đồng/cộng tử trực tiếp là chuẩn nhất. LƯU Ý: Không rút gọn (5x+5)/(x+1) trừ 0.25đ; thiếu ĐKXĐ x != -1 trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "2/(x+3)",
+            "\\dfrac{2}{x+3}",
+            "2 / (x + 3)"
+          ],
+          "description": "PHÂN RÃ: Phân tích mẫu và quy đồng (0.25đ): [2(x+3)-12]/((x-3)(x+3)) = (2x-6)/(x^2-9); Rút gọn (0.25đ): 2(x-3)/((x-3)(x+3)) = 2/(x+3). CÁCH GIẢI: Dùng hằng đẳng thức x^2-9=(x-3)(x+3). LƯU Ý: Sai dấu khi trừ -12 trừ 0.25đ; thiếu ĐKXĐ x != +-3 trừ 0.125đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "2(x+2)",
+            "2x+4",
+            "2(x + 2)"
+          ],
+          "description": "PHÂN RÃ: Phân tích nhân tử (0.25đ): [(x-2)(x+2)/(x+3)] * [2(x+3)/(x-2)]; Triệt tiêu nhân tử chung (0.25đ): 2(x+2). CÁCH GIẢI: Rút gọn chéo trực tiếp. LƯU Ý: Khai triển thành 2x+4 vẫn cho trọn điểm; thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "3(x+3)",
+            "3x+9",
+            "3(x + 3)"
+          ],
+          "description": "PHÂN RÃ: Chuyển phép chia thành nhân nghịch đảo và phân tích (0.25đ): [(x-3)(x+3)/(x+2)] * [3(x+2)/(x-3)]; Rút gọn (0.25đ): 3(x+3). CÁCH GIẢI: Nhân nghịch đảo chuẩn SGK. LƯU Ý: Quên nghịch đảo trừ 0.5đ; 3x+9 chấp nhận trọn điểm."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "PHÂN RÃ: Cộng trong ngoặc (0.25đ): (x+2+x-2)/(x^2-4) = 2x/(x^2-4); Nhân rút gọn (0.25đ): [2x/(x^2-4)] * [(x^2-4)/(2x)] = 1. CÁCH GIẢI: Quy đồng mẫu chung x^2-4. LƯU Ý: Thiếu điều kiện x != 0, +-2 trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "PHÂN RÃ: Biến đổi ngoặc (0.25đ): [x^2-1]/[x(x-1)] = (x+1)/x; Chia phân thức (0.25đ): [(x+1)/x] : [(x+1)/x] = 1. CÁCH GIẢI: Đặt nhân tử chung x(x-1) ở mẫu. LƯU Ý: Sai dấu -1 trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            "10/5"
+          ],
+          "description": "PHÂN RÃ: Kiểm tra ĐKXĐ và thay x=7 (0.25đ): P = (7+3)/(7-2); Tính ra P = 2 (0.25đ). CÁCH GIẢI: Thay trực tiếp vào P. LƯU Ý: Không ghi kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "1 + 5/(x-2)",
+            "(x-2+5)/(x-2)"
+          ],
+          "description": "PHÂN RÃ: Tách tử số (0.25đ): P = (x-2+5)/(x-2); Tách phân thức (0.25đ): = (x-2)/(x-2) + 5/(x-2) = 1 + 5/(x-2). CÁCH GIẢI: Biến đổi VP về VT bằng quy đồng. LƯU Ý: Trình bày thiếu bước trung gian trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 3",
+            "3"
+          ],
+          "description": "PHÂN RÃ: Lập phương trình (0.25đ): 1 + 5/(x-2) = 6 => 5/(x-2) = 5 => x-2 = 1; Giải và đối chiếu ĐKXĐ (0.25đ): x = 3 (thỏa mãn). CÁCH GIẢI: Dùng dạng gốc (x+3)/(x-2) = 6. LƯU Ý: Không đối chiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x in {3; 1; 7; -3}",
+            "3; 1; 7; -3",
+            "3, 1, 7, -3"
+          ],
+          "description": "PHÂN RÃ: Lập luận ước của 5 (0.25đ): P nguyên <=> 5 chia hết (x-2) <=> x-2 thuộc {+-1; +-5}; Tìm x và đối chiếu (0.25đ): x thuộc {3; 1; 7; -3}. CÁCH GIẢI: Dùng biểu thức rút gọn ở câu b. LƯU Ý: Thiếu ước âm trừ 0.25đ; thiếu kết luận trừ 0.125đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "9 m",
+            "9",
+            "AB = 9 m"
+          ],
+          "description": "PHÂN RÃ: Tính EA = EC + CA = 12 m (0.25đ); Áp dụng hệ quả Thalès CD/AB = EC/EA (0.5đ); Thay số tính AB = 9 m (0.25đ). CÁCH GIẢI: Tam giác ECD đồng dạng EAB. LƯU Ý: Thiếu đơn vị m trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "IK // NP, IK = 1/2 NP, INPQ là hình bình hành"
+          ],
+          "description": "PHÂN RÃ: Chứng minh IK là đường trung bình => IK // NP, IK = 1/2 NP (0.5đ); Suy ra IQ = NP và IQ // NP (0.25đ); Kết luận INPQ là hình bình hành (0.25đ). CÁCH GIẢI: Dùng tính chất hai đường chéo cắt nhau tại trung điểm. LƯU Ý: Thiếu giải thích đường chéo/cạnh song song trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "min A = 18 khi x = y = 3",
+            "18",
+            "x = y = 3"
+          ],
+          "description": "PHÂN RÃ: Biến đổi 2A = (x+y)^2 + (x-y)^2 = 36 + (x-y)^2 >= 36 (0.25đ); Suy ra A >= 18, dấu '=' khi x = y = 3 (0.25đ). CÁCH GIẢI: BĐT Bunhiacopxki hoặc Cauchy-Schwarz. LƯU Ý: Không chỉ ra dấu bằng xảy ra trừ 0.25đ."
+        }
+      }
+    },
+    "102": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x != +-3",
+            "x ≠ ±3",
+            "x != 3; x != -3",
+            "x != -3; x != 3",
+            "x ≠ 3; x ≠ -3",
+            "x ≠ -3; x ≠ 3",
+            "x != 3 và x != -3",
+            "x != -3 và x != 3",
+            "x ≠ 3 và x ≠ -3",
+            "x ≠ -3 và x ≠ 3",
+            "x != 3, x != -3",
+            "x != -3, x != 3"
+          ],
+          "2": "2x/(3y)",
+          "3": "2",
+          "4": "2",
+          "5": "(3x+2)/(x-4)",
+          "6": "10",
+          "7": "9",
+          "8": "10 cm",
+          "9": "3/5",
+          "10": "12 cm"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "6",
+            "6x + 12 / (x + 2)"
+          ],
+          "description": "PHÂN RÃ: Cộng tử (0.25đ): (6x+12)/(x+2); Rút gọn (0.25đ): 6(x+2)/(x+2) = 6. CÁCH GIẢI: Cộng phân thức cùng mẫu. LƯU Ý: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "3/(x+2)",
+            "\\dfrac{3}{x+2}"
+          ],
+          "description": "PHÂN RÃ: Quy đồng (0.25đ): (3x-6)/(x^2-4); Rút gọn (0.25đ): 3/(x+2). CÁCH GIẢI: Phân tích x^2-4=(x-2)(x+2). LƯU Ý: Sai dấu trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "2(x+3)",
+            "2x+6"
+          ],
+          "description": "PHÂN RÃ: Phân tích nhân tử (0.25đ); Rút gọn được 2(x+3) (0.25đ). CÁCH GIẢI: Rút gọn chéo. LƯU Ý: Khai triển 2x+6 vẫn đạt trọn điểm."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "3(x+4)",
+            "3x+12"
+          ],
+          "description": "PHÂN RÃ: Nhân nghịch đảo (0.25đ); Rút gọn được 3(x+4) (0.25đ). CÁCH GIẢI: Chuẩn SGK. LƯU Ý: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "PHÂN RÃ: Cộng trong ngoặc (0.25đ); Nhân rút gọn ra 1 (0.25đ). CÁCH GIẢI: Quy đồng mẫu x^2-9. LƯU Ý: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "PHÂN RÃ: Rút gọn ngoặc thành (x+2)/x (0.25đ); Chia ra 1 (0.25đ). CÁCH GIẢI: Đặt nhân tử chung x(x-2). LƯU Ý: Sai dấu trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            "14/7"
+          ],
+          "description": "PHÂN RÃ: Thay x=10 (0.25đ); Tính P=2 (0.25đ). CÁCH GIẢI: Thay trực tiếp. LƯU Ý: Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "1 + 7/(x-3)"
+          ],
+          "description": "PHÂN RÃ: Tách tử x-3+7 (0.25đ); Rút gọn 1 + 7/(x-3) (0.25đ). CÁCH GIẢI: Biến đổi VP về VT. LƯU Ý: Thiếu bước trung gian trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 4",
+            "4"
+          ],
+          "description": "PHÂN RÃ: Lập phương trình 7/(x-3)=7 (0.25đ); Giải x=4 thỏa mãn (0.25đ). CÁCH GIẢI: Dùng biểu thức gốc. LƯU Ý: Không đối chiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x in {4; 2; 10; -4}",
+            "4; 2; 10; -4"
+          ],
+          "description": "PHÂN RÃ: Ước của 7 là {+-1; +-7} (0.25đ); Tìm x và kết luận (0.25đ). CÁCH GIẢI: Dùng dạng rút gọn. LƯU Ý: Thiếu ước âm trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "8 m",
+            "8",
+            "AB = 8 m"
+          ],
+          "description": "PHÂN RÃ: EA = 10 m (0.25đ); Thalès CD/AB = EC/EA (0.5đ); AB = 8 m (0.25đ). CÁCH GIẢI: Tam giác đồng dạng. LƯU Ý: Thiếu đơn vị m trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "DE // BC, DE = 1/2 BC, DBCF là hình bình hành"
+          ],
+          "description": "PHÂN RÃ: Đường trung bình (0.5đ); DF = BC, DF // BC (0.25đ); Hình bình hành (0.25đ). CÁCH GIẢI: Hai đường chéo cắt nhau tại trung điểm. LƯU Ý: Thiếu lập luận trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "min A = 32 khi x = y = 4",
+            "32"
+          ],
+          "description": "PHÂN RÃ: 2A = 64 + (x-y)^2 >= 64 (0.25đ); A >= 32, dấu '=' khi x=y=4 (0.25đ). CÁCH GIẢI: Bunhiacopxki/Cauchy-Schwarz. LƯU Ý: Thiếu dấu bằng trừ 0.25đ."
+        }
+      }
+    },
+    "103": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x != +-4",
+            "x ≠ ±4",
+            "x != 4; x != -4",
+            "x != -4; x != 4",
+            "x ≠ 4; x ≠ -4",
+            "x ≠ -4; x ≠ 4",
+            "x != 4 và x != -4",
+            "x != -4 và x != 4",
+            "x ≠ 4 và x ≠ -4",
+            "x ≠ -4 và x ≠ 4",
+            "x != 4, x != -4",
+            "x != -4, x != 4"
+          ],
+          "2": "2x/(3y)",
+          "3": "2",
+          "4": "2",
+          "5": "(2x+3)/(x-5)",
+          "6": "8",
+          "7": "12",
+          "8": "11 cm",
+          "9": "3/4",
+          "10": "14 cm"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "5",
+            "5(x-1)/(x-1)"
+          ],
+          "description": "PHÂN RÃ: Cộng tử (0.25đ); Rút gọn ra 5 (0.25đ). CÁCH GIẢI: Cộng cùng mẫu. LƯU Ý: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "2/(x+4)",
+            "\\dfrac{2}{x+4}"
+          ],
+          "description": "PHÂN RÃ: Quy đồng (0.25đ); Rút gọn 2/(x+4) (0.25đ). CÁCH GIẢI: Phân tích x^2-16. LƯU Ý: Sai dấu trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "2(x+4)",
+            "2x+8"
+          ],
+          "description": "PHÂN RÃ: Phân tích nhân tử (0.25đ); Rút gọn 2(x+4) (0.25đ). CÁCH GIẢI: Rút gọn chéo. LƯU Ý: 2x+8 đạt trọn điểm."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "4(x+5)",
+            "4x+20"
+          ],
+          "description": "PHÂN RÃ: Nhân nghịch đảo (0.25đ); Rút gọn 4(x+5) (0.25đ). CÁCH GIẢI: Chuẩn SGK. LƯU Ý: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "PHÂN RÃ: Cộng trong ngoặc (0.25đ); Nhân rút gọn ra 1 (0.25đ). CÁCH GIẢI: Quy đồng x^2-16. LƯU Ý: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "PHÂN RÃ: Rút gọn ngoặc (0.25đ); Chia ra 1 (0.25đ). CÁCH GIẢI: Đặt nhân tử chung x(x-3). LƯU Ý: Sai dấu trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            "6/3"
+          ],
+          "description": "PHÂN RÃ: Thay x=4 (0.25đ); Tính P=2 (0.25đ). CÁCH GIẢI: Thay trực tiếp. LƯU Ý: Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "1 + 3/(x-1)"
+          ],
+          "description": "PHÂN RÃ: Tách tử x-1+3 (0.25đ); Rút gọn 1 + 3/(x-1) (0.25đ). CÁCH GIẢI: Biến đổi VP về VT. LƯU Ý: Thiếu bước trung gian trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 2",
+            "2"
+          ],
+          "description": "PHÂN RÃ: Lập phương trình 3/(x-1)=3 (0.25đ); Giải x=2 thỏa mãn (0.25đ). CÁCH GIẢI: Dùng biểu thức gốc. LƯU Ý: Không đối chiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x in {2; 0; 4; -2}",
+            "2; 0; 4; -2"
+          ],
+          "description": "PHÂN RÃ: Ước của 3 là {+-1; +-3} (0.25đ); Tìm x và kết luận (0.25đ). CÁCH GIẢI: Dùng dạng rút gọn. LƯU Ý: Thiếu ước âm trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "10 m",
+            "10",
+            "AB = 10 m"
+          ],
+          "description": "PHÂN RÃ: EA = 15 m (0.25đ); Thalès (0.5đ); AB = 10 m (0.25đ). CÁCH GIẢI: Tam giác đồng dạng. LƯU Ý: Thiếu đơn vị m trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "MN // EF, MN = 1/2 EF, MEFK là hình bình hành"
+          ],
+          "description": "PHÂN RÃ: Đường trung bình (0.5đ); MK = EF, MK // EF (0.25đ); Hình bình hành (0.25đ). CÁCH GIẢI: Hai đường chéo cắt nhau tại trung điểm. LƯU Ý: Thiếu lập luận trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "min A = 50 khi x = y = 5",
+            "50"
+          ],
+          "description": "PHÂN RÃ: 2A = 100 + (x-y)^2 >= 100 (0.25đ); A >= 50, dấu '=' khi x=y=5 (0.25đ). CÁCH GIẢI: Bunhiacopxki/Cauchy-Schwarz. LƯU Ý: Thiếu dấu bằng trừ 0.25đ."
+        }
+      }
+    },
+    "104": {
+      "mcq": {
+        "answers": {
+          "1": [
+            "x != +-5",
+            "x ≠ ±5",
+            "x != 5; x != -5",
+            "x != -5; x != 5",
+            "x ≠ 5; x ≠ -5",
+            "x ≠ -5; x ≠ 5",
+            "x != 5 và x != -5",
+            "x != -5 và x != 5",
+            "x ≠ 5 và x ≠ -5",
+            "x ≠ -5 và x ≠ 5",
+            "x != 5, x != -5",
+            "x != -5, x != 5"
+          ],
+          "2": "2x/(3y)",
+          "3": "2",
+          "4": "2",
+          "5": "(4x+1)/(x-2)",
+          "6": "12",
+          "7": "15",
+          "8": "12 cm",
+          "9": "2/5",
+          "10": "16 cm"
+        },
+        "scores_per_question": {
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.25,
+          "8": 0.25,
+          "9": 0.25,
+          "10": 0.25
+        },
+        "score_per_question": 0.25
+      },
+      "essay": {
+        "câu_11a": {
+          "max_score": 0.5,
+          "results": [
+            "7",
+            "7(x-2)/(x-2)"
+          ],
+          "description": "PHÂN RÃ: Cộng tử (0.25đ); Rút gọn ra 7 (0.25đ). CÁCH GIẢI: Cộng cùng mẫu. LƯU Ý: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11b": {
+          "max_score": 0.5,
+          "results": [
+            "4/(x+3)",
+            "\\dfrac{4}{x+3}"
+          ],
+          "description": "PHÂN RÃ: Quy đồng (0.25đ); Rút gọn 4/(x+3) (0.25đ). CÁCH GIẢI: Phân tích x^2-9. LƯU Ý: Sai dấu trừ 0.25đ."
+        },
+        "câu_11c": {
+          "max_score": 0.5,
+          "results": [
+            "3(x+5)",
+            "3x+15"
+          ],
+          "description": "PHÂN RÃ: Phân tích nhân tử (0.25đ); Rút gọn 3(x+5) (0.25đ). CÁCH GIẢI: Rút gọn chéo. LƯU Ý: 3x+15 đạt trọn điểm."
+        },
+        "câu_11d": {
+          "max_score": 0.5,
+          "results": [
+            "2(x+2)",
+            "2x+4"
+          ],
+          "description": "PHÂN RÃ: Nhân nghịch đảo (0.25đ); Rút gọn 2(x+2) (0.25đ). CÁCH GIẢI: Chuẩn SGK. LƯU Ý: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11e": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "PHÂN RÃ: Cộng trong ngoặc (0.25đ); Nhân rút gọn ra 1 (0.25đ). CÁCH GIẢI: Quy đồng x^2-25. LƯU Ý: Thiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_11f": {
+          "max_score": 0.5,
+          "results": [
+            "1"
+          ],
+          "description": "PHÂN RÃ: Rút gọn ngoặc (0.25đ); Chia ra 1 (0.25đ). CÁCH GIẢI: Đặt nhân tử chung x(x-4). LƯU Ý: Sai dấu trừ 0.25đ."
+        },
+        "câu_12a": {
+          "max_score": 0.5,
+          "results": [
+            "2",
+            "10/5"
+          ],
+          "description": "PHÂN RÃ: Thay x=9 (0.25đ); Tính P=2 (0.25đ). CÁCH GIẢI: Thay trực tiếp. LƯU Ý: Thiếu kết luận trừ 0.125đ."
+        },
+        "câu_12b": {
+          "max_score": 0.5,
+          "results": [
+            "1 + 5/(x-4)"
+          ],
+          "description": "PHÂN RÃ: Tách tử x-4+5 (0.25đ); Rút gọn 1 + 5/(x-4) (0.25đ). CÁCH GIẢI: Biến đổi VP về VT. LƯU Ý: Thiếu bước trung gian trừ 0.25đ."
+        },
+        "câu_12c": {
+          "max_score": 0.5,
+          "results": [
+            "x = 5",
+            "5"
+          ],
+          "description": "PHÂN RÃ: Lập phương trình 5/(x-4)=5 (0.25đ); Giải x=5 thỏa mãn (0.25đ). CÁCH GIẢI: Dùng biểu thức gốc. LƯU Ý: Không đối chiếu ĐKXĐ trừ 0.125đ."
+        },
+        "câu_12d": {
+          "max_score": 0.5,
+          "results": [
+            "x in {5; 3; 9; -1}",
+            "5; 3; 9; -1"
+          ],
+          "description": "PHÂN RÃ: Ước của 5 là {+-1; +-5} (0.25đ); Tìm x và kết luận (0.25đ). CÁCH GIẢI: Dùng dạng rút gọn. LƯU Ý: Thiếu ước âm trừ 0.25đ."
+        },
+        "câu_13a": {
+          "max_score": 1.0,
+          "results": [
+            "12 m",
+            "12",
+            "AB = 12 m"
+          ],
+          "description": "PHÂN RÃ: EA = 15 m (0.25đ); Thalès (0.5đ); AB = 12 m (0.25đ). CÁCH GIẢI: Tam giác đồng dạng. LƯU Ý: Thiếu đơn vị m trừ 0.25đ."
+        },
+        "câu_13b": {
+          "max_score": 1.0,
+          "results": [
+            "HK // QR, HK = 1/2 QR, HQRM là hình bình hành"
+          ],
+          "description": "PHÂN RÃ: Đường trung bình (0.5đ); HM = QR, HM // QR (0.25đ); Hình bình hành (0.25đ). CÁCH GIẢI: Hai đường chéo cắt nhau tại trung điểm. LƯU Ý: Thiếu lập luận trừ 0.25đ."
+        },
+        "câu_14": {
+          "max_score": 0.5,
+          "results": [
+            "min A = 72 khi x = y = 6",
+            "72"
+          ],
+          "description": "PHÂN RÃ: 2A = 144 + (x-y)^2 >= 144 (0.25đ); A >= 72, dấu '=' khi x=y=6 (0.25đ). CÁCH GIẢI: Bunhiacopxki/Cauchy-Schwarz. LƯU Ý: Thiếu dấu bằng trừ 0.25đ."
+        }
+      }
+    }
+  }
+}
