@@ -41,3 +41,22 @@
 - **Câu 13 (2,0đ — mỗi ý 1,0đ, chia nhỏ đến 0,25đ):** Tương tự Mã 101 với $\triangle PQR$ vuông tại $P$: $PEHF$ là HCN $\Rightarrow PH=EF$; $EHFK$ là hình bình hành; $PEHF$ là hình vuông $\Leftrightarrow \triangle PQR$ vuông cân tại $P$.
 - **Câu 14 (0,5đ — chia bước 0,25đ + 0,25đ):** $x^2 + 4x + 8 = (x+2)^2 + 4 \ge 4 > 0 \Rightarrow Q \le \frac{20}{4} = 5$. Vậy $\max Q = 5$ khi $x = -2$.
 
+
+## III. ĐÁP ÁN PHIẾU BÀI GIẢNG (`BAI_GIANG.pdf` — ĐỔI SỐ HOÀN TOÀN)
+
+- **Câu 11 (12 ý):**
+  - **Rút gọn (`a–f`):** a) `$14x + 85$`; b) `$-10x + 41$`; c) `$8x + 9$`; d) `$-24x + 4$`; e) `$64$`; f) `$-125$`
+  - **Phân tích thành nhân tử (`g–l`):** g) `$7x(x - 4)$`; h) `$8x(x - 3)$`; i) `$(x + 6y)(x - 6y + 6)$`; j) `$(x + 7y)(x - 7y - 7)$`; k) `$(x - 2)(x - 9)$`; l) `$(x - 3)(x - 8)$`
+- **Câu 12 (4 ý):**
+  - a) `$16x + 36 = 68 \Rightarrow x = 2$`
+  - b) `$(x - 9)(x + 6) = 0 \Rightarrow x \in \{9; -6\}$`
+  - c) `$(x - 7)(3x - 3) = 0 \Rightarrow x \in \{7; 1\}$`
+  - d) `$(x - 3)(x - 7) = 0 \Rightarrow x \in \{3; 7\}$`
+- **Câu 13 (Đã kiểm chứng bằng API `claude-sonnet-5-5`):**
+  - a) Tứ giác $HAOB$ có $\widehat{AHB} = 90^\circ$ ($\triangle HIK$ vuông tại $H$), $\widehat{HAO} = 90^\circ$ ($OA \perp HI$), $\widehat{HBO} = 90^\circ$ ($OB \perp HK$) $\Rightarrow HAOB$ là hình chữ nhật $\Rightarrow HO = AB$ (hai đường chéo hình chữ nhật bằng nhau).
+  - b) Do $HAOB$ là hình chữ nhật nên $AO \parallel HB$ và $AO = HB$. Vì $B$ là trung điểm $HC$ nên $H, B, C$ thẳng hàng ($B \in HK$) và $BC = HB \Rightarrow AO \parallel BC$ và $AO = BC$. Tứ giác $AOCB$ (đúng thứ tự đỉnh $A, O, C, B$, không suy biến) có cặp cạnh đối $AO, CB$ song song và bằng nhau nên $AOCB$ là hình bình hành.
+  - Hình chữ nhật $HAOB$ là hình vuông $\Leftrightarrow$ đường chéo $HO$ là tia phân giác của $\widehat{IHK}$. Mà $HO$ đồng thời là đường cao của $\triangle HIK$ nên $\triangle HIK$ cân tại $H$, tức **$\triangle HIK$ vuông cân tại $H$** (khi đó $HI = HK$).
+- **Câu 14:**
+  - Ta có $x^2 - 8x + 22 = (x - 4)^2 + 6 \ge 6 > 0$ với mọi $x \in \mathbb{R}$.
+  - Do tử $24 > 0$ và mẫu dương đạt GTNN bằng $6$ nên $Q = \dfrac{24}{(x - 4)^2 + 6} \le \dfrac{24}{6} = 4$.
+  - Dấu "`=`" xảy ra $\Leftrightarrow x - 4 = 0 \Leftrightarrow x = 4$. Vậy $\max Q = 4$ khi $x = 4$.

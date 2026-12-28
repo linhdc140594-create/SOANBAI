@@ -1,0 +1,422 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.8,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][6]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 8 - TUẦN 17 - BUỔI 2}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Rút gọn phân thức $\tfrac{14x^3y^2}{21x^2y^3}$ được: \shortans{\dfrac{2x}{3y}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kết quả phép trừ $\tfrac{5x + 1}{x - 2} - \tfrac{2x + 7}{x - 2}$ ($x \ne 2$) là: \shortans{3}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Mẫu thức chung đơn giản nhất của $\tfrac{1}{x - 3}$ và $\tfrac{2}{x^2 - 9}$ là: \shortans{x^2 - 9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Giá trị của biểu thức $x^3 + 3x^2 + 3x + 1$ tại $x = 9$ là: \shortans{1\,000}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Lớp 8A có $40$ học sinh, $14$ học sinh Giỏi. Tỉ lệ phần trăm HS Giỏi: \shortans{35\%}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hình chữ nhật có hai kích thước $9\text{ cm}$ và $12\text{ cm}$. Đường chéo: \shortans{15\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle ABC$ có $MN \parallel BC$, $AM=4, AB=12, BC=18$. Độ dài $MN$: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $\triangle ABC$ có phân giác $AD$, $AB=6, AC=10, BC=16$. Độ dài $BD$: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình vuông có cạnh $6\text{ cm}$. Bình phương độ dài đường chéo bằng: \shortans{72\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Đoạn $MN = 15\text{ cm}, PQ = 25\text{ cm}$. Tỉ số $\tfrac{MN}{PQ}$ bằng: \shortans{\dfrac{3}{5}}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Rút gọn các phân thức đại số sau (với các mẫu khác $0$):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ \dfrac{5x - 3}{x + 2} + \dfrac{2x + 17}{x + 2} $} & \oBaiTap[5]{b)}{$ \dfrac{3}{x - 4} - \dfrac{24}{x^2 - 16} $} \\
+\hline
+\oBaiTap[5]{c)}{$ \dfrac{x^2 - 9}{x + 5} \cdot \dfrac{3x + 15}{x - 3} $} & \oBaiTap[5]{d)}{$ \dfrac{x^2 - 16}{x + 3} : \dfrac{x - 4}{2x + 6} $} \\
+\hline
+\oBaiTap[5]{e)}{$ \left(\dfrac{1}{x - 3} + \dfrac{1}{x + 3}\right) \cdot \dfrac{x^2 - 9}{2x} $} & \oBaiTap[5]{f)}{$ \left(\dfrac{x}{x - 5} - \dfrac{25}{x^2 - 5x}\right) : \dfrac{x + 5}{x} $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Cho biểu thức $P = \left(\dfrac{x}{x^2 - 4} + \dfrac{1}{x + 2}\right) : \dfrac{2}{x - 2}$ (với $x \ne \pm 2$).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{Rút gọn biểu thức $P$} & \oBaiTap[5]{b)}{Tính giá trị của $P$ tại $x = 4$} \\
+\hline
+\oBaiTap[5]{c)}{Tìm $x$ để $P = \dfrac{2}{5}$} & \oBaiTap[5]{d)}{Tìm $x \in \mathbb{Z}$ để $P$ nhận giá trị nguyên} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle ABC$ có đường trung tuyến $AM$. Tia phân giác của góc $\widehat{AMB}$ cắt cạnh $AB$ tại $D$, tia phân giác của góc $\widehat{AMC}$ cắt cạnh $AC$ tại $E$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh rằng $DE \parallel BC$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Gọi $I$ là giao điểm của $AM$ và $DE$. Chứng minh rằng $I$ là trung điểm của đoạn thẳng $DE$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức $Q = \dfrac{18}{x^2 - 6x + 15}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Rút gọn phân thức $\tfrac{18x^3y^2}{27x^2y^3}$ được: \shortans{\dfrac{2x}{3y}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kết quả phép trừ $\tfrac{6x + 2}{x - 3} - \tfrac{2x + 14}{x - 3}$ ($x \ne 3$) là: \shortans{4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Mẫu thức chung đơn giản nhất của $\tfrac{1}{x - 4}$ và $\tfrac{3}{x^2 - 16}$ là: \shortans{x^2 - 16}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Giá trị của biểu thức $x^3 - 3x^2 + 3x - 1$ tại $x = 11$ là: \shortans{1\,000}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Lớp 8B có $40$ học sinh, $18$ học sinh Giỏi. Tỉ lệ phần trăm HS Giỏi: \shortans{45\%}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hình chữ nhật có hai kích thước $6\text{ cm}$ và $8\text{ cm}$. Đường chéo: \shortans{10\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle ABC$ có $MN \parallel BC$, $AM=5, AB=15, BC=21$. Độ dài $MN$: \shortans{7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $\triangle ABC$ có phân giác $AD$, $AB=8, AC=12, BC=20$. Độ dài $BD$: \shortans{8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình vuông có cạnh $7\text{ cm}$. Bình phương độ dài đường chéo bằng: \shortans{98\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Đoạn $MN = 16\text{ cm}, PQ = 24\text{ cm}$. Tỉ số $\tfrac{MN}{PQ}$ bằng: \shortans{\dfrac{2}{3}}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Rút gọn các phân thức đại số sau (với các mẫu khác $0$):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ \dfrac{4x - 5}{x + 3} + \dfrac{2x + 23}{x + 3} $} & \oBaiTap[5]{b)}{$ \dfrac{4}{x - 5} - \dfrac{40}{x^2 - 25} $} \\
+\hline
+\oBaiTap[5]{c)}{$ \dfrac{x^2 - 16}{x + 2} \cdot \dfrac{4x + 8}{x - 4} $} & \oBaiTap[5]{d)}{$ \dfrac{x^2 - 25}{x + 4} : \dfrac{x - 5}{3x + 12} $} \\
+\hline
+\oBaiTap[5]{e)}{$ \left(\dfrac{1}{x - 4} + \dfrac{1}{x + 4}\right) \cdot \dfrac{x^2 - 16}{2x} $} & \oBaiTap[5]{f)}{$ \left(\dfrac{x}{x - 6} - \dfrac{36}{x^2 - 6x}\right) : \dfrac{x + 6}{x} $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Cho biểu thức $P = \left(\dfrac{x}{x^2 - 16} + \dfrac{1}{x + 4}\right) : \dfrac{2}{x - 4}$ (với $x \ne \pm 4$).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{Rút gọn biểu thức $P$} & \oBaiTap[5]{b)}{Tính giá trị của $P$ tại $x = 8$} \\
+\hline
+\oBaiTap[5]{c)}{Tìm $x$ để $P = \dfrac{1}{3}$} & \oBaiTap[5]{d)}{Tìm $x \in \mathbb{Z}$ để $P$ nhận giá trị nguyên} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle MNP$ có đường trung tuyến $MI$. Tia phân giác của góc $\widehat{MIN}$ cắt cạnh $MN$ tại $H$, tia phân giác của góc $\widehat{MIP}$ cắt cạnh $MP$ tại $K$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh rằng $HK \parallel NP$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Gọi $O$ là giao điểm của $MI$ và $HK$. Chứng minh rằng $O$ là trung điểm của đoạn thẳng $HK$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức $Q = \dfrac{20}{x^2 - 4x + 9}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Rút gọn phân thức $\tfrac{20x^3y^2}{25x^2y^3}$ được: \shortans{\dfrac{4x}{5y}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kết quả phép trừ $\tfrac{7x + 4}{x - 1} - \tfrac{2x + 9}{x - 1}$ ($x \ne 1$) là: \shortans{5}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Mẫu thức chung đơn giản nhất của $\tfrac{1}{x - 5}$ và $\tfrac{4}{x^2 - 25}$ là: \shortans{x^2 - 25}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Giá trị của biểu thức $x^3 + 3x^2 + 3x + 1$ tại $x = 19$ là: \shortans{8\,000}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Lớp 8C có $40$ học sinh, $12$ học sinh Giỏi. Tỉ lệ phần trăm HS Giỏi: \shortans{30\%}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hình chữ nhật có hai kích thước $5\text{ cm}$ và $12\text{ cm}$. Đường chéo: \shortans{13\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle ABC$ có $MN \parallel BC$, $AM=6, AB=18, BC=24$. Độ dài $MN$: \shortans{8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $\triangle ABC$ có phân giác $AD$, $AB=9, AC=15, BC=24$. Độ dài $BD$: \shortans{9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình vuông có cạnh $8\text{ cm}$. Bình phương độ dài đường chéo bằng: \shortans{128\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Đoạn $MN = 18\text{ cm}, PQ = 30\text{ cm}$. Tỉ số $\tfrac{MN}{PQ}$ bằng: \shortans{\dfrac{3}{5}}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Rút gọn các phân thức đại số sau (với các mẫu khác $0$):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ \dfrac{5x + 1}{x - 2} + \dfrac{3x - 17}{x - 2} $} & \oBaiTap[5]{b)}{$ \dfrac{5}{x - 3} - \dfrac{30}{x^2 - 9} $} \\
+\hline
+\oBaiTap[5]{c)}{$ \dfrac{x^2 - 25}{x + 3} \cdot \dfrac{2x + 6}{x - 5} $} & \oBaiTap[5]{d)}{$ \dfrac{x^2 - 36}{x + 2} : \dfrac{x - 6}{5x + 10} $} \\
+\hline
+\oBaiTap[5]{e)}{$ \left(\dfrac{1}{x - 5} + \dfrac{1}{x + 5}\right) \cdot \dfrac{x^2 - 25}{2x} $} & \oBaiTap[5]{f)}{$ \left(\dfrac{x}{x - 7} - \dfrac{49}{x^2 - 7x}\right) : \dfrac{x + 7}{x} $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Cho biểu thức $P = \left(\dfrac{x}{x^2 - 4} + \dfrac{1}{x - 2}\right) : \dfrac{2}{x + 2}$ (với $x \ne \pm 2$).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{Rút gọn biểu thức $P$} & \oBaiTap[5]{b)}{Tính giá trị của $P$ tại $x = 5$} \\
+\hline
+\oBaiTap[5]{c)}{Tìm $x$ để $P = 4$} & \oBaiTap[5]{d)}{Tìm $x \in \mathbb{Z}$ để $P$ nhận giá trị nguyên} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle DEF$ có đường trung tuyến $DK$. Tia phân giác của góc $\widehat{DKE}$ cắt cạnh $DE$ tại $M$, tia phân giác của góc $\widehat{DKF}$ cắt cạnh $DF$ tại $N$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh rằng $MN \parallel EF$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Gọi $P$ là giao điểm của $DK$ và $MN$. Chứng minh rằng $P$ là trung điểm của đoạn thẳng $MN$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức $Q = \dfrac{24}{x^2 + 8x + 24}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Rút gọn phân thức $\tfrac{15x^3y^2}{25x^2y^3}$ được: \shortans{\dfrac{3x}{5y}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Kết quả phép trừ $\tfrac{8x + 5}{x - 4} - \tfrac{2x + 29}{x - 4}$ ($x \ne 4$) là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Mẫu thức chung đơn giản nhất của $\tfrac{1}{x - 6}$ và $\tfrac{5}{x^2 - 36}$ là: \shortans{x^2 - 36}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Giá trị của biểu thức $x^3 - 3x^2 + 3x - 1$ tại $x = 21$ là: \shortans{8\,000}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Lớp 8D có $40$ học sinh, $16$ học sinh Giỏi. Tỉ lệ phần trăm HS Giỏi: \shortans{40\%}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Hình chữ nhật có hai kích thước $8\text{ cm}$ và $15\text{ cm}$. Đường chéo: \shortans{17\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} $\triangle ABC$ có $MN \parallel BC$, $AM=7, AB=21, BC=27$. Độ dài $MN$: \shortans{9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} $\triangle ABC$ có phân giác $AD$, $AB=10, AC=15, BC=25$. Độ dài $BD$: \shortans{10}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình vuông có cạnh $9\text{ cm}$. Bình phương độ dài đường chéo bằng: \shortans{162\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Đoạn $MN = 21\text{ cm}, PQ = 28\text{ cm}$. Tỉ số $\tfrac{MN}{PQ}$ bằng: \shortans{\dfrac{3}{4}}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Rút gọn các phân thức đại số sau (với các mẫu khác $0$):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ \dfrac{6x + 3}{x - 3} + \dfrac{3x - 30}{x - 3} $} & \oBaiTap[5]{b)}{$ \dfrac{6}{x - 2} - \dfrac{24}{x^2 - 4} $} \\
+\hline
+\oBaiTap[5]{c)}{$ \dfrac{x^2 - 36}{x + 4} \cdot \dfrac{3x + 12}{x - 6} $} & \oBaiTap[5]{d)}{$ \dfrac{x^2 - 49}{x + 5} : \dfrac{x - 7}{2x + 10} $} \\
+\hline
+\oBaiTap[5]{e)}{$ \left(\dfrac{1}{x - 6} + \dfrac{1}{x + 6}\right) \cdot \dfrac{x^2 - 36}{2x} $} & \oBaiTap[5]{f)}{$ \left(\dfrac{x}{x - 8} - \dfrac{64}{x^2 - 8x}\right) : \dfrac{x + 8}{x} $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Cho biểu thức $P = \left(\dfrac{x}{x^2 - 16} + \dfrac{1}{x - 4}\right) : \dfrac{2}{x + 4}$ (với $x \ne \pm 4$).}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{Rút gọn biểu thức $P$} & \oBaiTap[5]{b)}{Tính giá trị của $P$ tại $x = 10$} \\
+\hline
+\oBaiTap[5]{c)}{Tìm $x$ để $P = 3$} & \oBaiTap[5]{d)}{Tìm $x \in \mathbb{Z}$ để $P$ nhận giá trị nguyên} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cho $\triangle PQR$ có đường trung tuyến $PH$. Tia phân giác của góc $\widehat{PHQ}$ cắt cạnh $PQ$ tại $E$, tia phân giác của góc $\widehat{PHR}$ cắt cạnh $PR$ tại $F$.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Chứng minh rằng $EF \parallel QR$.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Gọi $K$ là giao điểm của $PH$ và $EF$. Chứng minh rằng $K$ là trung điểm của đoạn thẳng $EF$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm giá trị lớn nhất của biểu thức $Q = \dfrac{30}{x^2 - 10x + 31}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\end{document}

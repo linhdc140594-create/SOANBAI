@@ -1,0 +1,1177 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usetikzlibrary{calc,arrows.meta}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{5pt}
+\setlength{\fboxrule}{0.5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 4 - TUẦN 17}}
+
+% 4 ô Mã HS chuẩn (TLTT | 14 | 05 | 2013)
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+% Ô vuông điền Đ/S
+\newcommand{\oDS}{%
+  \tikz[baseline=-0.28em]\draw[line width=0.6pt] (0,0) rectangle (0.56,0.52);%
+}
+
+% Dòng kẻ chấm mờ chuẩn viết tay (18.5pt)
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.8mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!55}\dotfill}\par%
+  }%
+  \vspace{0.5mm}%
+  \endgroup%
+}
+
+% Câu TN 1 hàng 4 cột
+\newcommand{\cauTN}[6]{%
+  \noindent\textbf{Câu #1 (0,5đ).} #2\par\vspace{0.5mm}%
+  \noindent%
+  \makebox[0.25\linewidth][l]{\textbf{A.} #3}%
+  \makebox[0.25\linewidth][l]{\textbf{B.} #4}%
+  \makebox[0.25\linewidth][l]{\textbf{C.} #5}%
+  \makebox[0.25\linewidth][l]{\textbf{D.} #6}\par\vspace{1.4mm}%
+}
+
+% Câu TN 2 hàng 2 cột
+\newcommand{\cauTNHaiDong}[6]{%
+  \noindent\textbf{Câu #1 (0,5đ).} #2\par\vspace{0.5mm}%
+  \noindent%
+  \makebox[0.50\linewidth][l]{\textbf{A.} #3}%
+  \makebox[0.50\linewidth][l]{\textbf{B.} #4}\par\vspace{0.4mm}%
+  \noindent%
+  \makebox[0.50\linewidth][l]{\textbf{C.} #5}%
+  \makebox[0.50\linewidth][l]{\textbf{D.} #6}\par\vspace{1.4mm}%
+}
+
+\begin{document}
+\fontsize{10.4pt}{13.6pt}\selectfont
+
+% ==================== MÃ ĐỀ 1701 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1701 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.8mm}
+
+\noindent\textbf{PHẦN I. TRẮC NGHIỆM (4,0 điểm)} \textit{(Khoanh vào chữ cái trước đáp án đúng hoặc thực hiện theo yêu cầu)}\par
+\vspace{1.5mm}
+
+\noindent\textbf{Câu 1 (0,5đ).} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{3mm}}r@{}}
+  \textbf{a)} Số $450\,208$ đọc là: \textit{Bốn trăm năm mươi nghìn hai trăm linh tám.} & \oDS \\[1.4mm]
+  \textbf{b)} Hình bình hành luôn có bốn góc vuông bằng nhau. & \oDS \\
+\end{tabularx}
+\vspace{1.5mm}
+
+\cauTN{2}{Giá trị của chữ số $7$ trong số $5\,742\,819$ là:}{$70\,000$}{$700\,000$}{$7\,000\,000$}{$7\,000$}
+\cauTN{3}{Làm tròn số $648\,390$ đến hàng trăm nghìn ta được số:}{$600\,000$}{$650\,000$}{$700\,000$}{$640\,000$}
+
+\noindent\textbf{Câu 4 (0,5đ).} Viết số thích hợp vào chỗ chấm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $6\,\text{tấn}\,450\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{b)} $8\,\text{m}^2\,25\,\text{dm}^2 = \dotfill\,\text{dm}^2$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\noindent\textbf{Câu 5 (0,5đ).} Tính nhẩm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $425 \times 100 = \dotfill$ & \textbf{b)} $84\,000 : 1\,000 = \dotfill$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTNHaiDong{6}{Dãy số nào dưới đây được viết theo thứ tự từ bé đến lớn?}{$345\,890;\; 345\,980;\; 354\,102;\; 354\,210$}{$345\,980;\; 345\,890;\; 354\,102;\; 354\,210$}{$354\,210;\; 354\,102;\; 345\,980;\; 345\,890$}{$345\,890;\; 354\,102;\; 345\,980;\; 354\,210$}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}m{0.54\linewidth}@{\hspace{3mm}}>{\centering\arraybackslash}X@{}}
+  \textbf{Câu 7 (0,5đ).} Vẽ thêm $2$ đoạn thẳng trên lưới ô vuông bên cạnh để được một \textbf{hình bình hành}.\par\vspace{1.2mm}
+  \textit{(Học sinh dùng thước kẻ vẽ trực tiếp lên hình lưới ô vuông bên cạnh.)}
+  &
+  \begin{tikzpicture}[scale=0.52]
+  \draw[step=1, gray!55, line width=0.45pt] (0,0) grid (7,4);
+  \draw[gray!75, line width=0.6pt] (0,0) rectangle (7,4);
+  \draw[black, line width=1.45pt, line cap=round] (1,1) -- (5,1);
+  \draw[black, line width=1.45pt, line cap=round] (1,1) -- (2,3);
+  \fill[black] (1,1) circle (2.2pt);
+  \fill[black] (2,3) circle (2.2pt);
+  \fill[black] (5,1) circle (2.2pt);
+\end{tikzpicture}
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTN{8}{Tổng của hai số là $180$, hiệu của hai số là $40$. Số lớn là:}{$70$}{$100$}{$110$}{$120$}
+
+\vspace{1.0mm}
+\noindent\textbf{PHẦN II. TỰ LUẬN (6,0 điểm)}\par
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 9 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|X|}
+\hline
+\rule{0pt}{4.5mm}\textbf{a)} $456\,825 + 278\,496$ &
+\textbf{b)} $842\,310 - 367\,548$ &
+\textbf{c)} $14\,258 \times 6$ &
+\textbf{d)} $67\,424 : 8$ \\
+\rule{0pt}{5.4cm} & & & \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MÃ ĐỀ 1701 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1701 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent\textbf{Câu 10 (1,0 điểm). Tính bằng cách thuận tiện nhất:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\rule{0pt}{4.8mm}\textbf{a)} $2\,450 + 3\,680 + 7\,550 + 6\,320$\par\dongke{4} &
+\textbf{b)} $37 \times 45 + 37 \times 55$\par\dongke{4} \\
+\hline
+\end{tabularx}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.58\linewidth}%
+    \textbf{Câu 11 (1,5 điểm).} Một mảnh vườn hình chữ nhật có chu vi $100\,\text{m}$, chiều dài hơn chiều rộng $10\,\text{m}$ (như hình vẽ).\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích mảnh vườn đó theo đơn vị $\text{m}^2$ rồi đổi sang $\text{dm}^2$.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Người ta kéo dài chiều rộng về một phía để mảnh vườn hình chữ nhật trở thành hình vuông. Tính diện tích phần đất mở rộng thêm.%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.39\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (3.6,1.8);
+  \fill[gray!30] (0,1.8) rectangle (3.6,2.7);
+  \draw[line width=0.8pt] (0,0) rectangle (3.6,1.8);
+  \draw[dashed, line width=0.75pt] (0,1.8) -- (0,2.7) -- (3.6,2.7) -- (3.6,1.8);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.25) -- (3.6,-0.25) node[midway, below] {Chiều dài};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.25,0) -- (-0.25,1.8) node[midway, left] {Rộng};
+  \node at (1.8,0.9) {Mảnh vườn ban đầu};
+  \node at (1.8,2.25) {Phần mở rộng};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.55\linewidth}%
+    \textbf{Câu 12 (1,5 điểm).} Một sân chơi hình chữ L có kích thước như hình vẽ bên (được cắt bớt một góc hình chữ nhật kích thước $10\,\text{m} \times 8\,\text{m}$ từ hình chữ nhật lớn $30\,\text{m} \times 20\,\text{m}$).\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích sân chơi đó.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Nhà trường định trải thảm cỏ nhân tạo kín sân chơi với giá $60\,000$ đồng mỗi mét vuông. Với ngân sách $30\,000\,000$ đồng, nhà trường có đủ tiền mua thảm cỏ không? Vì sao?%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.42\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!24] (0,0) -- (4.5,0) -- (4.5,1.8) -- (3.0,1.8) -- (3.0,3.0) -- (0,3.0) -- cycle;
+  \draw[dashed, gray!80, line width=0.55pt] (3.0,3.0) -- (4.5,3.0) -- (4.5,1.8);
+  \draw[line width=0.85pt] (0,0) -- (4.5,0) -- (4.5,1.8) -- (3.0,1.8) -- (3.0,3.0) -- (0,3.0) -- cycle;
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.28) -- (4.5,-0.28) node[midway, below] {$30\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.28,0) -- (-0.28,3.0) node[midway, left] {$20\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (3.0,3.26) -- (4.5,3.26) node[midway, above] {$10\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.78,1.8) -- (4.78,3.0) node[midway, right] {$8\,\text{m}$};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\newpage
+
+% ==================== MÃ ĐỀ 1702 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1702 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.8mm}
+
+\noindent\textbf{PHẦN I. TRẮC NGHIỆM (4,0 điểm)} \textit{(Khoanh vào chữ cái trước đáp án đúng hoặc thực hiện theo yêu cầu)}\par
+\vspace{1.5mm}
+
+\noindent\textbf{Câu 1 (0,5đ).} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{3mm}}r@{}}
+  \textbf{a)} Góc tù là góc bé hơn góc vuông. & \oDS \\[1.4mm]
+  \textbf{b)} Hình thoi có bốn cạnh bằng nhau và hai cặp cạnh đối diện song song. & \oDS \\
+\end{tabularx}
+\vspace{1.5mm}
+
+\cauTN{2}{Số gồm $3$ triệu, $5$ trăm nghìn, $8$ nghìn và $4$ chục viết là:}{$3\,580\,040$}{$3\,508\,040$}{$3\,058\,040$}{$3\,508\,400$}
+\cauTN{3}{Giá trị của biểu thức $m + n \times 5$ với $m = 1\,200$ và $n = 300$ là:}{$7\,500$}{$2\,500$}{$2\,700$}{$1\,505$}
+
+\noindent\textbf{Câu 4 (0,5đ).} Viết số thích hợp vào chỗ chấm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $4\,\text{tạ}\,35\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{b)} $3\,\text{phút}\,25\,\text{giây} = \dotfill\,\text{giây}$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\noindent\textbf{Câu 5 (0,5đ).} Tính nhẩm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $3\,600 \times 10 = \dotfill$ & \textbf{b)} $95\,000 : 100 = \dotfill$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTNHaiDong{6}{Dãy số nào dưới đây được xếp theo thứ tự từ lớn đến bé?}{$782\,410;\; 782\,140;\; 728\,950;\; 728\,590$}{$782\,140;\; 782\,410;\; 728\,950;\; 728\,590$}{$728\,590;\; 728\,950;\; 782\,140;\; 782\,410$}{$782\,410;\; 728\,950;\; 782\,140;\; 728\,590$}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}m{0.54\linewidth}@{\hspace{3mm}}>{\centering\arraybackslash}X@{}}
+  \textbf{Câu 7 (0,5đ).} Vẽ thêm $2$ đoạn thẳng trên lưới ô vuông bên cạnh để được một \textbf{hình thoi}.\par\vspace{1.2mm}
+  \textit{(Học sinh dùng thước kẻ vẽ trực tiếp lên hình lưới ô vuông bên cạnh.)}
+  &
+  \begin{tikzpicture}[scale=0.52]
+  \draw[step=1, gray!55, line width=0.45pt] (0,0) grid (6,4);
+  \draw[gray!75, line width=0.6pt] (0,0) rectangle (6,4);
+  \draw[black, line width=1.45pt, line cap=round] (1,2) -- (3,3);
+  \draw[black, line width=1.45pt, line cap=round] (1,2) -- (3,1);
+  \fill[black] (1,2) circle (2.2pt);
+  \fill[black] (3,1) circle (2.2pt);
+  \fill[black] (3,3) circle (2.2pt);
+\end{tikzpicture}
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTN{8}{Năm $2026$ thuộc thế kỉ nào?}{Thế kỉ XIX}{Thế kỉ XX}{Thế kỉ XXI}{Thế kỉ XXII}
+
+\vspace{1.0mm}
+\noindent\textbf{PHẦN II. TỰ LUẬN (6,0 điểm)}\par
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 9 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|X|}
+\hline
+\rule{0pt}{4.5mm}\textbf{a)} $378\,549 + 465\,872$ &
+\textbf{b)} $915\,420 - 486\,735$ &
+\textbf{c)} $12\,436 \times 7$ &
+\textbf{d)} $58\,968 : 6$ \\
+\rule{0pt}{5.4cm} & & & \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MÃ ĐỀ 1702 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1702 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent\textbf{Câu 10 (1,0 điểm). Tính bằng cách thuận tiện nhất:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\rule{0pt}{4.8mm}\textbf{a)} $1\,850 + 4\,270 + 8\,150 + 5\,730$\par\dongke{4} &
+\textbf{b)} $64 \times 72 + 64 \times 28$\par\dongke{4} \\
+\hline
+\end{tabularx}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.58\linewidth}%
+    \textbf{Câu 11 (1,5 điểm).} Một tấm bìa hình chữ nhật có chiều dài $50\,\text{cm}$, chiều rộng $20\,\text{cm}$ (như hình vẽ).\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích tấm bìa đó theo đơn vị $\text{cm}^2$ rồi đổi sang $\text{dm}^2$.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Bạn An cắt bớt chiều dài để phần còn lại là một hình vuông có cạnh bằng chiều rộng tấm bìa. Tính diện tích phần bìa đã cắt đi.%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.39\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (1.6,1.6);
+  \fill[gray!30] (1.6,0) rectangle (4.0,1.6);
+  \draw[line width=0.8pt] (0,0) rectangle (4.0,1.6);
+  \draw[dashed, line width=0.75pt] (1.6,0) -- (1.6,1.6);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,1.88) -- (4.0,1.88) node[midway, above] {$50\,\text{cm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.28,0) -- (-0.28,1.6) node[midway, left] {$20\,\text{cm}$};
+  \node[align=center] at (0.8,0.8) {Hình\\vuông};
+  \node[align=center] at (2.8,0.8) {Phần\\cắt đi};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.55\linewidth}%
+    \textbf{Câu 12 (1,5 điểm).} Một khu vườn hình chữ nhật dài $34\,\text{m}$, rộng $22\,\text{m}$, bên trong có hai lối đi hình chữ thập rộng $4\,\text{m}$ và $2\,\text{m}$ như hình vẽ (phần tô đậm để trồng hoa).\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích phần đất trồng hoa (phần tô đậm).\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Chi phí trồng hoa là $50\,000$ đồng mỗi mét vuông. Với ngân sách $32\,000\,000$ đồng, ban tổ chức có đủ tiền trồng hoa không? Vì sao?%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.42\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.80, every node/.style={font=\scriptsize}]
+  \fill[gray!26] (0,0) rectangle (4.6,2.8);
+  \fill[white] (1.9,0) rectangle (2.5,2.8);
+  \fill[white] (0,1.2) rectangle (4.6,1.6);
+  \draw[line width=0.85pt] (0,0) rectangle (4.6,2.8);
+  \draw[line width=0.55pt] (1.9,0) -- (1.9,1.2) (1.9,1.6) -- (1.9,2.8);
+  \draw[line width=0.55pt] (2.5,0) -- (2.5,1.2) (2.5,1.6) -- (2.5,2.8);
+  \draw[line width=0.55pt] (0,1.2) -- (1.9,1.2) (2.5,1.2) -- (4.6,1.2);
+  \draw[line width=0.55pt] (0,1.6) -- (1.9,1.6) (2.5,1.6) -- (4.6,1.6);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,3.08) -- (4.6,3.08) node[midway, above] {$34\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.88,0) -- (4.88,2.8) node[midway, right] {$22\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (1.9,-0.25) -- (2.5,-0.25) node[midway, below] {$4\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.25,1.2) -- (-0.25,1.6) node[midway, left] {$2\,\text{m}$};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\newpage
+
+% ==================== MÃ ĐỀ 1703 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1703 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.8mm}
+
+\noindent\textbf{PHẦN I. TRẮC NGHIỆM (4,0 điểm)} \textit{(Khoanh vào chữ cái trước đáp án đúng hoặc thực hiện theo yêu cầu)}\par
+\vspace{1.5mm}
+
+\noindent\textbf{Câu 1 (0,5đ).} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{3mm}}r@{}}
+  \textbf{a)} Hai đường thẳng vuông góc với nhau tạo thành bốn góc vuông. & \oDS \\[1.4mm]
+  \textbf{b)} Số $12\,405$ là số chẵn. & \oDS \\
+\end{tabularx}
+\vspace{1.5mm}
+
+\cauTN{2}{Chữ số $9$ trong số $9\,124\,560$ thuộc hàng nào, lớp nào?}{Hàng trăm nghìn, lớp nghìn}{Hàng triệu, lớp triệu}{Hàng chục triệu, lớp triệu}{Hàng nghìn, lớp nghìn}
+\cauTN{3}{Góc có số đo bằng $135^\circ$ là loại góc nào?}{Góc nhọn}{Góc vuông}{Góc tù}{Góc bẹt}
+
+\noindent\textbf{Câu 4 (0,5đ).} Viết số thích hợp vào chỗ chấm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $5\,\text{tấn}\,80\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{b)} $9\,\text{dm}^2\,6\,\text{cm}^2 = \dotfill\,\text{cm}^2$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\noindent\textbf{Câu 5 (0,5đ).} Tính nhẩm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $78 \times 1\,000 = \dotfill$ & \textbf{b)} $620\,000 : 100 = \dotfill$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTNHaiDong{6}{Dãy số nào dưới đây được viết theo thứ tự từ bé đến lớn?}{$509\,780;\; 509\,870;\; 590\,120;\; 590\,210$}{$509\,870;\; 509\,780;\; 590\,120;\; 590\,210$}{$590\,210;\; 590\,120;\; 509\,870;\; 509\,780$}{$509\,780;\; 590\,120;\; 509\,870;\; 590\,210$}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}m{0.54\linewidth}@{\hspace{3mm}}>{\centering\arraybackslash}X@{}}
+  \textbf{Câu 7 (0,5đ).} Vẽ thêm $2$ đoạn thẳng trên lưới ô vuông bên cạnh để được một \textbf{hình bình hành}.\par\vspace{1.2mm}
+  \textit{(Học sinh dùng thước kẻ vẽ trực tiếp lên hình lưới ô vuông bên cạnh.)}
+  &
+  \begin{tikzpicture}[scale=0.52]
+  \draw[step=1, gray!55, line width=0.45pt] (0,0) grid (7,4);
+  \draw[gray!75, line width=0.6pt] (0,0) rectangle (7,4);
+  \draw[black, line width=1.45pt, line cap=round] (1,3) -- (5,3);
+  \draw[black, line width=1.45pt, line cap=round] (1,3) -- (2,1);
+  \fill[black] (1,3) circle (2.2pt);
+  \fill[black] (2,1) circle (2.2pt);
+  \fill[black] (5,3) circle (2.2pt);
+\end{tikzpicture}
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTN{8}{Hai xe chở tất cả $8\,\text{tấn}\,400\,\text{kg}$ gạo. Xe thứ nhất chở nhiều hơn xe thứ hai $1\,\text{tấn}\,200\,\text{kg}$. Xe thứ nhất chở được là:}{$3\,600\,\text{kg}$}{$4\,600\,\text{kg}$}{$4\,800\,\text{kg}$}{$5\,200\,\text{kg}$}
+
+\vspace{1.0mm}
+\noindent\textbf{PHẦN II. TỰ LUẬN (6,0 điểm)}\par
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 9 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|X|}
+\hline
+\rule{0pt}{4.5mm}\textbf{a)} $524\,768 + 389\,457$ &
+\textbf{b)} $763\,240 - 295\,684$ &
+\textbf{c)} $10\,845 \times 9$ &
+\textbf{d)} $82\,565 : 5$ \\
+\rule{0pt}{5.4cm} & & & \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MÃ ĐỀ 1703 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1703 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent\textbf{Câu 10 (1,0 điểm). Tính bằng cách thuận tiện nhất:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\rule{0pt}{4.8mm}\textbf{a)} $3\,740 + 2\,190 + 6\,260 + 7\,810$\par\dongke{4} &
+\textbf{b)} $58 \times 135 - 58 \times 35$\par\dongke{4} \\
+\hline
+\end{tabularx}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.58\linewidth}%
+    \textbf{Câu 11 (1,5 điểm).} Một thửa ruộng hình chữ nhật có chu vi $140\,\text{m}$, chiều dài hơn chiều rộng $10\,\text{m}$ (như hình vẽ).\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích thửa ruộng đó. Biết cứ $1\,\text{m}^2$ thu hoạch được $5\,\text{kg}$ rau, hỏi cả thửa ruộng thu hoạch được bao nhiêu tạ rau?\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Người ta mở rộng chiều rộng về một phía để thửa ruộng trở thành hình vuông. Tính diện tích phần mở rộng thêm.%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.39\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.80, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (3.6,2.1);
+  \fill[gray!30] (0,2.1) rectangle (3.6,2.8);
+  \draw[line width=0.8pt] (0,0) rectangle (3.6,2.1);
+  \draw[dashed, line width=0.75pt] (0,2.1) -- (0,2.8) -- (3.6,2.8) -- (3.6,2.1);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.25) -- (3.6,-0.25) node[midway, below] {Chiều dài};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.25,0) -- (-0.25,2.1) node[midway, left] {Rộng};
+  \node at (1.8,1.05) {Thửa ruộng ban đầu};
+  \node at (1.8,2.45) {Phần mở rộng};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.55\linewidth}%
+    \textbf{Câu 12 (1,5 điểm).} Một sân trường hình chữ T ghép từ hai hình chữ nhật có kích thước như hình vẽ bên (phần ngang trên $30\,\text{m} \times 10\,\text{m}$, phần dọc dưới $10\,\text{m} \times 20\,\text{m}$).\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích sân trường hình chữ T đó.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Nhà trường cần lát gạch chống trượt toàn bộ sân với giá $90\,000$ đồng mỗi mét vuông. Với kinh phí $42\,000\,000$ đồng, nhà trường có đủ tiền lát gạch không? Vì sao?%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.42\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.80, every node/.style={font=\scriptsize}]
+  \fill[gray!24] (0,2.0) -- (4.5,2.0) -- (4.5,3.0) -- (0,3.0) -- cycle;
+  \fill[gray!24] (1.5,0) -- (3.0,0) -- (3.0,2.0) -- (1.5,2.0) -- cycle;
+  \draw[dashed, gray!80, line width=0.55pt] (1.5,2.0) -- (3.0,2.0);
+  \draw[line width=0.85pt] (0,3.0) -- (4.5,3.0) -- (4.5,2.0) -- (3.0,2.0) -- (3.0,0) -- (1.5,0) -- (1.5,2.0) -- (0,2.0) -- cycle;
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,3.28) -- (4.5,3.28) node[midway, above] {$30\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.78,2.0) -- (4.78,3.0) node[midway, right] {$10\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (1.5,-0.26) -- (3.0,-0.26) node[midway, below] {$10\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (3.30,0) -- (3.30,2.0) node[midway, right] {$20\,\text{m}$};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\newpage
+
+% ==================== MÃ ĐỀ 1704 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1704 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.8mm}
+
+\noindent\textbf{PHẦN I. TRẮC NGHIỆM (4,0 điểm)} \textit{(Khoanh vào chữ cái trước đáp án đúng hoặc thực hiện theo yêu cầu)}\par
+\vspace{1.5mm}
+
+\noindent\textbf{Câu 1 (0,5đ).} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{3mm}}r@{}}
+  \textbf{a)} Góc bẹt có số đo bằng $180^\circ$ (bằng hai góc vuông). & \oDS \\[1.4mm]
+  \textbf{b)} $1\,\text{m}^2 = 100\,\text{cm}^2$. & \oDS \\
+\end{tabularx}
+\vspace{1.5mm}
+
+\cauTN{2}{Số liền sau của số lớn nhất có $6$ chữ số là:}{$999\,998$}{$100\,000$}{$1\,000\,000$}{$10\,000\,000$}
+\cauTN{3}{Làm tròn số $874\,215$ đến hàng trăm nghìn ta được số:}{$800\,000$}{$870\,000$}{$880\,000$}{$900\,000$}
+
+\noindent\textbf{Câu 4 (0,5đ).} Viết số thích hợp vào chỗ chấm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $7\,\text{yến}\,9\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{b)} $4\,\text{thế kỉ}\,15\,\text{năm} = \dotfill\,\text{năm}$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\noindent\textbf{Câu 5 (0,5đ).} Tính nhẩm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $508 \times 100 = \dotfill$ & \textbf{b)} $450\,000 : 1\,000 = \dotfill$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTNHaiDong{6}{Dãy số nào dưới đây được xếp theo thứ tự từ bé đến lớn?}{$614\,205;\; 614\,502;\; 641\,025;\; 641\,250$}{$614\,502;\; 614\,205;\; 641\,025;\; 641\,250$}{$641\,250;\; 641\,025;\; 614\,502;\; 614\,205$}{$614\,205;\; 641\,025;\; 614\,502;\; 641\,250$}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}m{0.54\linewidth}@{\hspace{3mm}}>{\centering\arraybackslash}X@{}}
+  \textbf{Câu 7 (0,5đ).} Vẽ thêm $2$ đoạn thẳng trên lưới ô vuông bên cạnh để được một \textbf{hình thoi}.\par\vspace{1.2mm}
+  \textit{(Học sinh dùng thước kẻ vẽ trực tiếp lên hình lưới ô vuông bên cạnh.)}
+  &
+  \begin{tikzpicture}[scale=0.52]
+  \draw[step=1, gray!55, line width=0.45pt] (0,0) grid (6,4);
+  \draw[gray!75, line width=0.6pt] (0,0) rectangle (6,4);
+  \draw[black, line width=1.45pt, line cap=round] (3,0) -- (4,2);
+  \draw[black, line width=1.45pt, line cap=round] (3,0) -- (2,2);
+  \fill[black] (2,2) circle (2.2pt);
+  \fill[black] (3,0) circle (2.2pt);
+  \fill[black] (4,2) circle (2.2pt);
+\end{tikzpicture}
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTN{8}{Một vận động viên chạy một vòng sân hết $2$ phút $15$ giây. Thời gian đó bằng bao nhiêu giây?}{$125$ giây}{$135$ giây}{$145$ giây}{$215$ giây}
+
+\vspace{1.0mm}
+\noindent\textbf{PHẦN II. TỰ LUẬN (6,0 điểm)}\par
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 9 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|X|}
+\hline
+\rule{0pt}{4.5mm}\textbf{a)} $619\,485 + 284\,736$ &
+\textbf{b)} $830\,512 - 476\,849$ &
+\textbf{c)} $13\,524 \times 7$ &
+\textbf{d)} $76\,392 : 8$ \\
+\rule{0pt}{5.4cm} & & & \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MÃ ĐỀ 1704 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1704 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent\textbf{Câu 10 (1,0 điểm). Tính bằng cách thuận tiện nhất:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\rule{0pt}{4.8mm}\textbf{a)} $4\,625 + 1\,890 + 5\,375 + 8\,110$\par\dongke{4} &
+\textbf{b)} $49 \times 63 + 49 \times 37$\par\dongke{4} \\
+\hline
+\end{tabularx}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.58\linewidth}%
+    \textbf{Câu 11 (1,5 điểm).} Một sân gạch hình chữ nhật có chiều dài $35\,\text{m}$, chiều rộng $20\,\text{m}$ (như hình vẽ).\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích sân gạch đó theo đơn vị $\text{m}^2$ rồi đổi sang $\text{dm}^2$.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Người ta mở rộng chiều dài sân thêm $8\,\text{m}$ và giữ nguyên chiều rộng. Tính diện tích phần sân tăng thêm.%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.39\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (3.2,1.8);
+  \fill[gray!30] (3.2,0) rectangle (4.1,1.8);
+  \draw[line width=0.8pt] (0,0) rectangle (3.2,1.8);
+  \draw[dashed, line width=0.75pt] (3.2,0) -- (4.1,0) -- (4.1,1.8) -- (3.2,1.8);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,2.08) -- (3.2,2.08) node[midway, above] {$35\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (3.2,2.08) -- (4.1,2.08) node[midway, above] {$8\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.28,0) -- (-0.28,1.8) node[midway, left] {$20\,\text{m}$};
+  \node at (1.6,0.9) {Sân ban đầu};
+  \node[rotate=90] at (3.65,0.9) {Tăng thêm};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.55\linewidth}%
+    \textbf{Câu 12 (1,5 điểm).} Một sân sinh hoạt hình chữ U được tạo thành từ hình chữ nhật lớn $40\,\text{m} \times 20\,\text{m}$ khoét lõm ở giữa một phần hình chữ nhật $12\,\text{m} \times 10\,\text{m}$ như hình vẽ.\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích sân sinh hoạt hình chữ U đó.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Người ta trải cỏ nhân tạo phủ kín sân với giá $50\,000$ đồng mỗi mét vuông. Với số tiền $35\,000\,000$ đồng thì có đủ mua cỏ không? Vì sao?%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.42\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.80, every node/.style={font=\scriptsize}]
+  \fill[gray!24] (0,0) -- (4.8,0) -- (4.8,2.6) -- (3.1,2.6) -- (3.1,1.3) -- (1.7,1.3) -- (1.7,2.6) -- (0,2.6) -- cycle;
+  \draw[dashed, gray!80, line width=0.55pt] (1.7,2.6) -- (3.1,2.6);
+  \draw[line width=0.85pt] (0,0) -- (4.8,0) -- (4.8,2.6) -- (3.1,2.6) -- (3.1,1.3) -- (1.7,1.3) -- (1.7,2.6) -- (0,2.6) -- cycle;
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.28) -- (4.8,-0.28) node[midway, below] {$40\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.28,0) -- (-0.28,2.6) node[midway, left] {$20\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (1.7,2.88) -- (3.1,2.88) node[midway, above] {$12\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (2.4,1.3) -- (2.4,2.6) node[midway, right, font=\tiny] {$10\,\text{m}$};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\newpage
+
+% ==================== MÃ ĐỀ 1705 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1705 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.8mm}
+
+\noindent\textbf{PHẦN I. TRẮC NGHIỆM (4,0 điểm)} \textit{(Khoanh vào chữ cái trước đáp án đúng hoặc thực hiện theo yêu cầu)}\par
+\vspace{1.5mm}
+
+\noindent\textbf{Câu 1 (0,5đ).} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{3mm}}r@{}}
+  \textbf{a)} Trong một hình bình hành, hai cặp cạnh đối diện song song và bằng nhau. & \oDS \\[1.4mm]
+  \textbf{b)} Năm $1900$ thuộc thế kỉ XX. & \oDS \\
+\end{tabularx}
+\vspace{1.5mm}
+
+\cauTN{2}{Số gồm $7$ triệu, $4$ chục nghìn, $6$ trăm và $2$ đơn vị viết là:}{$7\,400\,602$}{$7\,040\,602$}{$7\,004\,602$}{$7\,046\,002$}
+\cauTN{3}{Lúc $3$ giờ đúng, kim giờ và kim phút của đồng hồ tạo thành góc gì?}{Góc nhọn}{Góc vuông}{Góc tù}{Góc bẹt}
+
+\noindent\textbf{Câu 4 (0,5đ).} Viết số thích hợp vào chỗ chấm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $3\,\text{tấn}\,6\,\text{tạ} = \dotfill\,\text{kg}$ & \textbf{b)} $5\,\text{cm}^2\,40\,\text{mm}^2 = \dotfill\,\text{mm}^2$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\noindent\textbf{Câu 5 (0,5đ).} Tính nhẩm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $240 \times 100 = \dotfill$ & \textbf{b)} $73\,000 : 10 = \dotfill$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTNHaiDong{6}{Dãy số nào dưới đây được xếp theo thứ tự từ lớn đến bé?}{$905\,430;\; 905\,340;\; 895\,430;\; 859\,430$}{$905\,340;\; 905\,430;\; 895\,430;\; 859\,430$}{$859\,430;\; 895\,430;\; 905\,340;\; 905\,430$}{$905\,430;\; 895\,430;\; 905\,340;\; 859\,430$}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}m{0.54\linewidth}@{\hspace{3mm}}>{\centering\arraybackslash}X@{}}
+  \textbf{Câu 7 (0,5đ).} Vẽ thêm $2$ đoạn thẳng trên lưới ô vuông bên cạnh để được một \textbf{hình bình hành}.\par\vspace{1.2mm}
+  \textit{(Học sinh dùng thước kẻ vẽ trực tiếp lên hình lưới ô vuông bên cạnh.)}
+  &
+  \begin{tikzpicture}[scale=0.52]
+  \draw[step=1, gray!55, line width=0.45pt] (0,0) grid (7,4);
+  \draw[gray!75, line width=0.6pt] (0,0) rectangle (7,4);
+  \draw[black, line width=1.45pt, line cap=round] (1,1) -- (4,1);
+  \draw[black, line width=1.45pt, line cap=round] (4,1) -- (6,3);
+  \fill[black] (1,1) circle (2.2pt);
+  \fill[black] (4,1) circle (2.2pt);
+  \fill[black] (6,3) circle (2.2pt);
+\end{tikzpicture}
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTN{8}{Mẹ hơn con $28$ tuổi. Tổng số tuổi của hai mẹ con hiện nay là $44$ tuổi. Tuổi của con hiện nay là:}{$6$ tuổi}{$8$ tuổi}{$10$ tuổi}{$16$ tuổi}
+
+\vspace{1.0mm}
+\noindent\textbf{PHẦN II. TỰ LUẬN (6,0 điểm)}\par
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 9 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|X|}
+\hline
+\rule{0pt}{4.5mm}\textbf{a)} $487\,359 + 356\,847$ &
+\textbf{b)} $902\,415 - 538\,649$ &
+\textbf{c)} $15\,628 \times 6$ &
+\textbf{d)} $68\,796 : 9$ \\
+\rule{0pt}{5.4cm} & & & \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MÃ ĐỀ 1705 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1705 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent\textbf{Câu 10 (1,0 điểm). Tính bằng cách thuận tiện nhất:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\rule{0pt}{4.8mm}\textbf{a)} $5\,310 + 2\,460 + 4\,690 + 7\,540$\par\dongke{4} &
+\textbf{b)} $75 \times 148 - 75 \times 48$\par\dongke{4} \\
+\hline
+\end{tabularx}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.58\linewidth}%
+    \textbf{Câu 11 (1,5 điểm).} Một mảnh vườn hình chữ nhật có nửa chu vi là $70\,\text{m}$, chiều dài hơn chiều rộng $30\,\text{m}$ (như hình vẽ).\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích mảnh vườn đó theo đơn vị $\text{m}^2$ rồi đổi sang $\text{dm}^2$.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Bác chủ vườn ngăn một đầu mảnh vườn để làm một khu hình vuông có cạnh bằng chiều rộng mảnh vườn. Tính diện tích phần vườn còn lại.%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.39\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (1.6,1.6);
+  \fill[gray!30] (1.6,0) rectangle (4.0,1.6);
+  \draw[line width=0.8pt] (0,0) rectangle (4.0,1.6);
+  \draw[dashed, line width=0.75pt] (1.6,0) -- (1.6,1.6);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.25) -- (4.0,-0.25) node[midway, below] {Chiều dài};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.25,0) -- (-0.25,1.6) node[midway, left] {Rộng};
+  \node at (0.8,0.8) {Khu HV};
+  \node at (2.8,0.8) {Phần còn lại};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.55\linewidth}%
+    \textbf{Câu 12 (1,5 điểm).} Một khuôn viên hình chữ nhật dài $30\,\text{m}$, rộng $20\,\text{m}$. Ở chính giữa người ta đào một hồ cá hình vuông cạnh $10\,\text{m}$ (như hình vẽ), phần xung quanh (tô đậm) để lát đá.\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích phần sân lát đá xung quanh hồ cá.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Giá lát đá là $80\,000$ đồng mỗi mét vuông. Với kinh phí $38\,000\,000$ đồng, ban quản lí có đủ tiền lát đá không? Vì sao?%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.42\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!26] (0,0) rectangle (4.5,3.0);
+  \fill[white] (1.5,0.75) rectangle (3.0,2.25);
+  \draw[line width=0.85pt] (0,0) rectangle (4.5,3.0);
+  \draw[line width=0.75pt] (1.5,0.75) rectangle (3.0,2.25);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,3.28) -- (4.5,3.28) node[midway, above] {$30\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.78,0) -- (4.78,3.0) node[midway, right] {$20\,\text{m}$};
+  \node at (2.25,1.62) {Hồ cá};
+  \node at (2.25,1.22) {$10\,\text{m}\times 10\,\text{m}$};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\newpage
+
+% ==================== MÃ ĐỀ 1706 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1706 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.8mm}
+
+\noindent\textbf{PHẦN I. TRẮC NGHIỆM (4,0 điểm)} \textit{(Khoanh vào chữ cái trước đáp án đúng hoặc thực hiện theo yêu cầu)}\par
+\vspace{1.5mm}
+
+\noindent\textbf{Câu 1 (0,5đ).} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{3mm}}r@{}}
+  \textbf{a)} Số $800\,000$ là số tròn trăm nghìn. & \oDS \\[1.4mm]
+  \textbf{b)} Hai đường thẳng song song với nhau thì cắt nhau tại một điểm. & \oDS \\
+\end{tabularx}
+\vspace{1.5mm}
+
+\cauTN{2}{Giá trị của chữ số $5$ trong số $4\,258\,901$ là:}{$5\,000$}{$50\,000$}{$500\,000$}{$5\,000\,000$}
+\cauTN{3}{Với $a = 2\,500$, $b = 1\,500$, $c = 4$, giá trị biểu thức $(a + b) \times c$ là:}{$8\,500$}{$12\,000$}{$16\,000$}{$18\,000$}
+
+\noindent\textbf{Câu 4 (0,5đ).} Viết số thích hợp vào chỗ chấm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $12\,\text{m}^2\,5\,\text{dm}^2 = \dotfill\,\text{dm}^2$ & \textbf{b)} $9\,000\,\text{kg} = \dotfill\,\text{tấn}$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\noindent\textbf{Câu 5 (0,5đ).} Tính nhẩm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $64 \times 1\,000 = \dotfill$ & \textbf{b)} $540\,000 : 1\,000 = \dotfill$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTNHaiDong{6}{Dãy số nào dưới đây được viết theo thứ tự từ bé đến lớn?}{$238\,490;\; 238\,940;\; 283\,049;\; 283\,409$}{$238\,940;\; 238\,490;\; 283\,049;\; 283\,409$}{$283\,409;\; 283\,049;\; 238\,940;\; 238\,490$}{$238\,490;\; 283\,049;\; 238\,940;\; 283\,409$}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}m{0.54\linewidth}@{\hspace{3mm}}>{\centering\arraybackslash}X@{}}
+  \textbf{Câu 7 (0,5đ).} Vẽ thêm $2$ đoạn thẳng trên lưới ô vuông bên cạnh để được một \textbf{hình thoi}.\par\vspace{1.2mm}
+  \textit{(Học sinh dùng thước kẻ vẽ trực tiếp lên hình lưới ô vuông bên cạnh.)}
+  &
+  \begin{tikzpicture}[scale=0.52]
+  \draw[step=1, gray!55, line width=0.45pt] (0,0) grid (8,4);
+  \draw[gray!75, line width=0.6pt] (0,0) rectangle (8,4);
+  \draw[black, line width=1.45pt, line cap=round] (1,2) -- (4,3);
+  \draw[black, line width=1.45pt, line cap=round] (4,3) -- (7,2);
+  \fill[black] (1,2) circle (2.2pt);
+  \fill[black] (4,3) circle (2.2pt);
+  \fill[black] (7,2) circle (2.2pt);
+\end{tikzpicture}
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTN{8}{Một cửa hàng buổi sáng bán được $2\,\text{tạ}\,50\,\text{kg}$ gạo, buổi chiều bán được nhiều hơn buổi sáng $70\,\text{kg}$. Cả hai buổi bán được:}{$500\,\text{kg}$}{$570\,\text{kg}$}{$520\,\text{kg}$}{$640\,\text{kg}$}
+
+\vspace{1.0mm}
+\noindent\textbf{PHẦN II. TỰ LUẬN (6,0 điểm)}\par
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 9 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|X|}
+\hline
+\rule{0pt}{4.5mm}\textbf{a)} $564\,928 + 278\,395$ &
+\textbf{b)} $854\,120 - 379\,654$ &
+\textbf{c)} $11\,937 \times 8$ &
+\textbf{d)} $64\,876 : 7$ \\
+\rule{0pt}{5.4cm} & & & \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MÃ ĐỀ 1706 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1706 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent\textbf{Câu 10 (1,0 điểm). Tính bằng cách thuận tiện nhất:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\rule{0pt}{4.8mm}\textbf{a)} $6\,180 + 2\,750 + 3\,820 + 7\,250$\par\dongke{4} &
+\textbf{b)} $82 \times 54 + 82 \times 46$\par\dongke{4} \\
+\hline
+\end{tabularx}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.58\linewidth}%
+    \textbf{Câu 11 (1,5 điểm).} Một tấm gỗ hình chữ nhật có chiều dài $60\,\text{dm}$, chiều rộng $20\,\text{dm}$ (như hình vẽ).\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích tấm gỗ đó theo đơn vị $\text{dm}^2$ rồi đổi sang $\text{m}^2$.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Bác thợ mộc cưa bỏ ở một đầu một hình chữ nhật rộng $9\,\text{dm}$ (chiều còn lại $20\,\text{dm}$). Tính diện tích phần gỗ còn lại.%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.39\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (3.3,1.6);
+  \fill[gray!30] (3.3,0) rectangle (4.2,1.6);
+  \draw[line width=0.8pt] (0,0) rectangle (4.2,1.6);
+  \draw[dashed, line width=0.75pt] (3.3,0) -- (3.3,1.6);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,1.88) -- (4.2,1.88) node[midway, above] {$60\,\text{dm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (3.3,-0.25) -- (4.2,-0.25) node[midway, below] {$9\,\text{dm}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.28,0) -- (-0.28,1.6) node[midway, left] {$20\,\text{dm}$};
+  \node at (1.65,0.8) {Phần còn lại};
+  \node[rotate=90] at (3.75,0.8) {Cắt bỏ};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.55\linewidth}%
+    \textbf{Câu 12 (1,5 điểm).} Một sân khấu hình bậc thang gồm $3$ bậc liền nhau như hình vẽ bên; mỗi bậc đều rộng $10\,\text{m}$, chiều cao lần lượt là $6\,\text{m}$, $12\,\text{m}$ và $18\,\text{m}$.\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính tổng diện tích sân khấu hình bậc thang đó.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Chi phí đổ bê tông là $70\,000$ đồng mỗi mét vuông. Với ngân sách $25\,000\,000$ đồng, đơn vị thi công có đủ tiền không? Vì sao?%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.42\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!24] (0,0) -- (4.5,0) -- (4.5,2.7) -- (3.0,2.7) -- (3.0,1.8) -- (1.5,1.8) -- (1.5,0.9) -- (0,0.9) -- cycle;
+  \draw[dashed, gray!80, line width=0.55pt] (1.5,0) -- (1.5,0.9) (3.0,0) -- (3.0,1.8);
+  \draw[line width=0.85pt] (0,0) -- (4.5,0) -- (4.5,2.7) -- (3.0,2.7) -- (3.0,1.8) -- (1.5,1.8) -- (1.5,0.9) -- (0,0.9) -- cycle;
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.26) -- (1.5,-0.26) node[midway, below] {$10\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (1.5,-0.26) -- (3.0,-0.26) node[midway, below] {$10\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (3.0,-0.26) -- (4.5,-0.26) node[midway, below] {$10\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.26,0) -- (-0.26,0.9) node[midway, left] {$6\,\text{m}$};
+  \node[above=1pt] at (2.25,1.8) {$12\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.76,0) -- (4.76,2.7) node[midway, right] {$18\,\text{m}$};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\newpage
+
+% ==================== MÃ ĐỀ 1707 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1707 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.8mm}
+
+\noindent\textbf{PHẦN I. TRẮC NGHIỆM (4,0 điểm)} \textit{(Khoanh vào chữ cái trước đáp án đúng hoặc thực hiện theo yêu cầu)}\par
+\vspace{1.5mm}
+
+\noindent\textbf{Câu 1 (0,5đ).} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{3mm}}r@{}}
+  \textbf{a)} Góc nhọn bé hơn góc vuông và góc tù lớn hơn góc vuông. & \oDS \\[1.4mm]
+  \textbf{b)} Mọi hình chữ nhật đều có bốn cạnh bằng nhau. & \oDS \\
+\end{tabularx}
+\vspace{1.5mm}
+
+\cauTNHaiDong{2}{Số $6\,080\,405$ đọc là:}{Sáu triệu tám trăm nghìn bốn trăm linh năm}{Sáu triệu không trăm tám mươi nghìn bốn trăm linh năm}{Sáu trăm linh tám nghìn bốn trăm linh năm}{Sáu triệu không trăm linh tám nghìn bốn trăm linh năm}
+\cauTN{3}{Làm tròn số $452\,890$ đến hàng trăm nghìn ta được số:}{$400\,000$}{$450\,000$}{$500\,000$}{$460\,000$}
+
+\noindent\textbf{Câu 4 (0,5đ).} Viết số thích hợp vào chỗ chấm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $2\,\text{tấn}\,45\,\text{kg} = \dotfill\,\text{kg}$ & \textbf{b)} $6\,\text{m}^2\,70\,\text{dm}^2 = \dotfill\,\text{dm}^2$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\noindent\textbf{Câu 5 (0,5đ).} Tính nhẩm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $905 \times 10 = \dotfill$ & \textbf{b)} $380\,000 : 100 = \dotfill$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTNHaiDong{6}{Dãy số nào dưới đây được xếp theo thứ tự từ lớn đến bé?}{$476\,810;\; 476\,180;\; 467\,810;\; 467\,180$}{$476\,180;\; 476\,810;\; 467\,810;\; 467\,180$}{$467\,180;\; 467\,810;\; 476\,180;\; 476\,810$}{$476\,810;\; 467\,810;\; 476\,180;\; 467\,180$}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}m{0.54\linewidth}@{\hspace{3mm}}>{\centering\arraybackslash}X@{}}
+  \textbf{Câu 7 (0,5đ).} Vẽ thêm $2$ đoạn thẳng trên lưới ô vuông bên cạnh để được một \textbf{hình bình hành}.\par\vspace{1.2mm}
+  \textit{(Học sinh dùng thước kẻ vẽ trực tiếp lên hình lưới ô vuông bên cạnh.)}
+  &
+  \begin{tikzpicture}[scale=0.52]
+  \draw[step=1, gray!55, line width=0.45pt] (0,0) grid (7,4);
+  \draw[gray!75, line width=0.6pt] (0,0) rectangle (7,4);
+  \draw[black, line width=1.45pt, line cap=round] (2,0) -- (5,0);
+  \draw[black, line width=1.45pt, line cap=round] (2,0) -- (1,3);
+  \fill[black] (1,3) circle (2.2pt);
+  \fill[black] (2,0) circle (2.2pt);
+  \fill[black] (5,0) circle (2.2pt);
+\end{tikzpicture}
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTN{8}{Hai lớp 4A và 4B quyên góp được $240$ quyển vở. Lớp 4A góp nhiều hơn lớp 4B là $24$ quyển. Số vở lớp 4B góp là:}{$108$ quyển}{$118$ quyển}{$128$ quyển}{$132$ quyển}
+
+\vspace{1.0mm}
+\noindent\textbf{PHẦN II. TỰ LUẬN (6,0 điểm)}\par
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 9 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|X|}
+\hline
+\rule{0pt}{4.5mm}\textbf{a)} $395\,847 + 467\,586$ &
+\textbf{b)} $741\,205 - 285\,648$ &
+\textbf{c)} $16\,345 \times 5$ &
+\textbf{d)} $73\,548 : 6$ \\
+\rule{0pt}{4.8cm} & & & \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MÃ ĐỀ 1707 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{1707 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent\textbf{Câu 10 (1,0 điểm). Tính bằng cách thuận tiện nhất:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\rule{0pt}{4.8mm}\textbf{a)} $1\,475 + 6\,320 + 8\,525 + 3\,680$\par\dongke{4} &
+\textbf{b)} $93 \times 126 - 93 \times 26$\par\dongke{4} \\
+\hline
+\end{tabularx}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.58\linewidth}%
+    \textbf{Câu 11 (1,5 điểm).} Một khu vườn hình chữ nhật có chu vi $160\,\text{m}$, chiều dài hơn chiều rộng $20\,\text{m}$ (như hình vẽ).\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích khu vườn đó. Biết cứ $1\,\text{m}^2$ thu hoạch được $4\,\text{kg}$ khoai, hỏi cả khu vườn thu hoạch được bao nhiêu tấn khoai?\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Người ta kéo dài chiều rộng về một phía để khu vườn trở thành hình vuông. Tính diện tích phần đất tăng thêm.%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.39\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.80, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (3.6,1.8);
+  \fill[gray!30] (0,1.8) rectangle (3.6,2.8);
+  \draw[line width=0.8pt] (0,0) rectangle (3.6,1.8);
+  \draw[dashed, line width=0.75pt] (0,1.8) -- (0,2.8) -- (3.6,2.8) -- (3.6,1.8);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.25) -- (3.6,-0.25) node[midway, below] {Chiều dài};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.25,0) -- (-0.25,1.8) node[midway, left] {Rộng};
+  \node at (1.8,0.9) {Khu vườn ban đầu};
+  \node at (1.8,2.3) {Phần tăng thêm};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.55\linewidth}%
+    \textbf{Câu 12 (1,5 điểm).} Một mảnh sân hình chữ nhật kích thước ngoài $30\,\text{m} \times 20\,\text{m}$, xung quanh làm lối đi lát gạch rộng đều $5\,\text{m}$ (phần tô đậm), ở giữa là bãi cỏ như hình vẽ.\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích phần lối đi lát gạch (phần tô đậm).\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Chi phí lát gạch là $90\,000$ đồng mỗi mét vuông. Với ngân sách $37\,000\,000$ đồng, nhà trường có đủ tiền lát gạch không? Vì sao?%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.42\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!28] (0,0) rectangle (4.5,3.0);
+  \fill[white] (0.75,0.75) rectangle (3.75,2.25);
+  \draw[line width=0.85pt] (0,0) rectangle (4.5,3.0);
+  \draw[line width=0.7pt] (0.75,0.75) rectangle (3.75,2.25);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,3.28) -- (4.5,3.28) node[midway, above] {$30\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.78,0) -- (4.78,3.0) node[midway, right] {$20\,\text{m}$};
+  \draw[{Latex[length=1.0mm]}-{Latex[length=1.0mm]}, thin] (0,1.5) -- (0.75,1.5) node[midway, above, font=\tiny] {$5\,\text{m}$};
+  \draw[{Latex[length=1.0mm]}-{Latex[length=1.0mm]}, thin] (2.25,0) -- (2.25,0.75) node[midway, right, font=\tiny] {$5\,\text{m}$};
+  \node at (2.25,1.5) {Bãi cỏ};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\end{document}

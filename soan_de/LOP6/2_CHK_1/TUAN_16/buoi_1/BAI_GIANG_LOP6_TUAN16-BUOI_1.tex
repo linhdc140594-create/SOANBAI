@@ -1,0 +1,129 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.9mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.5mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][5]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 6 -- TUẦN 16 -- BUỔI 1 (CÂU 11--14)}}
+
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+
+% ==================== TRANG 1: MẶT TRƯỚC (CÂU 11 - 12 Ý) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG ÔN SỐ NGUYÊN \& BCNN (CÂU 11--14)} & \textbf{TOÁN LỚP 6 -- TUẦN 16} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 1 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 11. Thực hiện phép tính (tính hợp lý nếu có thể):}\par\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(-145) + 67 + 145 + (-167)$} &
+\oBaiTap[5]{b)}{$524 - (524 - 93) + (-23)$} \\
+\hline
+\oBaiTap[5]{c)}{$(-36) \cdot 72 + (-36) \cdot 28$} &
+\oBaiTap[5]{d)}{$64 \cdot (-25) + (-25) \cdot 36 + 900$} \\
+\hline
+\oBaiTap[5]{e)}{$2^4 \cdot 6 - \big[125 - (14 - 5)^2\big]$} &
+\oBaiTap[5]{f)}{$(-2)^3 \cdot 14 + 140 : (-7) + 2026^0$} \\
+\hline
+\oBaiTap[5]{g)}{$276 + (-189) + (-276) + 89$} &
+\oBaiTap[5]{h)}{$418 - (418 - 76) - 126$} \\
+\hline
+\oBaiTap[5]{i)}{$(-45) \cdot 83 - 45 \cdot 17$} &
+\oBaiTap[5]{j)}{$58 \cdot (-12) + (-12) \cdot 42 + 700$} \\
+\hline
+\oBaiTap[5]{k)}{$3^3 \cdot 5 - \big[160 - (17 - 9)^2\big]$} &
+\oBaiTap[5]{l)}{$(-3)^3 \cdot 12 + 180 : (-9) + (-1)^{2026}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+
+% ==================== TRANG 2: MẶT SAU (CÂU 12, 13, 14) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG ÔN SỐ NGUYÊN \& BCNN (CÂU 11--14)} & \textbf{TOÁN 6 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12. Tìm số nguyên $x$, biết:}\par\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$3x + 23 = -13$} &
+\oBaiTap[5]{b)}{$58 - 4(x + 2) = 18$} \\
+\hline
+\oBaiTap[6]{c)}{$(x - 5)^3 = -64$} &
+\oBaiTap[6]{d)}{$x \in \text{ƯC}(48, 72)$ và $x > 7$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13.} Học sinh khối 6 của một trường THCS khi xếp thành hàng $12$, hàng $15$ hay hàng $18$ đều thừa $5$ học sinh. Biết số học sinh khối 6 trong khoảng từ $300$ đến $400$ em.\par\vspace{0.3mm}
+\textbf{a)} Tính số học sinh khối 6 của trường đó.\par\vspace{0.3mm}
+\textbf{b)} Nếu chia đều số học sinh đó thành các nhóm, mỗi nhóm $5$ học sinh thì chia được bao nhiêu nhóm?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14.} Chứng minh rằng tổng $A = 3 + 3^2 + 3^3 + \dots + 3^{40}$ chia hết cho $40$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{9}
+\\ \hline
+\end{tabularx}
+
+\end{document}

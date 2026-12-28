@@ -1,0 +1,142 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+\usetikzlibrary{calc,arrows.meta}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.9mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.5mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][5]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 6 -- TUẦN 16 -- BUỔI 2 (CÂU 11--14)}}
+
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+
+% ==================== TRANG 1: MẶT TRƯỚC (CÂU 11 - 12 Ý) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- SỐ NGUYÊN \& HÌNH THỰC TẾ (CÂU 11--14)} & \textbf{TOÁN LỚP 6 -- TUẦN 16} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 2 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.2mm}
+
+\noindent\textbf{Câu 11. Thực hiện phép tính (tính hợp lý nếu có thể):}\par\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(-56) + 139 + (-44) + 61$} &
+\oBaiTap[5]{b)}{$(-118) + 245 + (-82) + 55$} \\
+\hline
+\oBaiTap[5]{c)}{$(345 - 64) - (345 + 36)$} &
+\oBaiTap[5]{d)}{$(512 - 73) - (512 + 27)$} \\
+\hline
+\oBaiTap[5]{e)}{$38 \cdot (-34) + 38 \cdot (-66)$} &
+\oBaiTap[5]{f)}{$47 \cdot (-29) + 47 \cdot (-71)$} \\
+\hline
+\oBaiTap[5]{g)}{$(-24) \cdot 57 + 24 \cdot (-43) + 2\,400$} &
+\oBaiTap[5]{h)}{$(-31) \cdot 68 + 31 \cdot (-32) + 3\,100$} \\
+\hline
+\oBaiTap[5]{i)}{$180 : \big\{66 - \big[48 : 2 + (4^2 - 2 \cdot 5)\big]\big\}$} &
+\oBaiTap[5]{j)}{$240 : \big\{82 - \big[70 : 2 + (5^2 - 2 \cdot 9)\big]\big\}$} \\
+\hline
+\oBaiTap[5]{k)}{$(-4)^2 \cdot 6 - (-3)^3 \cdot 2 + (-150)$} &
+\oBaiTap[5]{l)}{$(-5)^2 \cdot 3 - (-2)^3 \cdot 5 + (-115)$} \\
+\hline
+\end{tabularx}
+
+\newpage
+
+% ==================== TRANG 2: MẶT SAU (CÂU 12, 13, 14) ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- SỐ NGUYÊN \& HÌNH THỰC TẾ (CÂU 11--14)} & \textbf{TOÁN 6 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12. Tìm số nguyên $x$, biết:}\par\vspace{0.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$5x - 18 = -43$} &
+\oBaiTap[5]{b)}{$(x - 9)(3x + 12) = 0$} \\
+\hline
+\oBaiTap[6]{c)}{$(2x - 5)^2 = 49$} &
+\oBaiTap[6]{d)}{$x \in \text{BC}(15, 18)$ và $150 < x < 200$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.6mm}%
+  \noindent\begin{minipage}[c]{0.60\linewidth}%
+    \textbf{Câu 13.} Một sân trường hình chữ nhật có chiều dài $24\text{ m}$ và chiều rộng $10\text{ m}$. Ở chính giữa sân người ta xây một bồn hoa hình thoi có độ dài hai đường chéo là $10\text{ m}$ và $8\text{ m}$ (như hình vẽ).\par\vspace{0.5mm}%
+    \textbf{a)} Tính diện tích bồn hoa hình thoi và diện tích phần sân còn lại cần lát gạch.\par\vspace{0.4mm}%
+    \textbf{b)} Người ta lát kín phần sân còn lại bằng gạch vuông cạnh $50\text{ cm}$ với giá $30\,000$ đồng/viên. Tính tổng số tiền mua gạch.%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.37\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+      \fill[gray!18] (0,0) rectangle (4.8,2.3);
+      \fill[white] (2.4,0.18) -- (4.05,1.15) -- (2.4,2.12) -- (0.75,1.15) -- cycle;
+      \draw[line width=0.8pt] (0,0) rectangle (4.8,2.3);
+      \draw[line width=0.75pt] (2.4,0.18) -- (4.05,1.15) -- (2.4,2.12) -- (0.75,1.15) -- cycle;
+      \draw[dashed, gray!80, line width=0.55pt] (0.75,1.15) -- (4.05,1.15) (2.4,0.18) -- (2.4,2.12);
+      \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,2.58) -- (4.8,2.58) node[midway, above] {$24\,\text{m}$};
+      \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (5.08,0) -- (5.08,2.3) node[midway, right] {$10\,\text{m}$};
+      \node[fill=white, inner sep=0.8pt, font=\tiny] at (3.15,1.15) {$10\,\text{m}$};
+      \node[fill=white, inner sep=0.8pt, font=\tiny] at (2.4,0.62) {$8\,\text{m}$};
+    \end{tikzpicture}
+  \end{minipage}\par\vspace{0.6mm}%
+  \noindent\textit{Bài giải:}\dongke{10}%
+}}
+
+\vspace{1.6mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14.} Chứng minh rằng với mọi số tự nhiên $n$, hai số $5n + 2$ và $7n + 3$ là hai số nguyên tố cùng nhau.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{8}
+\\ \hline
+\end{tabularx}
+
+\end{document}

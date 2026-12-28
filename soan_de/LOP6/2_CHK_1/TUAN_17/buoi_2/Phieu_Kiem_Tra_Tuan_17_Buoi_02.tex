@@ -1,0 +1,422 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.8,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][6]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 6 - TUẦN 17 - BUỔI 2}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Số đối của số nguyên $-2026$ là: \shortans{2026}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $(-15) \cdot 6 + 40$ là: \shortans{-50}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số nguyên $x$ thỏa mãn $-4x = 36$ là: \shortans{-9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Khi phân tích $60$ ra thừa số nguyên tố, số mũ của thừa số $2$ là: \shortans{2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của $(-1)^{2026} + (-1)^{2027}$ là: \shortans{0}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\text{BCNN}(12, 18)$ bằng: \shortans{36}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình thoi có hai đường chéo $10\text{ cm}$ và $14\text{ cm}$. Diện tích hình thoi: \shortans{70\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình bình hành có cạnh $11\text{ cm}$ và $7\text{ cm}$. Chu vi hình bình hành: \shortans{36\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình vuông có diện tích $144\text{ cm}^2$. Độ dài cạnh hình vuông là: \shortans{12\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Hình thang cân có mấy trục đối xứng? \shortans{1}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ (-135) + 78 + 135 + (-178) $} & \oBaiTap[6]{b)}{$ 427 - (427 - 85) - 135 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (-39) \cdot 67 + (-39) \cdot 33 $} & \oBaiTap[6]{d)}{$ (-25) \cdot 46 - 25 \cdot 54 + 1\,500 $} \\
+\hline
+\oBaiTap[7]{e)}{$ 240 : \big\{74 - \big[52 : 2 + (3^3 - 3)\big]\big\} $} & \oBaiTap[7]{f)}{$ (-3)^3 \cdot 4 + 180 : (-9) + (-1)^{2026} $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ 4x - 23 = -51 $} & \oBaiTap[5]{b)}{$ (x + 6)(2x - 10) = 0 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (x - 2)^3 = -27 $} & \oBaiTap[6]{d)}{$ x \in \text{BC}(12, 16)\text{ và } 80 < x < 120 $} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Một khu vườn hình chữ nhật có chiều dài $24\text{ m}$ và chiều rộng $16\text{ m}$. Xung quanh khu vườn người ta làm lối đi lát gạch rộng đều $2\text{ m}$, phần đất còn lại ở giữa dùng để trồng hoa.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính diện tích phần đất trồng hoa và diện tích lối đi lát gạch.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Biết chi phí lát gạch là $150\,000$ đồng mỗi mét vuông. Tính tổng số tiền lát gạch lối đi.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho tổng $S = 1 + 2 + 2^2 + 2^3 + \dots + 2^{99}$. Chứng minh rằng $S + 1 = 2^{100}$ và so sánh $S$ với $2^{100}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Số đối của số nguyên $2027$ là: \shortans{-2027}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $(-18) \cdot 5 + 30$ là: \shortans{-60}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số nguyên $x$ thỏa mãn $-5x = 45$ là: \shortans{-9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Khi phân tích $72$ ra thừa số nguyên tố, số mũ của thừa số $2$ là: \shortans{3}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của $(-1)^{2026} - (-1)^{2027}$ là: \shortans{2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\text{BCNN}(15, 20)$ bằng: \shortans{60}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình thoi có hai đường chéo $12\text{ cm}$ và $16\text{ cm}$. Diện tích hình thoi: \shortans{96\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình bình hành có cạnh $13\text{ cm}$ và $8\text{ cm}$. Chu vi hình bình hành: \shortans{42\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình vuông có diện tích $169\text{ cm}^2$. Độ dài cạnh hình vuông là: \shortans{13\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Hình bình hành (tổng quát) có mấy trục đối xứng? \shortans{0}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ (-164) + 89 + 164 + (-189) $} & \oBaiTap[6]{b)}{$ 536 - (536 - 74) - 124 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (-46) \cdot 58 + (-46) \cdot 42 $} & \oBaiTap[6]{d)}{$ (-32) \cdot 61 - 32 \cdot 39 + 2\,200 $} \\
+\hline
+\oBaiTap[7]{e)}{$ 270 : \big\{80 - \big[64 : 2 + (5^2 - 7)\big]\big\} $} & \oBaiTap[7]{f)}{$ (-2)^3 \cdot 9 + 160 : (-8) + (-1)^{2026} $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ 5x - 27 = -62 $} & \oBaiTap[5]{b)}{$ (x + 7)(3x - 12) = 0 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (x - 3)^3 = -64 $} & \oBaiTap[6]{d)}{$ x \in \text{BC}(14, 21)\text{ và } 70 < x < 100 $} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Một khu vườn hình chữ nhật có chiều dài $26\text{ m}$ và chiều rộng $14\text{ m}$. Xung quanh khu vườn người ta làm lối đi lát gạch rộng đều $2\text{ m}$, phần đất còn lại ở giữa dùng để trồng rau.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính diện tích phần đất trồng rau và diện tích lối đi lát gạch.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Biết chi phí lát gạch là $120\,000$ đồng mỗi mét vuông. Tính tổng số tiền lát gạch lối đi.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho tổng $S = 1 + 2 + 2^2 + 2^3 + \dots + 2^{2025}$. Chứng minh rằng $S + 1 = 2^{2026}$ và so sánh $S$ với $2^{2026}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Số đối của số nguyên $-1995$ là: \shortans{1995}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $(-14) \cdot 7 + 28$ là: \shortans{-70}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số nguyên $x$ thỏa mãn $-6x = 48$ là: \shortans{-8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Khi phân tích $90$ ra thừa số nguyên tố, số mũ của thừa số $3$ là: \shortans{2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của $(-1)^{2024} + (-1)^{2026}$ là: \shortans{2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\text{BCNN}(16, 24)$ bằng: \shortans{48}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình thoi có hai đường chéo $14\text{ cm}$ và $16\text{ cm}$. Diện tích hình thoi: \shortans{112\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình bình hành có cạnh $15\text{ cm}$ và $9\text{ cm}$. Chu vi hình bình hành: \shortans{48\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình vuông có diện tích $196\text{ cm}^2$. Độ dài cạnh hình vuông là: \shortans{14\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Hình thoi có mấy trục đối xứng? \shortans{2}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ (-182) + 67 + 182 + (-167) $} & \oBaiTap[6]{b)}{$ 649 - (649 - 68) - 118 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (-53) \cdot 74 + (-53) \cdot 26 $} & \oBaiTap[6]{d)}{$ (-45) \cdot 38 - 45 \cdot 62 + 3\,500 $} \\
+\hline
+\oBaiTap[7]{e)}{$ 300 : \big\{85 - \big[70 : 2 + (4^2 + 4)\big]\big\} $} & \oBaiTap[7]{f)}{$ (-4)^2 \cdot 5 + 210 : (-7) + (-1)^{2027} $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ 6x - 31 = -73 $} & \oBaiTap[5]{b)}{$ (x + 8)(4x - 12) = 0 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (x - 4)^3 = -8 $} & \oBaiTap[6]{d)}{$ x \in \text{BC}(15, 25)\text{ và } 100 < x < 180 $} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Một khu vườn hình chữ nhật có chiều dài $28\text{ m}$ và chiều rộng $18\text{ m}$. Xung quanh khu vườn người ta làm lối đi lát gạch rộng đều $2\text{ m}$, phần đất còn lại ở giữa dùng để trồng cây.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính diện tích phần đất trồng cây và diện tích lối đi lát gạch.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Biết chi phí lát gạch là $100\,000$ đồng mỗi mét vuông. Tính tổng số tiền lát gạch lối đi.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho tổng $S = 1 + 3 + 3^2 + 3^3 + \dots + 3^{99}$. Chứng minh rằng $2S + 1 = 3^{100}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Số đối của số nguyên $1990$ là: \shortans{-1990}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Giá trị của biểu thức $(-16) \cdot 5 + 15$ là: \shortans{-65}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số nguyên $x$ thỏa mãn $-7x = 56$ là: \shortans{-8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Khi phân tích $48$ ra thừa số nguyên tố, số mũ của thừa số $2$ là: \shortans{4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của $(-1)^{2025} + (-1)^{2027}$ là: \shortans{-2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} $\text{BCNN}(18, 24)$ bằng: \shortans{72}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình thoi có hai đường chéo $10\text{ cm}$ và $18\text{ cm}$. Diện tích hình thoi: \shortans{90\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình bình hành có cạnh $14\text{ cm}$ và $11\text{ cm}$. Chu vi hình bình hành: \shortans{50\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình vuông có diện tích $225\text{ cm}^2$. Độ dài cạnh hình vuông là: \shortans{15\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Hình lục giác đều có mấy tâm đối xứng? \shortans{1}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ (-194) + 56 + 194 + (-156) $} & \oBaiTap[6]{b)}{$ 758 - (758 - 91) - 141 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (-64) \cdot 83 + (-64) \cdot 17 $} & \oBaiTap[6]{d)}{$ (-54) \cdot 72 - 54 \cdot 28 + 4\,400 $} \\
+\hline
+\oBaiTap[7]{e)}{$ 320 : \big\{92 - \big[80 : 2 + (5^2 - 5)\big]\big\} $} & \oBaiTap[7]{f)}{$ (-5)^2 \cdot 4 + 240 : (-8) + (-1)^{2026} $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ 7x - 34 = -83 $} & \oBaiTap[5]{b)}{$ (x + 9)(5x - 15) = 0 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (x - 5)^3 = -125 $} & \oBaiTap[6]{d)}{$ x \in \text{BC}(18, 24)\text{ và } 120 < x < 180 $} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Một khu vườn hình chữ nhật có chiều dài $22\text{ m}$ và chiều rộng $14\text{ m}$. Xung quanh khu vườn người ta làm lối đi lát gạch rộng đều $1\text{ m}$, phần đất còn lại ở giữa dùng để trồng hoa.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Tính diện tích phần đất trồng hoa và diện tích lối đi lát gạch.\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Biết chi phí lát gạch là $200\,000$ đồng mỗi mét vuông. Tính tổng số tiền lát gạch lối đi.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Cho tổng $S = 1 + 3 + 3^2 + 3^3 + \dots + 3^{2025}$. Chứng minh rằng $2S + 1 = 3^{2026}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\end{document}

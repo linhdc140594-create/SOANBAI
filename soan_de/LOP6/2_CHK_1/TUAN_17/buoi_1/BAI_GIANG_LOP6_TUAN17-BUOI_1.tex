@@ -1,0 +1,108 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+\usetikzlibrary{calc,arrows.meta}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.9mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.5mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][5]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 6 -- TUẦN 17 -- BUỔI 1 (CÂU 11--14)}}
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG DUYỆT CHK1 SỐ 1 (CÂU 11--14)} & \textbf{TOÁN LỚP 6 -- TUẦN 17} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 1 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+\vspace{1.2mm}
+\noindent\textbf{Câu 11. Thực hiện phép tính (tính hợp lý nếu có thể):}\par\vspace{0.6mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$(-64) + 129 + (-36) + 71$} & \oBaiTap[5]{b)}{$(-115) + 238 + (-85) + 62$} \\
+\hline
+\oBaiTap[5]{c)}{$(285 - 46) - (285 + 54)$} & \oBaiTap[5]{d)}{$(462 - 81) - (462 + 19)$} \\
+\hline
+\oBaiTap[5]{e)}{$37 \cdot (-44) + 37 \cdot (-56)$} & \oBaiTap[5]{f)}{$58 \cdot (-32) + 58 \cdot (-68)$} \\
+\hline
+\oBaiTap[5]{g)}{$(-29) \cdot 61 + 29 \cdot (-39) + 2\,900$} & \oBaiTap[5]{h)}{$(-43) \cdot 77 + 43 \cdot (-23) + 4\,300$} \\
+\hline
+\oBaiTap[5]{i)}{$150 : \big\{52 - \big[36 : 2 + (4^2 - 7)\big]\big\}$} & \oBaiTap[5]{j)}{$220 : \big\{68 - \big[56 : 2 + (5^2 - 7)\big]\big\}$} \\
+\hline
+\oBaiTap[5]{k)}{$(-2)^4 \cdot 6 - (-3)^2 \cdot 5 + 2026^0$} & \oBaiTap[5]{l)}{$(-5)^2 \cdot 4 - (-2)^3 \cdot 3 - 2026^0$} \\
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- TỔNG DUYỆT CHK1 SỐ 1 (CÂU 11--14)} & \textbf{TOÁN 6 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+\vspace{1.4mm}
+\noindent\textbf{Câu 12. Tìm số nguyên $x$, biết:}\par\vspace{0.6mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$3x + 28 = -14$} & \oBaiTap[5]{b)}{$56 - 4(x + 5) = 20$} \\
+\hline
+\oBaiTap[6]{c)}{$(x - 7)^2 = 25$} & \oBaiTap[6]{d)}{$x \in \text{ƯC}(64, 96)$ và $x > 10$} \\
+\hline
+\end{tabularx}
+
+\vspace{1.6mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13.} Cô giáo chủ nhiệm muốn chia $60$ quyển vở, $80$ bút bi và $40$ thước kẻ thành các phần thưởng như nhau sao cho số phần thưởng là nhiều nhất.\par\vspace{0.3mm}
+\textbf{a)} Hỏi có thể chia được nhiều nhất bao nhiêu phần thưởng?\par\vspace{0.3mm}
+\textbf{b)} Khi đó, mỗi phần thưởng có bao nhiêu quyển vở, bút bi và thước kẻ?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.6mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14.} Tìm tất cả các số nguyên $n$ sao cho $(2n + 11)$ chia hết cho $(n + 2)$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{9}
+\\ \hline
+\end{tabularx}
+\end{document}

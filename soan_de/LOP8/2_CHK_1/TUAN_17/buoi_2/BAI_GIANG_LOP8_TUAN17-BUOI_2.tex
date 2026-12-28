@@ -1,0 +1,107 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.65cm, right=0.65cm]{geometry}
+\usepackage{fancyhdr}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=17.5pt%
+  \vspace{0.6mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.4mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][4]{%
+  \vspace{0.8mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 8 -- TUẦN 17 -- BUỔI 2 (CÂU 11--14)}}
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- PHÂN THỨC \& THALÈS -- PHÂN GIÁC (11--14)} & \textbf{TOÁN LỚP 8 -- TUẦN 17} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 2 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+\vspace{1.2mm}
+\noindent\textbf{Câu 11. Rút gọn các phân thức đại số sau (với các mẫu khác $0$):}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[4]{a)}{$\dfrac{5x + 4}{x + 3} + \dfrac{2x + 17}{x + 3}$} & \oBaiTap[4]{b)}{$\dfrac{6x - 7}{x - 2} + \dfrac{2x - 9}{x - 2}$} \\
+\hline
+\oBaiTap[4]{c)}{$\dfrac{3}{x - 6} - \dfrac{36}{x^2 - 36}$} & \oBaiTap[4]{d)}{$\dfrac{4}{x - 7} - \dfrac{56}{x^2 - 49}$} \\
+\hline
+\oBaiTap[4]{e)}{$\dfrac{x^2 - 49}{x + 2} \cdot \dfrac{3x + 6}{x - 7}$} & \oBaiTap[4]{f)}{$\dfrac{x^2 - 64}{x + 5} \cdot \dfrac{4x + 20}{x - 8}$} \\
+\hline
+\oBaiTap[4]{g)}{$\dfrac{x^2 - 49}{x + 3} : \dfrac{x - 7}{5x + 15}$} & \oBaiTap[4]{h)}{$\dfrac{x^2 - 81}{x + 2} : \dfrac{x - 9}{2x + 4}$} \\
+\hline
+\oBaiTap[4]{i)}{$\left(\dfrac{1}{x - 7} + \dfrac{1}{x + 7}\right) \cdot \dfrac{x^2 - 49}{2x}$} & \oBaiTap[4]{j)}{$\left(\dfrac{1}{x - 8} + \dfrac{1}{x + 8}\right) \cdot \dfrac{x^2 - 64}{2x}$} \\
+\hline
+\oBaiTap[4]{k)}{$\left(\dfrac{x}{x - 9} - \dfrac{81}{x^2 - 9x}\right) : \dfrac{x + 9}{x}$} & \oBaiTap[4]{l)}{$\left(\dfrac{x}{x - 10} - \dfrac{100}{x^2 - 10x}\right) : \dfrac{x + 10}{x}$} \\
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- PHÂN THỨC \& THALÈS -- PHÂN GIÁC (11--14)} & \textbf{TOÁN 8 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+\vspace{1.4mm}
+\noindent\textbf{Câu 12. Cho biểu thức $P = \left(\dfrac{x}{x^2 - 36} + \dfrac{1}{x + 6}\right) : \dfrac{2}{x - 6}$ (với $x \ne \pm 6$).}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[4]{a)}{Rút gọn biểu thức $P$} & \oBaiTap[4]{b)}{Tính giá trị của $P$ tại $x = 12$} \\
+\hline
+\oBaiTap[4]{c)}{Tìm $x$ để $P = \dfrac{1}{2}$} & \oBaiTap[4]{d)}{Tìm $x \in \mathbb{Z}$ để $P$ nhận giá trị nguyên} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13.} Cho $\triangle RST$ có đường trung tuyến $RM$. Tia phân giác của góc $\widehat{RMS}$ cắt cạnh $RS$ tại $U$, tia phân giác của góc $\widehat{RMT}$ cắt cạnh $RT$ tại $V$.\par\vspace{0.3mm}
+\textbf{a)} Chứng minh rằng $UV \parallel ST$.\par\vspace{0.3mm}
+\textbf{b)} Gọi $O$ là giao điểm của $RM$ và $UV$. Chứng minh rằng $O$ là trung điểm của đoạn thẳng $UV$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{10}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14.} Tìm giá trị lớn nhất của biểu thức $Q = \dfrac{36}{x^2 - 12x + 45}$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\end{document}

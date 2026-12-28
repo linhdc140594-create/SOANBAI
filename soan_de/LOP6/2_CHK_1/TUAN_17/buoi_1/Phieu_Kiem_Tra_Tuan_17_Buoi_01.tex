@@ -1,0 +1,422 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[dethi]{ex_test}
+
+\SAOPTN{widthSA=2.8,heightSA=0.62}
+\setlength{\parskip}{0pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{1.0mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.6mm}%
+  \endgroup%
+}
+
+\newcommand{\oBaiTap}[3][6]{%
+  \vspace{1.0mm}%
+  \noindent\textbf{#2} #3\par%
+  \dongke{#1}%
+}
+
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 6 - TUẦN 17 - BUỔI 1}}
+% ==================== MA DE 101 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả của phép tính $(-38) + (-27)$ là: \shortans{-65}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Thương của phép chia $(-144) : (-12)$ là: \shortans{12}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số nguyên $x$ thỏa mãn $x - 19 = -5$ là: \shortans{14}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Tổng tất cả các số nguyên $x$ thỏa mãn $-4 < x < 5$ là: \shortans{4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của biểu thức $(-3)^3 + 5^2$ là: \shortans{-2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Chữ số $a$ để số $\overline{45a}$ chia hết cho cả $3$ và $5$ là: \shortans{0}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình thang cân có hai đáy $10\text{ cm}, 16\text{ cm}$, chiều cao $6\text{ cm}$. Diện tích: \shortans{78\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình chữ nhật có chiều dài $14\text{ cm}$, chiều rộng $8\text{ cm}$. Chu vi là: \shortans{44\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình vuông có mấy trục đối xứng? \shortans{4}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Trong tam giác đều, hình thoi, HBH: mấy hình có tâm ĐX? \shortans{2}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ (-85) + 142 + (-15) + 58 $} & \oBaiTap[6]{b)}{$ (316 - 78) - (316 + 22) $} \\
+\hline
+\oBaiTap[6]{c)}{$ 45 \cdot (-38) + 45 \cdot (-62) $} & \oBaiTap[6]{d)}{$ (-28) \cdot 73 + 28 \cdot (-27) + 2\,800 $} \\
+\hline
+\oBaiTap[7]{e)}{$ 160 : \big\{55 - \big[30 : 2 + (5^2 - 5)\big]\big\} $} & \oBaiTap[7]{f)}{$ (-2)^4 \cdot 5 - (-3)^2 \cdot 6 + 2026^0 $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 101 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{101 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ 3x + 25 = -11 $} & \oBaiTap[5]{b)}{$ 42 - 3(x + 4) = 15 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (x - 3)^2 = 36 $} & \oBaiTap[6]{d)}{$ x \in \text{ƯC}(48, 72)\text{ và } x > 8 $} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Cô tổng phụ trách muốn chia $72$ quyển vở, $96$ bút bi và $48$ thước kẻ thành các phần thưởng như nhau sao cho số phần thưởng là nhiều nhất.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Hỏi có thể chia được nhiều nhất bao nhiêu phần thưởng?\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Khi đó, mỗi phần thưởng có bao nhiêu quyển vở, bao nhiêu bút bi và bao nhiêu thước kẻ?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm tất cả các số nguyên $n$ sao cho $(2n + 7)$ chia hết cho $(n + 1)$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 102 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả của phép tính $(-46) + (-29)$ là: \shortans{-75}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Thương của phép chia $(-169) : (-13)$ là: \shortans{13}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số nguyên $x$ thỏa mãn $x - 23 = -9$ là: \shortans{14}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Tổng tất cả các số nguyên $x$ thỏa mãn $-5 < x < 6$ là: \shortans{5}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của biểu thức $(-2)^3 + 4^2$ là: \shortans{8}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Chữ số $a$ để số $\overline{72a}$ chia hết cho cả $5$ và $9$ là: \shortans{0}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình thang cân có hai đáy $12\text{ cm}, 18\text{ cm}$, chiều cao $5\text{ cm}$. Diện tích: \shortans{75\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình chữ nhật có chiều dài $15\text{ cm}$, chiều rộng $9\text{ cm}$. Chu vi là: \shortans{48\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình chữ nhật (không phải hình vuông) có mấy trục đối xứng? \shortans{2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Trong hình vuông, hình thang cân, HCN: mấy hình có tâm ĐX? \shortans{2}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ (-76) + 153 + (-24) + 47 $} & \oBaiTap[6]{b)}{$ (428 - 69) - (428 + 31) $} \\
+\hline
+\oBaiTap[6]{c)}{$ 52 \cdot (-41) + 52 \cdot (-59) $} & \oBaiTap[6]{d)}{$ (-34) \cdot 64 + 34 \cdot (-36) + 3\,400 $} \\
+\hline
+\oBaiTap[7]{e)}{$ 210 : \big\{62 - \big[44 : 2 + (4^2 - 6)\big]\big\} $} & \oBaiTap[7]{f)}{$ (-3)^2 \cdot 7 - (-2)^4 \cdot 3 + 2026^0 $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 102 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{102 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ 4x + 29 = -15 $} & \oBaiTap[5]{b)}{$ 55 - 4(x + 3) = 19 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (x - 4)^2 = 49 $} & \oBaiTap[6]{d)}{$ x \in \text{ƯC}(60, 90)\text{ và } x > 10 $} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Nhà trường muốn chia $90$ quyển vở, $120$ bút bi và $60$ thước kẻ thành các phần quà như nhau sao cho số phần quà là nhiều nhất.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Hỏi có thể chia được nhiều nhất bao nhiêu phần quà?\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Khi đó, mỗi phần quà có bao nhiêu quyển vở, bao nhiêu bút bi và bao nhiêu thước kẻ?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm tất cả các số nguyên $n$ sao cho $(3n + 10)$ chia hết cho $(n + 1)$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 103 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả của phép tính $(-54) + (-31)$ là: \shortans{-85}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Thương của phép chia $(-196) : (-14)$ là: \shortans{14}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số nguyên $x$ thỏa mãn $x - 27 = -11$ là: \shortans{16}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Tổng tất cả các số nguyên $x$ thỏa mãn $-6 < x < 7$ là: \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của biểu thức $(-4)^2 - 3^3$ là: \shortans{-11}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Chữ số $a$ để số $\overline{63a}$ chia hết cho cả $2$ và $9$ là: \shortans{0}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình thang cân có hai đáy $9\text{ cm}, 15\text{ cm}$, chiều cao $7\text{ cm}$. Diện tích: \shortans{84\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình chữ nhật có chiều dài $16\text{ cm}$, chiều rộng $7\text{ cm}$. Chu vi là: \shortans{46\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Tam giác đều có mấy trục đối xứng? \shortans{3}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Trong hình thoi, lục giác đều, hình thang cân: mấy hình có tâm ĐX? \shortans{2}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ (-67) + 164 + (-33) + 36 $} & \oBaiTap[6]{b)}{$ (539 - 54) - (539 + 46) $} \\
+\hline
+\oBaiTap[6]{c)}{$ 63 \cdot (-28) + 63 \cdot (-72) $} & \oBaiTap[6]{d)}{$ (-41) \cdot 56 + 41 \cdot (-44) + 4\,100 $} \\
+\hline
+\oBaiTap[7]{e)}{$ 180 : \big\{71 - \big[50 : 2 + (5^2 - 9)\big]\big\} $} & \oBaiTap[7]{f)}{$ (-5)^2 \cdot 3 - (-2)^3 \cdot 4 - 2026^0 $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 103 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{103 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ 5x + 31 = -19 $} & \oBaiTap[5]{b)}{$ 63 - 5(x + 2) = 18 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (x - 5)^2 = 64 $} & \oBaiTap[6]{d)}{$ x \in \text{ƯC}(72, 108)\text{ và } x > 12 $} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Ban tổ chức muốn chia $108$ quyển vở, $144$ bút bi và $72$ thước kẻ thành các phần thưởng như nhau sao cho số phần thưởng là nhiều nhất.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Hỏi có thể chia được nhiều nhất bao nhiêu phần thưởng?\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Khi đó, mỗi phần thưởng có bao nhiêu quyển vở, bao nhiêu bút bi và bao nhiêu thước kẻ?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm tất cả các số nguyên $n$ sao cho $(2n + 9)$ chia hết cho $(n + 2)$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\newpage
+% ==================== MA DE 104 - TRANG 1/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+\noindent\textbf{Câu 1 (0,25 điểm).} Kết quả của phép tính $(-62) + (-23)$ là: \shortans{-85}\par\vspace{0.8mm}
+\noindent\textbf{Câu 2 (0,25 điểm).} Thương của phép chia $(-225) : (-15)$ là: \shortans{15}\par\vspace{0.8mm}
+\noindent\textbf{Câu 3 (0,25 điểm).} Số nguyên $x$ thỏa mãn $x - 31 = -13$ là: \shortans{18}\par\vspace{0.8mm}
+\noindent\textbf{Câu 4 (0,25 điểm).} Tổng tất cả các số nguyên $x$ thỏa mãn $-7 < x < 8$ là: \shortans{7}\par\vspace{0.8mm}
+\noindent\textbf{Câu 5 (0,25 điểm).} Giá trị của biểu thức $(-5)^2 - 2^4$ là: \shortans{9}\par\vspace{0.8mm}
+\noindent\textbf{Câu 6 (0,25 điểm).} Chữ số $a$ để số $\overline{81a}$ chia hết cho cả $5$ và $9$ là: \shortans{0}\par\vspace{0.8mm}
+\noindent\textbf{Câu 7 (0,25 điểm).} Hình thang cân có hai đáy $11\text{ cm}, 19\text{ cm}$, chiều cao $6\text{ cm}$. Diện tích: \shortans{90\text{ cm}^2}\par\vspace{0.8mm}
+\noindent\textbf{Câu 8 (0,25 điểm).} Hình chữ nhật có chiều dài $18\text{ cm}$, chiều rộng $7\text{ cm}$. Chu vi là: \shortans{50\text{ cm}}\par\vspace{0.8mm}
+\noindent\textbf{Câu 9 (0,25 điểm).} Hình lục giác đều có mấy trục đối xứng? \shortans{6}\par\vspace{0.8mm}
+\noindent\textbf{Câu 10 (0,25 điểm).} Trong HCN, hình vuông, HBH, hình thoi: mấy hình có tâm ĐX? \shortans{4}\par\vspace{0.8mm}
+
+\vspace{1.2mm}
+\noindent\textbf{Câu 11 (3,0 điểm). Thực hiện phép tính (tính hợp lý nếu có thể):}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[6]{a)}{$ (-59) + 178 + (-41) + 22 $} & \oBaiTap[6]{b)}{$ (647 - 83) - (647 + 17) $} \\
+\hline
+\oBaiTap[6]{c)}{$ 74 \cdot (-19) + 74 \cdot (-81) $} & \oBaiTap[6]{d)}{$ (-52) \cdot 81 + 52 \cdot (-19) + 5\,200 $} \\
+\hline
+\oBaiTap[7]{e)}{$ 200 : \big\{75 - \big[60 : 2 + (4^2 + 4)\big]\big\} $} & \oBaiTap[7]{f)}{$ (-4)^2 \cdot 4 - (-3)^3 \cdot 2 - 2026^0 $} \\
+\hline
+\end{tabularx}
+
+\newpage
+% ==================== MA DE 104 - TRANG 2/2 ====================
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{104 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 12 (2,0 điểm). Tìm số nguyên $x$, biết:}
+\vspace{0.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[5]{a)}{$ 6x + 37 = -17 $} & \oBaiTap[5]{b)}{$ 74 - 6(x + 1) = 20 $} \\
+\hline
+\oBaiTap[6]{c)}{$ (x - 6)^2 = 81 $} & \oBaiTap[6]{d)}{$ x \in \text{ƯC}(56, 84)\text{ và } x > 10 $} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13 (2,0 điểm).} Chi đội trưởng muốn chia $84$ quyển vở, $112$ bút bi và $56$ thước kẻ thành các phần quà như nhau sao cho số phần quà là nhiều nhất.\par\vspace{0.3mm}
+\textbf{a) (1,0 điểm)} Hỏi có thể chia được nhiều nhất bao nhiêu phần quà?\par\vspace{0.3mm}
+\textbf{b) (1,0 điểm)} Khi đó, mỗi phần quà có bao nhiêu quyển vở, bao nhiêu bút bi và bao nhiêu thước kẻ?\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{11}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 14 (0,5 điểm).} Tìm tất cả các số nguyên $n$ sao cho $(3n + 11)$ chia hết cho $(n + 2)$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongke{7}
+\\ \hline
+\end{tabularx}
+\end{document}

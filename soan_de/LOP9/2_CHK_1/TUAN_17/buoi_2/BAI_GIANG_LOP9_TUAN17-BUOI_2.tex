@@ -1,0 +1,107 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.55cm, bottom=0.95cm, footskip=0.48cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{4.5pt}
+\setlength{\fboxrule}{0.55pt}
+
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.2pt%
+  \vspace{0.8mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!60}\dotfill}\par%
+  }%
+  \vspace{0.4mm}%
+  \endgroup%
+}
+
+\newcommand{\dongkeHaiCot}[1]{%
+  \par\vspace{0.5mm}%
+  \noindent%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+  \hfill%
+  {\color{gray!60}\vrule}%
+  \hfill%
+  \begin{minipage}[t]{0.485\linewidth}%
+    \dongke{#1}%
+  \end{minipage}%
+}
+
+\newcommand{\oBaiTap}[3][10]{%
+  \vspace{0.9mm}%
+  {\raggedright\noindent\textbf{#2} #3\par}%
+  \dongke{#1}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{PHIẾU BÀI GIẢNG TOÁN 9 -- TUẦN 17 -- BUỔI 2 (CÂU 11--13)}}
+\begin{document}
+\fontsize{10.6pt}{13.8pt}\selectfont
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- RÚT GỌN, KẾ HOẠCH \% \& NỬA ĐƯỜNG TRÒN} & \textbf{TOÁN LỚP 9 -- TUẦN 17} \\
+\textit{Trung tâm Toán Thầy Lĩnh -- Năm học: 2026 - 2027} & \textit{Buổi 2 -- Trang 1/2} \\
+\hline
+\end{tabularx}
+\vspace{1.2mm}
+\noindent\textbf{Câu 11. Giải hệ phương trình (ý a, b) và rút gọn biểu thức chứa căn (ý c, d, e, f):}\par\vspace{0.5mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\oBaiTap[9]{a)}{Giải hệ: $\begin{cases} 3x - 4y = 2 \\ 2x + 3y = 7 \end{cases}$} &
+\oBaiTap[9]{b)}{Giải hệ: $\begin{cases} 4x + 5y = 26 \\ 3x - 2y = 8 \end{cases}$} \\
+\hline
+\oBaiTap[10]{c)}{$A = \left(\dfrac{\sqrt{x}}{\sqrt{x} + 5} + \dfrac{5}{\sqrt{x} - 5}\right) : \dfrac{x + 25}{\sqrt{x} - 5}$ ($x \ge 0, x \ne 25$)} &
+\oBaiTap[10]{d)}{$B = \left(\dfrac{\sqrt{x}}{\sqrt{x} + 6} + \dfrac{6}{\sqrt{x} - 6}\right) : \dfrac{x + 36}{\sqrt{x} - 6}$ ($x \ge 0, x \ne 36$)} \\
+\hline
+\oBaiTap[10]{e)}{$C = \left(\dfrac{1}{\sqrt{x} - 2} + \dfrac{1}{\sqrt{x} + 2}\right) : \dfrac{2\sqrt{x}}{x - 4}$ ($x > 0, x \ne 4$)} &
+\oBaiTap[10]{f)}{$D = \left(\dfrac{\sqrt{x}}{\sqrt{x} - 3} - \dfrac{9}{x - 3\sqrt{x}}\right) : \dfrac{\sqrt{x} + 3}{x}$ ($x > 0, x \ne 9$)} \\
+\hline
+\end{tabularx}
+
+\newpage
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|}
+\hline
+\textbf{PHIẾU BÀI GIẢNG -- RÚT GỌN, KẾ HOẠCH \% \& NỬA ĐƯỜNG TRÒN} & \textbf{TOÁN 9 -- Trang 2/2} \\
+\hline
+\end{tabularx}
+\vspace{1.4mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 12.} Theo kế hoạch, hai phân xưởng phải sản xuất tổng cộng $600$ chi tiết máy. Khi thực hiện, phân xưởng I vượt mức $15\%$ và phân xưởng II vượt mức $25\%$ so với kế hoạch nên cả hai phân xưởng làm được $710$ chi tiết máy. Tính số chi tiết máy mỗi phân xưởng phải làm theo kế hoạch.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{14}
+\\ \hline
+\end{tabularx}
+
+\vspace{1.6mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|}
+\hline
+\vspace{0.4mm}
+\textbf{Câu 13.} Cho nửa đường tròn $(O; R)$ đường kính $PQ$. Vẽ hai tia tiếp tuyến $Px, Qy$ cùng phía với nửa đường tròn. Lấy điểm $D$ thuộc nửa đường tròn ($D \ne P, Q$). Tiếp tuyến tại $D$ của $(O)$ cắt $Px, Qy$ lần lượt tại $S$ và $T$.\par\vspace{0.3mm}
+\textbf{a)} Chứng minh rằng $ST = PS + QT$ và $\widehat{SOT} = 90^\circ$.\par\vspace{0.3mm}
+\textbf{b)} Chứng minh rằng $PS \cdot QT = R^2$ và $PQ$ là tiếp tuyến của đường tròn đường kính $ST$.\par
+\vspace{0.4mm}
+\noindent\textit{Bài giải:}\dongkeHaiCot{15}
+\\ \hline
+\end{tabularx}
+\end{document}

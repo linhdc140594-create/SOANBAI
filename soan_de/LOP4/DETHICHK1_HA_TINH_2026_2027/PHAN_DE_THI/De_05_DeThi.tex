@@ -1,0 +1,229 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{vietnam}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[top=0.6cm, bottom=1.05cm, footskip=0.52cm, left=0.6cm, right=0.6cm]{geometry}
+\usepackage{fancyhdr}
+\usetikzlibrary{calc,arrows.meta}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{5pt}
+\setlength{\fboxrule}{0.5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small\textbf{TOÁN 4 - ĐỀ ÔN TẬP CUỐI HK1 - HÀ TĨNH}}
+
+% 4 ô Mã HS chuẩn (TLTT | 14 | 05 | 2013)
+\newcommand{\oMaHS}{%
+  \begin{tikzpicture}[baseline=-0.35em]
+    \draw[line width=0.65pt] (0,-0.36) rectangle (6.6,0.42);
+    \draw[line width=0.55pt] (2.6,-0.36) -- (2.6,0.42);
+    \draw[line width=0.55pt] (3.7,-0.36) -- (3.7,0.42);
+    \draw[line width=0.55pt] (4.8,-0.36) -- (4.8,0.42);
+  \end{tikzpicture}%
+}
+
+% Ô vuông điền Đ/S
+\newcommand{\oDS}{%
+  \tikz[baseline=-0.28em]\draw[line width=0.6pt] (0,0) rectangle (0.56,0.52);%
+}
+
+% Dòng kẻ chấm mờ chuẩn viết tay (18.5pt)
+\newcommand{\dongke}[1]{%
+  \begingroup%
+  \setlength{\parskip}{0pt}%
+  \baselineskip=18.5pt%
+  \vspace{0.8mm}%
+  \foreach \i in {1,...,#1}{%
+    \noindent{\color{gray!55}\dotfill}\par%
+  }%
+  \vspace{0.5mm}%
+  \endgroup%
+}
+
+% Câu TN 1 hàng 4 cột
+\newcommand{\cauTN}[6]{%
+  \noindent\textbf{Câu #1 (0,5đ).} #2\par\vspace{0.5mm}%
+  \noindent%
+  \makebox[0.25\linewidth][l]{\textbf{A.} #3}%
+  \makebox[0.25\linewidth][l]{\textbf{B.} #4}%
+  \makebox[0.25\linewidth][l]{\textbf{C.} #5}%
+  \makebox[0.25\linewidth][l]{\textbf{D.} #6}\par\vspace{1.4mm}%
+}
+
+% Câu TN 2 hàng 2 cột
+\newcommand{\cauTNHaiDong}[6]{%
+  \noindent\textbf{Câu #1 (0,5đ).} #2\par\vspace{0.5mm}%
+  \noindent%
+  \makebox[0.50\linewidth][l]{\textbf{A.} #3}%
+  \makebox[0.50\linewidth][l]{\textbf{B.} #4}\par\vspace{0.4mm}%
+  \noindent%
+  \makebox[0.50\linewidth][l]{\textbf{C.} #5}%
+  \makebox[0.50\linewidth][l]{\textbf{D.} #6}\par\vspace{1.4mm}%
+}
+
+\begin{document}
+\fontsize{10.4pt}{13.6pt}\selectfont
+
+% -------------------- TRANG 1: MẶT TRƯỚC --------------------
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{405 - 1} \\
+\hline
+\end{tabularx}
+
+\vspace{1.5mm}
+
+\noindent
+\begin{tabularx}{\linewidth}{|p{3.2cm}|X|}
+\hline
+\centering\textbf{Điểm số} & \centering\textbf{Lời nhận xét của thầy cô} \tabularnewline
+\rule{0pt}{1.8cm} & \tabularnewline
+\hline
+\end{tabularx}
+
+\vspace{1.8mm}
+
+\noindent\textbf{PHẦN I. TRẮC NGHIỆM (4,0 điểm)} \textit{(Khoanh vào chữ cái trước đáp án đúng hoặc thực hiện theo yêu cầu)}\par
+\vspace{1.5mm}
+
+\noindent\textbf{Câu 1 (0,5đ).} Đúng ghi \textbf{Đ}, sai ghi \textbf{S} vào ô trống:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{3mm}}r@{}}
+  \textbf{a)} Trong một hình bình hành, hai cặp cạnh đối diện song song và bằng nhau. & \oDS \\[1.4mm]
+  \textbf{b)} Năm $1900$ thuộc thế kỉ XX. & \oDS \\
+\end{tabularx}
+\vspace{1.5mm}
+
+\cauTN{2}{Số gồm $7$ triệu, $4$ chục nghìn, $6$ trăm và $2$ đơn vị viết là:}{$7\,400\,602$}{$7\,040\,602$}{$7\,004\,602$}{$7\,046\,002$}
+\cauTN{3}{Lúc $3$ giờ đúng, kim giờ và kim phút của đồng hồ tạo thành góc gì?}{Góc nhọn}{Góc vuông}{Góc tù}{Góc bẹt}
+
+\noindent\textbf{Câu 4 (0,5đ).} Viết số thích hợp vào chỗ chấm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $3\,\text{tấn}\,6\,\text{tạ} = \dotfill\,\text{kg}$ & \textbf{b)} $5\,\text{cm}^2\,40\,\text{mm}^2 = \dotfill\,\text{mm}^2$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\noindent\textbf{Câu 5 (0,5đ).} Tính nhẩm:\par\vspace{0.8mm}
+\noindent
+\begin{tabularx}{\linewidth}{@{}X@{\hspace{6mm}}X@{}}
+  \textbf{a)} $240 \times 100 = \dotfill$ & \textbf{b)} $73\,000 : 10 = \dotfill$ \\
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTNHaiDong{6}{Dãy số nào dưới đây được xếp theo thứ tự từ lớn đến bé?}{$905\,430;\; 905\,340;\; 895\,430;\; 859\,430$}{$905\,340;\; 905\,430;\; 895\,430;\; 859\,430$}{$859\,430;\; 895\,430;\; 905\,340;\; 905\,430$}{$905\,430;\; 895\,430;\; 905\,340;\; 859\,430$}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}m{0.54\linewidth}@{\hspace{3mm}}>{\centering\arraybackslash}X@{}}
+  \textbf{Câu 7 (0,5đ).} Vẽ thêm $2$ đoạn thẳng trên lưới ô vuông bên cạnh để được một \textbf{hình bình hành}.\par\vspace{1.2mm}
+  \textit{(Học sinh dùng thước kẻ vẽ trực tiếp lên hình lưới ô vuông bên cạnh.)}
+  &
+  \begin{tikzpicture}[scale=0.52]
+  \draw[step=1, gray!55, line width=0.45pt] (0,0) grid (7,4);
+  \draw[gray!75, line width=0.6pt] (0,0) rectangle (7,4);
+  \draw[black, line width=1.45pt, line cap=round] (1,1) -- (4,1);
+  \draw[black, line width=1.45pt, line cap=round] (4,1) -- (6,3);
+  \fill[black] (1,1) circle (2.2pt);
+  \fill[black] (4,1) circle (2.2pt);
+  \fill[black] (6,3) circle (2.2pt);
+\end{tikzpicture}
+\end{tabularx}
+\vspace{1.6mm}
+
+\cauTN{8}{Mẹ hơn con $28$ tuổi. Tổng số tuổi của hai mẹ con hiện nay là $44$ tuổi. Tuổi của con hiện nay là:}{$6$ tuổi}{$8$ tuổi}{$10$ tuổi}{$16$ tuổi}
+
+\vspace{1.0mm}
+\noindent\textbf{PHẦN II. TỰ LUẬN (6,0 điểm)}\par
+\vspace{1.4mm}
+
+\noindent\textbf{Câu 9 (2,0 điểm). Đặt tính rồi tính:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|X|X|}
+\hline
+\rule{0pt}{4.5mm}\textbf{a)} $487\,359 + 356\,847$ &
+\textbf{b)} $902\,415 - 538\,649$ &
+\textbf{c)} $15\,628 \times 6$ &
+\textbf{d)} $68\,796 : 9$ \\
+\rule{0pt}{5.4cm} & & & \\
+\hline
+\end{tabularx}
+
+\newpage
+% -------------------- TRANG 2: MẶT SAU --------------------
+\noindent
+\begin{tabularx}{\linewidth}{|X|c|c|}
+\hline
+\rule[-4.2mm]{0pt}{11.4mm}\textbf{Họ \& Tên:} & \textbf{Mã HS:}\;\oMaHS & \textbf{405 - 2} \\
+\hline
+\end{tabularx}
+
+\vspace{2.0mm}
+
+\noindent\textbf{Câu 10 (1,0 điểm). Tính bằng cách thuận tiện nhất:}\par\vspace{1.0mm}
+\noindent
+\begin{tabularx}{\linewidth}{|X|X|}
+\hline
+\rule{0pt}{4.8mm}\textbf{a)} $5\,310 + 2\,460 + 4\,690 + 7\,540$\par\dongke{4} &
+\textbf{b)} $75 \times 148 - 75 \times 48$\par\dongke{4} \\
+\hline
+\end{tabularx}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.58\linewidth}%
+    \textbf{Câu 11 (1,5 điểm).} Một mảnh vườn hình chữ nhật có nửa chu vi là $70\,\text{m}$, chiều dài hơn chiều rộng $30\,\text{m}$ (như hình vẽ).\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích mảnh vườn đó theo đơn vị $\text{m}^2$ rồi đổi sang $\text{dm}^2$.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Bác chủ vườn ngăn một đầu mảnh vườn để làm một khu hình vuông có cạnh bằng chiều rộng mảnh vườn. Tính diện tích phần vườn còn lại.%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.39\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!12] (0,0) rectangle (1.6,1.6);
+  \fill[gray!30] (1.6,0) rectangle (4.0,1.6);
+  \draw[line width=0.8pt] (0,0) rectangle (4.0,1.6);
+  \draw[dashed, line width=0.75pt] (1.6,0) -- (1.6,1.6);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,-0.25) -- (4.0,-0.25) node[midway, below] {Chiều dài};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (-0.25,0) -- (-0.25,1.6) node[midway, left] {Rộng};
+  \node at (0.8,0.8) {Khu HV};
+  \node at (2.8,0.8) {Phần còn lại};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\vspace{2.2mm}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \vspace{0.8mm}%
+  \noindent\begin{minipage}[c]{0.55\linewidth}%
+    \textbf{Câu 12 (1,5 điểm).} Một khuôn viên hình chữ nhật dài $30\,\text{m}$, rộng $20\,\text{m}$. Ở chính giữa người ta đào một hồ cá hình vuông cạnh $10\,\text{m}$ (như hình vẽ), phần xung quanh (tô đậm) để lát đá.\par\vspace{1.0mm}%
+    \textbf{a) (0,75 điểm)} Tính diện tích phần sân lát đá xung quanh hồ cá.\par\vspace{0.8mm}%
+    \textbf{b) (0,75 điểm)} Giá lát đá là $80\,000$ đồng mỗi mét vuông. Với kinh phí $38\,000\,000$ đồng, ban quản lí có đủ tiền lát đá không? Vì sao?%
+  \end{minipage}\hfill%
+  \begin{minipage}[c]{0.42\linewidth}%
+    \centering
+    \begin{tikzpicture}[scale=0.82, every node/.style={font=\scriptsize}]
+  \fill[gray!26] (0,0) rectangle (4.5,3.0);
+  \fill[white] (1.5,0.75) rectangle (3.0,2.25);
+  \draw[line width=0.85pt] (0,0) rectangle (4.5,3.0);
+  \draw[line width=0.75pt] (1.5,0.75) rectangle (3.0,2.25);
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (0,3.28) -- (4.5,3.28) node[midway, above] {$30\,\text{m}$};
+  \draw[{Latex[length=1.2mm]}-{Latex[length=1.2mm]}, thin] (4.78,0) -- (4.78,3.0) node[midway, right] {$20\,\text{m}$};
+  \node at (2.25,1.62) {Hồ cá};
+  \node at (2.25,1.22) {$10\,\text{m}\times 10\,\text{m}$};
+\end{tikzpicture}
+  \end{minipage}\par\vspace{1.0mm}%
+  \noindent\textit{Bài giải:}\dongke{9}%
+}}
+
+\end{document}
