@@ -20,6 +20,7 @@ import tempfile
 import subprocess
 from datetime import datetime
 import pymupdf
+from PIL import Image
 
 if sys.stdout:
     try:
@@ -28,7 +29,29 @@ if sys.stdout:
         pass
 
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
-FONT_PATH = os.path.join(REPO_ROOT, "cham_thi", "assets", "fonts", "PatrickHand-Regular.ttf")
+FONTS_DIR = os.path.join(REPO_ROOT, "cham_thi", "assets", "fonts")
+FONT_PRESETS = {
+    "mali": {
+        "regular": "Mali-Regular.ttf",
+        "bold": "Mali-Medium.ttf",
+        "italic": "Mali-Italic.ttf",
+        "text_pt": 13.0,
+        "math_pt": 13.5,
+        "giai_pt": 14.5,
+        "header_pt": 11.0,
+        "date_pt": 11.5,
+    },
+    "patrick": {
+        "regular": "PatrickHand-Regular.ttf",
+        "bold": None,
+        "italic": None,
+        "text_pt": 15.5,
+        "math_pt": 15.5,
+        "giai_pt": 16.5,
+        "header_pt": 12.0,
+        "date_pt": 13.0,
+    },
+}
 
 DEFAULT_PROMPT = r"Giải phương trình $$\sqrt{(2\sqrt{x}+3)^2} = \sqrt{x} - 1$$"
 DEFAULT_SOLUTION = "\n".join([
@@ -172,17 +195,30 @@ def build_notebook_tex(
     extra_lines: int = 3,
     min_lines: int = 12,
     center_giai: bool = True,
+    font_name: str = "mali",
 ) -> str:
     """Sinh mã XeLaTeX + TikZ mô phỏng trang vở kẻ ngang học sinh Việt Nam chuẩn từng milimet."""
     prompt_hex = prompt_hex.lstrip("#").upper()
     solution_hex = solution_hex.lstrip("#").upper()
+
+    preset = FONT_PRESETS.get((font_name or "mali").lower(), FONT_PRESETS["mali"])
+    reg_file = os.path.join(FONTS_DIR, preset["regular"])
+    if not os.path.exists(reg_file):
+        preset = FONT_PRESETS["patrick"]
+        reg_file = os.path.join(FONTS_DIR, preset["regular"])
+
+    text_pt = preset["text_pt"]
+    math_pt = preset["math_pt"]
+    giai_pt = preset["giai_pt"]
+    header_pt = preset["header_pt"]
+    date_pt = preset["date_pt"]
 
     entries = []
     entries.extend(parse_block_to_entries(prompt_text, "inkprompt", is_solution=False, center_giai=False))
     entries.extend(parse_block_to_entries(solution_text, "inksol", is_solution=True, center_giai=center_giai))
 
     # Thông số hình học trang vở (đơn vị cm)
-    page_w = 16.5        # Khổ rộng trang vở học sinh B5/chuẩn VN gọn đẹp
+    page_w = 17.4        # Khổ rộng trang vở học sinh B5/chuẩn VN gọn đẹp, dư lề phải cho font Mali
     header_h = 1.65      # Phần lề trên có tiêu đề + ô ngày tháng
     line_h = 0.88        # Khoảng cách chính xác giữa 2 dòng kẻ ngang (8.8mm - chuẩn vở kẻ ngang VN)
     margin_x = 1.75      # Vị trí lề dọc màu đỏ bên trái
@@ -196,21 +232,30 @@ def build_notebook_tex(
     bottom_pad = 0.55
     page_h = round(header_h + total_lines * line_h + bottom_pad, 3)
 
-    # Thiết lập font Patrick Hand (cho cả chữ tiếng Việt và chữ số/biến số trong toán học!)
-    if os.path.exists(FONT_PATH):
-        font_dir = os.path.dirname(FONT_PATH).replace("\\", "/") + "/"
+    # Thiết lập font viết tay (mặc định Mali Regular/Medium/Italic, đồng bộ cả chữ số & biến toán học)
+    if os.path.exists(reg_file):
+        font_dir = FONTS_DIR.replace("\\", "/") + "/"
+        reg_stem = os.path.splitext(preset["regular"])[0]
+        bold_stem = os.path.splitext(preset["bold"])[0] if preset.get("bold") and os.path.exists(os.path.join(FONTS_DIR, preset["bold"])) else None
+        ital_stem = os.path.splitext(preset["italic"])[0] if preset.get("italic") and os.path.exists(os.path.join(FONTS_DIR, preset["italic"])) else None
+
+        bold_opt = f"  BoldFont = {bold_stem},\n" if bold_stem else f"  BoldFont = {reg_stem},\n  BoldFeatures = {{FakeBold=1.8}},\n"
+        ital_opt = f"  ItalicFont = {ital_stem}\n" if ital_stem else f"  ItalicFont = {reg_stem},\n  ItalicFeatures = {{FakeSlant=0.16}}\n"
+        latin_math = (
+            f"\\setmathsfont(Latin)[Path={{{font_dir}}}, Extension=.ttf]{{{ital_stem}}}\n"
+            if ital_stem else
+            f"\\setmathsfont(Latin)[Path={{{font_dir}}}, Extension=.ttf, FakeSlant=0.14]{{{reg_stem}}}\n"
+        )
         font_block = (
             "\\usepackage{mathspec}\n"
-            f"\\setmainfont{{PatrickHand-Regular}}[\n"
+            f"\\setmainfont{{{reg_stem}}}[\n"
             f"  Path = {{{font_dir}}},\n"
             "  Extension = .ttf,\n"
-            "  BoldFont = PatrickHand-Regular,\n"
-            "  BoldFeatures = {FakeBold=1.8},\n"
-            "  ItalicFont = PatrickHand-Regular,\n"
-            "  ItalicFeatures = {FakeSlant=0.16}\n"
+            f"{bold_opt}"
+            f"{ital_opt}"
             "]\n"
-            f"\\setmathsfont(Digits)[Path={{{font_dir}}}, Extension=.ttf]{{PatrickHand-Regular}}\n"
-            f"\\setmathsfont(Latin)[Path={{{font_dir}}}, Extension=.ttf, FakeSlant=0.14]{{PatrickHand-Regular}}\n"
+            f"\\setmathsfont(Digits)[Path={{{font_dir}}}, Extension=.ttf]{{{reg_stem}}}\n"
+            f"{latin_math}"
         )
     else:
         font_block = "\\usepackage{fontspec}\n\\setmainfont{Arial}\n"
@@ -257,14 +302,14 @@ def build_notebook_tex(
                 content_nodes.append(
                     f"  \\node[anchor=base, text={col}, inner sep=0pt] "
                     f"at ({center_x:.3f}cm, -{y_base:.3f}cm) "
-                    f"{{\\fontsize{{15.5}}{{18}}\\selectfont $\\displaystyle {e['latex']}$}};"
+                    f"{{\\fontsize{{{math_pt}}}{{{math_pt + 3}}}\\selectfont $\\displaystyle {e['latex']}$}};"
                 )
             else:
                 y_mid = (y_top + y_bot) / 2.0 - 0.04
                 content_nodes.append(
                     f"  \\node[anchor=center, text={col}, inner sep=0pt] "
                     f"at ({center_x:.3f}cm, -{y_mid:.3f}cm) "
-                    f"{{\\fontsize{{15.5}}{{18}}\\selectfont $\\displaystyle {e['latex']}$}};"
+                    f"{{\\fontsize{{{math_pt}}}{{{math_pt + 3}}}\\selectfont $\\displaystyle {e['latex']}$}};"
                 )
             cursor_line += span
         elif kind == "giai":
@@ -273,7 +318,7 @@ def build_notebook_tex(
             content_nodes.append(
                 f"  \\node[anchor=base, text={col}, inner sep=0pt] "
                 f"at ({center_x:.3f}cm, -{y_base:.3f}cm) "
-                f"{{\\fontsize{{16.5}}{{20}}\\selectfont\\underline{{\\,{e['latex']}\\,}}}};"
+                f"{{\\fontsize{{{giai_pt}}}{{{giai_pt + 3}}}\\selectfont\\underline{{\\,{e['latex']}\\,}}}};"
             )
         else:
             # Văn bản + inline math đặt chân chữ (baseline) ngồi đúng trên dòng kẻ ngang
@@ -282,7 +327,7 @@ def build_notebook_tex(
             content_nodes.append(
                 f"  \\node[anchor=base west, text={col}, inner sep=0pt, align=left] "
                 f"at ({text_x:.3f}cm, -{y_base:.3f}cm) "
-                f"{{\\fontsize{{15.5}}{{19}}\\selectfont {e['latex']}}};"
+                f"{{\\fontsize{{{text_pt}}}{{{text_pt + 3}}}\\selectfont {e['latex']}}};"
             )
 
     safe_date = escape_plain_text_latex(date_text.strip() or "... / ... / ...")
@@ -325,10 +370,10 @@ def build_notebook_tex(
   % 5. Tiêu đề mờ góc trái & Ô ngày tháng góc trên bên phải
   \\node[anchor=base west, text=mutedgray!75!white, inner sep=0pt]
     at ({text_x:.3f}cm, -{header_h - 0.28:.3f}cm)
-    {{\\fontsize{{12}}{{14}}\\selectfont {safe_subject}}};
+    {{\\fontsize{{{header_pt}}}{{{header_pt + 2}}}\\selectfont {safe_subject}}};
   \\node[anchor=base east, text=mutedgray!95!black, inner sep=0pt]
     at ({page_w - right_pad:.3f}cm, -{header_h - 0.28:.3f}cm)
-    {{\\fontsize{{13}}{{15}}\\selectfont {safe_date}}};
+    {{\\fontsize{{{date_pt}}}{{{date_pt + 2}}}\\selectfont {safe_date}}};
 
   % 6. Nội dung Đề bài (đỏ) và Lời giải (xanh mực) khớp dòng kẻ
 {chr(10).join(content_nodes)}
@@ -363,10 +408,11 @@ def render_notebook_png(
     solution_hex: str = "1648A0",
     date_text: str = "... / ... / ...",
     subject_text: str = "Toán học",
-    dpi: int = 260,
+    dpi: int = 240,
     extra_lines: int = 3,
     min_lines: int = 12,
     center_giai: bool = True,
+    font_name: str = "mali",
 ) -> str:
     tex_src = build_notebook_tex(
         prompt_text=prompt_text,
@@ -378,6 +424,7 @@ def render_notebook_png(
         extra_lines=extra_lines,
         min_lines=min_lines,
         center_giai=center_giai,
+        font_name=font_name,
     )
 
     with tempfile.TemporaryDirectory(prefix="vo_viet_tay_") as tmpdir:
@@ -412,26 +459,33 @@ def render_notebook_png(
         doc = pymupdf.open(pdf_path)
         page = doc[0]
         pix = page.get_pixmap(dpi=dpi, alpha=False)
-        pix.save(out_png)
+        ext = os.path.splitext(out_png)[1].lower()
+        if ext in (".jpg", ".jpeg"):
+            # JPG chất lượng cao 4:4:4 (subsampling=0) tối ưu gửi Zalo: nhẹ ~300KB, nét căng chữ đỏ/xanh
+            im = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
+            im.save(out_png, format="JPEG", quality=94, subsampling=0, optimize=True)
+        else:
+            pix.save(out_png)
         doc.close()
 
     return os.path.abspath(out_png)
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Chuyển lời giải Toán LaTeX thành ảnh chữ viết tay trên giấy vở học sinh VN (XeLaTeX + Patrick Hand)")
+    parser = argparse.ArgumentParser(description="Chuyển lời giải Toán LaTeX thành ảnh chữ viết tay trên giấy vở học sinh VN (XeLaTeX + Mali)")
     parser.add_argument("--de", default=None, help="Nội dung đề bài (hỗ trợ $...$ và $$...$$)")
     parser.add_argument("--giai", default=None, help="Nội dung lời giải (dùng \\n để xuống dòng)")
     parser.add_argument("--input", default=None, help="Đọc đề & lời giải từ file text (ngăn cách bởi dòng '---')")
-    parser.add_argument("--out", default=os.path.join(REPO_ROOT, "vo_viet_tay.png"), help="Đường dẫn ảnh PNG đầu ra")
+    parser.add_argument("--out", default=os.path.join(REPO_ROOT, "vo_viet_tay.jpg"), help="Đường dẫn ảnh đầu ra (.jpg tối ưu Zalo hoặc .png)")
+    parser.add_argument("--font", choices=["mali", "patrick"], default="mali", help="Font chữ viết tay (mặc định: mali)")
     parser.add_argument("--de-color", default="#C62828", help="Màu bút đề bài (mặc định đỏ #C62828)")
     parser.add_argument("--giai-color", default="#1648A0", help="Màu bút lời giải (mặc định xanh mực #1648A0)")
     parser.add_argument("--date", default="... / ... / ...", help="Ngày tháng góc trên phải (hoặc 'today' để lấy hôm nay)")
     parser.add_argument("--subject", default="Toán học", help="Tiêu đề mờ góc trên trái")
-    parser.add_argument("--dpi", type=int, default=260, help="Độ phân giải PNG (mặc định 260 DPI)")
+    parser.add_argument("--dpi", type=int, default=240, help="Độ phân giải ảnh (mặc định 240 DPI ~ 1560px rộng, tối ưu Zalo)")
     parser.add_argument("--extra-lines", type=int, default=3, help="Số dòng kẻ trống cuối trang")
     parser.add_argument("--no-center-giai", action="store_true", help="Không căn giữa/gạch chân dòng 'Giải'")
-    parser.add_argument("--copy", action="store_true", help="Tự động sao chép ảnh PNG vào Clipboard Windows (Ctrl+V dán luôn)")
+    parser.add_argument("--copy", action="store_true", help="Tự động sao chép ảnh vào Clipboard Windows (Ctrl+V dán luôn vào Zalo)")
     args = parser.parse_args()
 
     prompt_text = DEFAULT_PROMPT
@@ -462,8 +516,10 @@ def main():
         dpi=args.dpi,
         extra_lines=args.extra_lines,
         center_giai=not args.no_center_giai,
+        font_name=args.font,
     )
-    print(f"[V] Đã xuất ảnh vở viết tay sắc nét: {out_path}")
+    sz_kb = os.path.getsize(out_path) / 1024.0
+    print(f"[V] Đã xuất ảnh vở viết tay sắc nét: {out_path} ({sz_kb:.0f} KB)")
 
     if args.copy:
         ok = copy_png_to_windows_clipboard(out_path)
